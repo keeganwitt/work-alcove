@@ -18,9 +18,11 @@ enum class HavenExperienceMode(
     ;
 
     companion object {
+        val default = ISOLATION_ONLY
+
         @JvmStatic
         fun fromStorage(value: String?): HavenExperienceMode =
-            entries.firstOrNull { it.storageValue == value } ?: BOTH
+            entries.firstOrNull { it.storageValue == value } ?: default
     }
 }
 

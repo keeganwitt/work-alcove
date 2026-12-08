@@ -18,7 +18,7 @@ import com.google.android.material.card.MaterialCardView
 
 class WelcomeModeActivity : AppCompatActivity() {
 
-    private var selectedMode: HavenExperienceMode = HavenExperienceMode.BOTH
+    private var selectedMode: HavenExperienceMode = HavenExperienceMode.default
     private lateinit var modeCards: Map<HavenExperienceMode, MaterialCardView>
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -50,7 +50,7 @@ class WelcomeModeActivity : AppCompatActivity() {
         selectedMode = if (HavenModePreferences.isWelcomeCompleted(this)) {
             HavenModePreferences.getMode(this)
         } else {
-            HavenExperienceMode.BOTH
+            HavenExperienceMode.default
         }
 
         modeCards = mapOf(
@@ -66,6 +66,9 @@ class WelcomeModeActivity : AppCompatActivity() {
                 HavenModePreferences.setMode(this@WelcomeModeActivity, selectedMode)
                 routeToMode(selectedMode)
             }
+        }
+        findViewById<MaterialButton>(R.id.welcome_migrate_button).setOnClickListener {
+            startActivity(Intent(this, MigrationActivity::class.java))
         }
     }
 

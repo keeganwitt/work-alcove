@@ -11,7 +11,7 @@ if (releaseKeystorePropertiesFile.exists()) {
 android {
     compileSdk = 37
     defaultConfig {
-        applicationId = "com.arcturus.haven"
+        applicationId = "dev.workalcove.android"
         minSdk = 28
         targetSdk = 37
         versionCode = 10
@@ -52,6 +52,7 @@ android {
     }
     buildFeatures {
         aidl = true
+        buildConfig = true
     }
     namespace = 'com.arcturus.haven'
 }

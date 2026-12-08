@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="work_alcove_icon_background">#173642</color>
+    <string name="migration_title">Migrate a work profile</string>
+    <string name="migration_use_personal">Open Work Alcove in your personal profile to save files there.</string>
+    <string name="migration_intro">Use this guide to switch from Shelter, Island, Insular, or another manager. List the work apps you want to reinstall. Use each app’s own export or sync before removing the old profile. Sign-ins and private app data require a backup or sync from that app.</string>
+    <string name="migration_checklist">Apps to reinstall</string>
+    <string name="migration_export_help">Pick files from your old work profile if they appear in the picker. Otherwise, use your old manager’s File Shuttle or Share action to copy them to the personal profile first. Work Alcove saves and verifies a copy in its personal app storage. Keep Work Alcove installed until you restore your files.</string>
+    <string name="migration_backup">Back up selected files</string>
+    <string name="migration_copying">Copying and verifying files…</string>
+    <string name="migration_verified">Files verified: %1$d</string>
+    <string name="migration_failed">Could not verify: %1$s</string>
+    <string name="migration_no_files">No files backed up yet.</string>
+    <string name="migration_saved_files">Saved on this phone:\n%1$s</string>
+    <string name="migration_remove_help">Keep the old profile if an important export is missing. Removing it in Android Settings permanently deletes its local apps, accounts, and files.</string>
+    <string name="migration_settings">Open Android Settings</string>
+    <string name="migration_restore_help">After setting up Work Alcove’s work profile, reinstall the apps on your checklist and sign in. Enable File Shuttle and use Restore files to choose a work folder. Reconnect Google Calendar from the work copy of Calendar.</string>
+    <string name="migration_restore">Restore files</string>
+    <string name="migration_done">Done</string>
+</resources>

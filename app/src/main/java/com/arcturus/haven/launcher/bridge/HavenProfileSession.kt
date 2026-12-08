@@ -112,7 +112,7 @@ object HavenProfileSession {
     fun inspectState(context: Context = appContext): VaultProfileState {
         val available = Utility.isWorkProfileAvailable(context)
         return when {
-            !available && LocalStorageManager.getInstance().getBoolean(LocalStorageManager.PREF_IS_SETTING_UP) ->
+            !available && LocalStorageManager.instance.getBoolean(LocalStorageManager.PREF_IS_SETTING_UP) ->
                 VaultProfileState.SETUP_PENDING
             !available -> VaultProfileState.UNPROVISIONED
             isWorkProfilePaused(context) -> VaultProfileState.PROFILE_PAUSED
@@ -169,7 +169,7 @@ object HavenProfileSession {
         if (state == VaultProfileState.CONNECTING) return
 
         state = VaultProfileState.CONNECTING
-        runCatching { SettingsManager.getInstance().applyAll() }
+        runCatching { SettingsManager.instance.applyAll() }
         (host.application as HavenApplication).bindHavenService(object : ServiceConnection {
             override fun onServiceConnected(name: ComponentName?, service: IBinder?) {
                 mainService = IHavenService.Stub.asInterface(service)
@@ -243,7 +243,7 @@ object HavenProfileSession {
             Utility.transferIntentToProfile(host, bridgeIntent)
             launcher.launch(bridgeIntent)
         } catch (_: IllegalStateException) {
-            LocalStorageManager.getInstance().setBoolean(LocalStorageManager.PREF_HAS_SETUP, false)
+            LocalStorageManager.instance.setBoolean(LocalStorageManager.PREF_HAS_SETUP, false)
             failPending(VaultProfileState.UNPROVISIONED)
         } catch (_: Exception) {
             failPending(VaultProfileState.ERROR)

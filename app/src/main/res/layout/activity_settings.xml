@@ -30,6 +30,7 @@
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/settings_content"
         android:name="com.arcturus.haven.ui.SettingsFragment"
         android:tag="com.arcturus.haven.ui.SettingsFragment"
         android:layout_width="0dp"

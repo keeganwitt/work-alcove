@@ -22,7 +22,7 @@
             android:layout_height="56dp"
             android:layout_gravity="start"
             android:contentDescription="@string/app_name"
-            android:src="@mipmap/ic_launcher_egg" />
+            android:src="@mipmap/ic_work_alcove" />
 
         <TextView
             android:id="@+id/welcome_title"
@@ -82,34 +82,13 @@
                     android:layout_weight="1"
                     android:orientation="vertical">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
+                    <TextView
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/welcome_mode_both_title"
-                            android:textColor="@color/md_theme_onSurface"
-                            android:textSize="17sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="8dp"
-                            android:background="@color/md_theme_primaryContainer"
-                            android:paddingStart="8dp"
-                            android:paddingTop="2dp"
-                            android:paddingEnd="8dp"
-                            android:paddingBottom="2dp"
-                            android:text="@string/welcome_mode_recommended"
-                            android:textColor="@color/md_theme_onPrimaryContainer"
-                            android:textSize="11sp"
-                            android:textStyle="bold" />
-                    </LinearLayout>
+                        android:text="@string/welcome_mode_both_title"
+                        android:textColor="@color/md_theme_onSurface"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="match_parent"
@@ -247,6 +226,13 @@
             android:layout_height="56dp"
             android:text="@string/welcome_mode_continue"
             android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/welcome_migrate_button"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/migration_title" />
 
     </LinearLayout>
 </ScrollView>

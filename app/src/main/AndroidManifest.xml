@@ -55,18 +55,18 @@
     </queries>
 
     <permission
-        android:name="com.arcturus.haven.permission.INTERNAL_PROFILE_IPC"
+        android:name="${applicationId}.permission.INTERNAL_PROFILE_IPC"
         android:protectionLevel="signature" />
-    <uses-permission android:name="com.arcturus.haven.permission.INTERNAL_PROFILE_IPC" />
+    <uses-permission android:name="${applicationId}.permission.INTERNAL_PROFILE_IPC" />
 
     <application
         android:name=".HavenApplication"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher_egg"
+        android:icon="@mipmap/ic_work_alcove"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_egg"
+        android:roundIcon="@mipmap/ic_work_alcove"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
 
@@ -106,6 +106,12 @@
             android:label="@string/isolation_manager_title"
             android:launchMode="singleTask"
             android:exported="false" />
+
+        <activity
+            android:name=".ui.MigrationActivity"
+            android:exported="false"
+            android:label="@string/migration_title"
+            android:windowSoftInputMode="adjustResize" />
 
         <activity
             android:name=".launcher.settings.LauncherSettingsActivity"
@@ -155,24 +161,24 @@
             android:excludeFromRecents="true"
             android:launchMode="singleTask"
             android:theme="@style/Theme.Haven.Translucent.NoTitleBar"
-            android:permission="com.arcturus.haven.permission.INTERNAL_PROFILE_IPC"
+            android:permission="${applicationId}.permission.INTERNAL_PROFILE_IPC"
             android:exported="true">
             <intent-filter>
-                <action android:name="com.arcturus.haven.action.FINALIZE_PROVISION" />
-                <action android:name="com.arcturus.haven.action.START_SERVICE" />
-                <action android:name="com.arcturus.haven.action.TRY_START_SERVICE" />
-                <action android:name="com.arcturus.haven.action.INSTALL_PACKAGE" />
-                <action android:name="com.arcturus.haven.action.UNINSTALL_PACKAGE" />
-                <action android:name="com.arcturus.haven.action.UNFREEZE_AND_LAUNCH" />
-                <action android:name="com.arcturus.haven.action.PUBLIC_UNFREEZE_AND_LAUNCH" />
-                <action android:name="com.arcturus.haven.action.PUBLIC_FREEZE_ALL" />
-                <action android:name="com.arcturus.haven.action.FREEZE_ALL_IN_LIST" />
+                <action android:name="${applicationId}.action.FINALIZE_PROVISION" />
+                <action android:name="${applicationId}.action.START_SERVICE" />
+                <action android:name="${applicationId}.action.TRY_START_SERVICE" />
+                <action android:name="${applicationId}.action.INSTALL_PACKAGE" />
+                <action android:name="${applicationId}.action.UNINSTALL_PACKAGE" />
+                <action android:name="${applicationId}.action.UNFREEZE_AND_LAUNCH" />
+                <action android:name="${applicationId}.action.PUBLIC_UNFREEZE_AND_LAUNCH" />
+                <action android:name="${applicationId}.action.PUBLIC_FREEZE_ALL" />
+                <action android:name="${applicationId}.action.FREEZE_ALL_IN_LIST" />
                 <!-- We need two of these to avoid being prompted with an action chooser dialog -->
                 <!-- When the intent is actually already forwarded to work profile -->
-                <action android:name="com.arcturus.haven.action.START_FILE_SHUTTLE" />
-                <action android:name="com.arcturus.haven.action.START_FILE_SHUTTLE_2" />
-                <action android:name="com.arcturus.haven.action.SYNCHRONIZE_PREFERENCE" />
-                <action android:name="com.arcturus.haven.action.PACKAGEINSTALLER_CALLBACK" />
+                <action android:name="${applicationId}.action.START_FILE_SHUTTLE" />
+                <action android:name="${applicationId}.action.START_FILE_SHUTTLE_2" />
+                <action android:name="${applicationId}.action.SYNCHRONIZE_PREFERENCE" />
+                <action android:name="${applicationId}.action.PACKAGEINSTALLER_CALLBACK" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -209,7 +215,7 @@
         <!-- A FileProvider that proxies opened Fd from the other profile -->
         <provider
             android:name="com.arcturus.haven.util.FileProviderProxy"
-            android:authorities="com.arcturus.haven.files"
+            android:authorities="${applicationId}.files"
             android:grantUriPermissions="true"
             android:exported="false">
             <meta-data
@@ -220,7 +226,7 @@
         <!-- A DocumentsProvider that lists files in another profile -->
         <provider
             android:name="com.arcturus.haven.util.CrossProfileDocumentsProvider"
-            android:authorities="com.arcturus.haven.documents"
+            android:authorities="${applicationId}.documents"
             android:grantUriPermissions="true"
             android:permission="android.permission.MANAGE_DOCUMENTS"
             android:exported="true"

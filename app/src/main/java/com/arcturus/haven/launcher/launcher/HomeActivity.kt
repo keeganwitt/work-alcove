@@ -2367,7 +2367,7 @@ class HomeActivity : ComponentActivity() {
             }
             workProfileApps = result.apps
             if (vaultItems.isEmpty() && result.apps.isNotEmpty()) {
-                val autoFreeze = LocalStorageManager.getInstance()
+                val autoFreeze = LocalStorageManager.instance
                     .getStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE).toSet()
                 vaultItems = result.apps.map { app ->
                     VaultAppItem(
@@ -2404,7 +2404,7 @@ class HomeActivity : ComponentActivity() {
                             val crossPkgs = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                                 runCatching { workService.crossProfilePackages }.getOrDefault(emptyList()).toMutableSet()
                             } else mutableSetOf()
-                            val autoFreezeSet = LocalStorageManager.getInstance()
+                            val autoFreezeSet = LocalStorageManager.instance
                                 .getStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE).toSet()
                             Utility.deleteMissingApps(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE, list)
 
@@ -4391,7 +4391,7 @@ class HomeActivity : ComponentActivity() {
     }
 
     private fun openFileShuttle() {
-        if (!SettingsManager.getInstance().crossProfileFileChooserEnabled) {
+        if (!SettingsManager.instance.crossProfileFileChooserEnabled) {
             AlertDialog.Builder(this)
                 .setTitle("Enable File Shuttle")
                 .setMessage("File Shuttle is currently off. Open Work Profile & Isolation settings to grant access and enable cross-profile Documents UI?")
@@ -4513,7 +4513,7 @@ class HomeActivity : ComponentActivity() {
                 }
             }
         }
-        if (Utility.isMIUI() && !wrapper.isSystem) {
+        if (Utility.isMIUI && !wrapper.isSystem) {
             AlertDialog.Builder(this)
                 .setMessage(R.string.miui_cannot_clone)
                 .setPositiveButton(android.R.string.ok, null)
@@ -4596,7 +4596,7 @@ class HomeActivity : ComponentActivity() {
     }
 
     private fun toggleAutoFreeze(item: VaultAppItem) {
-        val storage = LocalStorageManager.getInstance()
+        val storage = LocalStorageManager.instance
         val currently = storage.stringListContains(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE, item.packageName)
         if (currently) storage.removeFromStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE, item.packageName)
         else storage.appendStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE, item.packageName)

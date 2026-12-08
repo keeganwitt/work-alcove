@@ -1886,7 +1886,7 @@ class LauncherSettingsActivity : ComponentActivity() {
             menuRow("apps", "Open full Isolation Manager", CYAN) { openIsolationManager() }
         }
 
-        val manager = SettingsManager.getInstance()
+        val manager = SettingsManager.instance
         separator(top = 8, bottom = 8)
         sectionLabel("AUTO-FREEZE")
         isolationSwitchRow("Auto Freeze Service", "Automatically freeze apps launched via Unfreeze & Launch when the screen locks.", manager.autoFreezeServiceEnabled, hasProfile) { enabled ->

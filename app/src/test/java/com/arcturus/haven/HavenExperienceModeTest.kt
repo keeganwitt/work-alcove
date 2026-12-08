@@ -21,8 +21,8 @@ class HavenExperienceModeTest {
 
     @Test
     fun storageRoundTripAndFallbackDefaultToBoth() {
-        assertEquals(HavenExperienceMode.BOTH, HavenExperienceMode.fromStorage(null))
-        assertEquals(HavenExperienceMode.BOTH, HavenExperienceMode.fromStorage("unknown"))
+        assertEquals(HavenExperienceMode.ISOLATION_ONLY, HavenExperienceMode.fromStorage(null))
+        assertEquals(HavenExperienceMode.ISOLATION_ONLY, HavenExperienceMode.fromStorage("unknown"))
         HavenExperienceMode.entries.forEach { mode ->
             assertEquals(mode, HavenExperienceMode.fromStorage(mode.storageValue))
         }

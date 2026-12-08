@@ -3,17 +3,17 @@
     <string name="first_run_alert_cancel">Anuluj</string>
     <string name="first_run_alert_continue">Kontynuuj</string>
     <string name="device_admin_desc">Usługa izolowania aplikacji</string>
-    <string name="service_title">Usługa Haven</string>
-    <string name="service_desc">Haven jest uruchomiony…</string>
+    <string name="service_title">Usługa Work Alcove</string>
+    <string name="service_desc">Work Alcove jest uruchomiony…</string>
     <string name="service_auto_freeze_title">Auto-zamrożenie w trakcie</string>
-    <string name="service_auto_freeze_desc">Haven automatycznie zamrozi aplikacje uruchomione przez \"Odmróź i uruchom\" na następnym zablokowaniu ekranu.</string>
+    <string name="service_auto_freeze_desc">Work Alcove automatycznie zamrozi aplikacje uruchomione przez \"Odmróź i uruchom\" na następnym zablokowaniu ekranu.</string>
     <string name="service_auto_freeze_now">Zamróź teraz</string>
     <string name="app_installing">Instalowanie…</string>
     <string name="fragment_profile_main">Główny</string>
-    <string name="fragment_profile_work">Haven</string>
+    <string name="fragment_profile_work">Work Alcove</string>
     <string name="list_item_disabled">[Zamrożone] %s</string>
     <string name="unfreeze_and_launch">Odmróź i uruchom</string>
-    <string name="notifications_important">Haven - ważne</string>
+    <string name="notifications_important">Work Alcove - ważne</string>
     <string name="batch_operation">Masowa operacja</string>
     <string name="clone_to_main_profile">Sklonuj do profilu głównego</string>
     <string name="uninstall_app">Odinstaluj</string>
@@ -26,7 +26,7 @@
     <string name="freeze_all">Masowe zamrażanie</string>
     <string name="create_freeze_all_shortcut">Utwórz skrót do masowego zamrażania</string>
     <string name="freeze_all_shortcut">Zamróź</string>
-    <string name="install_app_to_profile">Zainstaluj APK do Haven</string>
+    <string name="install_app_to_profile">Zainstaluj APK do Work Alcove</string>
     <string name="install_app_to_profile_success">Instalacja aplikacji na profilu służbowym zakończona.</string>
     <string name="show_all">Pokaż wszystkie aplikacje</string>
     <string name="documents_ui">Otwórz Pliki</string>
@@ -45,46 +45,46 @@
     <string name="settings_source_code">Kod źródłowy</string>
     <string name="settings_translate">Przetłumacz</string>
     <string name="settings_bug_report">Zgłaszanie / śledzenie błędów</string>
-    <string name="provision_finished">Instalacja Haven zakończona. Restartowanie Haven. Jeżeli Haven nie włączy się automatycznie, uruchom go ponownie z poziomu launchera.</string>
+    <string name="provision_finished">Instalacja Work Alcove zakończona. Restartowanie Work Alcove. Jeżeli Work Alcove nie włączy się automatycznie, uruchom go ponownie z poziomu launchera.</string>
     <string name="work_profile_not_found">Nie znaleziono profilu służbowego. Proszę uruchomić aplikację ponownie, aby sprawdzić profil ponownie.</string>
-    <string name="work_mode_disabled">Wygląda na to, że profil służbowy został wyłączony podczas uruchamiania Haven. Jeżeli jest już uruchomiony, uruchom Haven ponownie.</string>
+    <string name="work_mode_disabled">Wygląda na to, że profil służbowy został wyłączony podczas uruchamiania Work Alcove. Jeżeli jest już uruchomiony, uruchom Work Alcove ponownie.</string>
     <string name="clone_success">Aplikacja \"%s\" została sklonowana pomyślnie</string>
     <string name="uninstall_success">Aplikacja \"%s\" została odinstalowana pomyślnie</string>
     <string name="freeze_success">Aplikacja \"%s\" została zamrożona pomyślnie</string>
     <string name="unfreeze_success">Aplikacja \"%s\" została odmrożona pomyślnie</string>
-    <string name="uninstall_fail_system_app">Nie można odinstalować aplikacji systemowych w profilu, nad którym Haven nie ma kontroli.</string>
-    <string name="clone_fail_system_app">Nie można sklonować aplikacji systemowych na profil, nad którym Haven nie ma kontroli.</string>
+    <string name="uninstall_fail_system_app">Nie można odinstalować aplikacji systemowych w profilu, nad którym Work Alcove nie ma kontroli.</string>
+    <string name="clone_fail_system_app">Nie można sklonować aplikacji systemowych na profil, nad którym Work Alcove nie ma kontroli.</string>
     <string name="unsupported_launcher">Nie można dodawać skrótów na Twój launcher. Skontaktuj się z programistą po więcej informacji.</string>
     <string name="freeze_all_success">Wszystkie aplikacje na liście automatycznego zamrażania zostały pomyślnie zamrożone.</string>
     <string name="launch_app_fail">Nie można uruchomić aplikacji %s ponieważ nie posiada GUI.</string>
-    <string name="request_storage_manager">Haven wymaga dostępu do <b>Wszystkich plików</b> dla mostka plików. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Haven na liście pokazanej po naciśnięciu \"Ok\".</string>
+    <string name="request_storage_manager">Work Alcove wymaga dostępu do <b>Wszystkich plików</b> dla mostka plików. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Work Alcove na liście pokazanej po naciśnięciu \"Ok\".</string>
     <string name="miui_cannot_clone">Klonowanie aplikacji użytkownika na inny profil nie jest możliwe na MIUI. Proszę skopiować systemowy sklep z aplikacjami (np. <b>Sklep Play</b>) na inny profil i z niego instalować aplikacje.</string>
     <string name="continue_anyway">Tak czy inaczej, kontynuuj</string>
-    <string name="clone_to_work_profile">Sklonuj do Haven (Profil służbowy)</string>
+    <string name="clone_to_work_profile">Sklonuj do Work Alcove (Profil służbowy)</string>
     <string name="create_unfreeze_shortcut">Utwórz skrót do odmrożenia i/lub uruchomienia</string>
     <string name="show_all_warning">Manipulacja aplikacjami, które są ukryte na tej liście może spowodować crashe i inne niespodziewane problemy. Funkcja ta jednak może być przydatna, gdy problematyczny ROM zmodyfikowany przez producenta nie umożliwia wszystkim potrzebnym aplikacjom możliwości działania w profilu służbowym. Jak kontynuujesz, jesteś zdany na siebie.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Gdy włączone, możesz przeglądać / wyświetlać / wybierać / kopiować pliki w Haven z profilu głównego i na odwrót, TYLKO poprzez Documents UI (Nazwane Pliki albo Dokumenty w twoim launcherze) lub w aplikacjach z wsparciem Documents UI (otrzymają tylko tymczasowy dostęp do plików, które wybierzesz w Documents UI), wciąż utrzymując izolację systemu plików.</string>
+    <string name="settings_cross_profile_file_chooser_desc">Gdy włączone, możesz przeglądać / wyświetlać / wybierać / kopiować pliki w Work Alcove z profilu głównego i na odwrót, TYLKO poprzez Documents UI (Nazwane Pliki albo Dokumenty w twoim launcherze) lub w aplikacjach z wsparciem Documents UI (otrzymają tylko tymczasowy dostęp do plików, które wybierzesz w Documents UI), wciąż utrzymując izolację systemu plików.</string>
     <string name="settings_dont_freeze_foreground_desc">NIE zamrażaj aplikacji na wierzchu (z widoczną aktywnością) gdy zablokujesz ekran. To może być przydatne dla np. odtwarzaczy muzyki, ale musisz je zamrozić ręcznie poprzez \"skrót do masowego zamrażania\".</string>
-    <string name="request_usage_stats">Haven aby to zrobić wymaga uprawnienia <b>dostępu do danych o użyciu</b>. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> aplikacji Haven na liście pokazanej po naciśnięciu \"Ok\". Nie nadanie uprawnienia spowoduje, że funkcja nie będzie działać prawidłowo.</string>
-    <string name="request_system_alert">Haven wymaga uprawnienia do <b>Wyświetlania nad innymi aplikacji</b>, aby mostek plików działał poprawnie. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Haven na liście pokazanej po naciśnięciu \"Ok\". To uprawnienie jest używane aby uruchamiać usługę mostka plików w tle.</string>
-    <string name="setup_wizard_welcome">Witaj w Haven</string>
-    <string name="setup_wizard_welcome_text">Haven to aplikacja, która pozwala uruchamiać inne aplikacje w wyizolowanym profilu. Jest to możliwe dzięki funkcji Androida <b>profil roboczy</b>.
+    <string name="request_usage_stats">Work Alcove aby to zrobić wymaga uprawnienia <b>dostępu do danych o użyciu</b>. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> aplikacji Work Alcove na liście pokazanej po naciśnięciu \"Ok\". Nie nadanie uprawnienia spowoduje, że funkcja nie będzie działać prawidłowo.</string>
+    <string name="request_system_alert">Work Alcove wymaga uprawnienia do <b>Wyświetlania nad innymi aplikacji</b>, aby mostek plików działał poprawnie. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Work Alcove na liście pokazanej po naciśnięciu \"Ok\". To uprawnienie jest używane aby uruchamiać usługę mostka plików w tle.</string>
+    <string name="setup_wizard_welcome">Witaj w Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove to aplikacja, która pozwala uruchamiać inne aplikacje w wyizolowanym profilu. Jest to możliwe dzięki funkcji Androida <b>profil roboczy</b>.
 \n
 \nNaciśnij \"Dalej\", by otrzymać więcej informacji o Havenze oraz by otrzymać wsparcie w konfigurowaniu aplikacji.
 \n
 \nZalecamy przeczytać wszystko uważnie.</string>
     <string name="setup_wizard_permissions">Uprawnienia</string>
-    <string name="setup_wizard_permissions_text">Domyślnie Haven nie prosi o żadne uprawnienia. Jednak gdy skończysz konfigurację Haven spróbuje stworzyć profil roboczy i stać się menadżerem tego profilu.
+    <string name="setup_wizard_permissions_text">Domyślnie Work Alcove nie prosi o żadne uprawnienia. Jednak gdy skończysz konfigurację Work Alcove spróbuje stworzyć profil roboczy i stać się menadżerem tego profilu.
 \n
 \nTo przyzna Havenowi obszerną listę uprawnień dotyczących profilu, porównywalnych do administratora urządzenia, jednak skupionych tylko na tym profilu. Bycie menadżerem profilu jest wymagane przez większość funkcji Havena.
 \n
-\nNiektóre zaawansowane funkcje Havena mogą wymagać więcej uprawnień <b>poza</b> profilem roboczym. Gdy zajdzie taka potrzeba, Haven poprosi o uprawnienia konieczne do działania wybranej funkcji.</string>
+\nNiektóre zaawansowane funkcje Havena mogą wymagać więcej uprawnień <b>poza</b> profilem roboczym. Gdy zajdzie taka potrzeba, Work Alcove poprosi o uprawnienia konieczne do działania wybranej funkcji.</string>
     <string name="setup_wizard_compatibility">Kompatybilność</string>
-    <string name="setup_wizard_compatibility_text">Haven jest tworzony i testowany na pochodnych AOSP. Zaliczają się do nich: AOSP (Android Open Source Project), Google Android (na Pixelach oraz &lt;b&gt;większość opartych na AOSP otwartoźródłowych systemów,&lt;/b&gt; takich jak LineageOS. Jeśli na swoim telefonie masz jedną z wersji Androida wymienionych powyżej — gratulacje! Haven prawdopodobnie zadziała poprawnie na twoim urządzeniu.
+    <string name="setup_wizard_compatibility_text">Work Alcove jest tworzony i testowany na pochodnych AOSP. Zaliczają się do nich: AOSP (Android Open Source Project), Google Android (na Pixelach oraz &lt;b&gt;większość opartych na AOSP otwartoźródłowych systemów,&lt;/b&gt; takich jak LineageOS. Jeśli na swoim telefonie masz jedną z wersji Androida wymienionych powyżej — gratulacje! Work Alcove prawdopodobnie zadziała poprawnie na twoim urządzeniu.
 \n
 \nNiektórzy producenci urządzeń przeprowadzają bardzo inwazyjne zmiany w bazowym kodzie Androida, doprowadzając do konfliktów, niezgodności i nieprzewidywalnych zachowań. Niektóre systemy niezwiązane z producentami również mogą wprowadzać zmiany psujące kompatybilność, ale generalnie zdarza się to rzadziej niż problemy z modyfikacjami producentów.
 \n
-\nHaven jest zaledwie interfejsem dla profilu roboczego zapewnionego przez system. Jeśli funkcja dostarczona przez system jest popsuta lub niestandardowa, &lt;b&gt;Haven tego magicznie nie naprawi./b&gt; Jeśli używasz zmodyfikowanej przez producenta wersji Androida, która znana jest z psucia profili roboczych, &lt;b&gt;otrzymałeś/aś ostrzeżenie.&lt;/b&gt; Oczywiście, możesz kontynuować, ale nie ma żadnej gwarancji, że Haven będzie funkcjonować poprawnie w takich warunkach.</string>
+\nWork Alcove jest zaledwie interfejsem dla profilu roboczego zapewnionego przez system. Jeśli funkcja dostarczona przez system jest popsuta lub niestandardowa, &lt;b&gt;Work Alcove tego magicznie nie naprawi./b&gt; Jeśli używasz zmodyfikowanej przez producenta wersji Androida, która znana jest z psucia profili roboczych, &lt;b&gt;otrzymałeś/aś ostrzeżenie.&lt;/b&gt; Oczywiście, możesz kontynuować, ale nie ma żadnej gwarancji, że Work Alcove będzie funkcjonować poprawnie w takich warunkach.</string>
     <string name="setup_wizard_failed_text">Przykro nam, ale nie udało nam się skonfigurować Havena dla ciebie.
 \n
 \nJeśli nie anulowałeś konfiguracji ręcznie, powodem niepowodzenia jest najczęściej mocno zmodyfikowany system lub konflikt pomiędzy Havenem a innymi menadżerami profilu roboczego. Niestety nie możemy z tym nic zrobić.
@@ -94,7 +94,7 @@
 \n
 \nGdy będziesz gotowy/a, naciśnij \"Dalej\" by rozpocząć proces konfiguracji.</string>
     <string name="setup_wizard_please_wait">Proszę czekać…</string>
-    <string name="setup_wizard_please_wait_text">Próbujemy przygotować profil roboczy i skonfigurować Haven na twoim urządzeniu.</string>
+    <string name="setup_wizard_please_wait_text">Próbujemy przygotować profil roboczy i skonfigurować Work Alcove na twoim urządzeniu.</string>
     <string name="setup_wizard_failed">Konfiguracja nieudana</string>
     <string name="setup_wizard_action_required">Wymagane działanie</string>
     <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Havena. <b>Naciśnij na to powiadomienie</b> by zakończyć proces konfiguracji.
