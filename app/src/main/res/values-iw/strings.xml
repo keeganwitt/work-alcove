@@ -1,108 +1,305 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="first_run_alert_continue">להמשיך</string>
-    <string name="setup_wizard_welcome">ברוכים הבאים Work Alcove</string>
-    <string name="setup_wizard_permissions">מילה על הרשאות</string>
-    <string name="setup_wizard_compatibility">תאימות</string>
-    <string name="first_run_alert_cancel">ביי</string>
+    <string name="setup_wizard_back">חזור</string>
+    <string name="setup_wizard_next">הבא</string>
+    <string name="first_run_alert_cancel">יציאה</string>
+    <string name="first_run_alert_continue">המשך</string>
     <string name="device_admin_desc">שירות בידוד אפליקציות</string>
-    <string name="setup_wizard_welcome_text">Work Alcove הוא יישום שעוזר לך להפעיל יישומים אחרים בפרופיל מבודד. זה עושה זאת על ידי שימוש בתכונה <b>פרופיל עבודה</b> של Android.
-\n
-\nלחץ על \"הבא\", ואנו נספק לך מידע נוסף על Work Alcove, וננחה אותך בתהליך ההגדרה.
-\n
-\nאנו ממליצים לקרוא בעיון את כל העמודים הבאים.</string>
-    <string name="allow_cross_profile_widgets">אפשר ווידג\'טים בפרופיל הראשי</string>
-    <string name="install_app_to_profile_success">התקנת האפליקציה הסתיימה בפרופיל העבודה.</string>
-    <string name="setup_wizard_ready">מוכן?</string>
-    <string name="setup_wizard_ready_text">כעת אנו מוכנים להקים עבורך את Work Alcove. אם המכשיר שלך פועל עם אנדרואיד 7 ומטה, אנא ודא תחילה שהמכשיר שלך <b>לא</b> במצב \'נא לא להפריע\', מכיוון שתצטרך <b>ללחוץ על הודעה</b> מאוחר יותר כדי לסיים תהליך ההגדרה.
-\n
-\nכשתהיה מוכן, לחץ על \"הבא\" כדי להתחיל בתהליך ההגדרה.</string>
+    <string name="payment_stub_description">שירות תשלום מדומה (אין להשתמש)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">ברוכים הבאים ל-Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove היא אפליקציה שעוזרת לך להפעיל אפליקציות אחרות בפרופיל מבודד. היא עושה זאת באמצעות תכונת <b>פרופיל העבודה</b> של Android.\n\nהקש על \"הבא\" כדי לקבל מידע נוסף על Work Alcove וכדי שנלווה אותך בתהליך ההגדרה.\n\nמומלץ לקרוא את כל העמודים הבאים בעיון.</string>
+    <string name="setup_wizard_permissions">מילה על הרשאות</string>
+    <string name="setup_wizard_permissions_text">Work Alcove הופכת ל<b>מנהלת הפרופיל</b> של פרופיל העבודה שהיא יוצרת. כך מתקבלת שליטה בתוך פרופיל העבודה מבלי להשפיע על הפרופיל האישי שלך.\n\nתכונות אופציונליות כגון מעבורת קבצים או דילוג על אפליקציות בחזית מבקשות הרשאות נוספות רק כאשר מפעילים אותן.</string>
+    <string name="setup_wizard_compatibility">תאימות</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove מסתמכת על ממשקי ה-API המובנים של פרופיל העבודה ב-Android. היא פועלת בצורה הטובה ביותר ב-AOSP, ב-Pixel וב-ROMs מותאמים אישית תקניים; ROMs של יצרניות עם שינויים כבדים עלולים להגביל או לשבש את התנהגות פרופיל העבודה.\n\nכדי להסיר את Work Alcove בעתיד, הסר תחילה את פרופיל העבודה בהגדרות Android (או בהגדרות ← השמדת פרופיל העבודה).</string>
+    <string name="setup_wizard_ready">הגדרת פרופיל עבודה</string>
+    <string name="setup_help">עזרה בהגדרה</string>
+    <string name="help_title">עזרה</string>
+    <string name="help_topics">כל הנושאים</string>
+    <string name="help_work_apps_title">שכפול אפליקציות</string>
+    <string name="help_work_apps_text">בלשונית <b>ראשי</b>, הקש על אפליקציה ובחר <b>שכפל לפרופיל העבודה</b>. פתח את עותק העבודה מלשונית <b>פרופיל עבודה</b> או חפש את סמל המזוודה שלו במפעיל האפליקציות.\n\nלעותק העבודה יש נתוני אפליקציה והתחברות משלו. הגדר אותו עם החשבון שברצונך להשתמש בו בפרופיל זה.</string>
+    <string name="help_freezing_title">הקפאה והשעיה של אפליקציות</string>
+    <string name="help_freezing_text"><b>הקפאה</b> מסתירה אפליקציית עבודה וחוסמת לחלוטין את פעילות הרקע שלה תוך שמירה על נתוניה. בחר <b>בטל הקפאה</b> או <b>בטל הקפאה והפעל</b> כדי להשתמש בה שוב.\n\n<b>השעיה</b> משהה אפליקציית עבודה ומשתיקה את ההתראות שלה תוך השארת הסמל גלוי (מאופר).\n\n<b>הקפאה אוטומטית</b> מקפיאה אפליקציות מסומנות לאחר נעילת המסך כשהן נפתחות מ-Work Alcove או מקיצור הדרך <b>בטל הקפאה והפעל</b>. הפעל את <b>מנטר האפליקציות</b> בהגדרות לקבלת התראה מהירה להקפאת אפליקציה פעילה או לשלילת הרשאותיה המפוקחות.</string>
+    <string name="help_files_title">קבצים בין פרופילים</string>
+    <string name="help_files_text"><b>שליחת קבצים לפרופיל העבודה</b> (בתפריט) מעתיקה קבצים אישיים נבחרים לתיקייה <b>Downloads/Work Alcove</b> בעבודה ללא צורך בהרשאות מיוחדות.\n\n<b>בוחר הקבצים</b> (בהגדרות) מאפשר לאפליקציות לפתוח קבצים בודדים שתבחר מהפרופיל האחר.\n\n<b>מעבורת הקבצים</b> (בהגדרות) מאפשרת לדפדף ולהעתיק קבצים לשני הכיוונים בתוך אפליקציית הקבצים של Android לאחר מתן הרשאות גישה לכל הקבצים ותצוגה מעל אפליקציות אחרות לשני העותקים של Work Alcove.</string>
+    <string name="help_privacy_title">פרטיות ואבטחה</string>
+    <string name="help_privacy_text"><b>פיקוח על הרשאות</b> מאפשר לך לכפות שלילת הרשאות גלובליות (טלפון, SMS, מיקום, אחסון) עבור אפליקציות עבודה או לשלול אותן באצווה עבור כל אפליקציות המשתמש.\n\n<b>אבטחת ADB</b> ו<b>חסימת העברת קבצים ב-USB</b> מגבילות ניפוי שגיאות וגישת USB היכן שנתמך, ו<b>אישור אבטחה</b> דורש את קוד ה-PIN של המכשיר או זיהוי ביומטרי לפני כיבוי הגנות.\n\nהשתמש ב<b>סינון אפליקציות</b> בתפריט כדי לראות אילו אפליקציות מבקשות <b>QUERY_ALL_PACKAGES</b>,‏ <b>MANAGE_EXTERNAL_STORAGE</b> או משתמשות באחסון תחום.</string>
+    <string name="help_calendar_title">יומנים אישיים</string>
+    <string name="help_calendar_text">כדי לראות יומנים אישיים בעותק העבודה של יומן Google, התקן את יומן בשני הפרופילים. בלשונית <b>פרופיל עבודה</b> ב-Work Alcove, הקש על יומן והפעל את <b>אפשר בקשות מאפליקציות מחוברות</b>.\n\nפתח את אפליקציית היומן עם סמל המזוודה ועבור אל <b>הגדרות ← יומנים אישיים</b>. בחר <b>חבר אפליקציות אלה</b> ופעל לפי הנחיות Android. האפשרות תלויה באפליקציית היומן ובחשבון שלך.</string>
+    <string name="setup_wizard_ready_text">כאשר תקיש על \"הבא\", מערכת Android תבקש ממך להגדיר פרופיל עבודה.\n\nאם Android מזכירה <b>מנהל IT</b> במהלך ההגדרה, הכוונה היא ל-Work Alcove. אתה מחליט כיצד להשתמש בפרופיל, ו-Work Alcove מנהלת אותו בשמך.</string>
     <string name="setup_wizard_please_wait">נא להמתין…</string>
-    <string name="setup_wizard_please_wait_text">אנחנו מנסים לאתחל את פרופיל העבודה ולהגדיר את Work Alcove במכשיר שלך.</string>
+    <string name="setup_wizard_please_wait_text">אנו מנסים לאתחל את פרופיל העבודה ולהגדיר את Work Alcove במכשיר שלך.</string>
     <string name="setup_wizard_failed">ההגדרה נכשלה</string>
-    <string name="setup_wizard_action_required">פעולה נדרשת</string>
-    <string name="setup_wizard_action_required_text">כעת אתה אמור לראות הודעה מ-Work Alcove. <b>אנא לחץ על הודעה זו</b> כדי לסיים את תהליך ההגדרה.
-\n
-\nאם אינך רואה את ההתראה, ודא שהמכשיר שלך אינו במצב \'נא לא להפריע\' ונסה למשוך את מרכז ההתראות כלפי מטה.
-\n
-\nכדי לאפס את Work Alcove ולהתחיל מחדש, אתה יכול לנקות את הנתונים של Work Alcove בהגדרות.</string>
-    <string name="notifications_important">מקלט חשוב</string>
-    <string name="service_desc">Work Alcove פועל כעת…</string>
-    <string name="service_auto_freeze_title">הקפאה אוטומטית בהמתנה</string>
+    <string name="setup_wizard_failed_text">לא הצלחנו להגדיר את Work Alcove.\n\nאם למכשיר זה כבר יש פרופיל עבודה מ-Work Alcove או מאפליקציית ניהול אחרת, הסר אותו בהגדרות לפני שתנסה שוב. ב-ROMs מותאמים אישית, ההגדרה עלולה להיכשל גם כאשר בעל תפקיד ההקצאה של המערכת או רכיבי הגדרה קשורים חסרים. הקש על \"העתק פרטים\" כדי לאסוף מידע על המכשיר ומטפל ההקצאה. צרף מידע זה, ו-logcat של ההקצאה אם קיים, בעת דיווח על הבעיה.\n\nהקש על אישור ליציאה.</string>
+    <string name="setup_copy_diagnostics">העתק פרטים</string>
+    <string name="setup_diagnostics_copied">פרטי ההקצאה הועתקו.</string>
+    <string name="setup_wizard_action_required">נדרשת פעולה</string>
+    <string name="setup_wizard_action_required_text">כעת אמורה להופיע התראה מ-Work Alcove. <b>אנא הקש על התראה זו</b> כדי להשלים את תהליך ההגדרה.\n\nאם אינך רואה את ההתראה, ודא שהמכשיר אינו במצב \'נא לא להפריע\' ונסה למשוך מטה את מרכז ההתראות.\n\nכדי לאפס את Work Alcove ולהתחיל מחדש, תוכל לנקות את הנתונים של Work Alcove בהגדרות.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">התראות חשובות של Work Alcove</string>
     <string name="service_title">שירות Work Alcove</string>
-    <string name="service_auto_freeze_desc">Work Alcove יקפיא אוטומטית אפליקציות שהושקו מ-\"Unfreeze &amp; Launch\" באירוע נעילת המסך הבא.</string>
-    <string name="service_auto_freeze_now">להקפיא עכשיו</string>
+    <string name="service_desc">Work Alcove פועל כעת &#8230;</string>
+    <string name="service_auto_freeze_title">הקפאה אוטומטית בהמתנה</string>
+    <string name="service_auto_freeze_desc">האפליקציות שנבחרו ממתינות להקפאה לאחר כיבוי המסך.</string>
+    <string name="service_auto_freeze_now">הקפא עכשיו</string>
     <string name="app_installing">מתקין…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">ראשי</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">פרופיל עבודה</string>
     <string name="list_item_disabled">[מוקפא] %s</string>
-    <string name="batch_operation">תפעול אצווה</string>
-    <string name="clone_to_work_profile">שיכפול ל-Work Alcove (פרופיל עבודה)</string>
-    <string name="clone_to_main_profile">שיכפול לפרופיל ראשי</string>
+    <string name="batch_operation">פעולת אצווה</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">שכפל לפרופיל העבודה</string>
+    <string name="clone_to_main_profile">שכפל לפרופיל הראשי</string>
     <string name="uninstall_app">הסר התקנה</string>
-    <string name="freeze_app">הקפאה</string>
-    <string name="launch">הרץ</string>
-    <string name="unfreeze_app">להפשיר</string>
-    <string name="create_unfreeze_shortcut">צור בטל הקפאה ו/או הפעל קיצור דרך</string>
-    <string name="unfreeze_and_launch">בטל את ההקפאה והפעל</string>
+    <string name="freeze_app">הקפא</string>
+    <string name="freeze_app_action">הקפא (הסתר ועצור)</string>
+    <string name="unfreeze_app">בטל הקפאה</string>
+    <string name="launch">הפעל</string>
+    <string name="create_unfreeze_shortcut">צור קיצור דרך לביטול הקפאה ו/או הפעלה</string>
+    <string name="unfreeze_and_launch">בטל הקפאה והפעל</string>
     <string name="auto_freeze">הקפאה אוטומטית</string>
-    <string name="freeze_all">הקפאת אצווה</string>
+    <string name="allow_cross_profile_widgets">אפשר ווידג\'טים בפרופיל הראשי</string>
+    <string name="allow_cross_profile_interaction">אפשר בקשות מאפליקציות מחוברות</string>
+    <string name="manage_app_restrictions">נהל הגבלות אפליקציה</string>
+
+    <!-- Action Bar Options Menu -->
     <string name="search">חיפוש</string>
+    <string name="freeze_all">הקפאת אצווה</string>
     <string name="create_freeze_all_shortcut">צור קיצור דרך להקפאת אצווה</string>
-    <string name="freeze_all_shortcut">הקפאה</string>
-    <string name="install_app_to_profile">התקן APK לתוך Work Alcove</string>
-    <string name="setup_wizard_permissions_text">כברירת מחדל, Work Alcove לא יבקש הרשאות בודדות. עם זאת, לאחר שתמשיך בתהליך ההגדרה, Work Alcove ינסה להגדיר פרופיל עבודה ולפיכך יהפוך ל<b>מנהל הפרופיל</b> של הפרופיל האמור.
-\n
-\nזה יעניק ל-Work Alcove רשימה נרחבת של הרשאות בתוך הפרופיל, הדומה לזו של מנהל מכשיר, אם כי מוגבלת לפרופיל. להיות מנהל הפרופילים הכרחי עבור רוב הפונקציונליות של Work Alcove.
-\n
-\nחלק מהתכונות המתקדמות של Work Alcove עשויות לדרוש הרשאות נוספות <b>מחוץ</b> לפרופיל העבודה. בעת הצורך, Work Alcove יבקש את ההרשאות הללו בנפרד כאשר תפעיל את התכונות המתאימות.</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove פותח ונבדק על נגזרות אנדרואיד דמויות AOSP. זה כולל AOSP (Android Open Source Project), Google Android (על פיקסלים), ו<b>רוב ה-ROMs המותאמים אישית מבוססי AOSP</b> כגון LineageOS. אם בטלפון שלך פועלת אחת מנגזרות האנדרואיד המפורטות למעלה, אז מזל טוב! Work Alcove כנראה הולך לעבוד כראוי במכשיר שלך.
-\n
-\nספקי מכשירים מסוימים מציגים התאמות אישיות פולשניות מאוד לבסיס הקוד של אנדרואיד, וכתוצאה מכך התנגשויות, חוסר תאימות והתנהגות בלתי צפויה. חלק מה-ROMs המותאמים אישית יכולים גם להציג שינויים שוברי תאימות, אך בדרך כלל אלו מקרים נדירים יותר בהשוואה לאי תאימות שהוצגו על ידי ספקי הטלפון.
-\n
-\nWork Alcove הוא רק ממשק לתכונת פרופיל העבודה שמסופקת על ידי המערכת. אם התכונה שסופקה על ידי המערכת פגומה או לא סטנדרטית, <b>Work Alcove לא הצליח לפתור את הבעיה בכוחות עצמו</b>. אם אתה משתמש כעת בגרסת אנדרואיד ששונתה על ידי הספק, שידוע שהיא מפרה את פרופילי העבודה, <b>הוזהרתם</b>. אתה יכול להמשיך בכל מקרה, אבל אין ערובה ששלטר יתנהג נכון בנסיבות אלה.</string>
-    <string name="setup_wizard_failed_text">אנו מצטערים להודיע לך שלא הצלחנו להקים עבורך את מקלט.
-\n
-\nאם למכשיר שלך כבר היה פרופיל עבודה, מהתקנה קודמת של Work Alcove או מאפליקציה אחרת, תצטרך להסיר את הפרופיל הזה בהגדרות -&gt; חשבון לפני ש-Work Alcove יוכל להמשיך.
-\n
-\nאחרת, אם לא ביטלת את ההגדרה באופן ידני, הסיבה לכשל נובעת לרוב ממערכת ששונתה מאוד, או התנגשות בין Work Alcove ומנהלי פרופיל עבודה אחרים. למרבה הצער, אין הרבה מה שאנחנו יכולים לעשות בנידון.
-\n
-\nלחץ על \"הבא\" כדי לצאת.</string>
+    <string name="freeze_all_shortcut">הקפא</string>
+    <string name="install_app_to_profile">התקן APK בפרופיל העבודה</string>
+    <string name="install_app_to_profile_success">התקנת האפליקציה בפרופיל העבודה הושלמה.</string>
     <string name="show_all">הצג את כל האפליקציות</string>
-    <string name="documents_ui">פתח את ממשק המשתמש של מסמכים</string>
+    <string name="show_all_warning">התערבות באפליקציות המוסתרות מהרשימה עלולה לגרום לקריסות ולכל מיני התנהגויות בלתי צפויות. עם זאת, תכונה זו עשויה להיות שימושית כאשר ROMs פגומים המותאמים אישית של יצרנים אינם מפעילים את כל אפליקציות המערכת הנחוצות בפרופיל העבודה כברירת מחדל. אם תמשיך, האחריות היא עליך בלבד.</string>
+    <string name="documents_ui">פתח ממשק מסמכים</string>
+
+    <!-- Settings Options -->
     <string name="settings">הגדרות</string>
     <string name="settings_interaction">אינטראקציה</string>
     <string name="settings_cross_profile_file_chooser">מעבורת קבצים</string>
-    <string name="uninstall_fail_system_app">לא ניתן להסיר את ההתקנה של אפליקציות מערכת בפרופיל של-Work Alcove אין שליטה עליו.</string>
+    <string name="settings_cross_profile_file_chooser_desc">דפדף והעתק קבצים בין פרופילים באפליקציית הקבצים של Android.</string>
+    <string name="file_shuttle_setup_title">הגדרת מעבורת קבצים</string>
+    <string name="file_shuttle_setup_help">הענק את שתי ההרשאות ל-Work Alcove ולעותק שלו עם סמל המזוודה. חזור לכאן לאחר כל שינוי.</string>
+    <string name="file_shuttle_setup_files">גישה לכל הקבצים</string>
+    <string name="file_shuttle_setup_overlay">תצוגה מעל אפליקציות אחרות</string>
+    <string name="file_shuttle_setup_files_settings">נהל גישה לכל הקבצים</string>
+    <string name="file_shuttle_setup_overlay_settings">נהל תצוגה מעל אפליקציות אחרות</string>
+    <string name="file_shuttle_setup_profile_status">אישי · %1$s\nעבודה · %2$s</string>
+    <string name="file_shuttle_setup_granted">הוענקה</string>
+    <string name="file_shuttle_setup_needed">נדרשת</string>
+    <string name="file_shuttle_setup_unavailable">לא זמין</string>
+    <string name="file_shuttle_setup_settings_unavailable">לא ניתן היה לפתוח הרשאה זו בהגדרות Android.</string>
+    <string name="settings_cross_profile_picker">בוחר קבצים</string>
+    <string name="settings_cross_profile_picker_desc">אפשר לאפליקציות לפתוח קבצים בודדים שתבחר מהפרופיל האחר.</string>
+    <string name="managed_restrictions_title">הגבלות מנוהלות: %1$s</string>
+    <string name="managed_restrictions_none">אפליקציה זו אינה מפרסמת הגבלות מנוהלות הניתנות לעריכה.</string>
+    <string name="managed_restrictions_unsupported">הגבלה זו משתמשת במבנה מקונן ש-Work Alcove עדיין אינה יכולה לערוך.</string>
+    <string name="managed_restrictions_saved">ההגבלות המנוהלות של האפליקציה נשמרו.</string>
+    <string name="managed_restrictions_save_failed">לא ניתן היה לשמור את הגבלות האפליקציה הללו.</string>
+    <string name="managed_restrictions_load_failed">לא ניתן היה לטעון הגבלות מנוהלות עבור אפליקציה זו.</string>
+    <string name="managed_restrictions_enabled">מופעל</string>
+    <string name="managed_restrictions_disabled">כבוי</string>
     <string name="settings_block_contacts_searching">חסום חיפוש אנשי קשר</string>
+    <string name="settings_block_contacts_searching_desc">מנע גישה מהפרופיל הראשי לאנשי קשר בתוך פרופיל העבודה.</string>
+    <string name="settings_payment_stub">שירות תשלום מדומה</string>
+    <string name="settings_payment_stub_desc">מפעיל שירות תשלום NFC מדומה בפרופיל הראשי, כך שהאפשרות \"תשלומים ללא מגע\" תחת הגדרות - NFC תהפוך לזמינה ותאפשר לך לבחור אפליקציית תשלום בתוך פרופיל העבודה. זה עוקף באג ב-Android שמונע בחירת אפליקציית תשלום בפרופיל העבודה אם אין אף אחת בפרופיל הראשי.</string>
     <string name="settings_services">שירותים</string>
     <string name="settings_auto_freeze_service">שירות הקפאה אוטומטית</string>
+    <string name="settings_auto_freeze_service_desc">לאחר כיבוי המסך, הקפא אפליקציות המסומנות להקפאה אוטומטית שפתחת מ-Work Alcove או מקיצור הדרך בטל הקפאה והפעל.</string>
     <string name="settings_auto_freeze_delay">השהיית הקפאה אוטומטית</string>
-    <string name="settings_dont_freeze_foreground">דלג על אפליקציות חזית</string>
+    <string name="settings_dont_freeze_foreground">דלג על אפליקציות בחזית</string>
+    <string name="settings_dont_freeze_foreground_desc">אל תקפיא אפליקציות בחזית (עם פעילות גלויה) בעת נעילת המסך. אפשרות זו שימושית לאפליקציות כמו נגני מוזיקה, אך תצטרך להקפיא אותן ידנית באמצעות \"קיצור דרך להקפאת אצווה\" לאחר מכן.</string>
     <string name="settings_about">אודות</string>
-    <string name="settings_version">גירסה</string>
-    <string name="settings_translate">תרגם</string>
-    <string name="settings_bug_report">דוח באגים / מעקב אחר בעיות</string>
-    <string name="uninstall_success">היישום \"%s\" הוסר בהצלחה</string>
-    <string name="freeze_success">האפליקציה \"%s\" הוקפאה בהצלחה</string>
-    <string name="unsupported_launcher">לא ניתן להוסיף קיצורי דרך למפעיל שלך. אנא צור קשר עם המפתח לקבלת מידע נוסף.</string>
-    <string name="launch_app_fail">לא ניתן להפעיל את האפליקציה %s כי אין לה GUI.</string>
-    <string name="miui_cannot_clone">שכפול אפליקציות שאינן מערכתיות לפרופיל אחר אינו אפשרי כרגע ב-MIUI. נא לשכפל את חנות האפליקציות של המערכת שלך (למשל <b>חנות Play</b>) לפרופיל האחר ולאחר מכן התקן אפליקציות משם.</string>
-    <string name="continue_anyway">המשך בכל זאת</string>
-    <string name="freeze_all_success">כל האפליקציות ברשימת \"הקפאה אוטומטית\" הוקפאו בהצלחה.</string>
-    <string name="work_mode_disabled">נראה שהשבתת את מצב עבודה בזמן הפעלת Work Alcove. אם הפעלת את זה עכשיו, הפעל שוב את Work Alcove.</string>
-    <string name="provision_finished">הגדרת המקלט הושלמה. כעת מפעיל מחדש את Work Alcove. אם Work Alcove לא הופעל אוטומטית, תוכל להפעיל אותו שוב מהמפעיל שלך.</string>
-    <string name="clone_success">היישום \"%s\" שוכפל בהצלחה</string>
-    <string name="work_profile_not_found">פרופיל עבודה לא נמצא. אנא הפעל מחדש את האפליקציה כדי להקצות מחדש את הפרופיל.</string>
-    <string name="settings_dont_freeze_foreground_desc">אל תקפיא אפליקציות בחזית (עם פעילות גלויה) כאשר אתה נועל את המסך. זה יכול להיות שימושי עבור אפליקציות כמו נגני מוזיקה, אבל תצטרך להקפיא אותן באופן ידני באמצעות \"קיצור דרך להקפאת אצווה\" לאחר מכן.</string>
+    <string name="settings_version">גרסה</string>
     <string name="settings_source_code">קוד מקור</string>
-    <string name="settings_block_contacts_searching_desc">דחיית גישה מהפרופיל הראשי לאנשי קשר בתוך פרופיל העבודה.</string>
-    <string name="unfreeze_success">האפליקציה \"%s\" הופשרה בהצלחה</string>
+    <string name="settings_translate">תרגם</string>
+    <string name="settings_bug_report">דיווח באגים / מעקב תקלות</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">הגדרת Work Alcove הושלמה. כעת Work Alcove מופעל מחדש. אם Work Alcove לא הופעל אוטומטית, תוכל להפעיל אותו שוב ממפעיל האפליקציות שלך.</string>
+    <string name="work_profile_not_found">פרופיל העבודה לא נמצא. אנא הפעל מחדש את האפליקציה כדי להקצות מחדש את הפרופיל.</string>
+    <string name="work_mode_disabled">נראה שהשבתת את מצב העבודה בזמן הפעלת Work Alcove. אם הפעלת אותו כעת, אנא הפעל שוב את Work Alcove.</string>
+    <string name="work_profile_connection_failed">Work Alcove לא הצליחה להתחבר לפרופיל העבודה. אם אפליקציות העבודה מושהות, הפעל אותן ונסה שוב.</string>
+    <string name="work_profile_connection_retry">נסה שוב</string>
+    <string name="clone_success">האפליקציה \"%s\" שוכפלה בהצלחה</string>
+    <string name="uninstall_success">האפליקציה \"%s\" הוסרה בהצלחה</string>
+    <string name="freeze_success">האפליקציה \"%s\" הוקפאה בהצלחה</string>
+    <string name="unfreeze_success">הקפאת האפליקציה \"%s\" בוטלה בהצלחה</string>
     <string name="clone_fail_system_app">לא ניתן לשכפל אפליקציות מערכת לפרופיל של-Work Alcove אין שליטה עליו.</string>
-    <string name="settings_auto_freeze_service_desc">כאשר המסך נעול, הקפיא אוטומטית אפליקציות שהופעלו מ\"בטל הקפאה והפעל קיצור דרך\".</string>
-    <string name="show_all_warning">מניפולציה של אפליקציות המוסתרות מהרשימה עלולה לגרום לקריסות ולכל מיני התנהגות בלתי צפויה. עם זאת, תכונה זו יכולה להיות שימושית כאשר ROMs פגומים המותאמים אישית של ספקים אינם מפעילים את כל אפליקציות המערכת הנחוצות בפרופיל העבודה כברירת מחדל. אם תמשיך, אתה לבד.</string>
-    <string name="settings_cross_profile_file_chooser_desc">כאשר מופעל, תוכל לדפדף / להציג / לבחור / להעתיק קבצים ב-Work Alcove מהפרופיל הראשי ולהיפך, רק דרך ממשק המשתמש של מסמכים (ששמו קבצים או מסמכים במפעיל שלך) או אפליקציות עם תמיכה בממשק המשתמש של מסמכים (הם רק מרוויחים גישה זמנית לקבצים שתבחר בממשק המשתמש של מסמכים), תוך שמירה על בידוד מערכת הקבצים.</string>
-    <string name="request_usage_stats">Work Alcove זקוק להרשאת <b>סטטיסטיקות שימוש</b> כדי לעשות זאת. אנא הפעל את ההרשאה עבור אפליקציות מקלט <b>שתיים</b> המוצגות בתיבת הדו-שיח לאחר לחיצה על \"אישור\". אם לא תעשה זאת, תכונה זו לא תפעל כראוי.</string>
-    <string name="request_storage_manager">Work Alcove זקוק לגישה אל <b>כל הקבצים</b> עבור סייר הקבצים. אנא הפעל את ההרשאה עבור יישומי מקלט <b>שניים </b> (אישי / עבודה) המוצגים בתיבת הדו-שיח לאחר לחיצה על \"אישור\".</string>
-    <string name="request_system_alert">Work Alcove צריך <b>לצייר מעל אפליקציות אחרות</b> כדי ש-File Shuttle יפעל כהלכה. אנא הפעל את ההרשאה עבור יישומי מקלט <b>שניים </b> (אישי / עבודה) המוצגים בתיבת הדו-שיח לאחר לחיצה על \"אישור\". הרשאה זו משמשת להפעלת שירותי File Shuttle ברקע.</string>
+    <string name="uninstall_fail_system_app">לא ניתן להסיר אפליקציות מערכת בפרופיל של-Work Alcove אין שליטה עליו.</string>
+    <string name="app_operation_cancelled">פעולת האפליקציה בוטלה או לא יכלה להתחיל. אנא נסה שוב.</string>
+    <string name="unsupported_launcher">לא ניתן להוסיף קיצורי דרך למפעיל שלך. אנא צור קשר עם המפתח למידע נוסף.</string>
+    <string name="freeze_all_success">כל האפליקציות ברשימת \"הקפאה אוטומטית\" הוקפאו בהצלחה.</string>
+    <string name="request_usage_stats">Work Alcove זקוקה להרשאת <b>נתוני שימוש</b> כדי לבצע זאת. אנא הפעל את ההרשאה עבור <b>שתי</b> האפליקציות של Work Alcove המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\". אי-עשיית זאת תגרום לתכונה זו שלא לפעול כראוי.</string>
+    <string name="launch_app_fail">לא ניתן להפעיל את האפליקציה %s מכיוון שאין לה ממשק גרפי.</string>
+    <string name="request_storage_manager">Work Alcove זקוקה לגישה אל <b>כל הקבצים</b> עבור מעבורת הקבצים. אנא הפעל את ההרשאה עבור <b>שתי</b> אפליקציות Work Alcove (אישי / עבודה) המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\".</string>
+    <string name="request_system_alert">Work Alcove זקוקה להרשאת <b>תצוגה מעל אפליקציות אחרות</b> כדי שמעבורת הקבצים תפעל כהלכה. אנא הפעל את ההרשאה עבור <b>שתי</b> אפליקציות Work Alcove (אישי / עבודה) המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\". הרשאה זו משמשת להפעלת שירותי מעבורת הקבצים ברקע.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">שכפול אפליקציות שאינן אפליקציות מערכת לפרופיל אחר אינו אפשרי כרגע ב-MIUI. אנא שכפל את חנות האפליקציות של המערכת שלך (לדוגמה <b>חנות Play</b>) לפרופיל האחר והתקן אפליקציות משם.</string>
+    <string name="continue_anyway">המשך בכל זאת</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d דק\'</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">מצב פרופיל עבודה, גישה מהירה ל-Work Alcove ופעולת הקפאת הכל.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">בודק פרופיל…</string>
+    <string name="widget_work_profile_open_button">פתח</string>
+    <string name="widget_work_profile_freeze_button">הקפא</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d נבחרו</item>
+        <item quantity="two">%1$d / %2$d נבחרו</item>
+        <item quantity="many">%1$d / %2$d נבחרו</item>
+        <item quantity="other">%1$d / %2$d נבחרו</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">ברוכים הבאים ל-Work Alcove</string>
+    <string name="welcome_alcove_intro">הגדר פרופיל עבודה נפרד ב-Android עבור האפליקציות והקבצים שלך.</string>
+    <string name="welcome_alcove_setup">הגדרת פרופיל עבודה</string>
+    <string name="work_widget_setup_required">נדרשת הגדרת פרופיל עבודה</string>
+    <string name="work_widget_paused">פרופיל העבודה מושהה</string>
+    <string name="work_widget_app_counts">%1$d פעילות · %2$d מוקפאות</string>
+    <string name="work_widget_auto_freeze_count">פעיל · %1$d בהקפאה אוטומטית</string>
+    <string name="work_widget_active">פרופיל העבודה פעיל</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[מושהה] %s</string>
+    <string name="suspend_app">השעה (השהה בלי להסתיר)</string>
+    <string name="unsuspend_app">בטל השעיה</string>
+    <string name="suspend_success">האפליקציה \"%s\" הושהתה</string>
+    <string name="unsuspend_success">השעיית האפליקציה \"%s\" בוטלה</string>
+    <string name="open_app_info">פרטי האפליקציה</string>
+    <string name="batch_freeze_selected">הקפא נבחרים</string>
+    <string name="batch_unfreeze_selected">בטל הקפאת נבחרים</string>
+    <string name="batch_uninstall_selected">הסר נבחרים</string>
+    <string name="batch_freeze_done">הוקפאו %d אפליקציות</string>
+    <string name="batch_unfreeze_done">בוטלה ההקפאה עבור %d אפליקציות</string>
+    <string name="batch_uninstall_none">לא נבחרו אפליקציות משתמש הניתנות להסרה</string>
+    <string name="menu_filter">סינון אפליקציות</string>
+    <string name="filter_all_apps">כל האפליקציות</string>
+    <string name="filter_frozen">מוקפאות</string>
+    <string name="filter_suspended">מושהות</string>
+    <string name="filter_query_all_packages">רואה אפליקציות אחרות (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">גישה לכל הקבצים (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">אחסון תחום (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">משוכפלת</string>
+    <string name="app_badge_work_only">עבודה בלבד</string>
+    <string name="app_badge_critical">קריטית</string>
+    <string name="app_badge_query_all">כל האפליקציות</string>
+    <string name="app_badge_all_files">כל הקבצים</string>
+    <string name="critical_component_warning_title">רכיב מערכת קריטי</string>
+    <string name="critical_component_warning_message">חבילה זו קריטית עבור Android או אפליקציות אחרות בתוך פרופיל העבודה. הקפאתה או השעייתה עלולות לגרום לחוסר יציבות. להמשיך בכל זאת?</string>
+    <string name="critical_component_recovery_title">רכיבים קריטיים מושבתים</string>
+    <string name="critical_component_recovery_message">רכיבי מערכת קריטיים מוקפאים או מושהים בפרופיל העבודה שלך: %s. להפעיל אותם מחדש כדי למנוע תקלות?</string>
+    <string name="critical_component_recovery_action">הפעל מחדש</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">השהה / המשך פרופיל עבודה</string>
+    <string name="quiet_mode_settings_hint">הפעל או כבה את מתג פרופיל העבודה בהגדרות Android (מערכת Android מגבילה החלפה ישירה למפעיל ברירת המחדל).</string>
+    <string name="send_files_to_work">שלח קבצים לפרופיל העבודה</string>
+    <string name="send_files_to_work_success">הועתקו %d קבצים אל Work Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">הועתקו %1$d מתוך %2$d קבצים אל Work Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">אפשר \"התקנת אפליקציות לא מוכרות\" עבור Work Alcove בפרופיל העבודה אם ההתקנה נכשלת.</string>
+    <string name="app_watcher_channel_name">מנטר אפליקציות</string>
+    <string name="app_watcher_notification_title">%s פעיל</string>
+    <string name="app_watcher_notification_desc">הקש להקפאה או לשלילת הרשאות מפוקחות.</string>
+    <string name="app_watcher_revoke_action">שלול הרשאות</string>
+    <string name="app_watcher_permissions_revoked">הרשאות מפוקחות נשללו.</string>
+    <string name="profile_watcher_channel_name">בקרות מהירות של פרופיל העבודה</string>
+    <string name="profile_watcher_notification_desc">גישה מהירה להשהיה/המשך או להקפאת אפליקציות עבודה.</string>
+    <string name="profile_watcher_pause_action">השהה פרופיל</string>
+    <string name="profile_watcher_resume_action">המשך פרופיל</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">הרשאות נחוצות</string>
+    <string name="settings_perm_install_unknown">התקנת אפליקציות לא מוכרות</string>
+    <string name="settings_perm_notifications">התראות</string>
+    <string name="settings_perm_hyperos_start_apps">הפעלת אפליקציות אחרות (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">הקש להגדרת הרשאות הפעלה ברקע במכשירי Xiaomi.</string>
+    <string name="perm_status_allowed">מותר</string>
+    <string name="perm_status_needed">לא מותר · הקש להגדרה</string>
+    <string name="settings_image_capture_provider">ספק לכידת תמונה</string>
+    <string name="settings_image_capture_provider_default">ברירת המחדל של המערכת</string>
+    <string name="settings_shortcut_prefix">קידומת קיצור דרך להפעלה</string>
+    <string name="settings_shortcut_prefix_none">ללא</string>
+    <string name="settings_shortcut_prefix_hint">לדוגמה עבודה &#160;</string>
+    <string name="settings_shortcut_prefix_desc">מתווסף לפני תווית קיצורי דרך מוצמדים (או רק בזמן הקפאה כאשר תוויות קיצור דינמיות מופעלות).</string>
+    <string name="settings_dynamic_shortcut_labels">תוויות קיצור דינמיות</string>
+    <string name="settings_dynamic_shortcut_labels_desc">הוסף את הקידומת (ברירת מחדל ❄) לתוויות קיצורי דרך מוצמדים בזמן הקפאה והסר אותה עם ביטול ההקפאה.</string>
+    <string name="shortcut_label_dialog_title">שם קיצור הדרך</string>
+    <string name="shortcut_label_dialog_message">התאם אישית את תווית הבסיס לקיצור דרך זה במסך הבית.</string>
+    <string name="settings_security_privacy">אבטחה ופרטיות</string>
+    <string name="settings_permission_supervision">פיקוח על הרשאות</string>
+    <string name="settings_permission_supervision_desc">כפה שלילת הרשאות גלובליות (טלפון, SMS, מיקום, אחסון) עבור אפליקציות עבודה.</string>
+    <string name="perm_supervision_phone_state">מצב טלפון ומזהה מכשיר</string>
+    <string name="perm_supervision_read_sms">קריאת SMS</string>
+    <string name="perm_supervision_location">מיקום המכשיר</string>
+    <string name="perm_supervision_storage">אחסון חיצוני</string>
+    <string name="perm_supervision_dialog_title">דחה: %s</string>
+    <string name="perm_supervision_no_apps">אין אפליקציות עבודה המבקשות הרשאה זו.</string>
+    <string name="perm_supervision_load_failed">לא ניתן היה לטעון אפליקציות עבודה עבור הרשאה זו.</string>
+    <string name="perm_supervision_update_failed">Android דחתה את שינוי מצב ההרשאה הזו.</string>
+    <string name="perm_supervision_system_prefix">[מערכת]</string>
+    <string name="perm_supervision_granted_suffix">(ניתנה)</string>
+    <string name="perm_supervision_batch_revoke">שלילה באצווה (אפליקציות משתמש)</string>
+    <string name="perm_supervision_batch_revoke_confirm">לשלול ולדחות הרשאה זו עבור כל האפליקציות שאינן אפליקציות מערכת בפרופיל העבודה?</string>
+    <string name="perm_supervision_batch_revoked_count">נשללה עבור %d אפליקציות משתמש.</string>
+    <string name="settings_adb_secure">אבטחת ADB (פרופיל עבודה)</string>
+    <string name="settings_adb_secure_desc">אסור תכונות ניפוי שגיאות של ADB בתוך פרופיל העבודה.</string>
+    <string name="settings_block_usb_file_transfer">חסום העברת קבצים ב-USB</string>
+    <string name="settings_block_usb_file_transfer_desc">הגבל גישה להעברת קבצים ב-USB היכן שנתמך על ידי Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">אינו נתמך עבור פרופילי עבודה תקניים (BYOD) בגרסת Android זו.</string>
+    <string name="settings_security_confirmation">אישור אבטחה</string>
+    <string name="settings_security_confirmation_desc">דרוש קוד PIN, תבנית או אימות ביומטרי של המכשיר לפני השבתת הגבלות אבטחה.</string>
+    <string name="security_confirmation_prompt">אשר את זהותך כדי להשבית הגנה זו.</string>
+    <string name="security_confirmation_failed">האימות בוטל או נכשל.</string>
+    <string name="settings_admin_support_message">מידע מותאם אישית של \"הפעולה אינה מותרת\"</string>
+    <string name="settings_admin_support_message_desc">הצג הנחיות של Work Alcove בתיבות הדו-שיח של הגבלות מנהל IT ב-Android.</string>
+    <string name="settings_admin_support_message_text">הודעת דו-שיח מותאמת אישית</string>
+    <string name="admin_support_message_short_default">מנוהל על ידי Work Alcove במכשיר זה.</string>
+    <string name="admin_support_message_long_default">הגבלה זו הוגדרה על ידי Work Alcove. פתח את Work Alcove ← הגדרות כדי להתאים את מדיניות פרופיל העבודה.</string>
+    <string name="settings_app_watcher">התראות מנטר אפליקציות</string>
+    <string name="settings_app_watcher_desc">הצג התראה מהירה כאשר הקפאת אפליקציית עבודה מבוטלת, להקפאה או לשלילת הרשאות מפוקחות.</string>
+    <string name="settings_profile_watcher">התראת מנטר פרופיל</string>
+    <string name="settings_profile_watcher_desc">השאר התראה קבועה לשליטה מהירה בהשהיה/המשך והקפאת אצווה.</string>
+    <string name="settings_profile_lifecycle">מחזור חיי פרופיל העבודה</string>
+    <string name="settings_export_backup">ייצוא הגדרות (JSON)</string>
+    <string name="settings_export_backup_desc">שמור את הגדרות Work Alcove ואת רשימת ההקפאה האוטומטית לקובץ JSON.</string>
+    <string name="settings_import_backup">ייבוא הגדרות (JSON)</string>
+    <string name="settings_import_backup_desc">שחזר את הגדרות Work Alcove ואת רשימת ההקפאה האוטומטית מגיבוי JSON.</string>
+    <string name="settings_export_success">ההגדרות יוצאו.</string>
+    <string name="settings_export_failed">לא ניתן היה לייצא הגדרות.</string>
+    <string name="settings_import_success">ההגדרות שוחזרו.</string>
+    <string name="settings_import_failed">לא ניתן היה לקרוא את קובץ גיבוי ההגדרות.</string>
+    <string name="settings_rename_work_profile">שינוי שם פרופיל העבודה</string>
+    <string name="rename_work_profile_success">שם פרופיל העבודה עודכן.</string>
+    <string name="settings_repair_work_profile">תיקון פרופיל העבודה</string>
+    <string name="settings_repair_work_profile_desc">החל מחדש מדיניות והגבלות בין פרופילים מבלי להסיר אפליקציות או נתונים.</string>
+    <string name="repair_work_profile_success">מדיניות פרופיל העבודה הוחלה מחדש.</string>
+    <string name="repair_work_profile_failed">לא ניתן היה לתקן את פרופיל העבודה.</string>
+    <string name="settings_destroy_work_profile">השמדת פרופיל העבודה</string>
+    <string name="settings_destroy_work_profile_desc">הסר לצמיתות את פרופיל העבודה ומחק את כל האפליקציות והנתונים שבתוכו.</string>
+    <string name="destroy_work_profile_warning">פעולה זו תמחק לצמיתות את כל פרופיל העבודה ואת כל האפליקציות והנתונים שבתוכו. אפליקציות וקבצים בפרופיל האישי לא יושפעו.</string>
+    <string name="destroy_work_profile_confirm_title">האם אתה בטוח?</string>
+    <string name="destroy_work_profile_confirm_message">לא ניתן לבטל פעולה זו. להמשיך בהשמדת פרופיל העבודה?</string>
+    <string name="destroy_work_profile_action">השמד</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">הקפאה וביטול הקפאה של אפליקציות עבודה</string>
+    <string name="perm_api_freeze_desc">מאפשר לאפליקציה זו להקפיא ולבטל הקפאה של אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="perm_api_launch_label">הפעלת אפליקציות עבודה</string>
+    <string name="perm_api_launch_desc">מאפשר לאפליקציה זו לבטל הקפאה ולהפעיל אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="perm_api_suspend_label">השעיה וביטול השעיה של אפליקציות עבודה</string>
+    <string name="perm_api_suspend_desc">מאפשר לאפליקציה זו להשהות או לחדש אפליקציות בתוך פרופיל Work Alcove שלך.</string>
 </resources>

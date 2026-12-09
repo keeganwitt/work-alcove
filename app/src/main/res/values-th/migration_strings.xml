@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">ย้ายโปรไฟล์งาน</string>
+    <string name="migration_use_personal">เปิด Work Alcove ในโปรไฟล์ส่วนตัวของคุณเพื่อบันทึกไฟล์ไว้ที่นั่น</string>
+    <string name="migration_intro">ใช้คู่มือนี้เพื่อย้ายจาก Shelter, Island, Insular หรือตัวจัดการอื่น จดรายการแอปงานที่คุณต้องการติดตั้งใหม่ ใช้การส่งออกหรือซิงค์ของแต่ละแอปเองก่อนลบโปรไฟล์เก่า การลงชื่อเข้าใช้และข้อมูลแอปส่วนตัวจำเป็นต้องมีการสำรองข้อมูลหรือซิงค์จากแอปนั้น</string>
+    <string name="migration_checklist">แอปที่ต้องติดตั้งใหม่</string>
+    <string name="migration_export_help">เลือกไฟล์จากโปรไฟล์งานเก่าของคุณหากปรากฏในตัวเลือกไฟล์ มิฉะนั้น ให้ใช้ File Shuttle หรือคำสั่งแชร์ของตัวจัดการเดิมเพื่อคัดลอกไปยังโปรไฟล์ส่วนตัวก่อน Work Alcove จะบันทึกและตรวจสอบสำเนาไว้ในพื้นที่จัดเก็บแอปส่วนตัว โปรดติดตั้ง Work Alcove ไว้จนกว่าคุณจะกู้คืนไฟล์เสร็จ</string>
+    <string name="migration_backup">สำรองไฟล์ที่เลือก</string>
+    <string name="migration_copying">กำลังคัดลอกและตรวจสอบไฟล์…</string>
+    <string name="migration_verified">ไฟล์ที่ตรวจสอบแล้ว: %1$d</string>
+    <string name="migration_failed">ไม่สามารถตรวจสอบได้: %1$s</string>
+    <string name="migration_no_files">ยังไม่มีไฟล์ที่สำรองไว้</string>
+    <string name="migration_saved_files">บันทึกไว้ในโทรศัพท์เครื่องนี้:\n%1$s</string>
+    <string name="migration_remove_help">เก็บโปรไฟล์เก่าไว้ก่อนหากยังขาดการส่งออกที่สำคัญ การลบโปรไฟล์ในการตั้งค่า Android จะลบแอป บัญชี และไฟล์ภายในเครื่องอย่างถาวร</string>
+    <string name="migration_settings">เปิดการตั้งค่า Android</string>
+    <string name="migration_restore_help">หลังจากตั้งค่าโปรไฟล์งานของ Work Alcove แล้ว ให้ติดตั้งแอปในรายการของคุณใหม่และลงชื่อเข้าใช้ เปิดใช้งาน File Shuttle และใช้ กู้คืนไฟล์ เพื่อเลือกโฟลเดอร์งาน เชื่อมต่อ Google Calendar อีกครั้งจากสำเนา Calendar ฝั่งงาน</string>
+    <string name="migration_restore">กู้คืนไฟล์</string>
+    <string name="migration_scan_apps">สแกนแอปในโปรไฟล์งานที่มีอยู่</string>
+    <string name="migration_scan_no_profile">ไม่พบโปรไฟล์งานที่มีอยู่บนอุปกรณ์นี้</string>
+    <string name="migration_scan_found">พบ %1$d แอปในโปรไฟล์งานที่มีอยู่ เลิกแช่แข็งแอปที่ถูกแช่แข็งในตัวจัดการเดิมก่อนเพื่อรวมไว้ในรายการ</string>
+    <string name="migration_scan_empty">ไม่พบแอปผู้ใช้ในโปรไฟล์งานที่มีอยู่</string>
+    <string name="migration_reclone_apps">โคลนแอปที่สแกนอีกครั้ง</string>
+    <string name="migration_reclone_not_ready">ตั้งค่าโปรไฟล์งานของ Work Alcove ก่อนที่จะโคลนแอปอีกครั้ง</string>
+    <string name="migration_reclone_none_scanned">สแกนแอปในโปรไฟล์งานเก่าก่อนลบออกเพื่อใช้การโคลนซ้ำด้วยการแตะครั้งเดียว</string>
+    <string name="migration_reclone_dialog_title">โคลนแอปที่ย้ายมาอีกครั้ง</string>
+    <string name="migration_reclone_plan_cloneable">พร้อมโคลนจากส่วนตัว: %1$d</string>
+    <string name="migration_reclone_plan_already">มีอยู่ใน Work Alcove แล้ว: %1$d</string>
+    <string name="migration_reclone_plan_manual">ติดตั้งด้วยตนเองจากสโตร์หรือ APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">โคลน %1$d แอป</string>
+    <string name="migration_reclone_done">โคลน %1$d จาก %2$d แอปเข้าสู่ Work Alcove แล้ว</string>
+    <string name="migration_done">เสร็จสิ้น</string>
+</resources>

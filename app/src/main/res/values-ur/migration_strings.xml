@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">ورک پروفائل منتقل کریں</string>
+    <string name="migration_use_personal">فائلیں وہاں محفوظ کرنے کے لیے اپنی ذاتی پروفائل میں Work Alcove کھولیں۔</string>
+    <string name="migration_intro">Shelter، Island، Insular یا کسی دوسرے مینیجر سے منتقل ہونے کے لیے اس گائیڈ کا استعمال کریں۔ وہ ورک ایپس درج کریں جنہیں آپ دوبارہ انسٹال کرنا چاہتے ہیں۔ پرانی پروفائل ہٹانے سے پہلے ہر ایپ کا اپنا ایکسپورٹ یا سنک استعمال کریں۔ سائن ان اور نجی ایپ ڈیٹا کے لیے اس ایپ سے بیک اپ یا سنک درکار ہوتا ہے۔</string>
+    <string name="migration_checklist">دوبارہ انسٹال کرنے والی ایپس</string>
+    <string name="migration_export_help">اگر آپ کی پرانی ورک پروفائل کی فائلیں پکر میں نظر آئیں تو انہیں منتخب کریں۔ ورنہ، پہلے انہیں ذاتی پروفائل میں کاپی کرنے کے لیے اپنے پرانے مینیجر کا فائل شٹل یا شیئر عمل استعمال کریں۔ Work Alcove اپنی ذاتی ایپ اسٹوریج میں ایک کاپی محفوظ کر کے اس کی تصدیق کرتا ہے۔ فائلیں بحال کرنے تک Work Alcove کو انسٹال رکھیں۔</string>
+    <string name="migration_backup">منتخب فائلوں کا بیک اپ لیں</string>
+    <string name="migration_copying">فائلیں کاپی اور تصدیق کی جا رہی ہیں…</string>
+    <string name="migration_verified">تصدیق شدہ فائلیں: %1$d</string>
+    <string name="migration_failed">تصدیق نہیں ہو سکی: %1$s</string>
+    <string name="migration_no_files">ابھی تک کسی فائل کا بیک اپ نہیں لیا گیا۔</string>
+    <string name="migration_saved_files">اس فون پر محفوظ:\n%1$s</string>
+    <string name="migration_remove_help">اگر کوئی اہم ایکسپورٹ رہ گیا ہو تو پرانی پروفائل کو محفوظ رکھیں۔ Android کی ترتیبات میں اسے ہٹانے سے اس کی مقامی ایپس، اکاؤنٹس اور فائلیں مستقل طور پر حذف ہو جاتی ہیں۔</string>
+    <string name="migration_settings">Android کی ترتیبات کھولیں</string>
+    <string name="migration_restore_help">Work Alcove کی ورک پروفائل سیٹ اپ کرنے کے بعد، اپنی فہرست میں موجود ایپس کو دوبارہ انسٹال کریں اور سائن ان کریں۔ فائل شٹل کو فعال کریں اور ورک فولڈر منتخب کرنے کے لیے \"فائلیں بحال کریں\" استعمال کریں۔ کیلنڈر کی ورک کاپی سے Google کیلنڈر کو دوبارہ جوڑیں۔</string>
+    <string name="migration_restore">فائلیں بحال کریں</string>
+    <string name="migration_scan_apps">موجودہ ورک پروفائل کی ایپس اسکین کریں</string>
+    <string name="migration_scan_no_profile">اس آلے پر کوئی موجودہ ورک پروفائل نہیں ملی۔</string>
+    <string name="migration_scan_found">موجودہ ورک پروفائل میں %1$d ایپ(ز) ملیں۔ منجمد ایپس کو شامل کرنے کے لیے پہلے اپنے پرانے مینیجر میں انہیں ان فریز کریں۔</string>
+    <string name="migration_scan_empty">موجودہ ورک پروفائل میں کوئی صارف ایپ نہیں ملی۔</string>
+    <string name="migration_reclone_apps">اسکین شدہ ایپس دوبارہ کلون کریں</string>
+    <string name="migration_reclone_not_ready">ایپس دوبارہ کلون کرنے سے پہلے Work Alcove کی ورک پروفائل سیٹ اپ کریں۔</string>
+    <string name="migration_reclone_none_scanned">ایک ٹیپ ری کلون استعمال کرنے کے لیے پرانی ورک پروفائل کو ہٹانے سے پہلے اس کی ایپس اسکین کریں۔</string>
+    <string name="migration_reclone_dialog_title">منتقل شدہ ایپس دوبارہ کلون کریں</string>
+    <string name="migration_reclone_plan_cloneable">ذاتی پروفائل سے کلون کے لیے تیار: %1$d</string>
+    <string name="migration_reclone_plan_already">پہلے سے Work Alcove میں موجود: %1$d</string>
+    <string name="migration_reclone_plan_manual">اسٹور یا APK سے دستی طور پر انسٹال کریں (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d ایپ(ز) کلون کریں</string>
+    <string name="migration_reclone_done">Work Alcove میں %2$d میں سے %1$d ایپ(ز) کلون ہو گئیں۔</string>
+    <string name="migration_done">مکمل</string>
+</resources>

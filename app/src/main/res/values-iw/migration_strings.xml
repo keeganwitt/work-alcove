@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">העברת פרופיל עבודה</string>
+    <string name="migration_use_personal">פתח את Work Alcove בפרופיל האישי שלך כדי לשמור שם קבצים.</string>
+    <string name="migration_intro">השתמש במדריך זה כדי לעבור מ-Shelter,‏ Island,‏ Insular או מנהל אחר. רשום את אפליקציות העבודה שברצונך להתקין מחדש. השתמש בייצוא או בסנכרון של כל אפליקציה לפני הסרת הפרופיל הישן. התחברויות ונתוני אפליקציה פרטיים דורשים גיבוי או סנכרון מאותה אפליקציה.</string>
+    <string name="migration_checklist">אפליקציות להתקנה מחדש</string>
+    <string name="migration_export_help">בחר קבצים מפרופיל העבודה הישן שלך אם הם מופיעים בבוחר הקבצים. אחרת, השתמש תחילה במעבורת הקבצים או בפעולת השיתוף של המנהל הישן כדי להעתיק אותם לפרופיל האישי. Work Alcove שומרת ומאמתת עותק באחסון האישי של האפליקציה. השאר את Work Alcove מותקנת עד שתשחזר את קבציך.</string>
+    <string name="migration_backup">גבה קבצים שנבחרו</string>
+    <string name="migration_copying">מעתיק ומאמת קבצים…</string>
+    <string name="migration_verified">קבצים שאומתו: %1$d</string>
+    <string name="migration_failed">לא ניתן היה לאמת: %1$s</string>
+    <string name="migration_no_files">עדיין לא גובו קבצים.</string>
+    <string name="migration_saved_files">שמור בטלפון זה:\n%1$s</string>
+    <string name="migration_remove_help">שמור את הפרופיל הישן אם חסר ייצוא חשוב. הסרתו בהגדרות Android מוחקת לצמיתות את האפליקציות המקומיות, החשבונות והקבצים שבו.</string>
+    <string name="migration_settings">פתח את הגדרות Android</string>
+    <string name="migration_restore_help">לאחר הגדרת פרופיל העבודה של Work Alcove, התקן מחדש את האפליקציות שברשימה והתחבר. הפעל את מעבורת הקבצים והשתמש ב\"שחזור קבצים\" כדי לבחור תיקיית עבודה. חבר מחדש את יומן Google מעותק העבודה של יומן.</string>
+    <string name="migration_restore">שחזור קבצים</string>
+    <string name="migration_scan_apps">סרוק אפליקציות בפרופיל העבודה הקיים</string>
+    <string name="migration_scan_no_profile">לא נמצא פרופיל עבודה קיים במכשיר זה.</string>
+    <string name="migration_scan_found">נמצאו %1$d אפליקציות בפרופיל העבודה הקיים. בטל הקפאה של אפליקציות מוקפאות במנהל הישן תחילה כדי לכלול אותן.</string>
+    <string name="migration_scan_empty">לא נמצאו אפליקציות משתמש בפרופיל העבודה הקיים.</string>
+    <string name="migration_reclone_apps">שכפל מחדש אפליקציות שנסרקו</string>
+    <string name="migration_reclone_not_ready">הגדר תחילה את פרופיל העבודה של Work Alcove לפני שכפול מחדש של אפליקציות.</string>
+    <string name="migration_reclone_none_scanned">סרוק את אפליקציות פרופיל העבודה הישן לפני הסרתו כדי להשתמש בשכפול מחדש בהקשה אחת.</string>
+    <string name="migration_reclone_dialog_title">שכפול מחדש של אפליקציות שהועברו</string>
+    <string name="migration_reclone_plan_cloneable">מוכנות לשכפול מהפרופיל האישי: %1$d</string>
+    <string name="migration_reclone_plan_already">כבר קיימות ב-Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">התקן ידנית מהחנות או מ-APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">שכפל %1$d אפליקציות</string>
+    <string name="migration_reclone_done">שוכפלו %1$d מתוך %2$d אפליקציות לתוך Work Alcove.</string>
+    <string name="migration_done">בוצע</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrasikan profil kerja</string>
+    <string name="migration_use_personal">Buka Work Alcove di profil pribadi Anda untuk menyimpan file di sana.</string>
+    <string name="migration_intro">Gunakan panduan ini untuk beralih dari Shelter, Island, Insular, atau pengelola lainnya. Catat aplikasi kerja yang ingin Anda pasang ulang. Gunakan fitur ekspor atau sinkronisasi masing-masing aplikasi sebelum menghapus profil lama. Akun masuk dan data pribadi aplikasi memerlukan cadangan atau sinkronisasi dari aplikasi tersebut.</string>
+    <string name="migration_checklist">Aplikasi untuk dipasang ulang</string>
+    <string name="migration_export_help">Pilih file dari profil kerja lama Anda jika muncul di pemilih file. Jika tidak, gunakan File Shuttle atau tindakan Bagikan dari pengelola lama Anda untuk menyalinnya ke profil pribadi terlebih dahulu. Work Alcove menyimpan dan memverifikasi salinannya di penyimpanan aplikasi pribadinya. Biarkan Work Alcove tetap terpasang sampai Anda memulihkan file Anda.</string>
+    <string name="migration_backup">Cadangkan file yang dipilih</string>
+    <string name="migration_copying">Menyalin dan memverifikasi file…</string>
+    <string name="migration_verified">File terverifikasi: %1$d</string>
+    <string name="migration_failed">Tidak dapat memverifikasi: %1$s</string>
+    <string name="migration_no_files">Belum ada file yang dicadangkan.</string>
+    <string name="migration_saved_files">Tersimpan di ponsel ini:\n%1$s</string>
+    <string name="migration_remove_help">Pertahankan profil lama jika masih ada ekspor penting yang belum dilakukan. Menghapusnya di Setelan Android akan menghapus aplikasi lokal, akun, dan filenya secara permanen.</string>
+    <string name="migration_settings">Buka Setelan Android</string>
+    <string name="migration_restore_help">Setelah menyiapkan profil kerja Work Alcove, pasang ulang aplikasi di daftar periksa Anda lalu masuk. Aktifkan File Shuttle dan gunakan Pulihkan file untuk memilih folder kerja. Hubungkan kembali Google Kalender dari salinan kerja Kalender.</string>
+    <string name="migration_restore">Pulihkan file</string>
+    <string name="migration_scan_apps">Pindai aplikasi profil kerja yang ada</string>
+    <string name="migration_scan_no_profile">Tidak ada profil kerja yang ditemukan di perangkat ini.</string>
+    <string name="migration_scan_found">Ditemukan %1$d aplikasi di profil kerja yang ada. Cairkan aplikasi yang dibekukan di pengelola lama Anda terlebih dahulu agar ikut terdata.</string>
+    <string name="migration_scan_empty">Tidak ada aplikasi pengguna yang ditemukan di profil kerja yang ada.</string>
+    <string name="migration_reclone_apps">Gandakan ulang aplikasi yang dipindai</string>
+    <string name="migration_reclone_not_ready">Siapkan profil kerja Work Alcove terlebih dahulu sebelum menggandakan ulang aplikasi.</string>
+    <string name="migration_reclone_none_scanned">Pindai aplikasi profil kerja lama Anda sebelum menghapusnya untuk menggunakan penggandaan ulang sekali ketuk.</string>
+    <string name="migration_reclone_dialog_title">Gandakan ulang aplikasi yang dimigrasikan</string>
+    <string name="migration_reclone_plan_cloneable">Siap digandakan dari Pribadi: %1$d</string>
+    <string name="migration_reclone_plan_already">Sudah ada di Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Pasang manual dari toko aplikasi atau APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Gandakan %1$d aplikasi</string>
+    <string name="migration_reclone_done">Menggandakan %1$d dari %2$d aplikasi ke Work Alcove.</string>
+    <string name="migration_done">Selesai</string>
+</resources>

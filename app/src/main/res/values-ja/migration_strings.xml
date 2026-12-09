@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">仕事用プロファイルを移行</string>
+    <string name="migration_use_personal">個人用プロファイルで Work Alcove を開いて、ファイルを保存してください。</string>
+    <string name="migration_intro">Shelter、Island、Insular、または他の管理アプリから移行するにはこのガイドを使用してください。再インストールしたい仕事用アプリを一覧にします。古いプロファイルを削除する前に、各アプリ独自のエクスポートや同期機能をご利用ください。ログイン状態や非公開のアプリデータには、そのアプリ側のバックアップまたは同期が必要です。</string>
+    <string name="migration_checklist">再インストールするアプリ</string>
+    <string name="migration_export_help">ピッカーに表示される場合は、古い仕事用プロファイルからファイルを選択してください。表示されない場合は、先に古い管理アプリのファイルシャトルまたは共有機能を使って個人用プロファイルへコピーしてください。Work Alcove は個人用アプリ領域にコピーを保存して検証します。ファイルを復元するまで Work Alcove をアンインストールしないでください。</string>
+    <string name="migration_backup">選択したファイルをバックアップ</string>
+    <string name="migration_copying">ファイルをコピーして検証中…</string>
+    <string name="migration_verified">検証済みファイル数: %1$d</string>
+    <string name="migration_failed">検証できませんでした: %1$s</string>
+    <string name="migration_no_files">まだバックアップされたファイルはありません。</string>
+    <string name="migration_saved_files">この端末に保存済み:\n%1$s</string>
+    <string name="migration_remove_help">重要なエクスポートが不足している場合は、古いプロファイルを残しておいてください。Android の設定から削除すると、ローカルのアプリ、アカウント、ファイルが完全に消去されます。</string>
+    <string name="migration_settings">Android の設定を開く</string>
+    <string name="migration_restore_help">Work Alcove の仕事用プロファイルをセットアップした後、チェックリストのアプリを再インストールしてログインしてください。ファイルシャトルを有効にし、「ファイルを復元」から仕事用フォルダを選択します。Google カレンダーは仕事用コピーのカレンダーから再接続してください。</string>
+    <string name="migration_restore">ファイルを復元</string>
+    <string name="migration_scan_apps">既存の仕事用プロファイルのアプリをスキャン</string>
+    <string name="migration_scan_no_profile">この端末に既存の仕事用プロファイルが見つかりませんでした。</string>
+    <string name="migration_scan_found">既存の仕事用プロファイルで %1$d 個のアプリが見つかりました。凍結中のアプリも含めるには、先に古い管理アプリで凍結解除してください。</string>
+    <string name="migration_scan_empty">既存の仕事用プロファイルにユーザーアプリが見つかりませんでした。</string>
+    <string name="migration_reclone_apps">スキャンしたアプリを再複製</string>
+    <string name="migration_reclone_not_ready">アプリを再複製する前に、まず Work Alcove の仕事用プロファイルをセットアップしてください。</string>
+    <string name="migration_reclone_none_scanned">ワンタップ再複製を使うには、古い仕事用プロファイルを削除する前にアプリをスキャンしてください。</string>
+    <string name="migration_reclone_dialog_title">移行したアプリを再複製</string>
+    <string name="migration_reclone_plan_cloneable">個人用から複製可能: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove に導入済み: %1$d</string>
+    <string name="migration_reclone_plan_manual">ストアまたは APK から手動インストール（%1$d）:\n%2$s</string>
+    <string name="migration_reclone_start">%1$d 個のアプリを複製</string>
+    <string name="migration_reclone_done">%2$d 個中 %1$d 個のアプリを Work Alcove に複製しました。</string>
+    <string name="migration_done">完了</string>
+</resources>

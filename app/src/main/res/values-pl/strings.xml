@@ -1,106 +1,305 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="first_run_alert_cancel">Anuluj</string>
+    <string name="setup_wizard_back">Wstecz</string>
+    <string name="setup_wizard_next">Dalej</string>
+    <string name="first_run_alert_cancel">Wyjdź</string>
     <string name="first_run_alert_continue">Kontynuuj</string>
     <string name="device_admin_desc">Usługa izolowania aplikacji</string>
+    <string name="payment_stub_description">Atrapa usługi płatniczej (NIE UŻYWAĆ)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Witaj w Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove to aplikacja, która pozwala uruchamiać inne aplikacje w odizolowanym profilu. Wykorzystuje w tym celu funkcję Androida o nazwie <b>Profil służbowy</b>.\n\nNaciśnij \"Dalej\", aby uzyskać więcej informacji o Work Alcove i przejść przez proces konfiguracji.\n\nZalecamy uważne przeczytanie wszystkich kolejnych stron.</string>
+    <string name="setup_wizard_permissions">Kilka słów o uprawnieniach</string>
+    <string name="setup_wizard_permissions_text">Work Alcove staje się <b>menedżerem profilu</b> dla utworzonego profilu służbowego. Daje mu to kontrolę wewnątrz profilu służbowego bez wpływu na profil osobisty.\n\nOpcjonalne funkcje, takie jak Mostek plików czy Pomiń aplikacje na pierwszym planie, proszą o dodatkowe uprawnienia dopiero wtedy, gdy je włączysz.</string>
+    <string name="setup_wizard_compatibility">Kompatybilność</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove korzysta z wbudowanych interfejsów API profilu służbowego systemu Android. Najlepiej działa na AOSP, Pixel oraz standardowych niestandardowych ROM-ach; mocno zmodyfikowane ROM-y producentów mogą ograniczać lub psuć działanie profilu służbowego.\n\nAby później odinstalować Work Alcove, najpierw usuń profil służbowy w Ustawieniach Androida (lub w Ustawienia → Zniszcz profil służbowy).</string>
+    <string name="setup_wizard_ready">Skonfiguruj profil służbowy</string>
+    <string name="setup_help">Pomoc konfiguracji</string>
+    <string name="help_title">Pomoc</string>
+    <string name="help_topics">Wszystkie tematy</string>
+    <string name="help_work_apps_title">Klonowanie aplikacji</string>
+    <string name="help_work_apps_text">Na karcie <b>Główny</b> dotknij aplikacji i wybierz <b>Sklonuj do profilu służbowego</b>. Otwórz kopię służbową z karty <b>Profil służbowy</b> lub poszukaj w launcherze ikony ze znaczkiem teczki.\n\nKopia służbowa ma własne dane aplikacji i logowanie. Skonfiguruj ją z kontem, którego chcesz używać w tym profilu.</string>
+    <string name="help_freezing_title">Zamrażanie i wstrzymywanie aplikacji</string>
+    <string name="help_freezing_text"><b>Zamrożenie</b> ukrywa aplikację służbową i całkowicie blokuje jej działanie w tle, zachowując jej dane. Wybierz <b>Odmróź</b> lub <b>Odmróź i uruchom</b>, aby użyć jej ponownie.\n\n<b>Wstrzymanie</b> zatrzymuje aplikację służbową i wycisza jej powiadomienia, pozostawiając jej ikonę widoczną (wyszarzoną).\n\n<b>Automatyczne zamrażanie</b> zamraża oznaczone aplikacje po zablokowaniu ekranu, jeśli zostały otwarte z Work Alcove lub skrótem <b>Odmróź i uruchom</b>. Włącz <b>Monitor aplikacji</b> w Ustawieniach, aby otrzymywać szybkie powiadomienie do zamrożenia aktywnej aplikacji lub cofnięcia jej nadzorowanych uprawnień.</string>
+    <string name="help_files_title">Pliki między profilami</string>
+    <string name="help_files_text"><b>Wyślij pliki do profilu służbowego</b> (w menu) kopiuje wybrane pliki osobiste do służbowego folderu <b>Pobrane/Work Alcove</b> bez wymagania specjalnych uprawnień.\n\n<b>Selektor plików</b> (w Ustawieniach) pozwala aplikacjom otwierać pojedyncze pliki wybrane z drugiego profilu.\n\n<b>Mostek plików</b> (w Ustawieniach) pozwala przeglądać i kopiować pliki w obie strony w aplikacji Pliki Androida po przyznaniu uprawnień do pamięci i wyświetlania nad innymi aplikacjami dla obu kopii Work Alcove.</string>
+    <string name="help_privacy_title">Prywatność i bezpieczeństwo</string>
+    <string name="help_privacy_text"><b>Nadzór uprawnień</b> pozwala wymusić odmowę globalnych uprawnień (Telefon, SMS, Lokalizacja, Pamięć) dla aplikacji służbowych lub masowo je cofnąć dla wszystkich aplikacji użytkownika.\n\n<b>ADB Secure</b> oraz <b>Blokuj przesyłanie plików przez USB</b> ograniczają debugowanie i dostęp USB tam, gdzie jest to obsługiwane, a <b>Potwierdzenie zabezpieczeń</b> wymaga kodu PIN lub biometrii urządzenia przed wyłączeniem ochrony.\n\nUżyj <b>Filtruj aplikacje</b> w menu, aby sprawdzić, które aplikacje żądają uprawnień <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> lub korzystają z pamięci izolowanej (Scoped Storage).</string>
+    <string name="help_calendar_title">Kalendarze osobiste</string>
+    <string name="help_calendar_text">Aby wyświetlać kalendarze osobiste w służbowej kopii Kalendarza Google, zainstaluj Kalendarz w obu profilach. Na karcie <b>Profil służbowy</b> w Work Alcove dotknij Kalendarza i włącz <b>Zezwalaj na żądania połączonych aplikacji</b>.\n\nOtwórz Kalendarz ze znaczkiem teczki i przejdź do <b>Ustawienia → Kalendarze osobiste</b>. Wybierz <b>Połącz te aplikacje</b> i postępuj zgodnie z instrukcjami Androida. Dostępność opcji zależy od aplikacji Kalendarz i konta.</string>
+    <string name="setup_wizard_ready_text">Po naciśnięciu \"Dalej\" Android poprosi Cię o skonfigurowanie profilu służbowego.\n\nJeśli podczas konfiguracji Android wspomni o <b>administratorze IT</b>, oznacza to Work Alcove. To Ty decydujesz, jak używać profilu, a Work Alcove zarządza nim w Twoim imieniu.</string>
+    <string name="setup_wizard_please_wait">Proszę czekać…</string>
+    <string name="setup_wizard_please_wait_text">Próbujemy zainicjować profil służbowy i skonfigurować Work Alcove na Twoim urządzeniu.</string>
+    <string name="setup_wizard_failed">Konfiguracja nieudana</string>
+    <string name="setup_wizard_failed_text">Nie udało się skonfigurować Work Alcove.\n\nJeśli to urządzenie ma już profil służbowy z Work Alcove lub innej aplikacji zarządzającej, usuń go w Ustawieniach przed ponowną próbą. Na niestandardowych ROM-ach konfiguracja może również zawieść, gdy brakuje systemowego komponentu obsługi konfiguracji (provisioning). Dotknij Kopiuj szczegóły, aby zebrać informacje o urządzeniu i obsłudze konfiguracji. Dołącz je oraz logcat z konfiguracji (jeśli dostępny) podczas zgłaszania problemu.\n\nDotknij OK, aby wyjść.</string>
+    <string name="setup_copy_diagnostics">Kopiuj szczegóły</string>
+    <string name="setup_diagnostics_copied">Szczegóły konfiguracji skopiowane.</string>
+    <string name="setup_wizard_action_required">Wymagane działanie</string>
+    <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Work Alcove. <b>Kliknij to powiadomienie</b>, aby dokończyć proces konfiguracji.\n\nJeśli nie widzisz powiadomienia, upewnij się, że urządzenie nie jest w trybie Nie przeszkadzać i spróbuj rozwinąć panel powiadomień.\n\nAby zresetować Work Alcove i zacząć od nowa, możesz wyczyścić dane Work Alcove w Ustawieniach.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove – ważne</string>
     <string name="service_title">Usługa Work Alcove</string>
-    <string name="service_desc">Work Alcove jest uruchomiony…</string>
-    <string name="service_auto_freeze_title">Auto-zamrożenie w trakcie</string>
-    <string name="service_auto_freeze_desc">Work Alcove automatycznie zamrozi aplikacje uruchomione przez \"Odmróź i uruchom\" na następnym zablokowaniu ekranu.</string>
+    <string name="service_desc">Work Alcove jest uruchomiony &#8230;</string>
+    <string name="service_auto_freeze_title">Oczekujące auto-zamrożenie</string>
+    <string name="service_auto_freeze_desc">Wybrane aplikacje oczekują na zamrożenie po wyłączeniu ekranu.</string>
     <string name="service_auto_freeze_now">Zamróź teraz</string>
     <string name="app_installing">Instalowanie…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">Główny</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">Profil służbowy</string>
     <string name="list_item_disabled">[Zamrożone] %s</string>
-    <string name="unfreeze_and_launch">Odmróź i uruchom</string>
-    <string name="notifications_important">Work Alcove - ważne</string>
-    <string name="batch_operation">Masowa operacja</string>
+    <string name="batch_operation">Operacja masowa</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Sklonuj do profilu służbowego</string>
     <string name="clone_to_main_profile">Sklonuj do profilu głównego</string>
     <string name="uninstall_app">Odinstaluj</string>
     <string name="freeze_app">Zamróź</string>
+    <string name="freeze_app_action">Zamróź (ukryj i zatrzymaj)</string>
     <string name="unfreeze_app">Odmróź</string>
     <string name="launch">Uruchom</string>
-    <string name="auto_freeze">Zamróź automatycznie</string>
-    <string name="allow_cross_profile_widgets">Zezwalaj na widżety na profilu głównym</string>
+    <string name="create_unfreeze_shortcut">Utwórz skrót odmrożenia i/lub uruchomienia</string>
+    <string name="unfreeze_and_launch">Odmróź i uruchom</string>
+    <string name="auto_freeze">Automatyczne zamrażanie</string>
+    <string name="allow_cross_profile_widgets">Zezwalaj na widżety w profilu głównym</string>
+    <string name="allow_cross_profile_interaction">Zezwalaj na żądania połączonych aplikacji</string>
+    <string name="manage_app_restrictions">Zarządzaj ograniczeniami aplikacji</string>
+
+    <!-- Action Bar Options Menu -->
     <string name="search">Szukaj</string>
-    <string name="freeze_all">Masowe zamrażanie</string>
+    <string name="freeze_all">Zamróź wszystkie</string>
     <string name="create_freeze_all_shortcut">Utwórz skrót do masowego zamrażania</string>
     <string name="freeze_all_shortcut">Zamróź</string>
-    <string name="install_app_to_profile">Zainstaluj APK do Work Alcove</string>
-    <string name="install_app_to_profile_success">Instalacja aplikacji na profilu służbowym zakończona.</string>
+    <string name="install_app_to_profile">Zainstaluj APK w profilu służbowym</string>
+    <string name="install_app_to_profile_success">Instalacja aplikacji w profilu służbowym zakończona.</string>
     <string name="show_all">Pokaż wszystkie aplikacje</string>
-    <string name="documents_ui">Otwórz Pliki</string>
+    <string name="show_all_warning">Manipulowanie aplikacjami ukrytymi na tej liście może powodować awarie i różnego rodzaju nieoczekiwane zachowania. Funkcja ta może być jednak przydatna, gdy wadliwe ROM-y zmodyfikowane przez producenta nie włączają domyślnie wszystkich potrzebnych aplikacji systemowych w profilu służbowym. Jeśli kontynuujesz, robisz to na własne ryzyko.</string>
+    <string name="documents_ui">Otwórz Pliki (Documents UI)</string>
+
+    <!-- Settings Options -->
     <string name="settings">Ustawienia</string>
     <string name="settings_interaction">Interakcja</string>
     <string name="settings_cross_profile_file_chooser">Mostek plików</string>
-    <string name="settings_block_contacts_searching">Zablokuj wyszukiwanie kontaktów</string>
+    <string name="settings_cross_profile_file_chooser_desc">Przeglądaj i kopiuj pliki między profilami w aplikacji Pliki Androida.</string>
+    <string name="file_shuttle_setup_title">Skonfiguruj Mostek plików</string>
+    <string name="file_shuttle_setup_help">Przyznaj oba uprawnienia dla Work Alcove i jego kopii ze znaczkiem teczki. Wróć tutaj po każdej zmianie.</string>
+    <string name="file_shuttle_setup_files">Dostęp do wszystkich plików</string>
+    <string name="file_shuttle_setup_overlay">Wyświetlanie nad innymi aplikacjami</string>
+    <string name="file_shuttle_setup_files_settings">Zarządzaj dostępem do wszystkich plików</string>
+    <string name="file_shuttle_setup_overlay_settings">Zarządzaj wyświetlaniem nad innymi aplikacjami</string>
+    <string name="file_shuttle_setup_profile_status">Osobisty · %1$s\nSłużbowy · %2$s</string>
+    <string name="file_shuttle_setup_granted">Przyznano</string>
+    <string name="file_shuttle_setup_needed">Wymagane</string>
+    <string name="file_shuttle_setup_unavailable">Niedostępne</string>
+    <string name="file_shuttle_setup_settings_unavailable">Nie można otworzyć tego uprawnienia w Ustawieniach Androida.</string>
+    <string name="settings_cross_profile_picker">Selektor plików</string>
+    <string name="settings_cross_profile_picker_desc">Pozwól aplikacjom otwierać pojedyncze pliki wybrane z drugiego profilu.</string>
+    <string name="managed_restrictions_title">Ograniczenia zarządzane: %1$s</string>
+    <string name="managed_restrictions_none">Ta aplikacja nie udostępnia edytowalnych ograniczeń zarządzanych.</string>
+    <string name="managed_restrictions_unsupported">To ograniczenie używa zagnieżdżonego formatu, którego Work Alcove nie potrafi jeszcze edytować.</string>
+    <string name="managed_restrictions_saved">Zapisano zarządzane ograniczenia aplikacji.</string>
+    <string name="managed_restrictions_save_failed">Nie udało się zapisać tych ograniczeń aplikacji.</string>
+    <string name="managed_restrictions_load_failed">Nie udało się wczytać zarządzanych ograniczeń dla tej aplikacji.</string>
+    <string name="managed_restrictions_enabled">Wł.</string>
+    <string name="managed_restrictions_disabled">Wył.</string>
+    <string name="settings_block_contacts_searching">Blokuj wyszukiwanie kontaktów</string>
     <string name="settings_block_contacts_searching_desc">Zablokuj dostęp z profilu głównego do kontaktów w profilu służbowym.</string>
+    <string name="settings_payment_stub">Atrapa usługi płatniczej</string>
+    <string name="settings_payment_stub_desc">Włącz fałszywą usługę płatności NFC w profilu głównym, aby opcja \"płatności zbliżeniowe\" w Ustawieniach - NFC stała się aktywna i umożliwiła wybór aplikacji płatniczej w profilu służbowym. Obejście błędu Androida uniemożliwiającego wybór aplikacji płatniczej w profilu służbowym, gdy żadna nie jest dostępna w profilu głównym.</string>
     <string name="settings_services">Usługi</string>
     <string name="settings_auto_freeze_service">Usługa automatycznego zamrażania</string>
-    <string name="settings_auto_freeze_service_desc">Automatycznie zamrażaj aplikacje uruchomione z \"skrót do odmrożenia i/lub uruchomienia\" gdy ekran jest zablokowany.</string>
-    <string name="settings_auto_freeze_delay">Opóźnienie przed automatycznym zamrożeniem</string>
-    <string name="settings_dont_freeze_foreground">Pomiń widoczne aplikacje</string>
+    <string name="settings_auto_freeze_service_desc">Po wyłączeniu ekranu zamrażaj aplikacje oznaczone jako Automatyczne zamrażanie, które zostały otwarte z Work Alcove lub skrótu Odmróź i uruchom.</string>
+    <string name="settings_auto_freeze_delay">Opóźnienie automatycznego zamrażania</string>
+    <string name="settings_dont_freeze_foreground">Pomiń aplikacje na pierwszym planie</string>
+    <string name="settings_dont_freeze_foreground_desc">NIE zamrażaj aplikacji na pierwszym planie (z widoczną aktywnością) po zablokowaniu ekranu. Przydatne np. dla odtwarzaczy muzyki, ale będzie trzeba je potem zamrozić ręcznie przez \"Skrót do masowego zamrażania\".</string>
     <string name="settings_about">O aplikacji</string>
     <string name="settings_version">Wersja</string>
     <string name="settings_source_code">Kod źródłowy</string>
     <string name="settings_translate">Przetłumacz</string>
-    <string name="settings_bug_report">Zgłaszanie / śledzenie błędów</string>
-    <string name="provision_finished">Instalacja Work Alcove zakończona. Restartowanie Work Alcove. Jeżeli Work Alcove nie włączy się automatycznie, uruchom go ponownie z poziomu launchera.</string>
-    <string name="work_profile_not_found">Nie znaleziono profilu służbowego. Proszę uruchomić aplikację ponownie, aby sprawdzić profil ponownie.</string>
-    <string name="work_mode_disabled">Wygląda na to, że profil służbowy został wyłączony podczas uruchamiania Work Alcove. Jeżeli jest już uruchomiony, uruchom Work Alcove ponownie.</string>
-    <string name="clone_success">Aplikacja \"%s\" została sklonowana pomyślnie</string>
-    <string name="uninstall_success">Aplikacja \"%s\" została odinstalowana pomyślnie</string>
-    <string name="freeze_success">Aplikacja \"%s\" została zamrożona pomyślnie</string>
-    <string name="unfreeze_success">Aplikacja \"%s\" została odmrożona pomyślnie</string>
+    <string name="settings_bug_report">Zgłaszanie błędów / Issue Tracker</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Konfiguracja Work Alcove zakończona. Ponowne uruchamianie Work Alcove. Jeśli Work Alcove nie uruchomi się automatycznie, otwórz go ponownie z launchera.</string>
+    <string name="work_profile_not_found">Nie znaleziono profilu służbowego. Uruchom aplikację ponownie, aby skonfigurować profil na nowo.</string>
+    <string name="work_mode_disabled">Wygląda na to, że tryb służbowy został wyłączony podczas uruchamiania Work Alcove. Jeśli jest już włączony, uruchom Work Alcove ponownie.</string>
+    <string name="work_profile_connection_failed">Work Alcove nie mógł połączyć się z profilem służbowym. Jeśli aplikacje służbowe są wstrzymane, włącz je i spróbuj ponownie.</string>
+    <string name="work_profile_connection_retry">Ponów</string>
+    <string name="clone_success">Aplikacja \"%s\" została pomyślnie sklonowana</string>
+    <string name="uninstall_success">Aplikacja \"%s\" została pomyślnie odinstalowana</string>
+    <string name="freeze_success">Aplikacja \"%s\" została pomyślnie zamrożona</string>
+    <string name="unfreeze_success">Aplikacja \"%s\" została pomyślnie odmrożona</string>
+    <string name="clone_fail_system_app">Nie można klonować aplikacji systemowych do profilu, nad którym Work Alcove nie ma kontroli.</string>
     <string name="uninstall_fail_system_app">Nie można odinstalować aplikacji systemowych w profilu, nad którym Work Alcove nie ma kontroli.</string>
-    <string name="clone_fail_system_app">Nie można sklonować aplikacji systemowych na profil, nad którym Work Alcove nie ma kontroli.</string>
-    <string name="unsupported_launcher">Nie można dodawać skrótów na Twój launcher. Skontaktuj się z programistą po więcej informacji.</string>
-    <string name="freeze_all_success">Wszystkie aplikacje na liście automatycznego zamrażania zostały pomyślnie zamrożone.</string>
-    <string name="launch_app_fail">Nie można uruchomić aplikacji %s ponieważ nie posiada GUI.</string>
-    <string name="request_storage_manager">Work Alcove wymaga dostępu do <b>Wszystkich plików</b> dla mostka plików. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Work Alcove na liście pokazanej po naciśnięciu \"Ok\".</string>
-    <string name="miui_cannot_clone">Klonowanie aplikacji użytkownika na inny profil nie jest możliwe na MIUI. Proszę skopiować systemowy sklep z aplikacjami (np. <b>Sklep Play</b>) na inny profil i z niego instalować aplikacje.</string>
-    <string name="continue_anyway">Tak czy inaczej, kontynuuj</string>
-    <string name="clone_to_work_profile">Sklonuj do Work Alcove (Profil służbowy)</string>
-    <string name="create_unfreeze_shortcut">Utwórz skrót do odmrożenia i/lub uruchomienia</string>
-    <string name="show_all_warning">Manipulacja aplikacjami, które są ukryte na tej liście może spowodować crashe i inne niespodziewane problemy. Funkcja ta jednak może być przydatna, gdy problematyczny ROM zmodyfikowany przez producenta nie umożliwia wszystkim potrzebnym aplikacjom możliwości działania w profilu służbowym. Jak kontynuujesz, jesteś zdany na siebie.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Gdy włączone, możesz przeglądać / wyświetlać / wybierać / kopiować pliki w Work Alcove z profilu głównego i na odwrót, TYLKO poprzez Documents UI (Nazwane Pliki albo Dokumenty w twoim launcherze) lub w aplikacjach z wsparciem Documents UI (otrzymają tylko tymczasowy dostęp do plików, które wybierzesz w Documents UI), wciąż utrzymując izolację systemu plików.</string>
-    <string name="settings_dont_freeze_foreground_desc">NIE zamrażaj aplikacji na wierzchu (z widoczną aktywnością) gdy zablokujesz ekran. To może być przydatne dla np. odtwarzaczy muzyki, ale musisz je zamrozić ręcznie poprzez \"skrót do masowego zamrażania\".</string>
-    <string name="request_usage_stats">Work Alcove aby to zrobić wymaga uprawnienia <b>dostępu do danych o użyciu</b>. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> aplikacji Work Alcove na liście pokazanej po naciśnięciu \"Ok\". Nie nadanie uprawnienia spowoduje, że funkcja nie będzie działać prawidłowo.</string>
-    <string name="request_system_alert">Work Alcove wymaga uprawnienia do <b>Wyświetlania nad innymi aplikacji</b>, aby mostek plików działał poprawnie. Proszę nadać uprawnienie <b>OBU Z DWÓCH</b> (Główna / Służbowa) aplikacjom Work Alcove na liście pokazanej po naciśnięciu \"Ok\". To uprawnienie jest używane aby uruchamiać usługę mostka plików w tle.</string>
-    <string name="setup_wizard_welcome">Witaj w Work Alcove</string>
-    <string name="setup_wizard_welcome_text">Work Alcove to aplikacja, która pozwala uruchamiać inne aplikacje w wyizolowanym profilu. Jest to możliwe dzięki funkcji Androida <b>profil roboczy</b>.
-\n
-\nNaciśnij \"Dalej\", by otrzymać więcej informacji o Work Alcove oraz by otrzymać wsparcie w konfigurowaniu aplikacji.
-\n
-\nZalecamy przeczytać wszystko uważnie.</string>
-    <string name="setup_wizard_permissions">Uprawnienia</string>
-    <string name="setup_wizard_permissions_text">Domyślnie Work Alcove nie prosi o żadne uprawnienia. Jednak gdy skończysz konfigurację Work Alcove spróbuje stworzyć profil roboczy i stać się menadżerem tego profilu.
-\n
-\nTo przyzna Work Alcove obszerną listę uprawnień dotyczących profilu, porównywalnych do administratora urządzenia, jednak skupionych tylko na tym profilu. Bycie menadżerem profilu jest wymagane przez większość funkcji Work Alcove.
-\n
-\nNiektóre zaawansowane funkcje Work Alcove mogą wymagać więcej uprawnień <b>poza</b> profilem roboczym. Gdy zajdzie taka potrzeba, Work Alcove poprosi o uprawnienia konieczne do działania wybranej funkcji.</string>
-    <string name="setup_wizard_compatibility">Kompatybilność</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove jest tworzony i testowany na pochodnych AOSP. Zaliczają się do nich: AOSP (Android Open Source Project), Google Android (na Pixelach oraz &lt;b&gt;większość opartych na AOSP otwartoźródłowych systemów,&lt;/b&gt; takich jak LineageOS. Jeśli na swoim telefonie masz jedną z wersji Androida wymienionych powyżej — gratulacje! Work Alcove prawdopodobnie zadziała poprawnie na twoim urządzeniu.
-\n
-\nNiektórzy producenci urządzeń przeprowadzają bardzo inwazyjne zmiany w bazowym kodzie Androida, doprowadzając do konfliktów, niezgodności i nieprzewidywalnych zachowań. Niektóre systemy niezwiązane z producentami również mogą wprowadzać zmiany psujące kompatybilność, ale generalnie zdarza się to rzadziej niż problemy z modyfikacjami producentów.
-\n
-\nWork Alcove jest zaledwie interfejsem dla profilu roboczego zapewnionego przez system. Jeśli funkcja dostarczona przez system jest popsuta lub niestandardowa, &lt;b&gt;Work Alcove tego magicznie nie naprawi./b&gt; Jeśli używasz zmodyfikowanej przez producenta wersji Androida, która znana jest z psucia profili roboczych, &lt;b&gt;otrzymałeś/aś ostrzeżenie.&lt;/b&gt; Oczywiście, możesz kontynuować, ale nie ma żadnej gwarancji, że Work Alcove będzie funkcjonować poprawnie w takich warunkach.</string>
-    <string name="setup_wizard_failed_text">Przykro nam, ale nie udało nam się skonfigurować Work Alcove dla ciebie.
-\n
-\nJeśli nie anulowałeś konfiguracji ręcznie, powodem niepowodzenia jest najczęściej mocno zmodyfikowany system lub konflikt pomiędzy Work Alcove a innymi menadżerami profilu roboczego. Niestety nie możemy z tym nic zrobić.
-\n
-\nNaciśnij Dalej by wyjść.</string>
-    <string name="setup_wizard_ready_text">Jesteśmy gotowi by skonfigurować Work Alcove dla ciebie. Najpierw upewnij się, że urządzenie <b>nie jest</b> w trybie Nie Przeszkadzać, ponieważ konieczne będzie <b>kliknięcie na powiadomienie</b> w celu zakończenia konfiguracji.
-\n
-\nGdy będziesz gotowy/a, naciśnij \"Dalej\" by rozpocząć proces konfiguracji.</string>
-    <string name="setup_wizard_please_wait">Proszę czekać…</string>
-    <string name="setup_wizard_please_wait_text">Próbujemy przygotować profil roboczy i skonfigurować Work Alcove na twoim urządzeniu.</string>
-    <string name="setup_wizard_failed">Konfiguracja nieudana</string>
-    <string name="setup_wizard_action_required">Wymagane działanie</string>
-    <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Work Alcove. <b>Naciśnij na to powiadomienie</b> by zakończyć proces konfiguracji.
-\n
-\nJeśli nie widzisz powiadomienia upewnij się, że nie masz włączonego trybu Nie Przeszkadzać lub spróbuj rozwinąć centrum powiadomień.
-\n
-\nBy zresetować Work Alcove i zacząć od nowa możesz wyczyścić dane Work Alcove w Ustawieniach.</string>
-    <string name="setup_wizard_ready">Gotowy/a?</string>
+    <string name="app_operation_cancelled">Operacja na aplikacji została anulowana lub nie mogła zostać uruchomiona. Spróbuj ponownie.</string>
+    <string name="unsupported_launcher">Nie można dodać skrótów do Twojego launchera. Skontaktuj się z twórcą, aby uzyskać więcej informacji.</string>
+    <string name="freeze_all_success">Wszystkie aplikacje z listy \"Automatyczne zamrażanie\" zostały pomyślnie zamrożone.</string>
+    <string name="request_usage_stats">Work Alcove wymaga uprawnienia <b>Dostęp do danych o użyciu</b>, aby to zrobić. Przyznaj to uprawnienie <b>OBU</b> aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\". W przeciwnym razie funkcja nie będzie działać poprawnie.</string>
+    <string name="launch_app_fail">Nie można uruchomić aplikacji %s, ponieważ nie posiada ona interfejsu graficznego.</string>
+    <string name="request_storage_manager">Work Alcove wymaga dostępu do <b>Wszystkich plików</b> dla Mostka plików. Przyznaj to uprawnienie <b>OBU</b> (Osobistej / Służbowej) aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\".</string>
+    <string name="request_system_alert">Work Alcove wymaga uprawnienia <b>Wyświetlanie nad innymi aplikacjami</b> do poprawnego działania Mostka plików. Przyznaj to uprawnienie <b>OBU</b> (Osobistej / Służbowej) aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\". Uprawnienie to służy do uruchamiania usług Mostka plików w tle.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Klonowanie aplikacji innych niż systemowe do innego profilu nie jest obecnie możliwe na MIUI. Sklonuj systemowy sklep z aplikacjami (np. <b>Sklep Play</b>) do drugiego profilu i zainstaluj aplikacje z niego.</string>
+    <string name="continue_anyway">Kontynuuj mimo to</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d min</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Stan profilu służbowego, szybki dostęp do Work Alcove oraz akcja Zamróź wszystkie.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Sprawdzanie profilu…</string>
+    <string name="widget_work_profile_open_button">Otwórz</string>
+    <string name="widget_work_profile_freeze_button">Zamróź</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">Wybrano %1$d / %2$d</item>
+        <item quantity="few">Wybrano %1$d / %2$d</item>
+        <item quantity="many">Wybrano %1$d / %2$d</item>
+        <item quantity="other">Wybrano %1$d / %2$d</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Witaj w Work Alcove</string>
+    <string name="welcome_alcove_intro">Skonfiguruj osobny profil służbowy Androida dla swoich aplikacji i plików.</string>
+    <string name="welcome_alcove_setup">Skonfiguruj profil służbowy</string>
+    <string name="work_widget_setup_required">Wymagana konfiguracja profilu służbowego</string>
+    <string name="work_widget_paused">Profil służbowy wstrzymany</string>
+    <string name="work_widget_app_counts">%1$d aktywne · %2$d zamrożone</string>
+    <string name="work_widget_auto_freeze_count">Aktywne · %1$d auto-zamrożenie</string>
+    <string name="work_widget_active">Profil służbowy aktywny</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Wstrzymane] %s</string>
+    <string name="suspend_app">Wstrzymaj (zatrzymaj bez ukrywania)</string>
+    <string name="unsuspend_app">Wznów</string>
+    <string name="suspend_success">Aplikacja \"%s\" została wstrzymana</string>
+    <string name="unsuspend_success">Aplikacja \"%s\" została wznowiona</string>
+    <string name="open_app_info">Informacje o aplikacji</string>
+    <string name="batch_freeze_selected">Zamróź wybrane</string>
+    <string name="batch_unfreeze_selected">Odmróź wybrane</string>
+    <string name="batch_uninstall_selected">Odinstaluj wybrane</string>
+    <string name="batch_freeze_done">Zamrożono aplikacji: %d</string>
+    <string name="batch_unfreeze_done">Odmrożono aplikacji: %d</string>
+    <string name="batch_uninstall_none">Nie wybrano usuwalnych aplikacji użytkownika</string>
+    <string name="menu_filter">Filtruj aplikacje</string>
+    <string name="filter_all_apps">Wszystkie aplikacje</string>
+    <string name="filter_frozen">Zamrożone</string>
+    <string name="filter_suspended">Wstrzymane</string>
+    <string name="filter_query_all_packages">Widzi inne aplikacje (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Dostęp do wszystkich plików (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Pamięć izolowana (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Sklonowana</string>
+    <string name="app_badge_work_only">Tylko służbowa</string>
+    <string name="app_badge_critical">Krytyczna</string>
+    <string name="app_badge_query_all">Wszystkie aplikacje</string>
+    <string name="app_badge_all_files">Wszystkie pliki</string>
+    <string name="critical_component_warning_title">Krytyczny komponent systemu</string>
+    <string name="critical_component_warning_message">Ten pakiet jest krytyczny dla Androida lub innych aplikacji w profilu służbowym. Zamrożenie lub wstrzymanie go może powodować niestabilność. Kontynuować mimo to?</string>
+    <string name="critical_component_recovery_title">Wyłączone krytyczne komponenty</string>
+    <string name="critical_component_recovery_message">Krytyczne komponenty systemu w Twoim profilu służbowym są zamrożone lub wstrzymane: %s. Włączyć je ponownie, aby zapobiec awariom?</string>
+    <string name="critical_component_recovery_action">Włącz ponownie</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Wstrzymaj / wznów profil służbowy</string>
+    <string name="quiet_mode_settings_hint">Przełącz przełącznik profilu służbowego w Ustawieniach Androida (Android ogranicza bezpośrednie przełączanie tylko do domyślnego launchera).</string>
+    <string name="send_files_to_work">Wyślij pliki do profilu służbowego</string>
+    <string name="send_files_to_work_success">Skopiowano plików: %d do Pobrane/Work Alcove w profilu służbowym.</string>
+    <string name="send_files_to_work_partial">Skopiowano %1$d z %2$d plików do Pobrane/Work Alcove w profilu służbowym.</string>
+    <string name="install_unknown_apps_required">Zezwól na \"Instalowanie nieznanych aplikacji\" dla Work Alcove w profilu służbowym, jeśli instalacja się nie powiedzie.</string>
+    <string name="app_watcher_channel_name">Monitor aplikacji</string>
+    <string name="app_watcher_notification_title">Aplikacja %s jest aktywna</string>
+    <string name="app_watcher_notification_desc">Dotknij, aby zamrozić lub cofnąć nadzorowane uprawnienia.</string>
+    <string name="app_watcher_revoke_action">Cofnij uprawnienia</string>
+    <string name="app_watcher_permissions_revoked">Cofnięto nadzorowane uprawnienia.</string>
+    <string name="profile_watcher_channel_name">Szybkie sterowanie profilem służbowym</string>
+    <string name="profile_watcher_notification_desc">Szybki dostęp do wstrzymania/wznowienia lub zamrożenia aplikacji służbowych.</string>
+    <string name="profile_watcher_pause_action">Wstrzymaj profil</string>
+    <string name="profile_watcher_resume_action">Wznów profil</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Wymagane uprawnienia</string>
+    <string name="settings_perm_install_unknown">Instalowanie nieznanych aplikacji</string>
+    <string name="settings_perm_notifications">Powiadomienia</string>
+    <string name="settings_perm_hyperos_start_apps">Uruchamianie innych aplikacji (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Dotknij, aby skonfigurować uprawnienia uruchamiania w tle na urządzeniach Xiaomi.</string>
+    <string name="perm_status_allowed">Dozwolone</string>
+    <string name="perm_status_needed">Niedozwolone · Dotknij, aby skonfigurować</string>
+    <string name="settings_image_capture_provider">Dostawca robienia zdjęć</string>
+    <string name="settings_image_capture_provider_default">Domyślny systemowy</string>
+    <string name="settings_shortcut_prefix">Prefiks skrótu uruchamiania</string>
+    <string name="settings_shortcut_prefix_none">Brak</string>
+    <string name="settings_shortcut_prefix_hint">np. Praca &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Dodawany przed nazwą przypiętych skrótów uruchamiania (lub tylko gdy są zamrożone, jeśli włączone są dynamiczne etykiety skrótów).</string>
+    <string name="settings_dynamic_shortcut_labels">Dynamiczne etykiety skrótów</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Dodaj prefiks (domyślnie ❄) do etykiet przypiętych skrótów, gdy są zamrożone, i usuń go po odmrożeniu.</string>
+    <string name="shortcut_label_dialog_title">Nazwa skrótu</string>
+    <string name="shortcut_label_dialog_message">Dostosuj podstawową etykietę dla tego skrótu na ekranie głównym.</string>
+    <string name="settings_security_privacy">Bezpieczeństwo i prywatność</string>
+    <string name="settings_permission_supervision">Nadzór uprawnień</string>
+    <string name="settings_permission_supervision_desc">Wymuś odmowę globalnych uprawnień (Telefon, SMS, Lokalizacja, Pamięć) dla aplikacji służbowych.</string>
+    <string name="perm_supervision_phone_state">Stan telefonu i identyfikator urządzenia</string>
+    <string name="perm_supervision_read_sms">Odczyt SMS</string>
+    <string name="perm_supervision_location">Lokalizacja urządzenia</string>
+    <string name="perm_supervision_storage">Pamięć zewnętrzna</string>
+    <string name="perm_supervision_dialog_title">Odmów: %s</string>
+    <string name="perm_supervision_no_apps">Żadna aplikacja służbowa nie żąda tego uprawnienia.</string>
+    <string name="perm_supervision_load_failed">Nie udało się wczytać aplikacji służbowych dla tego uprawnienia.</string>
+    <string name="perm_supervision_update_failed">Android odrzucił zmianę stanu tego uprawnienia.</string>
+    <string name="perm_supervision_system_prefix">[Systemowa]</string>
+    <string name="perm_supervision_granted_suffix">(przyznano)</string>
+    <string name="perm_supervision_batch_revoke">Cofnij masowo (aplikacje użytkownika)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Cofnąć i zablokować to uprawnienie dla wszystkich aplikacji niesystemowych w profilu służbowym?</string>
+    <string name="perm_supervision_batch_revoked_count">Cofnięto dla aplikacji użytkownika: %d.</string>
+    <string name="settings_adb_secure">ADB Secure (profil służbowy)</string>
+    <string name="settings_adb_secure_desc">Zablokuj funkcje debugowania ADB wewnątrz profilu służbowego.</string>
+    <string name="settings_block_usb_file_transfer">Blokuj przesyłanie plików przez USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Ogranicz dostęp do przesyłania plików przez USB tam, gdzie obsługuje to Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Nieobsługiwane dla standardowych profili służbowych BYOD w tej wersji Androida.</string>
+    <string name="settings_security_confirmation">Potwierdzenie zabezpieczeń</string>
+    <string name="settings_security_confirmation_desc">Wymagaj kodu PIN, wzoru lub uwierzytelniania biometrycznego przed wyłączeniem ograniczeń bezpieczeństwa.</string>
+    <string name="security_confirmation_prompt">Potwierdź tożsamość, aby wyłączyć tę ochronę.</string>
+    <string name="security_confirmation_failed">Uwierzytelnianie anulowane lub nieudane.</string>
+    <string name="settings_admin_support_message">Własny opis \"Działanie niedozwolone\"</string>
+    <string name="settings_admin_support_message_desc">Wyświetlaj wskazówkę Work Alcove w systemowych oknach Androida dotyczących ograniczeń administratora IT.</string>
+    <string name="settings_admin_support_message_text">Własna treść komunikatu</string>
+    <string name="admin_support_message_short_default">Zarządzane przez Work Alcove na tym urządzeniu.</string>
+    <string name="admin_support_message_long_default">To ograniczenie jest skonfigurowane przez Work Alcove. Otwórz Work Alcove → Ustawienia, aby dostosować zasady profilu służbowego.</string>
+    <string name="settings_app_watcher">Powiadomienia Monitora aplikacji</string>
+    <string name="settings_app_watcher_desc">Pokaż szybkie powiadomienie po odmrożeniu aplikacji służbowej, aby ją zamrozić lub cofnąć nadzorowane uprawnienia.</string>
+    <string name="settings_profile_watcher">Powiadomienie Monitora profilu</string>
+    <string name="settings_profile_watcher_desc">Utrzymuj stałe powiadomienie do szybkiego wstrzymywania/wznawiania profilu i masowego zamrażania.</string>
+    <string name="settings_profile_lifecycle">Cykl życia profilu służbowego</string>
+    <string name="settings_export_backup">Eksportuj ustawienia (JSON)</string>
+    <string name="settings_export_backup_desc">Zapisz ustawienia Work Alcove oraz listę Automatycznego zamrażania do pliku JSON.</string>
+    <string name="settings_import_backup">Importuj ustawienia (JSON)</string>
+    <string name="settings_import_backup_desc">Przywróć ustawienia Work Alcove oraz listę Automatycznego zamrażania z kopii JSON.</string>
+    <string name="settings_export_success">Ustawienia wyeksportowane.</string>
+    <string name="settings_export_failed">Nie udało się wyeksportować ustawień.</string>
+    <string name="settings_import_success">Ustawienia przywrócone.</string>
+    <string name="settings_import_failed">Nie udało się odczytać pliku kopii zapasowej ustawień.</string>
+    <string name="settings_rename_work_profile">Zmień nazwę profilu służbowego</string>
+    <string name="rename_work_profile_success">Nazwa profilu służbowego zaktualizowana.</string>
+    <string name="settings_repair_work_profile">Napraw profil służbowy</string>
+    <string name="settings_repair_work_profile_desc">Zastosuj ponownie zasady i ograniczenia między profilami bez usuwania aplikacji ani danych.</string>
+    <string name="repair_work_profile_success">Zasady profilu służbowego zastosowane ponownie.</string>
+    <string name="repair_work_profile_failed">Nie udało się naprawić profilu służbowego.</string>
+    <string name="settings_destroy_work_profile">Zniszcz profil służbowy</string>
+    <string name="settings_destroy_work_profile_desc">Trwale usuń profil służbowy i wymaż wszystkie aplikacje oraz dane w nim zawarte.</string>
+    <string name="destroy_work_profile_warning">Spowoduje to trwałe usunięcie całego profilu służbowego oraz WSZYSTKICH aplikacji i danych w nim zawartych. Aplikacje i pliki w profilu osobistym pozostaną nietknięte.</string>
+    <string name="destroy_work_profile_confirm_title">Czy na pewno?</string>
+    <string name="destroy_work_profile_confirm_message">Tej operacji nie można cofnąć. Kontynuować niszczenie profilu służbowego?</string>
+    <string name="destroy_work_profile_action">Zniszcz</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Zamrażanie i odmrażanie aplikacji służbowych</string>
+    <string name="perm_api_freeze_desc">Pozwala tej aplikacji zamrażać i odmrażać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
+    <string name="perm_api_launch_label">Uruchamianie aplikacji służbowych</string>
+    <string name="perm_api_launch_desc">Pozwala tej aplikacji odmrażać i uruchamiać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
+    <string name="perm_api_suspend_label">Wstrzymywanie i wznawianie aplikacji służbowych</string>
+    <string name="perm_api_suspend_desc">Pozwala tej aplikacji wstrzymywać lub wznawiać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
 </resources>

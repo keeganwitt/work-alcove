@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">ย้อนกลับ</string>
+    <string name="setup_wizard_next">ถัดไป</string>
+    <string name="first_run_alert_cancel">ออก</string>
+    <string name="first_run_alert_continue">ดำเนินการต่อ</string>
+    <string name="device_admin_desc">บริการแยกการทำงานของแอป</string>
+    <string name="payment_stub_description">บริการจำลองการชำระเงิน (ห้ามใช้งาน)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">ยินดีต้อนรับสู่ Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove เป็นแอปพลิเคชันที่ช่วยให้คุณเรียกใช้แอปอื่น ๆ ในโปรไฟล์ที่แยกส่วนออกมา โดยอาศัยฟีเจอร์ <b>Work Profile</b> ของ Android\n\nแตะ \"ถัดไป\" เพื่อดูข้อมูลเพิ่มเติมเกี่ยวกับ Work Alcove และรับคำแนะนำตลอดขั้นตอนการตั้งค่า\n\nเราแนะนำให้คุณอ่านหน้าถัดไปทั้งหมดอย่างละเอียด</string>
+    <string name="setup_wizard_permissions">เกี่ยวกับสิทธิ์การใช้งาน</string>
+    <string name="setup_wizard_permissions_text">Work Alcove จะทำหน้าที่เป็น<b>ผู้จัดการโปรไฟล์</b>สำหรับโปรไฟล์งานที่สร้างขึ้น ซึ่งช่วยให้ควบคุมภายในโปรไฟล์งานได้โดยไม่กระทบต่อโปรไฟล์ส่วนตัวของคุณ\n\nฟีเจอร์เสริมอย่าง File Shuttle หรือ ข้ามแอปที่เปิดอยู่เบื้องหน้า จะขอสิทธิ์เพิ่มเติมเฉพาะเมื่อคุณเปิดใช้งานเท่านั้น</string>
+    <string name="setup_wizard_compatibility">ความเข้ากันได้</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove อาศัย Work Profile API ที่มีมาในตัวของ Android โดยทำงานได้ดีที่สุดบน AOSP, Pixel และ Custom ROM มาตรฐาน ส่วน ROM ของผู้ผลิตที่ดัดแปลงอย่างหนักอาจจำกัดหรือทำให้การทำงานของโปรไฟล์งานผิดพลาดได้\n\nหากต้องการถอนการติดตั้ง Work Alcove ในภายหลัง ให้ลบโปรไฟล์งานในการตั้งค่า Android (หรือ การตั้งค่า → ทำลายโปรไฟล์งาน) ออกก่อน</string>
+    <string name="setup_wizard_ready">ตั้งค่าโปรไฟล์งาน</string>
+    <string name="setup_help">ความช่วยเหลือการตั้งค่า</string>
+    <string name="help_title">ความช่วยเหลือ</string>
+    <string name="help_topics">หัวข้อทั้งหมด</string>
+    <string name="help_work_apps_title">การโคลนแอป</string>
+    <string name="help_work_apps_text">ในแท็บ <b>หลัก</b> ให้แตะที่แอปแล้วเลือก <b>โคลนไปยังโปรไฟล์งาน</b> เปิดสำเนาสำหรับงานได้จากแท็บ <b>โปรไฟล์งาน</b> หรือมองหาไอคอนที่มีตรากระเป๋าเอกสารในตัวเปิดแอปของคุณ\n\nสำเนาสำหรับงานจะมีข้อมูลแอปและการลงชื่อเข้าใช้แยกต่างหาก โปรดตั้งค่าด้วยบัญชีที่คุณต้องการใช้ในโปรไฟล์นั้น</string>
+    <string name="help_freezing_title">การแช่แข็งและพักการทำงานของแอป</string>
+    <string name="help_freezing_text"><b>แช่แข็ง</b> จะซ่อนแอปงานและบล็อกการทำงานเบื้องหลังทั้งหมดโดยยังคงเก็บข้อมูลไว้ เลือก <b>เลิกแช่แข็ง</b> หรือ <b>เลิกแช่แข็งและเปิด</b> เพื่อใช้งานอีกครั้ง\n\n<b>พักการทำงาน</b> จะหยุดแอปงานชั่วคราวและปิดเสียงการแจ้งเตือน โดยยังแสดงไอคอนไว้ (เป็นสีเทา)\n\n<b>แช่แข็งอัตโนมัติ</b> จะแช่แข็งแอปที่ทำเครื่องหมายไว้หลังจากหน้าจอล็อก เมื่อเปิดจาก Work Alcove หรือทางลัด <b>เลิกแช่แข็งและเปิด</b> เปิดใช้งาน <b>App Watcher</b> ในการตั้งค่าเพื่อรับการแจ้งเตือนด่วนสำหรับแช่แข็งแอปที่กำลังทำงานหรือเพิกถอนสิทธิ์ที่อยู่ภายใต้การกำกับดูแล</string>
+    <string name="help_files_title">ไฟล์ระหว่างโปรไฟล์</string>
+    <string name="help_files_text"><b>ส่งไฟล์ไปยังโปรไฟล์งาน</b> (ในเมนู) จะคัดลอกไฟล์ส่วนตัวที่เลือกไปยัง <b>Downloads/Work Alcove</b> ของฝั่งงานโดยไม่ต้องขอสิทธิ์พิเศษ\n\n<b>ตัวเลือกไฟล์</b> (ในการตั้งค่า) ช่วยให้แอปเปิดไฟล์แต่ละไฟล์ที่คุณเลือกจากอีกโปรไฟล์หนึ่งได้\n\n<b>File Shuttle</b> (ในการตั้งค่า) ช่วยให้คุณเรียกดูและคัดลอกไฟล์ไปมาระหว่างโปรไฟล์ภายใน Android Files หลังจากอนุญาตสิทธิ์พื้นที่จัดเก็บข้อมูลและการแสดงทับแอปอื่นให้ Work Alcove ทั้งสองสำเนา</string>
+    <string name="help_privacy_title">ความเป็นส่วนตัวและความปลอดภัย</string>
+    <string name="help_privacy_text"><b>การกำกับดูแลสิทธิ์</b> ช่วยให้คุณบังคับปฏิเสธสิทธิ์ส่วนกลาง (โทรศัพท์, SMS, ตำแหน่ง, พื้นที่จัดเก็บข้อมูล) สำหรับแอปงาน หรือเพิกถอนแบบกลุ่มสำหรับแอปผู้ใช้ทั้งหมด\n\n<b>ADB Secure</b> และ <b>บล็อกการถ่ายโอนไฟล์ผ่าน USB</b> จะจำกัดการดีบักและการเข้าถึง USB ในอุปกรณ์ที่รองรับ และ <b>การยืนยันความปลอดภัย</b> จะขอ PIN ของอุปกรณ์หรือข้อมูลชีวมิติก่อนปิดการป้องกัน\n\nใช้ <b>กรองแอป</b> ในเมนูเพื่อดูว่าแอปใดขอสิทธิ์ <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> หรือใช้ Scoped Storage</string>
+    <string name="help_calendar_title">ปฏิทินส่วนตัว</string>
+    <string name="help_calendar_text">หากต้องการดูปฏิทินส่วนตัวใน Google Calendar ฝั่งงาน ให้ติดตั้ง Calendar ทั้งสองโปรไฟล์ ในแท็บ <b>โปรไฟล์งาน</b> ของ Work Alcove ให้แตะ Calendar แล้วเปิด <b>อนุญาตคำขอจากแอปที่เชื่อมต่อ</b>\n\nเปิด Calendar ที่มีตรากระเป๋าเอกสารแล้วไปที่ <b>การตั้งค่า → ปฏิทินส่วนตัว</b> เลือก <b>เชื่อมต่อแอปเหล่านี้</b> แล้วทำตามขั้นตอนของ Android ตัวเลือกนี้ขึ้นอยู่กับแอป Calendar และบัญชีของคุณ</string>
+    <string name="setup_wizard_ready_text">เมื่อคุณแตะ “ถัดไป” Android จะขอให้คุณตั้งค่าโปรไฟล์งาน\n\nหาก Android กล่าวถึง <b>ผู้ดูแลระบบ IT</b> ระหว่างการตั้งค่า นั่นหมายถึง Work Alcove คุณเป็นผู้ตัดสินใจว่าจะใช้โปรไฟล์อย่างไร และ Work Alcove จะจัดการให้ในนามของคุณ</string>
+    <string name="setup_wizard_please_wait">โปรดรอสักครู่…</string>
+    <string name="setup_wizard_please_wait_text">เรากำลังพยายามเริ่มต้นโปรไฟล์งานและตั้งค่า Work Alcove บนอุปกรณ์ของคุณ</string>
+    <string name="setup_wizard_failed">การตั้งค่าล้มเหลว</string>
+    <string name="setup_wizard_failed_text">เราไม่สามารถตั้งค่า Work Alcove ได้\n\nหากอุปกรณ์นี้มีโปรไฟล์งานจาก Work Alcove หรือแอปจัดการอื่นอยู่แล้ว ให้ลบออกในการตั้งค่าก่อนลองอีกครั้ง บน Custom ROM การตั้งค่าอาจล้มเหลวได้เช่นกันหากไม่มีตัวถือสิทธิ์การจัดเตรียมระบบหรือองค์ประกอบการตั้งค่าที่เกี่ยวข้อง แตะ คัดลอกรายละเอียด เพื่อรวบรวมข้อมูลอุปกรณ์และตัวจัดการการจัดเตรียม โปรดแนบข้อมูลนี้และ logcat การจัดเตรียม (หากมี) เมื่อรายงานปัญหา\n\nแตะ ตกลง เพื่อออก</string>
+    <string name="setup_copy_diagnostics">คัดลอกรายละเอียด</string>
+    <string name="setup_diagnostics_copied">คัดลอกรายละเอียดการจัดเตรียมแล้ว</string>
+    <string name="setup_wizard_action_required">ต้องดำเนินการ</string>
+    <string name="setup_wizard_action_required_text">ตอนนี้คุณควรเห็นการแจ้งเตือนจาก Work Alcove <b>โปรดแตะที่การแจ้งเตือนนั้น</b> เพื่อเสร็จสิ้นขั้นตอนการตั้งค่า\n\nหากคุณไม่เห็นการแจ้งเตือน ตรวจสอบให้แน่ใจว่าอุปกรณ์ไม่ได้อยู่ในโหมดห้ามรบกวน แล้วลองเลื่อนแถบการแจ้งเตือนลงมา\n\nหากต้องการรีเซ็ต Work Alcove และเริ่มต้นใหม่ คุณสามารถล้างข้อมูลของ Work Alcove ได้ในการตั้งค่า</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove สำคัญ</string>
+    <string name="service_title">บริการ Work Alcove</string>
+    <string name="service_desc">Work Alcove กำลังทำงานอยู่ &#8230;</string>
+    <string name="service_auto_freeze_title">รอการแช่แข็งอัตโนมัติ</string>
+    <string name="service_auto_freeze_desc">แอปที่เลือกถูกจัดคิวไว้เพื่อแช่แข็งหลังจากปิดหน้าจอ</string>
+    <string name="service_auto_freeze_now">แช่แข็งทันที</string>
+    <string name="app_installing">กำลังติดตั้ง…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">หลัก</string>
+    <string name="fragment_profile_work">โปรไฟล์งาน</string>
+    <string name="list_item_disabled">[แช่แข็ง] %s</string>
+    <string name="batch_operation">การทำงานแบบกลุ่ม</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">โคลนไปยังโปรไฟล์งาน</string>
+    <string name="clone_to_main_profile">โคลนไปยังโปรไฟล์หลัก</string>
+    <string name="uninstall_app">ถอนการติดตั้ง</string>
+    <string name="freeze_app">แช่แข็ง</string>
+    <string name="freeze_app_action">แช่แข็ง (ซ่อนและหยุด)</string>
+    <string name="unfreeze_app">เลิกแช่แข็ง</string>
+    <string name="launch">เปิด</string>
+    <string name="create_unfreeze_shortcut">สร้างทางลัดเลิกแช่แข็งและ/หรือเปิด</string>
+    <string name="unfreeze_and_launch">เลิกแช่แข็งและเปิด</string>
+    <string name="auto_freeze">แช่แข็งอัตโนมัติ</string>
+    <string name="allow_cross_profile_widgets">อนุญาตวิดเจ็ตในโปรไฟล์หลัก</string>
+    <string name="allow_cross_profile_interaction">อนุญาตคำขอจากแอปที่เชื่อมต่อ</string>
+    <string name="manage_app_restrictions">จัดการข้อจำกัดของแอป</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">ค้นหา</string>
+    <string name="freeze_all">แช่แข็งแบบกลุ่ม</string>
+    <string name="create_freeze_all_shortcut">สร้างทางลัดแช่แข็งแบบกลุ่ม</string>
+    <string name="freeze_all_shortcut">แช่แข็ง</string>
+    <string name="install_app_to_profile">ติดตั้ง APK ในโปรไฟล์งาน</string>
+    <string name="install_app_to_profile_success">ติดตั้งแอปพลิเคชันในโปรไฟล์งานเสร็จสมบูรณ์</string>
+    <string name="show_all">แสดงแอปทั้งหมด</string>
+    <string name="show_all_warning">การปรับแต่งแอปที่ถูกซ่อนจากรายการอาจทำให้เกิดการแครชและพฤติกรรมที่ไม่คาดคิดต่าง ๆ ได้ อย่างไรก็ตาม ฟีเจอร์นี้อาจมีประโยชน์เมื่อ ROM ที่ผู้ผลิตปรับแต่งมีข้อผิดพลาดและไม่เปิดใช้งานแอประบบที่จำเป็นทั้งหมดในโปรไฟล์งานโดยค่าเริ่มต้น หากคุณดำเนินการต่อ คุณต้องรับความเสี่ยงเอง</string>
+    <string name="documents_ui">เปิด Documents UI</string>
+
+    <!-- Settings Options -->
+    <string name="settings">การตั้งค่า</string>
+    <string name="settings_interaction">การโต้ตอบ</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">เรียกดูและคัดลอกไฟล์ระหว่างโปรไฟล์ใน Android Files</string>
+    <string name="file_shuttle_setup_title">ตั้งค่า File Shuttle</string>
+    <string name="file_shuttle_setup_help">อนุญาตทั้งสองสิทธิ์สำหรับ Work Alcove และสำเนาที่มีตรากระเป๋าเอกสาร กลับมาที่นี่หลังจากเปลี่ยนแต่ละรายการ</string>
+    <string name="file_shuttle_setup_files">เข้าถึงไฟล์ทั้งหมด</string>
+    <string name="file_shuttle_setup_overlay">แสดงทับแอปอื่น</string>
+    <string name="file_shuttle_setup_files_settings">จัดการการเข้าถึงไฟล์ทั้งหมด</string>
+    <string name="file_shuttle_setup_overlay_settings">จัดการการแสดงทับแอปอื่น</string>
+    <string name="file_shuttle_setup_profile_status">ส่วนตัว · %1$s\nงาน · %2$s</string>
+    <string name="file_shuttle_setup_granted">อนุญาตแล้ว</string>
+    <string name="file_shuttle_setup_needed">จำเป็น</string>
+    <string name="file_shuttle_setup_unavailable">ไม่พร้อมใช้งาน</string>
+    <string name="file_shuttle_setup_settings_unavailable">ไม่สามารถเปิดสิทธิ์นี้ในการตั้งค่า Android ได้</string>
+    <string name="settings_cross_profile_picker">ตัวเลือกไฟล์</string>
+    <string name="settings_cross_profile_picker_desc">ให้แอปเปิดไฟล์แต่ละไฟล์ที่คุณเลือกจากอีกโปรไฟล์หนึ่ง</string>
+    <string name="managed_restrictions_title">ข้อจำกัดที่จัดการ: %1$s</string>
+    <string name="managed_restrictions_none">แอปนี้ไม่ได้เผยแพร่ข้อจำกัดที่จัดการที่แก้ไขได้</string>
+    <string name="managed_restrictions_unsupported">ข้อจำกัดนี้ใช้รูปแบบซ้อนกันที่ Work Alcove ยังไม่สามารถแก้ไขได้</string>
+    <string name="managed_restrictions_saved">บันทึกข้อจำกัดของแอปที่จัดการแล้ว</string>
+    <string name="managed_restrictions_save_failed">ไม่สามารถบันทึกข้อจำกัดของแอปเหล่านี้ได้</string>
+    <string name="managed_restrictions_load_failed">ไม่สามารถโหลดข้อจำกัดที่จัดการสำหรับแอปนี้ได้</string>
+    <string name="managed_restrictions_enabled">เปิด</string>
+    <string name="managed_restrictions_disabled">ปิด</string>
+    <string name="settings_block_contacts_searching">บล็อกการค้นหารายชื่อติดต่อ</string>
+    <string name="settings_block_contacts_searching_desc">ปฏิเสธการเข้าถึงรายชื่อติดต่อภายในโปรไฟล์งานจากโปรไฟล์หลัก</string>
+    <string name="settings_payment_stub">บริการจำลองการชำระเงิน</string>
+    <string name="settings_payment_stub_desc">เปิดใช้งานบริการชำระเงิน NFC จำลองในโปรไฟล์หลัก เพื่อให้ตัวเลือก \"การชำระเงินแบบไม่ต้องสัมผัส\" ภายใต้ การตั้งค่า - NFC เปิดใช้งานได้ และให้คุณเลือกแอปชำระเงินภายในโปรไฟล์งานได้ วิธีนี้ช่วยแก้บั๊กของ Android ที่ทำให้ไม่สามารถเลือกแอปชำระเงินภายในโปรไฟล์งานได้หากไม่มีแอปชำระเงินในโปรไฟล์หลัก</string>
+    <string name="settings_services">บริการ</string>
+    <string name="settings_auto_freeze_service">บริการแช่แข็งอัตโนมัติ</string>
+    <string name="settings_auto_freeze_service_desc">หลังจากปิดหน้าจอ ให้แช่แข็งแอปที่ทำเครื่องหมายแช่แข็งอัตโนมัติซึ่งคุณเปิดจาก Work Alcove หรือทางลัดเลิกแช่แข็งและเปิด</string>
+    <string name="settings_auto_freeze_delay">หน่วงเวลาการแช่แข็งอัตโนมัติ</string>
+    <string name="settings_dont_freeze_foreground">ข้ามแอปที่เปิดอยู่เบื้องหน้า</string>
+    <string name="settings_dont_freeze_foreground_desc">ห้ามแช่แข็งแอปที่อยู่เบื้องหน้า (ที่มีกิจกรรมแสดงอยู่) เมื่อคุณล็อกหน้าจอ ฟีเจอร์นี้อาจมีประโยชน์สำหรับแอปอย่างเครื่องเล่นเพลง แต่คุณจะต้องแช่แข็งด้วยตนเองผ่าน \"ทางลัดแช่แข็งแบบกลุ่ม\" ในภายหลัง</string>
+    <string name="settings_about">เกี่ยวกับ</string>
+    <string name="settings_version">เวอร์ชัน</string>
+    <string name="settings_source_code">ซอร์สโค้ด</string>
+    <string name="settings_translate">ช่วยแปล</string>
+    <string name="settings_bug_report">รายงานบั๊ก / ตัวติดตามปัญหา</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">ตั้งค่า Work Alcove เสร็จสมบูรณ์ กำลังเริ่ม Work Alcove ใหม่ หาก Work Alcove ไม่เริ่มทำงานโดยอัตโนมัติ คุณสามารถเปิดอีกครั้งจากตัวเปิดแอปของคุณได้</string>
+    <string name="work_profile_not_found">ไม่พบโปรไฟล์งาน โปรดรีสตาร์ทแอปเพื่อจัดเตรียมโปรไฟล์ใหม่</string>
+    <string name="work_mode_disabled">ดูเหมือนว่าคุณได้ปิดใช้งานโหมดงานขณะเริ่มต้น Work Alcove หากคุณเปิดใช้งานแล้วในตอนนี้ โปรดเริ่ม Work Alcove อีกครั้ง</string>
+    <string name="work_profile_connection_failed">Work Alcove ไม่สามารถเชื่อมต่อกับโปรไฟล์งานได้ หากแอปงานถูกหยุดชั่วคราว ให้เปิดใช้งานแล้วลองอีกครั้ง</string>
+    <string name="work_profile_connection_retry">ลองใหม่</string>
+    <string name="clone_success">โคลนแอปพลิเคชัน \"%s\" สำเร็จแล้ว</string>
+    <string name="uninstall_success">ถอนการติดตั้งแอปพลิเคชัน \"%s\" สำเร็จแล้ว</string>
+    <string name="freeze_success">แช่แข็งแอปพลิเคชัน \"%s\" สำเร็จแล้ว</string>
+    <string name="unfreeze_success">เลิกแช่แข็งแอปพลิเคชัน \"%s\" สำเร็จแล้ว</string>
+    <string name="clone_fail_system_app">ไม่สามารถโคลนแอประบบไปยังโปรไฟล์ที่ Work Alcove ไม่สามารถควบคุมได้</string>
+    <string name="uninstall_fail_system_app">ไม่สามารถถอนการติดตั้งแอประบบในโปรไฟล์ที่ Work Alcove ไม่สามารถควบคุมได้</string>
+    <string name="app_operation_cancelled">การดำเนินการของแอปถูกยกเลิกหรือไม่สามารถเริ่มต้นได้ โปรดลองอีกครั้ง</string>
+    <string name="unsupported_launcher">ไม่สามารถเพิ่มทางลัดไปยังตัวเปิดแอปของคุณได้ โปรดติดต่อนักพัฒนาสำหรับข้อมูลเพิ่มเติม</string>
+    <string name="freeze_all_success">แช่แข็งแอปทั้งหมดในรายการ \"แช่แข็งอัตโนมัติ\" สำเร็จแล้ว</string>
+    <string name="request_usage_stats">Work Alcove ต้องการสิทธิ์ <b>ข้อมูลการใช้งาน</b> เพื่อดำเนินการนี้ โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\" หากไม่ทำเช่นนั้น ฟีเจอร์นี้จะทำงานไม่ถูกต้อง</string>
+    <string name="launch_app_fail">ไม่สามารถเปิดแอป %s ได้เนื่องจากไม่มี GUI</string>
+    <string name="request_storage_manager">Work Alcove ต้องการสิทธิ์เข้าถึง <b>ไฟล์ทั้งหมด</b> สำหรับ File Shuttle โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> (ส่วนตัว / งาน) ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\"</string>
+    <string name="request_system_alert">Work Alcove ต้องการสิทธิ์ <b>แสดงทับแอปอื่น</b> เพื่อให้ File Shuttle ทำงานได้อย่างถูกต้อง โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> (ส่วนตัว / งาน) ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\" สิทธิ์นี้ใช้เพื่อเริ่มบริการ File Shuttle ในเบื้องหลัง</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">ขณะนี้ไม่สามารถโคลนแอปที่ไม่ใช่แอประบบไปยังอีกโปรไฟล์หนึ่งบน MIUI ได้ โปรดโคลนร้านค้าแอปของระบบ (เช่น <b>Play Store</b>) ไปยังอีกโปรไฟล์หนึ่งแล้วติดตั้งแอปจากที่นั่น</string>
+    <string name="continue_anyway">ดำเนินการต่อ</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d นาที</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">สถานะโปรไฟล์งาน การเข้าถึง Work Alcove อย่างรวดเร็ว และการแช่แข็งทั้งหมด</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">กำลังตรวจสอบโปรไฟล์…</string>
+    <string name="widget_work_profile_open_button">เปิด</string>
+    <string name="widget_work_profile_freeze_button">แช่แข็ง</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">เลือกแล้ว %1$d / %2$d</item>
+        <item quantity="other">เลือกแล้ว %1$d / %2$d</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">ยินดีต้อนรับสู่ Work Alcove</string>
+    <string name="welcome_alcove_intro">ตั้งค่าโปรไฟล์งาน Android แยกต่างหากสำหรับแอปและไฟล์ของคุณ</string>
+    <string name="welcome_alcove_setup">ตั้งค่าโปรไฟล์งาน</string>
+    <string name="work_widget_setup_required">จำเป็นต้องตั้งค่าโปรไฟล์งาน</string>
+    <string name="work_widget_paused">โปรไฟล์งานหยุดชั่วคราว</string>
+    <string name="work_widget_app_counts">ใช้งาน %1$d · แช่แข็ง %2$d</string>
+    <string name="work_widget_auto_freeze_count">ใช้งาน · แช่แข็งอัตโนมัติ %1$d</string>
+    <string name="work_widget_active">โปรไฟล์งานทำงานอยู่</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[พักการทำงาน] %s</string>
+    <string name="suspend_app">พักการทำงาน (หยุดโดยไม่ซ่อน)</string>
+    <string name="unsuspend_app">ยกเลิกการพักการทำงาน</string>
+    <string name="suspend_success">พักการทำงานแอปพลิเคชัน \"%s\" แล้ว</string>
+    <string name="unsuspend_success">ยกเลิกการพักการทำงานแอปพลิเคชัน \"%s\" แล้ว</string>
+    <string name="open_app_info">ข้อมูลแอป</string>
+    <string name="batch_freeze_selected">แช่แข็งที่เลือก</string>
+    <string name="batch_unfreeze_selected">เลิกแช่แข็งที่เลือก</string>
+    <string name="batch_uninstall_selected">ถอนการติดตั้งที่เลือก</string>
+    <string name="batch_freeze_done">แช่แข็งแล้ว %d แอป</string>
+    <string name="batch_unfreeze_done">เลิกแช่แข็งแล้ว %d แอป</string>
+    <string name="batch_uninstall_none">ไม่ได้เลือกแอปผู้ใช้ที่ลบได้</string>
+    <string name="menu_filter">กรองแอป</string>
+    <string name="filter_all_apps">แอปทั้งหมด</string>
+    <string name="filter_frozen">แช่แข็ง</string>
+    <string name="filter_suspended">พักการทำงาน</string>
+    <string name="filter_query_all_packages">เห็นแอปอื่นได้ (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">เข้าถึงไฟล์ทั้งหมด (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">โคลนแล้ว</string>
+    <string name="app_badge_work_only">เฉพาะงาน</string>
+    <string name="app_badge_critical">สำคัญ</string>
+    <string name="app_badge_query_all">แอปทั้งหมด</string>
+    <string name="app_badge_all_files">ไฟล์ทั้งหมด</string>
+    <string name="critical_component_warning_title">องค์ประกอบระบบสำคัญ</string>
+    <string name="critical_component_warning_message">แพ็กเกจนี้มีความสำคัญต่อ Android หรือแอปอื่นภายในโปรไฟล์งาน การแช่แข็งหรือพักการทำงานอาจทำให้ระบบไม่เสถียร ดำเนินการต่อหรือไม่?</string>
+    <string name="critical_component_recovery_title">องค์ประกอบสำคัญถูกปิดใช้งาน</string>
+    <string name="critical_component_recovery_message">องค์ประกอบระบบสำคัญถูกแช่แข็งหรือพักการทำงานในโปรไฟล์งานของคุณ: %s เปิดใช้งานอีกครั้งเพื่อป้องกันการทำงานผิดปกติหรือไม่?</string>
+    <string name="critical_component_recovery_action">เปิดใช้งานอีกครั้ง</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">หยุดชั่วคราว / ใช้งานต่อโปรไฟล์งาน</string>
+    <string name="quiet_mode_settings_hint">สลับสวิตช์โปรไฟล์งานในการตั้งค่า Android (Android จำกัดการสลับโดยตรงไว้เฉพาะตัวเปิดแอปเริ่มต้น)</string>
+    <string name="send_files_to_work">ส่งไฟล์ไปยังโปรไฟล์งาน</string>
+    <string name="send_files_to_work_success">คัดลอก %d ไฟล์ไปยัง Work Downloads/Work Alcove แล้ว</string>
+    <string name="send_files_to_work_partial">คัดลอก %1$d จาก %2$d ไฟล์ไปยัง Work Downloads/Work Alcove แล้ว</string>
+    <string name="install_unknown_apps_required">อนุญาต \"ติดตั้งแอปที่ไม่รู้จัก\" สำหรับ Work Alcove ในโปรไฟล์งานหากการติดตั้งล้มเหลว</string>
+    <string name="app_watcher_channel_name">App Watcher</string>
+    <string name="app_watcher_notification_title">%s กำลังทำงาน</string>
+    <string name="app_watcher_notification_desc">แตะเพื่อแช่แข็งหรือเพิกถอนสิทธิ์ที่อยู่ภายใต้การกำกับดูแล</string>
+    <string name="app_watcher_revoke_action">เพิกถอนสิทธิ์</string>
+    <string name="app_watcher_permissions_revoked">เพิกถอนสิทธิ์ที่อยู่ภายใต้การกำกับดูแลแล้ว</string>
+    <string name="profile_watcher_channel_name">การควบคุมด่วนโปรไฟล์งาน</string>
+    <string name="profile_watcher_notification_desc">เข้าถึงการหยุดชั่วคราว/ใช้งานต่อ หรือแช่แข็งแอปงานได้อย่างรวดเร็ว</string>
+    <string name="profile_watcher_pause_action">หยุดโปรไฟล์ชั่วคราว</string>
+    <string name="profile_watcher_resume_action">ใช้งานโปรไฟล์ต่อ</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">สิทธิ์ที่จำเป็น</string>
+    <string name="settings_perm_install_unknown">ติดตั้งแอปที่ไม่รู้จัก</string>
+    <string name="settings_perm_notifications">การแจ้งเตือน</string>
+    <string name="settings_perm_hyperos_start_apps">เริ่มแอปอื่น (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">แตะเพื่อกำหนดค่าสิทธิ์การเริ่มทำงานเบื้องหลังบนอุปกรณ์ Xiaomi</string>
+    <string name="perm_status_allowed">อนุญาตแล้ว</string>
+    <string name="perm_status_needed">ไม่อนุญาต · แตะเพื่อกำหนดค่า</string>
+    <string name="settings_image_capture_provider">แอปถ่ายภาพเริ่มต้น</string>
+    <string name="settings_image_capture_provider_default">ค่าเริ่มต้นของระบบ</string>
+    <string name="settings_shortcut_prefix">คำนำหน้าทางลัดการเปิด</string>
+    <string name="settings_shortcut_prefix_none">ไม่มี</string>
+    <string name="settings_shortcut_prefix_hint">เช่น งาน &#160;</string>
+    <string name="settings_shortcut_prefix_desc">เติมหน้าชื่อทางลัดการเปิดที่ปักหมุดไว้ (หรือเฉพาะเมื่อแช่แข็งอยู่หากเปิดใช้ป้ายชื่อทางลัดแบบไดนามิก)</string>
+    <string name="settings_dynamic_shortcut_labels">ป้ายชื่อทางลัดแบบไดนามิก</string>
+    <string name="settings_dynamic_shortcut_labels_desc">เพิ่มคำนำหน้า (ค่าเริ่มต้น ❄) ลงในป้ายชื่อทางลัดที่ปักหมุดไว้ขณะแช่แข็ง และลบออกเมื่อเลิกแช่แข็ง</string>
+    <string name="shortcut_label_dialog_title">ชื่อทางลัด</string>
+    <string name="shortcut_label_dialog_message">ปรับแต่งป้ายชื่อหลักสำหรับทางลัดบนหน้าจอหลักนี้</string>
+    <string name="settings_security_privacy">ความปลอดภัยและความเป็นส่วนตัว</string>
+    <string name="settings_permission_supervision">การกำกับดูแลสิทธิ์</string>
+    <string name="settings_permission_supervision_desc">บังคับปฏิเสธสิทธิ์ส่วนกลาง (โทรศัพท์, SMS, ตำแหน่ง, พื้นที่จัดเก็บข้อมูล) สำหรับแอปงาน</string>
+    <string name="perm_supervision_phone_state">สถานะโทรศัพท์และข้อมูลประจำตัวอุปกรณ์</string>
+    <string name="perm_supervision_read_sms">อ่าน SMS</string>
+    <string name="perm_supervision_location">ตำแหน่งอุปกรณ์</string>
+    <string name="perm_supervision_storage">พื้นที่จัดเก็บข้อมูลภายนอก</string>
+    <string name="perm_supervision_dialog_title">ปฏิเสธ: %s</string>
+    <string name="perm_supervision_no_apps">ไม่มีแอปงานใดขอสิทธิ์นี้</string>
+    <string name="perm_supervision_load_failed">ไม่สามารถโหลดแอปงานสำหรับสิทธิ์นี้ได้</string>
+    <string name="perm_supervision_update_failed">Android ปฏิเสธการเปลี่ยนสถานะสิทธิ์นี้</string>
+    <string name="perm_supervision_system_prefix">[ระบบ]</string>
+    <string name="perm_supervision_granted_suffix">(อนุญาตแล้ว)</string>
+    <string name="perm_supervision_batch_revoke">เพิกถอนแบบกลุ่ม (แอปผู้ใช้)</string>
+    <string name="perm_supervision_batch_revoke_confirm">เพิกถอนและปฏิเสธสิทธิ์นี้สำหรับแอปที่ไม่ใช่แอประบบทั้งหมดในโปรไฟล์งานหรือไม่?</string>
+    <string name="perm_supervision_batch_revoked_count">เพิกถอนแล้วสำหรับ %d แอปผู้ใช้</string>
+    <string name="settings_adb_secure">ADB Secure (โปรไฟล์งาน)</string>
+    <string name="settings_adb_secure_desc">ไม่อนุญาตฟีเจอร์การดีบัก ADB ภายในโปรไฟล์งาน</string>
+    <string name="settings_block_usb_file_transfer">บล็อกการถ่ายโอนไฟล์ผ่าน USB</string>
+    <string name="settings_block_usb_file_transfer_desc">จำกัดการเข้าถึงการถ่ายโอนไฟล์ผ่าน USB ในกรณีที่ Android รองรับ</string>
+    <string name="settings_block_usb_file_transfer_unsupported">ไม่รองรับสำหรับโปรไฟล์งาน BYOD มาตรฐานบน Android เวอร์ชันนี้</string>
+    <string name="settings_security_confirmation">การยืนยันความปลอดภัย</string>
+    <string name="settings_security_confirmation_desc">ต้องยืนยันด้วย PIN อุปกรณ์ รูปแบบ หรือข้อมูลชีวมิติก่อนปิดข้อจำกัดด้านความปลอดภัย</string>
+    <string name="security_confirmation_prompt">ยืนยันตัวตนของคุณเพื่อปิดการป้องกันนี้</string>
+    <string name="security_confirmation_failed">การยืนยันตัวตนถูกยกเลิกหรือล้มเหลว</string>
+    <string name="settings_admin_support_message">ข้อมูล \"ไม่อนุญาตให้ดำเนินการ\" แบบกำหนดเอง</string>
+    <string name="settings_admin_support_message_desc">แสดงคำแนะนำของ Work Alcove ในกล่องโต้ตอบข้อจำกัดผู้ดูแลระบบ IT ของ Android</string>
+    <string name="settings_admin_support_message_text">ข้อความกล่องโต้ตอบแบบกำหนดเอง</string>
+    <string name="admin_support_message_short_default">จัดการโดย Work Alcove บนอุปกรณ์นี้</string>
+    <string name="admin_support_message_long_default">ข้อจำกัดนี้กำหนดค่าโดย Work Alcove เปิด Work Alcove → การตั้งค่า เพื่อปรับนโยบายโปรไฟล์งาน</string>
+    <string name="settings_app_watcher">การแจ้งเตือน App Watcher</string>
+    <string name="settings_app_watcher_desc">แสดงการแจ้งเตือนด่วนเมื่อแอปงานถูกเลิกแช่แข็งเพื่อแช่แข็งหรือเพิกถอนสิทธิ์ที่อยู่ภายใต้การกำกับดูแล</string>
+    <string name="settings_profile_watcher">การแจ้งเตือน Profile Watcher</string>
+    <string name="settings_profile_watcher_desc">แสดงการแจ้งเตือนถาวรสำหรับการควบคุมหยุดชั่วคราว/ใช้งานต่อ และแช่แข็งแบบกลุ่มอย่างรวดเร็ว</string>
+    <string name="settings_profile_lifecycle">วงจรชีวิตโปรไฟล์งาน</string>
+    <string name="settings_export_backup">ส่งออกการตั้งค่า (JSON)</string>
+    <string name="settings_export_backup_desc">บันทึกการตั้งค่า Work Alcove และรายการแช่แข็งอัตโนมัติเป็นไฟล์ JSON</string>
+    <string name="settings_import_backup">นำเข้าการตั้งค่า (JSON)</string>
+    <string name="settings_import_backup_desc">กู้คืนการตั้งค่า Work Alcove และรายการแช่แข็งอัตโนมัติจากไฟล์สำรอง JSON</string>
+    <string name="settings_export_success">ส่งออกการตั้งค่าแล้ว</string>
+    <string name="settings_export_failed">ไม่สามารถส่งออกการตั้งค่าได้</string>
+    <string name="settings_import_success">กู้คืนการตั้งค่าแล้ว</string>
+    <string name="settings_import_failed">ไม่สามารถอ่านไฟล์สำรองการตั้งค่าได้</string>
+    <string name="settings_rename_work_profile">เปลี่ยนชื่อโปรไฟล์งาน</string>
+    <string name="rename_work_profile_success">อัปเดตชื่อโปรไฟล์งานแล้ว</string>
+    <string name="settings_repair_work_profile">ซ่อมแซมโปรไฟล์งาน</string>
+    <string name="settings_repair_work_profile_desc">ใช้นโยบายและข้อจำกัดข้ามโปรไฟล์อีกครั้งโดยไม่ลบแอปหรือข้อมูลใด ๆ</string>
+    <string name="repair_work_profile_success">ใช้นโยบายโปรไฟล์งานอีกครั้งแล้ว</string>
+    <string name="repair_work_profile_failed">ไม่สามารถซ่อมแซมโปรไฟล์งานได้</string>
+    <string name="settings_destroy_work_profile">ทำลายโปรไฟล์งาน</string>
+    <string name="settings_destroy_work_profile_desc">ลบโปรไฟล์งานออกอย่างถาวรและล้างแอปและข้อมูลทั้งหมดภายในโปรไฟล์</string>
+    <string name="destroy_work_profile_warning">การดำเนินการนี้จะลบโปรไฟล์งานทั้งหมด รวมถึงแอปและข้อมูลทั้งหมดภายในอย่างถาวร แอปและไฟล์ในโปรไฟล์ส่วนตัวจะไม่ได้รับผลกระทบ</string>
+    <string name="destroy_work_profile_confirm_title">คุณแน่ใจหรือไม่?</string>
+    <string name="destroy_work_profile_confirm_message">การดำเนินการนี้ไม่สามารถย้อนกลับได้ ต้องการดำเนินการทำลายโปรไฟล์งานต่อหรือไม่?</string>
+    <string name="destroy_work_profile_action">ทำลาย</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">แช่แข็งและเลิกแช่แข็งแอปงาน</string>
+    <string name="perm_api_freeze_desc">อนุญาตให้แอปนี้แช่แข็งและเลิกแช่แข็งแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="perm_api_launch_label">เปิดแอปงาน</string>
+    <string name="perm_api_launch_desc">อนุญาตให้แอปนี้เลิกแช่แข็งและเปิดแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="perm_api_suspend_label">พักการทำงานและยกเลิกการพักการทำงานของแอปงาน</string>
+    <string name="perm_api_suspend_desc">อนุญาตให้แอปนี้หยุดชั่วคราวหรือใช้งานต่อแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+</resources>

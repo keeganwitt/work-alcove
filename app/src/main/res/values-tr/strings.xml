@@ -1,108 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="setup_wizard_compatibility">Uyumluluk</string>
-    <string name="setup_wizard_permissions">İzinler hakkında</string>
-    <string name="setup_wizard_action_required">Eylem gerekli</string>
-    <string name="setup_wizard_ready">Hazır mısınız?</string>
-    <string name="settings">Ayarlar</string>
-    <string name="settings_version">Sürüm</string>
-    <string name="settings_about">Hakkında</string>
-    <string name="setup_wizard_please_wait">Lütfen bekleyin…</string>
-    <string name="settings_source_code">Kaynak Kodu</string>
-    <string name="settings_services">Hizmetler</string>
-    <string name="setup_wizard_welcome">Work Alcove\'a hoş geldiniz</string>
-    <string name="search">Ara</string>
-    <string name="freeze_all_shortcut">Dondur</string>
-    <string name="settings_translate">Çeviri</string>
-    <string name="clone_success">\"%s\" uygulaması başarıyla klonlandı</string>
-    <string name="uninstall_success">\"%s\" uygulaması başarıyla kaldırıldı</string>
+    <string name="setup_wizard_back">Geri</string>
+    <string name="setup_wizard_next">İleri</string>
+    <string name="first_run_alert_cancel">Kapat</string>
     <string name="first_run_alert_continue">Devam et</string>
-    <string name="first_run_alert_cancel">İptal</string>
     <string name="device_admin_desc">Uygulama İzolasyon Hizmeti</string>
+    <string name="payment_stub_description">Ödeme Hizmeti Taslağı (KULLANMAYIN)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Work Alcove\'a hoş geldiniz</string>
+    <string name="setup_wizard_welcome_text">Work Alcove, Android\'in <b>İş Profili</b> özelliğini kullanarak diğer uygulamaları izole bir profilde çalıştırmanıza yardımcı olan bir uygulamadır.\n\n\"İleri\"ye dokunun; size Work Alcove hakkında daha fazla bilgi verelim ve kurulum sürecinde rehberlik edelim.\n\nAşağıdaki sayfaların tamamını dikkatlice okumanızı öneririz.</string>
+    <string name="setup_wizard_permissions">İzinler hakkında</string>
+    <string name="setup_wizard_permissions_text">Work Alcove, oluşturduğu iş profilinin <b>profil yöneticisi</b> olur. Bu durum, kişisel profilinizi etkilemeden iş profili içinde kontrol sahibi olmasını sağlar.\n\nDosya Köprüsü veya Ön Plandaki Uygulamaları Atla gibi isteğe bağlı özellikler, yalnızca siz onları açtığınızda ek izin ister.</string>
+    <string name="setup_wizard_compatibility">Uyumluluk</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove, Android\'in yerleşik İş Profili API\'lerine dayanır. En iyi şekilde AOSP, Pixel ve standart özel ROM\'larda çalışır; üretici tarafından yoğun biçimde değiştirilmiş ROM\'lar iş profili davranışını kısıtlayabilir veya bozabilir.\n\nWork Alcove\'ı daha sonra kaldırmak için önce Android Ayarları\'ndan (veya Ayarlar → İş profilini yok et) iş profilini kaldırın.</string>
+    <string name="setup_wizard_ready">İş profilini kur</string>
+    <string name="setup_help">Kurulum yardımı</string>
+    <string name="help_title">Yardım</string>
+    <string name="help_topics">Tüm konular</string>
+    <string name="help_work_apps_title">Uygulamaları klonlama</string>
+    <string name="help_work_apps_text"><b>Ana</b> sekmesinde bir uygulamaya dokunun ve <b>İş profiline klonla</b>\'yı seçin. İş kopyasını <b>İş profili</b> sekmesinden açın veya başlatıcınızda evrak çantası rozetine sahip simgeyi arayın.\n\nİş kopyasının kendi uygulama verileri ve oturum açma bilgileri vardır. Bu profilde kullanmak istediğiniz hesapla kurun.</string>
+    <string name="help_freezing_title">Uygulamaları dondurma &amp; askıya alma</string>
+    <string name="help_freezing_text"><b>Dondur</b>, bir iş uygulamasını gizler ve verilerini koruyarak arka plan etkinliğini tamamen engeller. Tekrar kullanmak için <b>Aktifleştir</b> veya <b>Aktifleştir ve Çalıştır</b>\'ı seçin.\n\n<b>Askıya al</b>, bir iş uygulamasını duraklatır ve simgesini görünür (soluk) bırakırken bildirimlerini susturur.\n\n<b>Otomatik Dondur</b>, Work Alcove\'dan veya <b>Aktifleştir ve Çalıştır</b> kısayolundan açılan işaretli uygulamaları ekran kilitlendikten sonra dondurur. Etkin bir uygulamayı dondurmak veya denetlenen izinlerini geri almak üzere hızlı bir bildirim için Ayarlar\'da <b>Uygulama İzleyici</b>\'yi etkinleştirin.</string>
+    <string name="help_files_title">Profiller arası dosyalar</string>
+    <string name="help_files_text"><b>İş profiline dosya gönder</b> (menüde), seçilen kişisel dosyaları özel izin gerektirmeden İş <b>Downloads/Work Alcove</b> klasörüne kopyalar.\n\n<b>Dosya seçici</b> (Ayarlar\'da), uygulamaların diğer profilden seçtiğiniz tekil dosyaları açmasına olanak tanır.\n\n<b>Dosya Köprüsü</b> (Ayarlar\'da), Work Alcove\'ın her iki kopyasına da depolama ve üstte gösterme izinlerini verdikten sonra Android Dosyalar içinde her iki yönde dosya taramanızı ve kopyalamanızı sağlar.</string>
+    <string name="help_privacy_title">Gizlilik &amp; güvenlik</string>
+    <string name="help_privacy_text"><b>İzin denetimi</b>, iş uygulamaları için genel izinleri (Telefon, SMS, Konum, Depolama) zorla reddetmenize veya tüm kullanıcı uygulamaları için toplu olarak geri almanıza olanak tanır.\n\n<b>ADB Güvenli</b> ve <b>USB dosya aktarımını engelle</b>, desteklenen cihazlarda hata ayıklamayı ve USB erişimini kısıtlar; <b>Güvenlik onayı</b> ise korumaları kapatmadan önce cihaz PIN\'inizi veya biyometrik doğrulamayı gerektirir.\n\nHangi uygulamaların <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> istediğini veya Scoped Storage kullandığını görmek için menüdeki <b>Uygulamaları filtrele</b>\'yi kullanın.</string>
+    <string name="help_calendar_title">Kişisel takvimler</string>
+    <string name="help_calendar_text">Google Takvim\'in iş kopyasında kişisel takvimleri görmek için Takvim\'i her iki profile de yükleyin. Work Alcove\'ın <b>İş profili</b> sekmesinde Takvim\'e dokunun ve <b>Bağlı Uygulama İsteklerine İzin Ver</b>\'i etkinleştirin.\n\nEvrak çantası rozetli Takvim\'i açın ve <b>Ayarlar → Kişisel takvimler</b>\'e gidin. <b>Bu uygulamaları bağla</b>\'yı seçin ve Android\'in istemlerini izleyin. Bu seçenek Takvim uygulamanıza ve hesabınıza bağlıdır.</string>
+    <string name="setup_wizard_ready_text">\"İleri\"ye dokunduğunuzda Android sizden bir iş profili kurmanızı isteyecektir.\n\nKurulum sırasında Android bir <b>BT yöneticisinden</b> bahsederse bu Work Alcove anlamına gelir. Profilin nasıl kullanılacağına siz karar verirsiniz ve Work Alcove bunu sizin adınıza yönetir.</string>
+    <string name="setup_wizard_please_wait">Lütfen bekleyin…</string>
+    <string name="setup_wizard_please_wait_text">Cihazınızda İş Profili başlatılmaya ve Work Alcove kurulmaya çalışılıyor.</string>
     <string name="setup_wizard_failed">Kurulum başarısız</string>
-    <string name="notifications_important">Work Alcove (Önemli)</string>
+    <string name="setup_wizard_failed_text">Work Alcove kurulamadı.\n\nBu cihazda Work Alcove\'dan veya başka bir yönetim uygulamasından kalan bir iş profili zaten varsa, tekrar denemeden önce Ayarlar\'dan kaldırın. Özel ROM\'larda, sistem sağlama rolü sahibi veya ilgili kurulum bileşenleri eksik olduğunda da kurulum başarısız olabilir. Cihaz ve sağlama işleyicisi bilgilerini toplamak için Ayrıntıları kopyala\'ya dokunun. Sorunu bildirirken bunu ve varsa bir sağlama logcat çıktısını ekleyin.\n\nÇıkmak için Tamam\'a dokunun.</string>
+    <string name="setup_copy_diagnostics">Ayrıntıları kopyala</string>
+    <string name="setup_diagnostics_copied">Sağlama ayrıntıları kopyalandı.</string>
+    <string name="setup_wizard_action_required">İşlem gerekli</string>
+    <string name="setup_wizard_action_required_text">Şimdi Work Alcove\'dan bir bildirim görüyor olmalısınız. Kurulum sürecini tamamlamak için <b>lütfen bu bildirime dokunun</b>.\n\nBildirimi görmüyorsanız cihazınızın Rahatsız Etmeyin modunda olmadığından emin olun ve bildirim merkezini aşağı çekmeyi deneyin.\n\nWork Alcove\'ı sıfırlayıp baştan başlamak için Ayarlar\'dan Work Alcove verilerini temizleyebilirsiniz.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Önemli</string>
     <string name="service_title">Work Alcove Hizmeti</string>
-    <string name="service_desc">Work Alcove şu an çalışıyor…</string>
-    <string name="uninstall_app">Kaldır</string>
+    <string name="service_desc">Work Alcove şu anda çalışıyor &#8230;</string>
+    <string name="service_auto_freeze_title">Otomatik dondurma bekliyor</string>
+    <string name="service_auto_freeze_desc">Seçilen uygulamalar, ekran kapandıktan sonra dondurulmak üzere sıraya alındı.</string>
+    <string name="service_auto_freeze_now">Şimdi Dondur</string>
     <string name="app_installing">Yükleniyor…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Ana</string>
+    <string name="fragment_profile_work">İş profili</string>
+    <string name="list_item_disabled">[Dondurulmuş] %s</string>
+    <string name="batch_operation">Toplu işlem</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">İş profiline klonla</string>
+    <string name="clone_to_main_profile">Ana Profile Klonla</string>
+    <string name="uninstall_app">Kaldır</string>
     <string name="freeze_app">Dondur</string>
+    <string name="freeze_app_action">Dondur (gizle ve durdur)</string>
     <string name="unfreeze_app">Aktifleştir</string>
+    <string name="launch">Çalıştır</string>
     <string name="create_unfreeze_shortcut">Aktifleştir ve/veya Çalıştır Kısayolu Oluştur</string>
     <string name="unfreeze_and_launch">Aktifleştir ve Çalıştır</string>
     <string name="auto_freeze">Otomatik Dondur</string>
-    <string name="show_all">Tüm Uygulamaları Göster</string>
-    <string name="launch">Çalıştır</string>
-    <string name="list_item_disabled">[Dondurulmuş] %s</string>
-    <string name="show_all_warning">Gizlenmiş uygulamalar üstünde değişikler yaparsanız çökmeler ve beklenmeyen hatalar meydana gelebilir. Ancak bu özellik, üretici tarafından özelleştirilmiş hatalı ROM\'larda iş profili için gerekli tüm sistem uygulamaları etkinleştirilmediğinde işinize yarayabilir. Devam ettiğiniz takdirde sorumluluk size aittir.</string>
-    <string name="fragment_profile_main">Ana Profil</string>
-    <string name="fragment_profile_work">İş Profili</string>
     <string name="allow_cross_profile_widgets">Ana Profilde Widget\'lara İzin Ver</string>
-    <string name="clone_to_work_profile">İş profiline klonla</string>
-    <string name="clone_to_main_profile">Ana profile klonla</string>
-    <string name="settings_auto_freeze_service">Otomatik Dondurma Hizmeti</string>
-    <string name="settings_auto_freeze_delay">Otomatik Dondurma Gecikme Süresi</string>
-    <string name="settings_bug_report">Hata Bildir / Sorun Takibi</string>
-    <string name="freeze_all_success">\"Otomatik Dondur\" listesindeki tüm uygulamalar başarıyla donduruldu.</string>
-    <string name="launch_app_fail">%s uygulaması grafiksel arayüze sahip olmadığı için açılamadı.</string>
-    <string name="install_app_to_profile">İş profiline APK dosyası kurun</string>
-    <string name="batch_operation">Çoklu İşlem</string>
-    <string name="install_app_to_profile_success">Uygulama iş profiline yüklendi.</string>
+    <string name="allow_cross_profile_interaction">Bağlı Uygulama İsteklerine İzin Ver</string>
+    <string name="manage_app_restrictions">Uygulama kısıtlamalarını yönet</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Ara</string>
+    <string name="freeze_all">Toplu Dondur</string>
+    <string name="create_freeze_all_shortcut">Toplu Dondur Kısayolu Oluştur</string>
+    <string name="freeze_all_shortcut">Dondur</string>
+    <string name="install_app_to_profile">İş profiline APK yükle</string>
+    <string name="install_app_to_profile_success">Uygulama yüklemesi iş profilinde tamamlandı.</string>
+    <string name="show_all">Tüm Uygulamaları Göster</string>
+    <string name="show_all_warning">Listeden gizlenen uygulamalar üzerinde işlem yapmak çökmelere ve her türlü beklenmeyen davranışa yol açabilir. Ancak bu özellik, hatalı üretici özelleştirmeli ROM\'ların iş profilinde gerekli tüm sistem uygulamalarını varsayılan olarak etkinleştirmediği durumlarda yararlı olabilir. Devam ederseniz sorumluluk tamamen size aittir.</string>
+    <string name="documents_ui">Belgeler Arayüzünü Aç</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Ayarlar</string>
     <string name="settings_interaction">Etkileşim</string>
-    <string name="documents_ui">Dosya Gezginini aç</string>
-    <string name="service_auto_freeze_now">Şimdi Dondur</string>
-    <string name="create_freeze_all_shortcut">Çoklu Dondur Kısayolu Oluştur</string>
-    <string name="freeze_all">Çoklu Dondur</string>
-    <string name="settings_block_contacts_searching">Rehber Erişimini Engelle</string>
+    <string name="settings_cross_profile_file_chooser">Dosya Köprüsü</string>
+    <string name="settings_cross_profile_file_chooser_desc">Android Dosyalar\'da profiller arasında dosyalara göz atın ve kopyalayın.</string>
+    <string name="file_shuttle_setup_title">Dosya Köprüsü\'nü Kur</string>
+    <string name="file_shuttle_setup_help">Work Alcove ve evrak çantası rozetli kopyası için her iki izni de verin. Her değişiklikten sonra buraya geri dönün.</string>
+    <string name="file_shuttle_setup_files">Tüm dosyalara erişim</string>
+    <string name="file_shuttle_setup_overlay">Diğer uygulamaların üzerinde göster</string>
+    <string name="file_shuttle_setup_files_settings">Tüm dosyalara erişimi yönet</string>
+    <string name="file_shuttle_setup_overlay_settings">Diğer uygulamaların üzerinde göstermeyi yönet</string>
+    <string name="file_shuttle_setup_profile_status">Kişisel · %1$s\nİş · %2$s</string>
+    <string name="file_shuttle_setup_granted">Verildi</string>
+    <string name="file_shuttle_setup_needed">Gerekli</string>
+    <string name="file_shuttle_setup_unavailable">Kullanılamıyor</string>
+    <string name="file_shuttle_setup_settings_unavailable">Bu izin Android Ayarları\'nda açılamadı.</string>
+    <string name="settings_cross_profile_picker">Dosya seçici</string>
+    <string name="settings_cross_profile_picker_desc">Uygulamaların diğer profilden seçtiğiniz tekil dosyaları açmasına izin verin.</string>
+    <string name="managed_restrictions_title">Yönetilen kısıtlamalar: %1$s</string>
+    <string name="managed_restrictions_none">Bu uygulama düzenlenebilir yönetilen kısıtlamalar yayımlamıyor.</string>
+    <string name="managed_restrictions_unsupported">Bu kısıtlama, Work Alcove\'ın henüz düzenleyemediği iç içe bir biçim kullanıyor.</string>
+    <string name="managed_restrictions_saved">Yönetilen uygulama kısıtlamaları kaydedildi.</string>
+    <string name="managed_restrictions_save_failed">Bu uygulama kısıtlamaları kaydedilemedi.</string>
+    <string name="managed_restrictions_load_failed">Bu uygulama için yönetilen kısıtlamalar yüklenemedi.</string>
+    <string name="managed_restrictions_enabled">Açık</string>
+    <string name="managed_restrictions_disabled">Kapalı</string>
+    <string name="settings_block_contacts_searching">Kişi Aramasını Engelle</string>
+    <string name="settings_block_contacts_searching_desc">Ana profilden iş profilindeki kişilere erişimi reddet.</string>
+    <string name="settings_payment_stub">Ödeme Hizmeti Taslağı</string>
+    <string name="settings_payment_stub_desc">Ana profilde sahte bir NFC ödeme hizmeti etkinleştirir; böylece Ayarlar - NFC altındaki \"temassız ödemeler\" seçeneği etkinleşir ve iş profili içinden bir ödeme uygulaması seçmenize olanak tanır. Bu, ana profilde hiç ödeme uygulaması yoksa iş profili içindeki bir ödeme uygulamasının seçilememesine yol açan bir Android hatasını aşar.</string>
+    <string name="settings_services">Hizmetler</string>
+    <string name="settings_auto_freeze_service">Otomatik Dondurma Hizmeti</string>
+    <string name="settings_auto_freeze_service_desc">Ekran kapandıktan sonra, Work Alcove\'dan veya Aktifleştir ve Çalıştır kısayolundan açtığınız Otomatik Dondur işaretli uygulamaları dondurun.</string>
+    <string name="settings_auto_freeze_delay">Otomatik Dondurma Gecikmesi</string>
+    <string name="settings_dont_freeze_foreground">Ön Plandaki Uygulamaları Atla</string>
+    <string name="settings_dont_freeze_foreground_desc">Ekranınızı kilitlediğinizde ön plandaki (görünür etkinliği olan) uygulamaları DONDURMAYIN. Bu özellik müzik çalarlar gibi uygulamalar için yararlı olabilir ancak sonrasında bunları \"Toplu Dondur Kısayolu\" üzerinden elle dondurmanız gerekir.</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_version">Sürüm</string>
+    <string name="settings_source_code">Kaynak kodu</string>
+    <string name="settings_translate">Çevir</string>
+    <string name="settings_bug_report">Hata Bildirimi / Sorun Takibi</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove kurulumu tamamlandı. Work Alcove şimdi yeniden başlatılıyor. Work Alcove otomatik olarak başlamazsa başlatıcınızdan tekrar açabilirsiniz.</string>
+    <string name="work_profile_not_found">İş profili bulunamadı. Profili yeniden sağlamak için lütfen uygulamayı yeniden başlatın.</string>
+    <string name="work_mode_disabled">Görünüşe göre Work Alcove\'ı başlatırken İş Modu\'nu devre dışı bıraktınız. Şimdi etkinleştirdiyseniz lütfen Work Alcove\'ı tekrar başlatın.</string>
+    <string name="work_profile_connection_failed">Work Alcove iş profiline bağlanamadı. İş uygulamaları duraklatılmışsa açın ve tekrar deneyin.</string>
+    <string name="work_profile_connection_retry">Tekrar dene</string>
+    <string name="clone_success">\"%s\" uygulaması başarıyla klonlandı</string>
+    <string name="uninstall_success">\"%s\" uygulaması başarıyla kaldırıldı</string>
     <string name="freeze_success">\"%s\" uygulaması başarıyla donduruldu</string>
     <string name="unfreeze_success">\"%s\" uygulaması başarıyla aktifleştirildi</string>
-    <string name="unsupported_launcher">Ana ekran uygulamanıza kısayol eklenemiyor. Detaylı bilgi için lütfen geliştirici ile iletişime geçin.</string>
-    <string name="continue_anyway">Devam et</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove, AOSP gibi Android türevleri için geliştirilmiştir. Bu türevlere AOSP (Android Open Source Project), Google Android (Pixel model cihazlarda) ve LineageOS gibi <b>AOSP-tabanlı açık kaynak ROM\'ların çoğu</b> dahildir. Eğer telefonunuzda bu Android türevlerinden biri yüklüyse Work Alcove büyük ihtimalle sorunsuz bir şekilde çalışacaktır.
-\n
-\nBazı cihaz üreticilerinin Android\'in temel koduna koyduğu aşırı müdahaleci özelleştirmeler cihazda çakışmalara, uyumsuzluklara ve beklenmeyen hatalara yol açabilir. Bazı özel ROM\'lar da uyumluluğu bozan değişikliklere sahip olabilir ancak bu durum telefon üreticilerinden kaynaklanan hatalara göre daha nadir görülür.
-\n
-\nWork Alcove, sistemin sağladığı İş Profili özelliği için kullanılabilen bir arayüzden ibarettir. Sistem tarafından sağlanan bu özellik standart dışı ise veya hatalar barındırıyorsa, <b>Work Alcove bu sorunlara kendi başına çözüm getiremez</b>. İş Profili özelliğini bozduğu bilinen üretici sürümü bir Android kullanıyorsanız <b>bu uyarıyı dikkate almanızı tavsiye ederiz</b>. Work Alcove, bu koşullar altında düzgün çalışacağını garanti etmez.</string>
-    <string name="settings_block_contacts_searching_desc">Ana profilin iş profiline bağlı olan rehbere erişimini engelle.</string>
-    <string name="service_auto_freeze_title">Bekleyen otomatik dondurma</string>
-    <string name="service_auto_freeze_desc">Ekranınızı kilitlediğinizde \"Aktifleştir &amp; Çalıştır\" seçeneği üzerinden başlatılan uygulamalar otomatik olarak dondurulacaktır.</string>
-    <string name="settings_cross_profile_file_chooser">Dosya Köprüsü</string>
-    <string name="settings_auto_freeze_service_desc">Ekranınızı kilitlediğinizde, \"Aktifleştir &amp; Çalıştır\" kısayolu üzerinden başlatılan uygulamalar otomatik olarak dondurulacaktır.</string>
-    <string name="miui_cannot_clone">MIUI yüklü cihazlarda sistem dışı uygulamaların klonlanması henüz mümkün değildir. Lütfen sisteminizde yüklü olan uygulama mağazasını (örn. <b>Google Play Store</b>) iş profilinize klonlayın ve sistem dışı uygulamaları bu klon mağaza üzerinden yükleyin.</string>
-    <string name="clone_fail_system_app">Work Alcove, yetkisi dışında kalan bir profile sistem uygulamalarını klonlayamaz.</string>
-    <string name="uninstall_fail_system_app">Work Alcove, yetkisi dışında kalan bir profilden sistem uygulamalarını kaldıramaz.</string>
-    <string name="work_profile_not_found">İş profili bulunamadı. İş profilini tekrar atamak için lütfen Work Alcove\'ı yeniden başlatın.</string>
-    <string name="setup_wizard_welcome_text">Work Alcove, Android\'in <b>İş Profili</b> özelliğini kullanarak diğer uygulamaları izole bir profilde çalıştırmanızı sağlayan bir uygulamadır.
-\n
-\n\"İleri\" seçeneğine tıklarsanız sizi Work Alcove ve kurulum süreci hakkında detaylı bir şekilde bilgilendireceğiz.
-\n
-\nTüm bilgileri dikkatlice okumanızı tavsiye ederiz.</string>
-    <string name="setup_wizard_failed_text">Üzgünüz, Work Alcove kurulumu başarısız.
-\n
-\nCihazınızda eski bir Work Alcove sürümünün veya başka bir uygulamanın oluşturduğu bir İş Profili varsa devam etmek için lütfen bu profili kaldırın (İş Profiline \"Ayarlar -&gt; Hesap\" menüsünden ulaşabilirsiniz).
-\n
-\nEğer eski bir İş Profiliniz yoksa ve kurulumu iptal etmediyseniz, kurulumun başarısız olmasının sebebi yüksek ihtimalle Work Alcove ile başka bir İş Profili yöneticisinin çakışması veya sisteminizin büyük ölçüde değiştirilmiş olmasıdır. Work Alcove bu tip sorunları maalesef kendi başına çözemez.
-\n
-\nÇıkmak için \"İleri\" seçeneğine tıklayın.</string>
-    <string name="setup_wizard_permissions_text">Work Alcove, çalışmak için herhangi bir izne ihityaç duymaz ancak kurulum sürecini başlattığınızda Work Alcove bir İş Profili oluşturmayı deneyecek ve bu İş Profilinin <b>profil yöneticisi</b> olacaktır.
-\n
-\nProfil yöneticisi, bir Cihaz Yöneticisi kadar kapsamlı yetkilere sahiptir fakat bu yetkiler sadece yönetilen profil için geçerlidir. Bu yetkiler Work Alcove\'ın sorunsuz bir şekilde çalışması için gereklidir.
-\n
-\nWork Alcove, bazı gelişmiş özellikler için iş profili <b>dışında</b> başka izinlere ihtiyaç duyabilir. Bu özellikleri kullandığınız zaman Work Alcove sizden bu izinleri isteyecektir.</string>
-    <string name="setup_wizard_ready_text">Kurulum için hazırlık tamamlandı. Eğer cihazınızın Android sürümü 7 veya daha eskiyse devam etmeden önce lütfen cihazınızın Rahatsız Etmeyin modunda <b>olmadığından</b> emin olun çünkü kurulumun son aşamasında <b>bir bildirime tıklamanız</b> gerekiyor.
-\n
-\nHazır olduğunuzda kurulum sürecini başlatmak için \"İleri\" seçeneğine tıklayın.</string>
-    <string name="setup_wizard_action_required_text">Work Alcove tarafından size bir bildirim yollandı. Kurulumu tamamlamak için <b>lütfen bu bildirime tıklayın</b>.
-\n
-\nEğer bir bildirim gelmediyse, lütfen cihazınızın Rahatsız Etmeyin modunda olmadığından emin olun ve bildirim çekmecenize bakın.
-\n
-\nKurulum sürecine baştan başlamak isterseniz lütfen uygulama verilerini sıfırlayın ve uygulamayı yeniden başlatın.</string>
-    <string name="setup_wizard_please_wait_text">İş Profili oluşturuluyor ve Work Alcove kurulumu yapılıyor.</string>
-    <string name="settings_dont_freeze_foreground">Önplandaki Uygulamalar Dondurulmasın</string>
-    <string name="provision_finished">Kurulum tamamlandı. Work Alcove yeniden başlatılıyor. Eğer otomatik başlatma gerçekleşmezse, lütfen Work Alcove\'ı ana ekran uygulamanız üzerinden tekrar başlatın.</string>
-    <string name="settings_dont_freeze_foreground_desc">Ekranınızı kilitlediğinizde önplanda çalışan ve görünür etkinliğe sahip olan uygulamalar dondurulmaz. Bu özellik sayesinde müzik çalar gibi uygulamaları daha rahat bir şekilde kullanabilirsiniz ancak sonrasında bu uygulamaları \"Çoklu Dondurma Kısayolu\" üzerinden dondurmanız gerekir.</string>
-    <string name="work_mode_disabled">Uygulama başlatılırken İş Profilinin devre dışı bırakıldığı tespit edildi. İş Profilini etkinleştirdiyseniz, değişikliklerin uygulanması için lütfen Work Alcove\'ı yeniden başlatın.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Etkinleştirildiğinde iki profil arasında dosya göz atma, görüntüleme, seçme ve kopyalama işlemleri yapılabilir hale gelir. Bu işlemler, dosya sistemi izolasyonunu bozmadan, YALNIZCA Dosya Gezgini (sisteminizde Dosyalar veya Belgeler olarak adlandırılır) veya Dosya Gezgini özelliğine sahip uygulamalar üzerinden yapılır (bu özelliğe sahip uygulamaların seçtiğiniz dosyalara erişimi geçicidir).</string>
-    <string name="request_storage_manager">Dosya Köprüsü özelliğini kullanmak için Work Alcove\'ın <b>Tüm Dosyalara</b> erişmesi gerekiyor. Lütfen \"Tamam\" seçeneğine tıkladıktan sonra <b>İKİ Work Alcove UYGULAMASINA DA</b> (Kişisel / İş) bu izni verin.</string>
-    <string name="request_system_alert">Dosya Köprüsü özelliğinin düzgün bir şekilde çalışabilmesi için Work Alcove\'ın <b>Diğer Uygulamalar Üzerinde Göster</b> iznine ihtiyacı var. Lütfen \"Tamam\" seçeneğine tıkladıktan sonra <b>İKİ Work Alcove UYGULAMASINA DA</b> (Kişisel / İş) bu izni verin. Söz konusu izin, Dosya Köprüsü hizmetlerini arkaplanda başlatmak için kullanılır.</string>
-    <string name="request_usage_stats">Bu özelliği kullanmak için Work Alcove\'ın <b>Kullanım Erişimi</b> iznine ihtiyacı var. Lütfen \"Tamam\" seçeneğine tıkladıktan sonra <b>İKİ Work Alcove UYGULAMASINA DA</b> (Kişisel / İş) bu izni verin, aksi takdirde söz konusu özellik düzgün bir şekilde çalışmayabilir.</string>
+    <string name="clone_fail_system_app">Sistem uygulamaları, Work Alcove\'ın kontrolü altında olmayan bir profile klonlanamaz.</string>
+    <string name="uninstall_fail_system_app">Work Alcove\'ın kontrolü altında olmayan bir profilden sistem uygulamaları kaldırılamaz.</string>
+    <string name="app_operation_cancelled">Uygulama işlemi iptal edildi veya başlatılamadı. Lütfen tekrar deneyin.</string>
+    <string name="unsupported_launcher">Başlatıcınıza kısayol eklenemiyor. Daha fazla bilgi için lütfen geliştiriciyle iletişime geçin.</string>
+    <string name="freeze_all_success">\"Otomatik Dondur\" listesindeki tüm uygulamalar başarıyla donduruldu.</string>
+    <string name="request_usage_stats">Bunu yapmak için Work Alcove\'ın <b>Kullanım İstatistikleri</b> iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> Work Alcove uygulaması için de izni etkinleştirin. Aksi takdirde bu özellik düzgün çalışmaz.</string>
+    <string name="launch_app_fail">Grafik arayüzü olmadığı için %s uygulaması başlatılamıyor.</string>
+    <string name="request_storage_manager">Work Alcove\'ın Dosya Köprüsü için <b>Tüm Dosyalara</b> erişim iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> (Kişisel / İş) Work Alcove uygulaması için de izni etkinleştirin.</string>
+    <string name="request_system_alert">Dosya Köprüsü\'nün düzgün çalışması için Work Alcove\'ın <b>Diğer Uygulamaların Üzerinde Göster</b> iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> (Kişisel / İş) Work Alcove uygulaması için de izni etkinleştirin. Bu izin Dosya Köprüsü hizmetlerini arka planda başlatmak için kullanılır.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">MIUI üzerinde sistem dışı uygulamaları başka bir profile klonlamak şu anda mümkün değildir. Lütfen sistem uygulama mağazanızı (örn. <b>Play Store</b>) diğer profile klonlayın ve uygulamaları oradan yükleyin.</string>
+    <string name="continue_anyway">Yine de devam et</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d dk</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">İş profili durumu, Work Alcove\'a hızlı erişim ve Tümünü Dondur eylemi.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Profil denetleniyor…</string>
+    <string name="widget_work_profile_open_button">Aç</string>
+    <string name="widget_work_profile_freeze_button">Dondur</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d seçildi</item>
+        <item quantity="other">%1$d / %2$d seçildi</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Work Alcove\'a hoş geldiniz</string>
+    <string name="welcome_alcove_intro">Uygulamalarınız ve dosyalarınız için ayrı bir Android iş profili kurun.</string>
+    <string name="welcome_alcove_setup">İş profilini kur</string>
+    <string name="work_widget_setup_required">İş profili kurulumu gerekli</string>
+    <string name="work_widget_paused">İş profili duraklatıldı</string>
+    <string name="work_widget_app_counts">%1$d etkin · %2$d dondurulmuş</string>
+    <string name="work_widget_auto_freeze_count">Etkin · %1$d otomatik dondur</string>
+    <string name="work_widget_active">İş profili etkin</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Askıya Alındı] %s</string>
+    <string name="suspend_app">Askıya al (gizlemeden duraklat)</string>
+    <string name="unsuspend_app">Askıdan çıkar</string>
+    <string name="suspend_success">\"%s\" uygulaması askıya alındı</string>
+    <string name="unsuspend_success">\"%s\" uygulamasının askısı kaldırıldı</string>
+    <string name="open_app_info">Uygulama bilgisi</string>
+    <string name="batch_freeze_selected">Seçilenleri dondur</string>
+    <string name="batch_unfreeze_selected">Seçilenleri aktifleştir</string>
+    <string name="batch_uninstall_selected">Seçilenleri kaldır</string>
+    <string name="batch_freeze_done">%d uygulama donduruldu</string>
+    <string name="batch_unfreeze_done">%d uygulama aktifleştirildi</string>
+    <string name="batch_uninstall_none">Kaldırılabilir kullanıcı uygulaması seçilmedi</string>
+    <string name="menu_filter">Uygulamaları filtrele</string>
+    <string name="filter_all_apps">Tüm uygulamalar</string>
+    <string name="filter_frozen">Dondurulmuş</string>
+    <string name="filter_suspended">Askıya alınmış</string>
+    <string name="filter_query_all_packages">Diğer uygulamaları görebilir (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Tüm dosyalara erişim (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Klonlanmış</string>
+    <string name="app_badge_work_only">Yalnızca iş</string>
+    <string name="app_badge_critical">Kritik</string>
+    <string name="app_badge_query_all">Tüm uygulamalar</string>
+    <string name="app_badge_all_files">Tüm dosyalar</string>
+    <string name="critical_component_warning_title">Kritik sistem bileşeni</string>
+    <string name="critical_component_warning_message">Bu paket, Android veya iş profili içindeki diğer uygulamalar için kritiktir. Dondurmak veya askıya almak kararsızlığa neden olabilir. Yine de devam edilsin mi?</string>
+    <string name="critical_component_recovery_title">Devre dışı bırakılan kritik bileşenler</string>
+    <string name="critical_component_recovery_message">İş profilinizde kritik sistem bileşenleri dondurulmuş veya askıya alınmış: %s. Arızaları önlemek için yeniden etkinleştirilsin mi?</string>
+    <string name="critical_component_recovery_action">Yeniden etkinleştir</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">İş profilini duraklat / sürdür</string>
+    <string name="quiet_mode_settings_hint">Android Ayarları\'nda iş profili anahtarını değiştirin (Android, doğrudan geçişi varsayılan başlatıcıyla sınırlar).</string>
+    <string name="send_files_to_work">İş profiline dosya gönder</string>
+    <string name="send_files_to_work_success">%d dosya İş Downloads/Work Alcove klasörüne kopyalandı.</string>
+    <string name="send_files_to_work_partial">%2$d dosyadan %1$d tanesi İş Downloads/Work Alcove klasörüne kopyalandı.</string>
+    <string name="install_unknown_apps_required">Yükleme başarısız olursa iş profilinde Work Alcove için \"Bilinmeyen uygulamaları yükle\" iznine izin verin.</string>
+    <string name="app_watcher_channel_name">Uygulama İzleyici</string>
+    <string name="app_watcher_notification_title">%s etkin</string>
+    <string name="app_watcher_notification_desc">Dondurmak veya denetlenen izinleri geri almak için dokunun.</string>
+    <string name="app_watcher_revoke_action">İzinleri geri al</string>
+    <string name="app_watcher_permissions_revoked">Denetlenen izinler geri alındı.</string>
+    <string name="profile_watcher_channel_name">İş Profili Hızlı Kontrolleri</string>
+    <string name="profile_watcher_notification_desc">İş uygulamalarını duraklatmak/sürdürmek veya dondurmak için hızlı erişim.</string>
+    <string name="profile_watcher_pause_action">Profili duraklat</string>
+    <string name="profile_watcher_resume_action">Profili sürdür</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Gerekli izinler</string>
+    <string name="settings_perm_install_unknown">Bilinmeyen uygulamaları yükle</string>
+    <string name="settings_perm_notifications">Bildirimler</string>
+    <string name="settings_perm_hyperos_start_apps">Diğer uygulamaları başlat (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Xiaomi cihazlarda arka planda başlatma izinlerini yapılandırmak için dokunun.</string>
+    <string name="perm_status_allowed">İzin verildi</string>
+    <string name="perm_status_needed">İzin verilmedi · Yapılandırmak için dokunun</string>
+    <string name="settings_image_capture_provider">Görüntü yakalama sağlayıcısı</string>
+    <string name="settings_image_capture_provider_default">Sistem varsayılanı</string>
+    <string name="settings_shortcut_prefix">Başlatma kısayolu ön eki</string>
+    <string name="settings_shortcut_prefix_none">Yok</string>
+    <string name="settings_shortcut_prefix_hint">örn. İş &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Sabitlenen başlatma kısayollarının başına eklenir (veya Dinamik kısayol etiketleri etkinleştirildiğinde yalnızca dondurulmuşken).</string>
+    <string name="settings_dynamic_shortcut_labels">Dinamik kısayol etiketleri</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Dondurulmuşken sabitlenen kısayol etiketlerine ön eki (varsayılan ❄) ekleyin ve aktifleştirildiğinde kaldırın.</string>
+    <string name="shortcut_label_dialog_title">Kısayol adı</string>
+    <string name="shortcut_label_dialog_message">Bu ana ekran kısayolu için temel etiketi özelleştirin.</string>
+    <string name="settings_security_privacy">Güvenlik &amp; gizlilik</string>
+    <string name="settings_permission_supervision">İzin denetimi</string>
+    <string name="settings_permission_supervision_desc">İş uygulamaları için genel izinleri (Telefon, SMS, Konum, Depolama) zorla reddedin.</string>
+    <string name="perm_supervision_phone_state">Telefon durumu &amp; cihaz kimliği</string>
+    <string name="perm_supervision_read_sms">SMS oku</string>
+    <string name="perm_supervision_location">Cihaz konumu</string>
+    <string name="perm_supervision_storage">Harici depolama</string>
+    <string name="perm_supervision_dialog_title">Reddet: %s</string>
+    <string name="perm_supervision_no_apps">Bu izni isteyen iş uygulaması yok.</string>
+    <string name="perm_supervision_load_failed">Bu izin için iş uygulamaları yüklenemedi.</string>
+    <string name="perm_supervision_update_failed">Android bu izin durumunu değiştirmeyi reddetti.</string>
+    <string name="perm_supervision_system_prefix">[Sistem]</string>
+    <string name="perm_supervision_granted_suffix">(verildi)</string>
+    <string name="perm_supervision_batch_revoke">Toplu geri al (kullanıcı uygulamaları)</string>
+    <string name="perm_supervision_batch_revoke_confirm">İş profilindeki tüm sistem dışı uygulamalar için bu izin geri alınıp reddedilsin mi?</string>
+    <string name="perm_supervision_batch_revoked_count">%d kullanıcı uygulaması için geri alındı.</string>
+    <string name="settings_adb_secure">ADB Güvenli (iş profili)</string>
+    <string name="settings_adb_secure_desc">İş profili içinde ADB hata ayıklama özelliklerine izin vermeyin.</string>
+    <string name="settings_block_usb_file_transfer">USB dosya aktarımını engelle</string>
+    <string name="settings_block_usb_file_transfer_desc">Android tarafından desteklendiği yerlerde USB dosya aktarımı erişimini kısıtlayın.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Bu Android sürümündeki standart BYOD iş profilleri için desteklenmiyor.</string>
+    <string name="settings_security_confirmation">Güvenlik onayı</string>
+    <string name="settings_security_confirmation_desc">Güvenlik kısıtlamalarını devre dışı bırakmadan önce cihaz PIN\'i, deseni veya biyometrik kimlik doğrulaması isteyin.</string>
+    <string name="security_confirmation_prompt">Bu korumayı devre dışı bırakmak için kimliğinizi doğrulayın.</string>
+    <string name="security_confirmation_failed">Kimlik doğrulama iptal edildi veya başarısız oldu.</string>
+    <string name="settings_admin_support_message">Özel \"İşleme izin verilmiyor\" bilgisi</string>
+    <string name="settings_admin_support_message_desc">Android\'in BT yöneticisi kısıtlama iletişim kutularında Work Alcove rehberliğini gösterin.</string>
+    <string name="settings_admin_support_message_text">Özel iletişim kutusu mesajı</string>
+    <string name="admin_support_message_short_default">Bu cihazda Work Alcove tarafından yönetilmektedir.</string>
+    <string name="admin_support_message_long_default">Bu kısıtlama Work Alcove tarafından yapılandırılmıştır. İş profili ilkelerini ayarlamak için Work Alcove → Ayarlar\'ı açın.</string>
+    <string name="settings_app_watcher">Uygulama İzleyici bildirimleri</string>
+    <string name="settings_app_watcher_desc">Bir iş uygulaması aktifleştirildiğinde onu dondurmak veya denetlenen izinleri geri almak için hızlı bir bildirim gösterin.</string>
+    <string name="settings_profile_watcher">Profil İzleyici bildirimi</string>
+    <string name="settings_profile_watcher_desc">Hızlı duraklatma/sürdürme ve toplu dondurma kontrolleri için kalıcı bir bildirim tutun.</string>
+    <string name="settings_profile_lifecycle">İş profili yaşam döngüsü</string>
+    <string name="settings_export_backup">Ayarları dışa aktar (JSON)</string>
+    <string name="settings_export_backup_desc">Work Alcove ayarlarını ve Otomatik Dondur listesini bir JSON dosyasına kaydedin.</string>
+    <string name="settings_import_backup">Ayarları içe aktar (JSON)</string>
+    <string name="settings_import_backup_desc">Work Alcove ayarlarını ve Otomatik Dondur listesini bir JSON yedeğinden geri yükleyin.</string>
+    <string name="settings_export_success">Ayarlar dışa aktarıldı.</string>
+    <string name="settings_export_failed">Ayarlar dışa aktarılamadı.</string>
+    <string name="settings_import_success">Ayarlar geri yüklendi.</string>
+    <string name="settings_import_failed">Ayar yedekleme dosyası okunamadı.</string>
+    <string name="settings_rename_work_profile">İş profilini yeniden adlandır</string>
+    <string name="rename_work_profile_success">İş profili adı güncellendi.</string>
+    <string name="settings_repair_work_profile">İş profilini onar</string>
+    <string name="settings_repair_work_profile_desc">Herhangi bir uygulamayı veya veriyi kaldırmadan profiller arası ilkeleri ve kısıtlamaları yeniden uygulayın.</string>
+    <string name="repair_work_profile_success">İş profili ilkeleri yeniden uygulandı.</string>
+    <string name="repair_work_profile_failed">İş profili onarılamadı.</string>
+    <string name="settings_destroy_work_profile">İş profilini yok et</string>
+    <string name="settings_destroy_work_profile_desc">İş profilini kalıcı olarak kaldırın ve içindeki tüm uygulamaları ve verileri silin.</string>
+    <string name="destroy_work_profile_warning">Bu işlem tüm iş profilini ve içindeki TÜM uygulama ve verileri kalıcı olarak silecektir. Kişisel profil uygulamaları ve dosyaları etkilenmez.</string>
+    <string name="destroy_work_profile_confirm_title">Emin misiniz?</string>
+    <string name="destroy_work_profile_confirm_message">Bu işlem geri alınamaz. İş profilini yok etmeye devam edilsin mi?</string>
+    <string name="destroy_work_profile_action">Yok et</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">İş uygulamalarını dondur ve aktifleştir</string>
+    <string name="perm_api_freeze_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları dondurmasına ve aktifleştirmesine izin verir.</string>
+    <string name="perm_api_launch_label">İş uygulamalarını çalıştır</string>
+    <string name="perm_api_launch_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları aktifleştirmesine ve çalıştırmasına izin verir.</string>
+    <string name="perm_api_suspend_label">İş uygulamalarını askıya al ve askıdan çıkar</string>
+    <string name="perm_api_suspend_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları duraklatmasına veya sürdürmesine izin verir.</string>
 </resources>

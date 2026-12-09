@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Перенос рабочего профиля</string>
+    <string name="migration_use_personal">Откройте Work Alcove в личном профиле, чтобы сохранить туда файлы.</string>
+    <string name="migration_intro">Используйте это руководство для перехода с Shelter, Island, Insular или другого менеджера. Составьте список рабочих приложений, которые нужно переустановить. Воспользуйтесь встроенным экспортом или синхронизацией каждого приложения перед удалением старого профиля. Для переноса входов и локальных данных приложений требуется резервная копия или синхронизация самого приложения.</string>
+    <string name="migration_checklist">Приложения для переустановки</string>
+    <string name="migration_export_help">Выберите файлы из старого рабочего профиля, если они отображаются в окне выбора. В противном случае сначала используйте Перенос файлов или функцию «Поделиться» в старом менеджере, чтобы скопировать их в личный профиль. Work Alcove сохранит и проверит копию в своём хранилище в личном профиле. Не удаляйте Work Alcove, пока не восстановите файлы.</string>
+    <string name="migration_backup">Сохранить выбранные файлы</string>
+    <string name="migration_copying">Копирование и проверка файлов…</string>
+    <string name="migration_verified">Проверено файлов: %1$d</string>
+    <string name="migration_failed">Не удалось проверить: %1$s</string>
+    <string name="migration_no_files">Файлы ещё не сохранены.</string>
+    <string name="migration_saved_files">Сохранено на этом телефоне:\n%1$s</string>
+    <string name="migration_remove_help">Оставьте старый профиль, если какой-либо важный экспорт ещё не выполнен. Удаление его в настройках Android навсегда сотрёт его локальные приложения, аккаунты и файлы.</string>
+    <string name="migration_settings">Открыть настройки Android</string>
+    <string name="migration_restore_help">После настройки рабочего профиля Work Alcove переустановите приложения из списка и войдите в аккаунты. Включите Перенос файлов и используйте «Восстановить файлы», чтобы выбрать рабочую папку. Заново подключите Google Календарь из рабочей копии Календаря.</string>
+    <string name="migration_restore">Восстановить файлы</string>
+    <string name="migration_scan_apps">Сканировать приложения текущего рабочего профиля</string>
+    <string name="migration_scan_no_profile">На этом устройстве не найден существующий рабочий профиль.</string>
+    <string name="migration_scan_found">Найдено приложений в текущем рабочем профиле: %1$d. Сначала разморозьте замороженные приложения в старом менеджере, чтобы включить их в список.</string>
+    <string name="migration_scan_empty">В текущем рабочем профиле пользовательские приложения не найдены.</string>
+    <string name="migration_reclone_apps">Повторно клонировать найденные приложения</string>
+    <string name="migration_reclone_not_ready">Сначала настройте рабочий профиль Work Alcove перед повторным клонированием приложений.</string>
+    <string name="migration_reclone_none_scanned">Просканируйте приложения старого рабочего профиля перед его удалением, чтобы использовать клонирование в одно касание.</string>
+    <string name="migration_reclone_dialog_title">Повторное клонирование перенесённых приложений</string>
+    <string name="migration_reclone_plan_cloneable">Готово к клонированию из личного профиля: %1$d</string>
+    <string name="migration_reclone_plan_already">Уже в Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Установить вручную из магазина или APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Клонировать %1$d прилож.</string>
+    <string name="migration_reclone_done">Клонировано %1$d из %2$d приложений в Work Alcove.</string>
+    <string name="migration_done">Готово</string>
+</resources>

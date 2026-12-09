@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">पीछे</string>
+    <string name="setup_wizard_next">आगे</string>
+    <string name="first_run_alert_cancel">अलविदा</string>
+    <string name="first_run_alert_continue">जारी रखें</string>
+    <string name="device_admin_desc">ऐप आइसोलेशन सेवा</string>
+    <string name="payment_stub_description">भुगतान सेवा स्टब (उपयोग न करें)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Work Alcove में आपका स्वागत है</string>
+    <string name="setup_wizard_welcome_text">Work Alcove एक ऐसा एप्लिकेशन है जो आपको अन्य ऐप्स को एक पृथक (आइसोलेटेड) प्रोफ़ाइल में चलाने में मदद करता है। यह Android की <b>Work Profile</b> सुविधा का उपयोग करके ऐसा करता है।\n\n\"आगे\" पर क्लिक करें, और हम आपको Work Alcove के बारे में अधिक जानकारी देंगे तथा सेटअप प्रक्रिया में आपका मार्गदर्शन करेंगे।\n\nहमारा सुझाव है कि आप आगे आने वाले सभी पृष्ठों को ध्यान से पढ़ें।</string>
+    <string name="setup_wizard_permissions">अनुमतियों के बारे में</string>
+    <string name="setup_wizard_permissions_text">Work Alcove अपने द्वारा बनाई गई वर्क प्रोफ़ाइल का <b>प्रोफ़ाइल प्रबंधक</b> बन जाता है। इससे इसे आपकी व्यक्तिगत प्रोफ़ाइल को प्रभावित किए बिना वर्क प्रोफ़ाइल के भीतर नियंत्रण मिल जाता है।\n\nFile Shuttle या फ़ोरग्राउंड ऐप्स छोड़ें जैसी वैकल्पिक सुविधाएँ केवल तभी अतिरिक्त अनुमतियाँ माँगती हैं जब आप उन्हें चालू करते हैं।</string>
+    <string name="setup_wizard_compatibility">संगतता</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove Android के बिल्ट-इन Work Profile API पर निर्भर करता है। यह AOSP, Pixel और मानक कस्टम ROM पर सबसे अच्छा काम करता है; अत्यधिक संशोधित वेंडर ROM वर्क-प्रोफ़ाइल व्यवहार को सीमित या बाधित कर सकते हैं।\n\nबाद में Work Alcove को अनइंस्टॉल करने के लिए, पहले Android सेटिंग्स (या सेटिंग्स → वर्क प्रोफ़ाइल नष्ट करें) से वर्क प्रोफ़ाइल हटा दें।</string>
+    <string name="setup_wizard_ready">वर्क प्रोफ़ाइल सेट करें</string>
+    <string name="setup_help">सेटअप सहायता</string>
+    <string name="help_title">सहायता</string>
+    <string name="help_topics">सभी विषय</string>
+    <string name="help_work_apps_title">ऐप्स क्लोन करना</string>
+    <string name="help_work_apps_text"><b>मुख्य</b> टैब पर किसी ऐप पर टैप करें और <b>वर्क प्रोफ़ाइल में क्लोन करें</b> चुनें। <b>वर्क प्रोफ़ाइल</b> टैब से वर्क कॉपी खोलें या अपने लॉन्चर में ब्रीफ़केस बैज वाला आइकन देखें।\n\nवर्क कॉपी का अपना ऐप डेटा और साइन-इन होता है। इसे उस खाते से सेट करें जिसे आप उस प्रोफ़ाइल में उपयोग करना चाहते हैं।</string>
+    <string name="help_freezing_title">ऐप्स को फ़्रीज़ और निलंबित करना</string>
+    <string name="help_freezing_text"><b>फ़्रीज़</b> वर्क ऐप को छिपा देता है और उसका डेटा सुरक्षित रखते हुए उसकी बैकग्राउंड गतिविधि को पूरी तरह रोक देता है। इसे फिर से उपयोग करने के लिए <b>अनफ़्रीज़ करें</b> या <b>अनफ़्रीज़ करें और चलाएँ</b> चुनें।\n\n<b>निलंबित करें</b> वर्क ऐप को अस्थायी रूप से रोकता है और सूचनाओं को शांत कर देता है, जबकि उसका आइकन (धूसर रंग में) दिखाई देता रहता है।\n\n<b>ऑटो फ़्रीज़</b> Work Alcove या <b>अनफ़्रीज़ करें और चलाएँ</b> शॉर्टकट से खोले गए चिह्नित ऐप्स को स्क्रीन लॉक होने के बाद फ़्रीज़ कर देता है। सक्रिय ऐप को फ़्रीज़ करने या उसकी निगरानी वाली अनुमतियाँ रद्द करने के लिए त्वरित सूचना हेतु सेटिंग्स में <b>ऐप वॉचर</b> सक्षम करें।</string>
+    <string name="help_files_title">प्रोफ़ाइलों के बीच फ़ाइलें</string>
+    <string name="help_files_text"><b>वर्क प्रोफ़ाइल में फ़ाइलें भेजें</b> (मेनू में) बिना किसी विशेष अनुमति के चयनित व्यक्तिगत फ़ाइलों को Work के <b>Downloads/Work Alcove</b> में कॉपी करता है।\n\n<b>फ़ाइल पिकर</b> (सेटिंग्स में) ऐप्स को दूसरी प्रोफ़ाइल से आपके द्वारा चुनी गई व्यक्तिगत फ़ाइलें खोलने देता है।\n\n<b>File Shuttle</b> (सेटिंग्स में) Work Alcove की दोनों कॉपियों को स्टोरेज और ओवरले अनुमतियाँ देने के बाद आपको Android Files के भीतर दोनों दिशाओं में फ़ाइलें ब्राउज़ और कॉपी करने देता है।</string>
+    <string name="help_privacy_title">गोपनीयता और सुरक्षा</string>
+    <string name="help_privacy_text"><b>अनुमति निगरानी</b> आपको वर्क ऐप्स के लिए वैश्विक अनुमतियाँ (फ़ोन, SMS, स्थान, स्टोरेज) बलपूर्वक अस्वीकार करने या सभी यूज़र ऐप्स के लिए एक साथ रद्द करने देती है।\n\n<b>ADB सुरक्षित</b> और <b>USB फ़ाइल ट्रांसफ़र ब्लॉक करें</b> समर्थित डिवाइस पर डिबगिंग और USB एक्सेस को सीमित करते हैं, और <b>सुरक्षा पुष्टि</b> सुरक्षा बंद करने से पहले आपका डिवाइस PIN या बायोमेट्रिक्स माँगती है।\n\nयह देखने के लिए कि कौन-से ऐप्स <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> माँगते हैं या Scoped Storage का उपयोग करते हैं, मेनू में <b>ऐप्स फ़िल्टर करें</b> का उपयोग करें।</string>
+    <string name="help_calendar_title">व्यक्तिगत कैलेंडर</string>
+    <string name="help_calendar_text">Google Calendar की वर्क कॉपी में व्यक्तिगत कैलेंडर देखने के लिए, दोनों प्रोफ़ाइलों में Calendar इंस्टॉल करें। Work Alcove के <b>वर्क प्रोफ़ाइल</b> टैब में, Calendar पर टैप करें और <b>कनेक्टेड ऐप अनुरोधों की अनुमति दें</b> सक्षम करें।\n\nब्रीफ़केस बैज वाला Calendar खोलें और <b>सेटिंग्स → व्यक्तिगत कैलेंडर</b> पर जाएँ। <b>इन ऐप्स को कनेक्ट करें</b> चुनें और Android के निर्देशों का पालन करें। यह विकल्प आपके Calendar ऐप और खाते पर निर्भर करता है।</string>
+    <string name="setup_wizard_ready_text">जब आप “आगे” पर टैप करेंगे, तो Android आपसे वर्क प्रोफ़ाइल सेट करने के लिए कहेगा।\n\nयदि सेटअप के दौरान Android किसी <b>IT व्यवस्थापक</b> का उल्लेख करता है, तो इसका अर्थ Work Alcove है। आप तय करते हैं कि प्रोफ़ाइल का उपयोग कैसे करना है, और Work Alcove आपकी ओर से इसका प्रबंधन करता है।</string>
+    <string name="setup_wizard_please_wait">कृपया प्रतीक्षा करें…</string>
+    <string name="setup_wizard_please_wait_text">हम आपके डिवाइस पर वर्क प्रोफ़ाइल प्रारंभ करने और Work Alcove सेट करने का प्रयास कर रहे हैं।</string>
+    <string name="setup_wizard_failed">सेटअप विफल रहा</string>
+    <string name="setup_wizard_failed_text">हम Work Alcove सेट करने में असमर्थ रहे।\n\nयदि इस डिवाइस पर पहले से ही Work Alcove या किसी अन्य प्रबंधन ऐप की वर्क प्रोफ़ाइल मौजूद है, तो पुनः प्रयास करने से पहले इसे सेटिंग्स में हटा दें। कस्टम ROM पर, सिस्टम प्रोविज़निंग रोल होल्डर या संबंधित सेटअप घटकों के न होने पर भी सेटअप विफल हो सकता है। डिवाइस और प्रोविज़निंग-हैंडलर की जानकारी एकत्र करने के लिए विवरण कॉपी करें पर टैप करें। समस्या की रिपोर्ट करते समय इसे, और यदि उपलब्ध हो तो प्रोविज़निंग logcat को शामिल करें।\n\nबाहर निकलने के लिए ठीक पर टैप करें।</string>
+    <string name="setup_copy_diagnostics">विवरण कॉपी करें</string>
+    <string name="setup_diagnostics_copied">प्रोविज़निंग विवरण कॉपी किए गए।</string>
+    <string name="setup_wizard_action_required">कार्रवाई आवश्यक</string>
+    <string name="setup_wizard_action_required_text">अब आपको Work Alcove से एक सूचना दिखाई दे रही होगी। सेटअप प्रक्रिया पूरी करने के लिए <b>कृपया उस सूचना पर क्लिक करें</b>।\n\nयदि आपको सूचना दिखाई नहीं देती है, तो सुनिश्चित करें कि आपका डिवाइस डू नॉट डिस्टर्ब मोड में नहीं है और सूचना केंद्र को नीचे खींचकर देखें।\n\nWork Alcove को रीसेट करके फिर से शुरू करने के लिए, आप सेटिंग्स में Work Alcove का डेटा साफ़ कर सकते हैं।</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove महत्वपूर्ण</string>
+    <string name="service_title">Work Alcove सेवा</string>
+    <string name="service_desc">Work Alcove अभी चल रहा है &#8230;</string>
+    <string name="service_auto_freeze_title">ऑटो-फ़्रीज़ लंबित</string>
+    <string name="service_auto_freeze_desc">स्क्रीन बंद होने के बाद चयनित ऐप्स फ़्रीज़ होने के लिए कतारबद्ध हैं।</string>
+    <string name="service_auto_freeze_now">अभी फ़्रीज़ करें</string>
+    <string name="app_installing">इंस्टॉल हो रहा है…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">मुख्य</string>
+    <string name="fragment_profile_work">वर्क प्रोफ़ाइल</string>
+    <string name="list_item_disabled">[फ़्रीज़] %s</string>
+    <string name="batch_operation">बैच ऑपरेशन</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">वर्क प्रोफ़ाइल में क्लोन करें</string>
+    <string name="clone_to_main_profile">मुख्य प्रोफ़ाइल में क्लोन करें</string>
+    <string name="uninstall_app">अनइंस्टॉल करें</string>
+    <string name="freeze_app">फ़्रीज़ करें</string>
+    <string name="freeze_app_action">फ़्रीज़ करें (छिपाएँ और रोकें)</string>
+    <string name="unfreeze_app">अनफ़्रीज़ करें</string>
+    <string name="launch">चलाएँ</string>
+    <string name="create_unfreeze_shortcut">अनफ़्रीज़ और/या चलाने का शॉर्टकट बनाएँ</string>
+    <string name="unfreeze_and_launch">अनफ़्रीज़ करें और चलाएँ</string>
+    <string name="auto_freeze">ऑटो फ़्रीज़</string>
+    <string name="allow_cross_profile_widgets">मुख्य प्रोफ़ाइल में विजेट की अनुमति दें</string>
+    <string name="allow_cross_profile_interaction">कनेक्टेड ऐप अनुरोधों की अनुमति दें</string>
+    <string name="manage_app_restrictions">ऐप प्रतिबंध प्रबंधित करें</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">खोजें</string>
+    <string name="freeze_all">बैच फ़्रीज़</string>
+    <string name="create_freeze_all_shortcut">बैच फ़्रीज़ शॉर्टकट बनाएँ</string>
+    <string name="freeze_all_shortcut">फ़्रीज़</string>
+    <string name="install_app_to_profile">वर्क प्रोफ़ाइल में APK इंस्टॉल करें</string>
+    <string name="install_app_to_profile_success">वर्क प्रोफ़ाइल में एप्लिकेशन इंस्टॉलेशन पूरा हुआ।</string>
+    <string name="show_all">सभी ऐप्स दिखाएँ</string>
+    <string name="show_all_warning">सूची से छिपे हुए ऐप्स में बदलाव करने से क्रैश और हर तरह का अप्रत्याशित व्यवहार हो सकता है। हालाँकि, यह सुविधा तब उपयोगी हो सकती है जब त्रुटिपूर्ण वेंडर-कस्टमाइज़्ड ROM डिफ़ॉल्ट रूप से वर्क प्रोफ़ाइल में सभी आवश्यक सिस्टम ऐप्स को सक्षम नहीं करते हैं। यदि आप आगे बढ़ते हैं, तो इसकी ज़िम्मेदारी आपकी स्वयं की होगी।</string>
+    <string name="documents_ui">Documents UI खोलें</string>
+
+    <!-- Settings Options -->
+    <string name="settings">सेटिंग्स</string>
+    <string name="settings_interaction">इंटरैक्शन</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Android Files में प्रोफ़ाइलों के बीच फ़ाइलें ब्राउज़ और कॉपी करें।</string>
+    <string name="file_shuttle_setup_title">File Shuttle सेट करें</string>
+    <string name="file_shuttle_setup_help">Work Alcove और उसकी ब्रीफ़केस बैज वाली कॉपी दोनों के लिए दोनों अनुमतियाँ प्रदान करें। प्रत्येक बदलाव के बाद यहाँ वापस लौटें।</string>
+    <string name="file_shuttle_setup_files">सभी फ़ाइलों तक पहुँच</string>
+    <string name="file_shuttle_setup_overlay">अन्य ऐप्स के ऊपर प्रदर्शन</string>
+    <string name="file_shuttle_setup_files_settings">सभी फ़ाइलों तक पहुँच प्रबंधित करें</string>
+    <string name="file_shuttle_setup_overlay_settings">अन्य ऐप्स के ऊपर प्रदर्शन प्रबंधित करें</string>
+    <string name="file_shuttle_setup_profile_status">व्यक्तिगत · %1$s\nवर्क · %2$s</string>
+    <string name="file_shuttle_setup_granted">अनुमति प्राप्त</string>
+    <string name="file_shuttle_setup_needed">आवश्यक</string>
+    <string name="file_shuttle_setup_unavailable">उपलब्ध नहीं</string>
+    <string name="file_shuttle_setup_settings_unavailable">Android सेटिंग्स में यह अनुमति नहीं खोली जा सकी।</string>
+    <string name="settings_cross_profile_picker">फ़ाइल पिकर</string>
+    <string name="settings_cross_profile_picker_desc">ऐप्स को दूसरी प्रोफ़ाइल से आपके द्वारा चुनी गई व्यक्तिगत फ़ाइलें खोलने दें।</string>
+    <string name="managed_restrictions_title">प्रबंधित प्रतिबंध: %1$s</string>
+    <string name="managed_restrictions_none">यह ऐप संपादन योग्य प्रबंधित प्रतिबंध प्रकाशित नहीं करता है।</string>
+    <string name="managed_restrictions_unsupported">यह प्रतिबंध एक नेस्टेड प्रारूप का उपयोग करता है जिसे Work Alcove अभी संपादित नहीं कर सकता।</string>
+    <string name="managed_restrictions_saved">प्रबंधित ऐप प्रतिबंध सहेजे गए।</string>
+    <string name="managed_restrictions_save_failed">ये ऐप प्रतिबंध सहेजे नहीं जा सके।</string>
+    <string name="managed_restrictions_load_failed">इस ऐप के लिए प्रबंधित प्रतिबंध लोड नहीं किए जा सके।</string>
+    <string name="managed_restrictions_enabled">चालू</string>
+    <string name="managed_restrictions_disabled">बंद</string>
+    <string name="settings_block_contacts_searching">संपर्क खोज ब्लॉक करें</string>
+    <string name="settings_block_contacts_searching_desc">मुख्य प्रोफ़ाइल से वर्क प्रोफ़ाइल के अंदर मौजूद संपर्कों तक पहुँच अस्वीकार करें।</string>
+    <string name="settings_payment_stub">भुगतान सेवा स्टब</string>
+    <string name="settings_payment_stub_desc">मुख्य प्रोफ़ाइल में एक नकली NFC भुगतान सेवा सक्षम करें, ताकि सेटिंग्स - NFC के अंतर्गत \"कॉन्टैक्टलेस भुगतान\" विकल्प सक्षम हो जाए और आप वर्क प्रोफ़ाइल के अंदर एक भुगतान ऐप चुन सकें। यह Android के एक बग का समाधान करता है जिसके कारण मुख्य प्रोफ़ाइल में कोई भुगतान ऐप न होने पर वर्क प्रोफ़ाइल में भुगतान ऐप चुनना असंभव हो जाता है।</string>
+    <string name="settings_services">सेवाएँ</string>
+    <string name="settings_auto_freeze_service">ऑटो फ़्रीज़ सेवा</string>
+    <string name="settings_auto_freeze_service_desc">स्क्रीन बंद होने के बाद, Work Alcove या अनफ़्रीज़ करें और चलाएँ शॉर्टकट से खोले गए ऑटो फ़्रीज़ चिह्नित ऐप्स को फ़्रीज़ करें।</string>
+    <string name="settings_auto_freeze_delay">ऑटो फ़्रीज़ विलंब</string>
+    <string name="settings_dont_freeze_foreground">फ़ोरग्राउंड ऐप्स छोड़ें</string>
+    <string name="settings_dont_freeze_foreground_desc">स्क्रीन लॉक करते समय फ़ोरग्राउंड ऐप्स (दृश्यमान गतिविधि वाले) को फ़्रीज़ न करें। यह म्यूज़िक प्लेयर जैसे ऐप्स के लिए उपयोगी हो सकता है, लेकिन बाद में आपको उन्हें \"बैच फ़्रीज़ शॉर्टकट\" के माध्यम से मैन्युअल रूप से फ़्रीज़ करना होगा।</string>
+    <string name="settings_about">परिचय</string>
+    <string name="settings_version">संस्करण</string>
+    <string name="settings_source_code">स्रोत कोड</string>
+    <string name="settings_translate">अनुवाद करें</string>
+    <string name="settings_bug_report">बग रिपोर्ट / समस्या ट्रैकर</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove सेटअप पूर्ण। अब Work Alcove पुनः प्रारंभ हो रहा है। यदि Work Alcove स्वचालित रूप से प्रारंभ नहीं हुआ, तो आप इसे अपने लॉन्चर से फिर से चला सकते हैं।</string>
+    <string name="work_profile_not_found">वर्क प्रोफ़ाइल नहीं मिली। प्रोफ़ाइल को पुनः प्रोविज़न करने के लिए कृपया ऐप को पुनः प्रारंभ करें।</string>
+    <string name="work_mode_disabled">ऐसा लगता है कि Work Alcove शुरू करते समय आपने वर्क मोड अक्षम कर दिया है। यदि आपने इसे अब सक्षम कर लिया है, तो कृपया Work Alcove को फिर से शुरू करें।</string>
+    <string name="work_profile_connection_failed">Work Alcove वर्क प्रोफ़ाइल से कनेक्ट नहीं हो सका। यदि वर्क ऐप्स रोके गए हैं, तो उन्हें चालू करें और पुनः प्रयास करें।</string>
+    <string name="work_profile_connection_retry">पुनः प्रयास करें</string>
+    <string name="clone_success">एप्लिकेशन \"%s\" सफलतापूर्वक क्लोन किया गया</string>
+    <string name="uninstall_success">एप्लिकेशन \"%s\" सफलतापूर्वक अनइंस्टॉल किया गया</string>
+    <string name="freeze_success">एप्लिकेशन \"%s\" सफलतापूर्वक फ़्रीज़ किया गया</string>
+    <string name="unfreeze_success">एप्लिकेशन \"%s\" सफलतापूर्वक अनफ़्रीज़ किया गया</string>
+    <string name="clone_fail_system_app">सिस्टम ऐप्स को ऐसी प्रोफ़ाइल में क्लोन नहीं किया जा सकता जिस पर Work Alcove का कोई नियंत्रण नहीं है।</string>
+    <string name="uninstall_fail_system_app">ऐसी प्रोफ़ाइल में सिस्टम ऐप्स को अनइंस्टॉल नहीं किया जा सकता जिस पर Work Alcove का कोई नियंत्रण नहीं है।</string>
+    <string name="app_operation_cancelled">ऐप ऑपरेशन रद्द कर दिया गया या शुरू नहीं हो सका। कृपया पुनः प्रयास करें।</string>
+    <string name="unsupported_launcher">आपके लॉन्चर में शॉर्टकट नहीं जोड़े जा सकते। अधिक जानकारी के लिए कृपया डेवलपर से संपर्क करें।</string>
+    <string name="freeze_all_success">\"ऑटो फ़्रीज़\" सूची के सभी ऐप्स सफलतापूर्वक फ़्रीज़ कर दिए गए हैं।</string>
+    <string name="request_usage_stats">ऐसा करने के लिए Work Alcove को <b>उपयोग आँकड़े</b> अनुमति की आवश्यकता है। कृपया \"ठीक\" दबाने के बाद संवाद में दिखाए गए <b>दोनों</b> Work Alcove ऐप्स के लिए अनुमति सक्षम करें। ऐसा न करने पर यह सुविधा ठीक से काम नहीं करेगी।</string>
+    <string name="launch_app_fail">ऐप %s को चलाया नहीं जा सकता क्योंकि इसमें कोई GUI नहीं है।</string>
+    <string name="request_storage_manager">File Shuttle के लिए Work Alcove को <b>सभी फ़ाइलें</b> पहुँच की आवश्यकता है। कृपया \"ठीक\" दबाने के बाद संवाद में दिखाए गए <b>दोनों</b> (व्यक्तिगत / वर्क) Work Alcove ऐप्स के लिए अनुमति सक्षम करें।</string>
+    <string name="request_system_alert">File Shuttle के ठीक से काम करने के लिए Work Alcove को <b>अन्य ऐप्स के ऊपर प्रदर्शन</b> अनुमति की आवश्यकता है। कृपया \"ठीक\" दबाने के बाद संवाद में दिखाए गए <b>दोनों</b> (व्यक्तिगत / वर्क) Work Alcove ऐप्स के लिए अनुमति सक्षम करें। इस अनुमति का उपयोग बैकग्राउंड में File Shuttle सेवाएँ शुरू करने के लिए किया जाता है।</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">MIUI पर वर्तमान में गैर-सिस्टम ऐप्स को किसी अन्य प्रोफ़ाइल में क्लोन करना संभव नहीं है। कृपया अपने सिस्टम का ऐप स्टोर (जैसे <b>Play Store</b>) दूसरी प्रोफ़ाइल में क्लोन करें और फिर वहाँ से ऐप्स इंस्टॉल करें।</string>
+    <string name="continue_anyway">फिर भी जारी रखें</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d मिनट</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">वर्क प्रोफ़ाइल स्थिति, Work Alcove तक त्वरित पहुँच, और सभी को फ़्रीज़ करने की क्रिया।</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">प्रोफ़ाइल जाँची जा रही है…</string>
+    <string name="widget_work_profile_open_button">खोलें</string>
+    <string name="widget_work_profile_freeze_button">फ़्रीज़</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d चयनित</item>
+        <item quantity="other">%1$d / %2$d चयनित</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Work Alcove में आपका स्वागत है</string>
+    <string name="welcome_alcove_intro">अपने ऐप्स और फ़ाइलों के लिए एक अलग Android वर्क प्रोफ़ाइल सेट करें।</string>
+    <string name="welcome_alcove_setup">वर्क प्रोफ़ाइल सेट करें</string>
+    <string name="work_widget_setup_required">वर्क प्रोफ़ाइल सेटअप आवश्यक</string>
+    <string name="work_widget_paused">वर्क प्रोफ़ाइल रोकी गई</string>
+    <string name="work_widget_app_counts">%1$d सक्रिय · %2$d फ़्रीज़</string>
+    <string name="work_widget_auto_freeze_count">सक्रिय · %1$d ऑटो-फ़्रीज़</string>
+    <string name="work_widget_active">वर्क प्रोफ़ाइल सक्रिय</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[निलंबित] %s</string>
+    <string name="suspend_app">निलंबित करें (बिना छिपाए रोकें)</string>
+    <string name="unsuspend_app">निलंबन हटाएँ</string>
+    <string name="suspend_success">एप्लिकेशन \"%s\" निलंबित किया गया</string>
+    <string name="unsuspend_success">एप्लिकेशन \"%s\" का निलंबन हटाया गया</string>
+    <string name="open_app_info">ऐप जानकारी</string>
+    <string name="batch_freeze_selected">चयनित को फ़्रीज़ करें</string>
+    <string name="batch_unfreeze_selected">चयनित को अनफ़्रीज़ करें</string>
+    <string name="batch_uninstall_selected">चयनित को अनइंस्टॉल करें</string>
+    <string name="batch_freeze_done">%d ऐप फ़्रीज़ किए गए</string>
+    <string name="batch_unfreeze_done">%d ऐप अनफ़्रीज़ किए गए</string>
+    <string name="batch_uninstall_none">हटाने योग्य कोई यूज़र ऐप चयनित नहीं है</string>
+    <string name="menu_filter">ऐप्स फ़िल्टर करें</string>
+    <string name="filter_all_apps">सभी ऐप्स</string>
+    <string name="filter_frozen">फ़्रीज़ किए गए</string>
+    <string name="filter_suspended">निलंबित</string>
+    <string name="filter_query_all_packages">अन्य ऐप्स देख सकता है (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">सभी फ़ाइलों तक पहुँच (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">स्कोप्ड स्टोरेज (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">क्लोन किया गया</string>
+    <string name="app_badge_work_only">केवल वर्क</string>
+    <string name="app_badge_critical">महत्वपूर्ण</string>
+    <string name="app_badge_query_all">सभी ऐप्स</string>
+    <string name="app_badge_all_files">सभी फ़ाइलें</string>
+    <string name="critical_component_warning_title">महत्वपूर्ण सिस्टम घटक</string>
+    <string name="critical_component_warning_message">यह पैकेज Android या वर्क प्रोफ़ाइल के अंदर मौजूद अन्य ऐप्स के लिए महत्वपूर्ण है। इसे फ़्रीज़ या निलंबित करने से अस्थिरता हो सकती है। क्या फिर भी जारी रखें?</string>
+    <string name="critical_component_recovery_title">अक्षम महत्वपूर्ण घटक</string>
+    <string name="critical_component_recovery_message">आपकी वर्क प्रोफ़ाइल में महत्वपूर्ण सिस्टम घटक फ़्रीज़ या निलंबित हैं: %s। खराबी से बचने के लिए उन्हें पुनः सक्षम करें?</string>
+    <string name="critical_component_recovery_action">पुनः सक्षम करें</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">वर्क प्रोफ़ाइल रोकें / फिर से शुरू करें</string>
+    <string name="quiet_mode_settings_hint">Android सेटिंग्स में वर्क प्रोफ़ाइल स्विच को टॉगल करें (Android सीधे टॉगल करने को डिफ़ॉल्ट लॉन्चर तक सीमित रखता है)।</string>
+    <string name="send_files_to_work">वर्क प्रोफ़ाइल में फ़ाइलें भेजें</string>
+    <string name="send_files_to_work_success">%d फ़ाइल(फ़ाइलें) Work Downloads/Work Alcove में कॉपी की गईं।</string>
+    <string name="send_files_to_work_partial">%2$d में से %1$d फ़ाइल(फ़ाइलें) Work Downloads/Work Alcove में कॉपी की गईं।</string>
+    <string name="install_unknown_apps_required">यदि इंस्टॉलेशन विफल हो, तो वर्क प्रोफ़ाइल में Work Alcove के लिए \"अज्ञात ऐप्स इंस्टॉल करें\" की अनुमति दें।</string>
+    <string name="app_watcher_channel_name">ऐप वॉचर</string>
+    <string name="app_watcher_notification_title">%s सक्रिय है</string>
+    <string name="app_watcher_notification_desc">फ़्रीज़ करने या निगरानी की गई अनुमतियाँ रद्द करने के लिए टैप करें।</string>
+    <string name="app_watcher_revoke_action">अनुमतियाँ रद्द करें</string>
+    <string name="app_watcher_permissions_revoked">निगरानी की गई अनुमतियाँ रद्द कर दी गईं।</string>
+    <string name="profile_watcher_channel_name">वर्क प्रोफ़ाइल त्वरित नियंत्रण</string>
+    <string name="profile_watcher_notification_desc">वर्क ऐप्स को रोकने/फिर से शुरू करने या फ़्रीज़ करने के लिए त्वरित पहुँच।</string>
+    <string name="profile_watcher_pause_action">प्रोफ़ाइल रोकें</string>
+    <string name="profile_watcher_resume_action">प्रोफ़ाइल फिर शुरू करें</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">आवश्यक अनुमतियाँ</string>
+    <string name="settings_perm_install_unknown">अज्ञात ऐप्स इंस्टॉल करें</string>
+    <string name="settings_perm_notifications">सूचनाएँ</string>
+    <string name="settings_perm_hyperos_start_apps">अन्य ऐप्स शुरू करें (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Xiaomi डिवाइस पर बैकग्राउंड स्टार्ट अनुमतियाँ कॉन्फ़िगर करने के लिए टैप करें।</string>
+    <string name="perm_status_allowed">अनुमत</string>
+    <string name="perm_status_needed">अनुमत नहीं · कॉन्फ़िगर करने के लिए टैप करें</string>
+    <string name="settings_image_capture_provider">छवि कैप्चर प्रदाता</string>
+    <string name="settings_image_capture_provider_default">सिस्टम डिफ़ॉल्ट</string>
+    <string name="settings_shortcut_prefix">लॉन्च शॉर्टकट उपसर्ग</string>
+    <string name="settings_shortcut_prefix_none">कोई नहीं</string>
+    <string name="settings_shortcut_prefix_hint">जैसे Work &#160;</string>
+    <string name="settings_shortcut_prefix_desc">पिन किए गए लॉन्च शॉर्टकट से पहले जोड़ा जाता है (या डायनामिक शॉर्टकट लेबल सक्षम होने पर केवल फ़्रीज़ रहने के दौरान)।</string>
+    <string name="settings_dynamic_shortcut_labels">डायनामिक शॉर्टकट लेबल</string>
+    <string name="settings_dynamic_shortcut_labels_desc">फ़्रीज़ रहने के दौरान पिन किए गए शॉर्टकट लेबल में उपसर्ग (डिफ़ॉल्ट ❄) जोड़ें और अनफ़्रीज़ होने पर उसे हटा दें।</string>
+    <string name="shortcut_label_dialog_title">शॉर्टकट नाम</string>
+    <string name="shortcut_label_dialog_message">इस होम-स्क्रीन शॉर्टकट के लिए आधार लेबल कस्टमाइज़ करें।</string>
+    <string name="settings_security_privacy">सुरक्षा और गोपनीयता</string>
+    <string name="settings_permission_supervision">अनुमति निगरानी</string>
+    <string name="settings_permission_supervision_desc">वर्क ऐप्स के लिए वैश्विक अनुमतियाँ (फ़ोन, SMS, स्थान, स्टोरेज) बलपूर्वक अस्वीकार करें।</string>
+    <string name="perm_supervision_phone_state">फ़ोन स्थिति और डिवाइस पहचान</string>
+    <string name="perm_supervision_read_sms">SMS पढ़ें</string>
+    <string name="perm_supervision_location">डिवाइस का स्थान</string>
+    <string name="perm_supervision_storage">बाहरी स्टोरेज</string>
+    <string name="perm_supervision_dialog_title">अस्वीकार करें: %s</string>
+    <string name="perm_supervision_no_apps">कोई भी वर्क ऐप इस अनुमति का अनुरोध नहीं करता है।</string>
+    <string name="perm_supervision_load_failed">इस अनुमति के लिए वर्क ऐप्स लोड नहीं किए जा सके।</string>
+    <string name="perm_supervision_update_failed">Android ने इस अनुमति स्थिति को बदलने से अस्वीकार कर दिया।</string>
+    <string name="perm_supervision_system_prefix">[सिस्टम]</string>
+    <string name="perm_supervision_granted_suffix">(प्रदत्त)</string>
+    <string name="perm_supervision_batch_revoke">बैच रद्द करें (यूज़र ऐप्स)</string>
+    <string name="perm_supervision_batch_revoke_confirm">क्या वर्क प्रोफ़ाइल में सभी गैर-सिस्टम ऐप्स के लिए यह अनुमति रद्द और अस्वीकार करें?</string>
+    <string name="perm_supervision_batch_revoked_count">%d यूज़र ऐप(ऐप्स) के लिए रद्द किया गया।</string>
+    <string name="settings_adb_secure">ADB सुरक्षित (वर्क प्रोफ़ाइल)</string>
+    <string name="settings_adb_secure_desc">वर्क प्रोफ़ाइल के अंदर ADB डिबगिंग सुविधाओं को अस्वीकार करें।</string>
+    <string name="settings_block_usb_file_transfer">USB फ़ाइल ट्रांसफ़र ब्लॉक करें</string>
+    <string name="settings_block_usb_file_transfer_desc">जहाँ Android द्वारा समर्थित हो, USB फ़ाइल ट्रांसफ़र पहुँच को प्रतिबंधित करें।</string>
+    <string name="settings_block_usb_file_transfer_unsupported">इस Android संस्करण पर मानक BYOD वर्क प्रोफ़ाइल के लिए समर्थित नहीं है।</string>
+    <string name="settings_security_confirmation">सुरक्षा पुष्टि</string>
+    <string name="settings_security_confirmation_desc">सुरक्षा प्रतिबंध अक्षम करने से पहले डिवाइस PIN, पैटर्न या बायोमेट्रिक प्रमाणीकरण आवश्यक करें।</string>
+    <string name="security_confirmation_prompt">इस सुरक्षा को अक्षम करने के लिए अपनी पहचान की पुष्टि करें।</string>
+    <string name="security_confirmation_failed">प्रमाणीकरण रद्द या विफल रहा।</string>
+    <string name="settings_admin_support_message">कस्टम \"कार्रवाई की अनुमति नहीं\" जानकारी</string>
+    <string name="settings_admin_support_message_desc">Android के IT व्यवस्थापक प्रतिबंध संवादों में Work Alcove मार्गदर्शन दिखाएँ।</string>
+    <string name="settings_admin_support_message_text">कस्टम संवाद संदेश</string>
+    <string name="admin_support_message_short_default">इस डिवाइस पर Work Alcove द्वारा प्रबंधित।</string>
+    <string name="admin_support_message_long_default">यह प्रतिबंध Work Alcove द्वारा कॉन्फ़िगर किया गया है। वर्क प्रोफ़ाइल नीतियों को समायोजित करने के लिए Work Alcove → सेटिंग्स खोलें।</string>
+    <string name="settings_app_watcher">ऐप वॉचर सूचनाएँ</string>
+    <string name="settings_app_watcher_desc">जब कोई वर्क ऐप अनफ़्रीज़ हो, तो उसे फ़्रीज़ करने या निगरानी की गई अनुमतियाँ रद्द करने के लिए त्वरित सूचना दिखाएँ।</string>
+    <string name="settings_profile_watcher">प्रोफ़ाइल वॉचर सूचना</string>
+    <string name="settings_profile_watcher_desc">त्वरित रोकें/फिर शुरू करें और बैच फ़्रीज़ नियंत्रणों के लिए एक स्थायी सूचना रखें।</string>
+    <string name="settings_profile_lifecycle">वर्क प्रोफ़ाइल जीवनचक्र</string>
+    <string name="settings_export_backup">सेटिंग्स निर्यात करें (JSON)</string>
+    <string name="settings_export_backup_desc">Work Alcove सेटिंग्स और ऑटो फ़्रीज़ सूची को JSON फ़ाइल में सहेजें।</string>
+    <string name="settings_import_backup">सेटिंग्स आयात करें (JSON)</string>
+    <string name="settings_import_backup_desc">JSON बैकअप से Work Alcove सेटिंग्स और ऑटो फ़्रीज़ सूची पुनर्स्थापित करें।</string>
+    <string name="settings_export_success">सेटिंग्स निर्यात की गईं।</string>
+    <string name="settings_export_failed">सेटिंग्स निर्यात नहीं की जा सकीं।</string>
+    <string name="settings_import_success">सेटिंग्स पुनर्स्थापित की गईं।</string>
+    <string name="settings_import_failed">सेटिंग्स बैकअप फ़ाइल पढ़ी नहीं जा सकी।</string>
+    <string name="settings_rename_work_profile">वर्क प्रोफ़ाइल का नाम बदलें</string>
+    <string name="rename_work_profile_success">वर्क प्रोफ़ाइल का नाम अपडेट किया गया।</string>
+    <string name="settings_repair_work_profile">वर्क प्रोफ़ाइल सुधारें</string>
+    <string name="settings_repair_work_profile_desc">किसी भी ऐप या डेटा को हटाए बिना क्रॉस-प्रोफ़ाइल नीतियों और प्रतिबंधों को पुनः लागू करें।</string>
+    <string name="repair_work_profile_success">वर्क प्रोफ़ाइल नीतियाँ पुनः लागू की गईं।</string>
+    <string name="repair_work_profile_failed">वर्क प्रोफ़ाइल सुधारी नहीं जा सकी।</string>
+    <string name="settings_destroy_work_profile">वर्क प्रोफ़ाइल नष्ट करें</string>
+    <string name="settings_destroy_work_profile_desc">वर्क प्रोफ़ाइल को स्थायी रूप से हटाएँ और उसके भीतर मौजूद सभी ऐप्स और डेटा को मिटा दें।</string>
+    <string name="destroy_work_profile_warning">यह पूरी वर्क प्रोफ़ाइल और उसके अंदर मौजूद सभी ऐप्स और डेटा को स्थायी रूप से हटा देगा। व्यक्तिगत प्रोफ़ाइल के ऐप्स और फ़ाइलें प्रभावित नहीं होंगी।</string>
+    <string name="destroy_work_profile_confirm_title">क्या आप निश्चित हैं?</string>
+    <string name="destroy_work_profile_confirm_message">यह क्रिया पूर्ववत नहीं की जा सकती। क्या वर्क प्रोफ़ाइल को नष्ट करने के साथ आगे बढ़ें?</string>
+    <string name="destroy_work_profile_action">नष्ट करें</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">वर्क ऐप्स को फ़्रीज़ और अनफ़्रीज़ करें</string>
+    <string name="perm_api_freeze_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को फ़्रीज़ और अनफ़्रीज़ करने की अनुमति देता है।</string>
+    <string name="perm_api_launch_label">वर्क ऐप्स चलाएँ</string>
+    <string name="perm_api_launch_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को अनफ़्रीज़ करने और चलाने की अनुमति देता है।</string>
+    <string name="perm_api_suspend_label">वर्क ऐप्स को निलंबित और बहाल करें</string>
+    <string name="perm_api_suspend_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को रोकने या फिर से शुरू करने की अनुमति देता है।</string>
+</resources>

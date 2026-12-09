@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">वर्क प्रोफ़ाइल माइग्रेट करें</string>
+    <string name="migration_use_personal">वहाँ फ़ाइलें सहेजने के लिए अपनी व्यक्तिगत प्रोफ़ाइल में Work Alcove खोलें।</string>
+    <string name="migration_intro">Shelter, Island, Insular या किसी अन्य प्रबंधक से स्विच करने के लिए इस गाइड का उपयोग करें। उन वर्क ऐप्स की सूची बनाएँ जिन्हें आप पुनः इंस्टॉल करना चाहते हैं। पुरानी प्रोफ़ाइल हटाने से पहले प्रत्येक ऐप के स्वयं के निर्यात या सिंक का उपयोग करें। साइन-इन और निजी ऐप डेटा के लिए उस ऐप से बैकअप या सिंक की आवश्यकता होती है।</string>
+    <string name="migration_checklist">पुनः इंस्टॉल करने के लिए ऐप्स</string>
+    <string name="migration_export_help">यदि फ़ाइलें पिकर में दिखाई दें तो अपनी पुरानी वर्क प्रोफ़ाइल से चुनें। अन्यथा, पहले उन्हें व्यक्तिगत प्रोफ़ाइल में कॉपी करने के लिए अपने पुराने प्रबंधक के File Shuttle या शेयर विकल्प का उपयोग करें। Work Alcove अपने व्यक्तिगत ऐप स्टोरेज में एक कॉपी सहेजता और सत्यापित करता है। अपनी फ़ाइलें पुनर्स्थापित करने तक Work Alcove को इंस्टॉल रखें।</string>
+    <string name="migration_backup">चयनित फ़ाइलों का बैकअप लें</string>
+    <string name="migration_copying">फ़ाइलें कॉपी और सत्यापित की जा रही हैं…</string>
+    <string name="migration_verified">सत्यापित फ़ाइलें: %1$d</string>
+    <string name="migration_failed">सत्यापित नहीं हो सकीं: %1$s</string>
+    <string name="migration_no_files">अभी तक किसी फ़ाइल का बैकअप नहीं लिया गया है।</string>
+    <string name="migration_saved_files">इस फ़ोन पर सहेजी गई:\n%1$s</string>
+    <string name="migration_remove_help">यदि कोई महत्वपूर्ण निर्यात छूट गया हो तो पुरानी प्रोफ़ाइल को बनाए रखें। Android सेटिंग्स में इसे हटाने से इसके स्थानीय ऐप्स, खाते और फ़ाइलें स्थायी रूप से मिट जाती हैं।</string>
+    <string name="migration_settings">Android सेटिंग्स खोलें</string>
+    <string name="migration_restore_help">Work Alcove की वर्क प्रोफ़ाइल सेट करने के बाद, अपनी चेकलिस्ट के ऐप्स पुनः इंस्टॉल करें और साइन इन करें। File Shuttle सक्षम करें और वर्क फ़ोल्डर चुनने के लिए फ़ाइलें पुनर्स्थापित करें का उपयोग करें। Calendar की वर्क कॉपी से Google Calendar को पुनः कनेक्ट करें।</string>
+    <string name="migration_restore">फ़ाइलें पुनर्स्थापित करें</string>
+    <string name="migration_scan_apps">मौजूदा वर्क प्रोफ़ाइल ऐप्स स्कैन करें</string>
+    <string name="migration_scan_no_profile">इस डिवाइस पर कोई मौजूदा वर्क प्रोफ़ाइल नहीं मिली।</string>
+    <string name="migration_scan_found">मौजूदा वर्क प्रोफ़ाइल में %1$d ऐप मिले। किसी भी फ़्रीज़ किए गए ऐप को शामिल करने के लिए पहले उन्हें अपने पुराने प्रबंधक में अनफ़्रीज़ करें।</string>
+    <string name="migration_scan_empty">मौजूदा वर्क प्रोफ़ाइल में कोई यूज़र ऐप नहीं मिला।</string>
+    <string name="migration_reclone_apps">स्कैन किए गए ऐप्स पुनः क्लोन करें</string>
+    <string name="migration_reclone_not_ready">ऐप्स पुनः क्लोन करने से पहले Work Alcove की वर्क प्रोफ़ाइल सेट करें।</string>
+    <string name="migration_reclone_none_scanned">वन-टैप री-क्लोन का उपयोग करने के लिए पुरानी वर्क प्रोफ़ाइल हटाने से पहले उसके ऐप्स स्कैन करें।</string>
+    <string name="migration_reclone_dialog_title">माइग्रेट किए गए ऐप्स पुनः क्लोन करें</string>
+    <string name="migration_reclone_plan_cloneable">व्यक्तिगत से क्लोन के लिए तैयार: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove में पहले से मौजूद: %1$d</string>
+    <string name="migration_reclone_plan_manual">स्टोर या APK से मैन्युअल रूप से इंस्टॉल करें (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d ऐप क्लोन करें</string>
+    <string name="migration_reclone_done">Work Alcove में %2$d में से %1$d ऐप क्लोन किए गए।</string>
+    <string name="migration_done">पूर्ण</string>
+</resources>

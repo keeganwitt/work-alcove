@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">انتقال پروفایل کاری</string>
+    <string name="migration_use_personal">برای ذخیره فایل‌ها در پروفایل شخصی، Work Alcove را در پروفایل شخصی باز کنید.</string>
+    <string name="migration_intro">از این راهنما برای جابه‌جایی از Shelter، Island، Insular یا یک مدیر دیگر استفاده کنید. برنامه‌های کاری را که می‌خواهید دوباره نصب کنید فهرست نمایید. پیش از حذف پروفایل قدیمی، از قابلیت خروجی یا همگام‌سازی خود هر برنامه استفاده کنید. ورود به حساب‌ها و داده‌های خصوصی برنامه نیازمند پشتیبان‌گیری یا همگام‌سازی از همان برنامه است.</string>
+    <string name="migration_checklist">برنامه‌ها برای نصب مجدد</string>
+    <string name="migration_export_help">اگر فایل‌های پروفایل کاری قدیمی شما در انتخابگر نمایان شدند، آن‌ها را انتخاب کنید. در غیر این صورت، ابتدا از شاتل فایل یا گزینه اشتراک‌گذاری مدیر قدیمی خود برای کپی آن‌ها به پروفایل شخصی استفاده کنید. Work Alcove یک نسخه را در حافظه برنامه شخصی خود ذخیره و راستی‌آزمایی می‌کند. تا زمان بازیابی فایل‌ها، Work Alcove را نصب‌شده نگه دارید.</string>
+    <string name="migration_backup">پشتیبان‌گیری از فایل‌های انتخاب‌شده</string>
+    <string name="migration_copying">در حال کپی و راستی‌آزمایی فایل‌ها…</string>
+    <string name="migration_verified">فایل‌های راستی‌آزمایی‌شده: %1$d</string>
+    <string name="migration_failed">راستی‌آزمایی ممکن نشد: %1$s</string>
+    <string name="migration_no_files">هنوز از هیچ فایلی پشتیبان‌گیری نشده است.</string>
+    <string name="migration_saved_files">ذخیره‌شده روی این گوشی:\n%1$s</string>
+    <string name="migration_remove_help">اگر خروجی مهمی جا مانده است، پروفایل قدیمی را نگه دارید. حذف آن در تنظیمات اندروید، برنامه‌های محلی، حساب‌ها و فایل‌های آن را برای همیشه پاک می‌کند.</string>
+    <string name="migration_settings">باز کردن تنظیمات اندروید</string>
+    <string name="migration_restore_help">پس از راه‌اندازی پروفایل کاری Work Alcove، برنامه‌های موجود در فهرست خود را دوباره نصب کرده و وارد حساب شوید. شاتل فایل را فعال کنید و از «بازیابی فایل‌ها» برای انتخاب یک پوشه کاری استفاده نمایید. Google Calendar را از نسخه کاری برنامه تقویم دوباره متصل کنید.</string>
+    <string name="migration_restore">بازیابی فایل‌ها</string>
+    <string name="migration_scan_apps">اسکن برنامه‌های پروفایل کاری موجود</string>
+    <string name="migration_scan_no_profile">هیچ پروفایل کاری موجودی روی این دستگاه یافت نشد.</string>
+    <string name="migration_scan_found">%1$d برنامه در پروفایل کاری موجود یافت شد. برای گنجاندن برنامه‌های منجمد، ابتدا آن‌ها را در مدیر قدیمی خود رفع انجماد کنید.</string>
+    <string name="migration_scan_empty">هیچ برنامه کاربری در پروفایل کاری موجود یافت نشد.</string>
+    <string name="migration_reclone_apps">همسان‌سازی مجدد برنامه‌های اسکن‌شده</string>
+    <string name="migration_reclone_not_ready">پیش از همسان‌سازی مجدد برنامه‌ها، ابتدا پروفایل کاری Work Alcove را راه‌اندازی کنید.</string>
+    <string name="migration_reclone_none_scanned">برای استفاده از همسان‌سازی مجدد با یک ضربه، پیش از حذف پروفایل کاری قدیمی، برنامه‌های آن را اسکن کنید.</string>
+    <string name="migration_reclone_dialog_title">همسان‌سازی مجدد برنامه‌های منتقل‌شده</string>
+    <string name="migration_reclone_plan_cloneable">آماده همسان‌سازی از پروفایل شخصی: %1$d</string>
+    <string name="migration_reclone_plan_already">هم‌اکنون در Work Alcove موجود است: %1$d</string>
+    <string name="migration_reclone_plan_manual">نصب دستی از فروشگاه یا APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">همسان‌سازی %1$d برنامه</string>
+    <string name="migration_reclone_done">%1$d از %2$d برنامه در Work Alcove همسان‌سازی شد.</string>
+    <string name="migration_done">انجام شد</string>
+</resources>

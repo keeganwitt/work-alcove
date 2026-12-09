@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">Bumalik</string>
+    <string name="setup_wizard_next">Susunod</string>
+    <string name="first_run_alert_cancel">Paalam</string>
+    <string name="first_run_alert_continue">Magpatuloy</string>
+    <string name="device_admin_desc">Serbisyo ng Paghihiwalay ng App</string>
+    <string name="payment_stub_description">Stub ng Serbisyo ng Pagbabayad (HUWAG GAMITIN)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Maligayang pagdating sa Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Ang Work Alcove ay isang app na tumutulong sa iyong magpatakbo ng ibang mga app sa isang nakahiwalay na profile gamit ang feature na <b>Work Profile</b> ng Android.\n\nI-tap ang \"Susunod\", at bibigyan ka namin ng karagdagang impormasyon tungkol sa Work Alcove at gagabayan ka sa proseso ng pag-setup.\n\nIminumungkahi naming basahin nang mabuti ang lahat ng sumusunod na pahina.</string>
+    <string name="setup_wizard_permissions">Tungkol sa mga pahintulot</string>
+    <string name="setup_wizard_permissions_text">Magiging <b>profile manager</b> ang Work Alcove para sa profile sa trabaho na ginawa nito. Binibigyan ito nito ng kontrol sa loob ng profile sa trabaho nang hindi naaapektuhan ang iyong personal na profile.\n\nAng mga opsyonal na feature tulad ng File Shuttle o Laktawan ang mga Foreground App ay hihingi lamang ng dagdag na pahintulot kapag binuksan mo ang mga ito.</string>
+    <string name="setup_wizard_compatibility">Pagkatugma</string>
+    <string name="setup_wizard_compatibility_text">Umaasa ang Work Alcove sa mga built-in na Work Profile API ng Android. Pinakamahusay itong gumagana sa AOSP, Pixel, at mga karaniwang custom ROM; ang mga ROM ng vendor na may mabibigat na pagbabago ay maaaring maglimita o makasira sa paggana ng profile sa trabaho.\n\nUpang i-uninstall ang Work Alcove sa ibang pagkakataon, alisin muna ang profile sa trabaho sa Mga Setting ng Android (o Mga Setting → Wasakin ang profile sa trabaho).</string>
+    <string name="setup_wizard_ready">I-setup ang profile sa trabaho</string>
+    <string name="setup_help">Tulong sa pag-setup</string>
+    <string name="help_title">Tulong</string>
+    <string name="help_topics">Lahat ng paksa</string>
+    <string name="help_work_apps_title">Pag-clone ng mga app</string>
+    <string name="help_work_apps_text">Sa tab na <b>Pangunahin</b>, mag-tap ng app at piliin ang <b>I-clone sa profile sa trabaho</b>. Buksan ang kopyang pang-trabaho mula sa tab na <b>Profile sa trabaho</b> o hanapin ang badge na briefcase nito sa iyong launcher.\n\nAng kopyang pang-trabaho ay may sariling data ng app at pag-sign in. I-setup ito gamit ang account na gusto mong gamitin sa profile na iyon.</string>
+    <string name="help_freezing_title">Pag-freeze &amp; pag-suspend ng mga app</string>
+    <string name="help_freezing_text">Itinatago ng <b>I-freeze</b> ang isang app sa trabaho at ganap na hinaharangan ang aktibidad nito sa background habang pinapanatili ang data nito. Piliin ang <b>I-unfreeze</b> o <b>I-unfreeze at Ilunsad</b> upang magamit itong muli.\n\nPinapahinto ng <b>I-suspend</b> ang isang app sa trabaho at pinapatahimik ang mga notification nito habang nananatiling nakikita ang icon nito (naka-grey out).\n\nFini-freeze ng <b>Awtomatikong I-freeze</b> ang mga minarkahang app pagkatapos mag-lock ng screen kapag binuksan mula sa Work Alcove o sa shortcut na <b>I-unfreeze at Ilunsad</b>. I-enable ang <b>App Watcher</b> sa Mga Setting para sa mabilisang notification upang i-freeze ang aktibong app o bawiin ang mga pinangangasiwaang pahintulot nito.</string>
+    <string name="help_files_title">Mga file sa pagitan ng mga profile</string>
+    <string name="help_files_text">Kinokopya ng <b>Magpadala ng mga file sa profile sa trabaho</b> (sa menu) ang mga napiling personal na file sa Work <b>Downloads/Work Alcove</b> nang hindi nangangailangan ng mga espesyal na pahintulot.\n\nPinapayagan ng <b>Tagapili ng file</b> (sa Mga Setting) ang mga app na magbukas ng mga indibidwal na file na pipiliin mo mula sa kabilang profile.\n\nPinapayagan ka ng <b>File Shuttle</b> (sa Mga Setting) na mag-browse at magkopya ng mga file sa magkabilang direksyon sa loob ng Android Files pagkatapos magbigay ng mga pahintulot sa storage at overlay sa parehong kopya ng Work Alcove.</string>
+    <string name="help_privacy_title">Privacy &amp; seguridad</string>
+    <string name="help_privacy_text">Hinahayaan ka ng <b>Pangangasiwa ng pahintulot</b> na sapilitang tanggihan ang mga pangkalahatang pahintulot (Telepono, SMS, Lokasyon, Storage) para sa mga app sa trabaho o sabay-sabay na bawiin ang mga ito para sa lahat ng app ng user.\n\nNililimitahan ng <b>ADB Secure</b> at <b>Harangan ang paglilipat ng file sa USB</b> ang debugging at access sa USB kung sinusuportahan, at nangangailangan ang <b>Kumpirmasyon sa seguridad</b> ng PIN o biometrics ng iyong device bago i-off ang mga proteksyon.\n\nGamitin ang <b>I-filter ang mga app</b> sa menu upang makita kung aling mga app ang humihingi ng <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, o gumagamit ng Scoped Storage.</string>
+    <string name="help_calendar_title">Mga personal na kalendaryo</string>
+    <string name="help_calendar_text">Upang makita ang mga personal na kalendaryo sa kopyang pang-trabaho ng Google Calendar, i-install ang Calendar sa parehong profile. Sa tab na <b>Profile sa trabaho</b> ng Work Alcove, i-tap ang Calendar at i-enable ang <b>Payagan ang mga Kahilingan ng Konektadong App</b>.\n\nBuksan ang Calendar na may badge na briefcase at pumunta sa <b>Mga Setting → Mga personal na kalendaryo</b>. Piliin ang <b>Ikonekta ang mga app na ito</b> at sundin ang mga prompt ng Android. Nakadepende ang opsyon sa iyong Calendar app at account.</string>
+    <string name="setup_wizard_ready_text">Kapag na-tap mo ang \"Susunod,\" hihilingin sa iyo ng Android na mag-setup ng profile sa trabaho.\n\nKung binanggit ng Android ang isang <b>IT administrator</b> habang nagse-setup, ang ibig sabihin nito ay ang Work Alcove. Ikaw ang magpapasya kung paano gagamitin ang profile, at pinamamahalaan ito ng Work Alcove para sa iyo.</string>
+    <string name="setup_wizard_please_wait">Pakihintay…</string>
+    <string name="setup_wizard_please_wait_text">Sinusubukan naming simulan ang Profile sa Trabaho at i-setup ang Work Alcove sa iyong device.</string>
+    <string name="setup_wizard_failed">Nabigo ang pag-setup</string>
+    <string name="setup_wizard_failed_text">Hindi namin nai-setup ang Work Alcove.\n\nKung mayroon nang profile sa trabaho ang device na ito mula sa Work Alcove o sa ibang app ng pamamahala, alisin muna ito sa Mga Setting bago subukang muli. Sa mga custom ROM, maaari ring mabigo ang pag-setup kapag nawawala ang system provisioning role holder o mga kaugnay na bahagi ng pag-setup. I-tap ang Kopyahin ang mga detalye upang mangolekta ng impormasyon ng device at provisioning-handler. Isama ito, at ang provisioning logcat kung mayroon, kapag nag-uulat ng problema.\n\nI-tap ang OK upang lumabas.</string>
+    <string name="setup_copy_diagnostics">Kopyahin ang mga detalye</string>
+    <string name="setup_diagnostics_copied">Nakopya ang mga detalye ng provisioning.</string>
+    <string name="setup_wizard_action_required">Kailangan ng aksyon</string>
+    <string name="setup_wizard_action_required_text">Dapat ay nakakakita ka na ngayon ng notification mula sa Work Alcove. <b>Paki-tap ang notification na iyon</b> upang tapusin ang proseso ng pag-setup.\n\nKung hindi mo nakikita ang notification, tiyaking wala sa Do Not Disturb mode ang iyong device at subukang hilahin pababa ang notification center.\n\nUpang i-reset ang Work Alcove at magsimulang muli, maaari mong i-clear ang data ng Work Alcove sa Mga Setting.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Mahalaga</string>
+    <string name="service_title">Serbisyo ng Work Alcove</string>
+    <string name="service_desc">Tumatakbo na ang Work Alcove &#8230;</string>
+    <string name="service_auto_freeze_title">Nakabinbin ang awtomatikong pag-freeze</string>
+    <string name="service_auto_freeze_desc">Ang mga napiling app ay nakapila upang i-freeze pagkatapos mag-off ang screen.</string>
+    <string name="service_auto_freeze_now">I-freeze Ngayon</string>
+    <string name="app_installing">Nag-i-install…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Pangunahin</string>
+    <string name="fragment_profile_work">Profile sa trabaho</string>
+    <string name="list_item_disabled">[Naka-freeze] %s</string>
+    <string name="batch_operation">Sabayang operasyon</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">I-clone sa profile sa trabaho</string>
+    <string name="clone_to_main_profile">I-clone sa Pangunahing Profile</string>
+    <string name="uninstall_app">I-uninstall</string>
+    <string name="freeze_app">I-freeze</string>
+    <string name="freeze_app_action">I-freeze (itago at ihinto)</string>
+    <string name="unfreeze_app">I-unfreeze</string>
+    <string name="launch">Ilunsad</string>
+    <string name="create_unfreeze_shortcut">Gumawa ng Shortcut sa Pag-unfreeze at/o Paglunsad</string>
+    <string name="unfreeze_and_launch">I-unfreeze at Ilunsad</string>
+    <string name="auto_freeze">Awtomatikong I-freeze</string>
+    <string name="allow_cross_profile_widgets">Payagan ang mga Widget sa Pangunahing Profile</string>
+    <string name="allow_cross_profile_interaction">Payagan ang mga Kahilingan ng Konektadong App</string>
+    <string name="manage_app_restrictions">Pamahalaan ang mga paghihigpit ng app</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Maghanap</string>
+    <string name="freeze_all">Sabayang I-freeze</string>
+    <string name="create_freeze_all_shortcut">Gumawa ng Shortcut sa Sabayang Pag-freeze</string>
+    <string name="freeze_all_shortcut">I-freeze</string>
+    <string name="install_app_to_profile">Mag-install ng APK sa profile sa trabaho</string>
+    <string name="install_app_to_profile_success">Natapos ang pag-install ng app sa profile sa trabaho.</string>
+    <string name="show_all">Ipakita Lahat ng App</string>
+    <string name="show_all_warning">Ang pagmamanipula ng mga app na nakatago sa listahan ay maaaring magdulot ng pag-crash at lahat ng uri ng hindi inaasahang paggana. Gayunpaman, maaaring maging kapaki-pakinabang ang feature na ito kapag hindi ine-enable ng mga may sirang vendor-customized ROM ang lahat ng kinakailangang system app sa profile sa trabaho bilang default. Kung magpapatuloy ka, nasa sarili mong pananagutan ito.</string>
+    <string name="documents_ui">Buksan ang UI ng Mga Dokumento</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Mga Setting</string>
+    <string name="settings_interaction">Interaksyon</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Mag-browse at magkopya ng mga file sa pagitan ng mga profile sa Android Files.</string>
+    <string name="file_shuttle_setup_title">I-setup ang File Shuttle</string>
+    <string name="file_shuttle_setup_help">Ibigay ang parehong pahintulot para sa Work Alcove at sa kopyang may badge na briefcase nito. Bumalik dito pagkatapos ng bawat pagbabago.</string>
+    <string name="file_shuttle_setup_files">Access sa lahat ng file</string>
+    <string name="file_shuttle_setup_overlay">Ipakita sa ibabaw ng ibang mga app</string>
+    <string name="file_shuttle_setup_files_settings">Pamahalaan ang access sa lahat ng file</string>
+    <string name="file_shuttle_setup_overlay_settings">Pamahalaan ang pagpapakita sa ibabaw ng ibang mga app</string>
+    <string name="file_shuttle_setup_profile_status">Personal · %1$s\nTrabaho · %2$s</string>
+    <string name="file_shuttle_setup_granted">Ibinigay</string>
+    <string name="file_shuttle_setup_needed">Kailangan</string>
+    <string name="file_shuttle_setup_unavailable">Hindi available</string>
+    <string name="file_shuttle_setup_settings_unavailable">Hindi mabuksan ang pahintulot na ito sa Mga Setting ng Android.</string>
+    <string name="settings_cross_profile_picker">Tagapili ng file</string>
+    <string name="settings_cross_profile_picker_desc">Payagan ang mga app na magbukas ng mga indibidwal na file na pipiliin mo mula sa kabilang profile.</string>
+    <string name="managed_restrictions_title">Mga pinamamahalaang paghihigpit: %1$s</string>
+    <string name="managed_restrictions_none">Hindi naglalathala ang app na ito ng mga nae-edit na pinamamahalaang paghihigpit.</string>
+    <string name="managed_restrictions_unsupported">Gumagamit ang paghihigpit na ito ng nested format na hindi pa kayang i-edit ng Work Alcove.</string>
+    <string name="managed_restrictions_saved">Na-save ang mga pinamamahalaang paghihigpit ng app.</string>
+    <string name="managed_restrictions_save_failed">Hindi ma-save ang mga paghihigpit na ito ng app.</string>
+    <string name="managed_restrictions_load_failed">Hindi ma-load ang mga pinamamahalaang paghihigpit para sa app na ito.</string>
+    <string name="managed_restrictions_enabled">Naka-on</string>
+    <string name="managed_restrictions_disabled">Naka-off</string>
+    <string name="settings_block_contacts_searching">Harangan ang Paghahanap ng mga Contact</string>
+    <string name="settings_block_contacts_searching_desc">Tanggihan ang access mula sa pangunahing profile patungo sa mga contact sa loob ng profile sa trabaho.</string>
+    <string name="settings_payment_stub">Stub ng Serbisyo ng Pagbabayad</string>
+    <string name="settings_payment_stub_desc">Mag-enable ng pekeng serbisyo ng pagbabayad ng NFC sa pangunahing profile, upang ma-enable ang opsyong \"contactless payments\" sa ilalim ng Mga Setting - NFC at mapayagan kang pumili ng app sa pagbabayad sa loob ng profile sa trabaho. Nilulutas nito ang isang bug sa Android na pumipigil sa pagpili ng app sa pagbabayad sa loob ng profile sa trabaho kung walang available sa pangunahing profile.</string>
+    <string name="settings_services">Mga Serbisyo</string>
+    <string name="settings_auto_freeze_service">Serbisyo ng Awtomatikong Pag-freeze</string>
+    <string name="settings_auto_freeze_service_desc">Pagkatapos mag-off ang screen, i-freeze ang mga app na minarkahang Awtomatikong I-freeze na binuksan mo mula sa Work Alcove o sa shortcut na I-unfreeze at Ilunsad.</string>
+    <string name="settings_auto_freeze_delay">Pagkaantala ng Awtomatikong Pag-freeze</string>
+    <string name="settings_dont_freeze_foreground">Laktawan ang mga Foreground App</string>
+    <string name="settings_dont_freeze_foreground_desc">HUWAG i-freeze ang mga foreground app (na may nakikitang aktibidad) kapag ni-lock mo ang iyong screen. Maaaring maging kapaki-pakinabang ito para sa mga app tulad ng mga music player, ngunit kakailanganin mong manu-manong i-freeze ang mga ito sa pamamagitan ng \"Shortcut sa Sabayang Pag-freeze\" pagkatapos.</string>
+    <string name="settings_about">Tungkol sa</string>
+    <string name="settings_version">Bersyon</string>
+    <string name="settings_source_code">Source code</string>
+    <string name="settings_translate">Isalin</string>
+    <string name="settings_bug_report">Ulat ng Bug / Issue Tracker</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Kumpleto na ang pag-setup ng Work Alcove. Nire-restart na ngayon ang Work Alcove. Kung hindi awtomatikong nagsimula ang Work Alcove, maaari mo itong ilunsad muli mula sa iyong launcher.</string>
+    <string name="work_profile_not_found">Hindi nahanap ang profile sa trabaho. Paki-restart ang app upang muling i-provision ang profile.</string>
+    <string name="work_mode_disabled">Mukhang na-disable mo ang Work Mode habang sinisimulan ang Work Alcove. Kung na-enable mo na ito ngayon, pakisimulan muli ang Work Alcove.</string>
+    <string name="work_profile_connection_failed">Hindi makakonekta ang Work Alcove sa profile sa trabaho. Kung naka-pause ang mga app sa trabaho, i-on ang mga ito at subukang muli.</string>
+    <string name="work_profile_connection_retry">Subukang muli</string>
+    <string name="clone_success">Matagumpay na na-clone ang app na \"%s\"</string>
+    <string name="uninstall_success">Matagumpay na na-uninstall ang app na \"%s\"</string>
+    <string name="freeze_success">Matagumpay na na-freeze ang app na \"%s\"</string>
+    <string name="unfreeze_success">Matagumpay na na-unfreeze ang app na \"%s\"</string>
+    <string name="clone_fail_system_app">Hindi ma-clone ang mga system app sa profile na walang kontrol ang Work Alcove.</string>
+    <string name="uninstall_fail_system_app">Hindi ma-uninstall ang mga system app sa profile na walang kontrol ang Work Alcove.</string>
+    <string name="app_operation_cancelled">Kinansela o hindi masimulan ang operasyon ng app. Pakisubukang muli.</string>
+    <string name="unsupported_launcher">Hindi makapagdagdag ng mga shortcut sa iyong launcher. Pakikontak ang developer para sa karagdagang impormasyon.</string>
+    <string name="freeze_all_success">Matagumpay na na-freeze ang lahat ng app sa listahan ng \"Awtomatikong I-freeze\".</string>
+    <string name="request_usage_stats">Kailangan ng Work Alcove ang pahintulot sa <b>Usage Stats</b> upang magawa ito. Paki-enable ang pahintulot para sa <b>PAREHONG</b> Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\". Ang hindi paggawa nito ay magdudulot na hindi gumana nang maayos ang feature na ito.</string>
+    <string name="launch_app_fail">Hindi mailunsad ang app na %s dahil wala itong GUI.</string>
+    <string name="request_storage_manager">Kailangan ng Work Alcove ng access sa <b>Lahat ng File</b> para sa File Shuttle. Paki-enable ang pahintulot para sa <b>PAREHONG</b> (Personal / Trabaho) Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\".</string>
+    <string name="request_system_alert">Kailangan ng Work Alcove na <b>Gumuhit sa Ibabaw ng Ibang mga App</b> upang gumana nang maayos ang File Shuttle. Paki-enable ang pahintulot para sa <b>PAREHONG</b> (Personal / Trabaho) Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\". Ginagamit ang pahintulot na ito upang simulan ang mga serbisyo ng File Shuttle sa background.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Ang pag-clone ng mga non-system app sa ibang profile ay kasalukuyang hindi posible sa MIUI. Paki-clone ang app store ng iyong system (hal. <b>Play Store</b>) sa kabilang profile at pagkatapos ay mag-install ng mga app mula roon.</string>
+    <string name="continue_anyway">Magpatuloy pa rin</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d min</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Status ng profile sa trabaho, mabilisang access sa Work Alcove, at aksyong I-freeze Lahat.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Sinusuri ang profile…</string>
+    <string name="widget_work_profile_open_button">Buksan</string>
+    <string name="widget_work_profile_freeze_button">I-freeze</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d ang napili</item>
+        <item quantity="other">%1$d / %2$d ang napili</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Maligayang pagdating sa Work Alcove</string>
+    <string name="welcome_alcove_intro">Mag-setup ng hiwalay na profile sa trabaho ng Android para sa iyong mga app at file.</string>
+    <string name="welcome_alcove_setup">I-setup ang profile sa trabaho</string>
+    <string name="work_widget_setup_required">Kailangan ang pag-setup ng profile sa trabaho</string>
+    <string name="work_widget_paused">Naka-pause ang profile sa trabaho</string>
+    <string name="work_widget_app_counts">%1$d aktibo · %2$d naka-freeze</string>
+    <string name="work_widget_auto_freeze_count">Aktibo · %1$d awtomatikong i-freeze</string>
+    <string name="work_widget_active">Aktibo ang profile sa trabaho</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Naka-suspend] %s</string>
+    <string name="suspend_app">I-suspend (ipahinto nang hindi itinatago)</string>
+    <string name="unsuspend_app">I-unsuspend</string>
+    <string name="suspend_success">Na-suspend ang app na \"%s\"</string>
+    <string name="unsuspend_success">Na-unsuspend ang app na \"%s\"</string>
+    <string name="open_app_info">Impormasyon ng app</string>
+    <string name="batch_freeze_selected">I-freeze ang napili</string>
+    <string name="batch_unfreeze_selected">I-unfreeze ang napili</string>
+    <string name="batch_uninstall_selected">I-uninstall ang napili</string>
+    <string name="batch_freeze_done">Na-freeze ang %d (na) app</string>
+    <string name="batch_unfreeze_done">Na-unfreeze ang %d (na) app</string>
+    <string name="batch_uninstall_none">Walang naaalis na app ng user ang napili</string>
+    <string name="menu_filter">I-filter ang mga app</string>
+    <string name="filter_all_apps">Lahat ng app</string>
+    <string name="filter_frozen">Naka-freeze</string>
+    <string name="filter_suspended">Naka-suspend</string>
+    <string name="filter_query_all_packages">Nakikita ang ibang mga app (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Access sa lahat ng file (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Na-clone</string>
+    <string name="app_badge_work_only">Trabaho lang</string>
+    <string name="app_badge_critical">Kritikal</string>
+    <string name="app_badge_query_all">Lahat ng app</string>
+    <string name="app_badge_all_files">Lahat ng file</string>
+    <string name="critical_component_warning_title">Kritikal na bahagi ng system</string>
+    <string name="critical_component_warning_message">Kritikal ang package na ito para sa Android o sa ibang mga app sa loob ng profile sa trabaho. Ang pag-freeze o pag-suspend nito ay maaaring magdulot ng kawalang-tatag. Magpatuloy pa rin?</string>
+    <string name="critical_component_recovery_title">Mga naka-disable na kritikal na bahagi</string>
+    <string name="critical_component_recovery_message">Naka-freeze o naka-suspend ang mga kritikal na bahagi ng system sa iyong profile sa trabaho: %s. I-enable muli ang mga ito upang maiwasan ang mga aberya?</string>
+    <string name="critical_component_recovery_action">I-enable muli</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">I-pause / ipagpatuloy ang profile sa trabaho</string>
+    <string name="quiet_mode_settings_hint">I-toggle ang switch ng profile sa trabaho sa Mga Setting ng Android (nililimitahan ng Android ang direktang pag-toggle sa default na launcher).</string>
+    <string name="send_files_to_work">Magpadala ng mga file sa profile sa trabaho</string>
+    <string name="send_files_to_work_success">Nakopya ang %d (na) file sa Work Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">Nakopya ang %1$d sa %2$d (na) file sa Work Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Payagan ang \"Mag-install ng mga hindi kilalang app\" para sa Work Alcove sa profile sa trabaho kung nabigo ang pag-install.</string>
+    <string name="app_watcher_channel_name">App Watcher</string>
+    <string name="app_watcher_notification_title">Aktibo ang %s</string>
+    <string name="app_watcher_notification_desc">I-tap upang i-freeze o bawiin ang mga pinangangasiwaang pahintulot.</string>
+    <string name="app_watcher_revoke_action">Bawiin ang mga pahintulot</string>
+    <string name="app_watcher_permissions_revoked">Binawi ang mga pinangangasiwaang pahintulot.</string>
+    <string name="profile_watcher_channel_name">Mga Mabilisang Kontrol ng Profile sa Trabaho</string>
+    <string name="profile_watcher_notification_desc">Mabilisang access upang i-pause/ipagpatuloy o i-freeze ang mga app sa trabaho.</string>
+    <string name="profile_watcher_pause_action">I-pause ang profile</string>
+    <string name="profile_watcher_resume_action">Ipagpatuloy ang profile</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Mga kinakailangang pahintulot</string>
+    <string name="settings_perm_install_unknown">Mag-install ng mga hindi kilalang app</string>
+    <string name="settings_perm_notifications">Mga Notification</string>
+    <string name="settings_perm_hyperos_start_apps">Magsimula ng ibang mga app (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">I-tap upang i-configure ang mga pahintulot sa pagsisimula sa background sa mga device na Xiaomi.</string>
+    <string name="perm_status_allowed">Pinapayagan</string>
+    <string name="perm_status_needed">Hindi pinapayagan · I-tap upang i-configure</string>
+    <string name="settings_image_capture_provider">Tagapagbigay ng pagkuha ng larawan</string>
+    <string name="settings_image_capture_provider_default">Default ng system</string>
+    <string name="settings_shortcut_prefix">Prefix ng shortcut sa paglunsad</string>
+    <string name="settings_shortcut_prefix_none">Wala</string>
+    <string name="settings_shortcut_prefix_hint">hal. Trabaho &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Idinadagdag sa unahan ng mga naka-pin na shortcut sa paglunsad (o habang naka-freeze lamang kapag naka-enable ang Mga dynamic na label ng shortcut).</string>
+    <string name="settings_dynamic_shortcut_labels">Mga dynamic na label ng shortcut</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Idagdag ang prefix (default ❄) sa mga label ng naka-pin na shortcut habang naka-freeze at alisin ito kapag na-unfreeze.</string>
+    <string name="shortcut_label_dialog_title">Pangalan ng shortcut</string>
+    <string name="shortcut_label_dialog_message">I-customize ang pangunahing label para sa shortcut na ito sa home screen.</string>
+    <string name="settings_security_privacy">Seguridad &amp; privacy</string>
+    <string name="settings_permission_supervision">Pangangasiwa ng pahintulot</string>
+    <string name="settings_permission_supervision_desc">Sapilitang tanggihan ang mga pangkalahatang pahintulot (Telepono, SMS, Lokasyon, Storage) para sa mga app sa trabaho.</string>
+    <string name="perm_supervision_phone_state">Katayuan ng telepono &amp; pagkakakilanlan ng device</string>
+    <string name="perm_supervision_read_sms">Basahin ang SMS</string>
+    <string name="perm_supervision_location">Lokasyon ng device</string>
+    <string name="perm_supervision_storage">Panlabas na storage</string>
+    <string name="perm_supervision_dialog_title">Tanggihan: %s</string>
+    <string name="perm_supervision_no_apps">Walang app sa trabaho ang humihingi ng pahintulot na ito.</string>
+    <string name="perm_supervision_load_failed">Hindi ma-load ang mga app sa trabaho para sa pahintulot na ito.</string>
+    <string name="perm_supervision_update_failed">Tinanggihan ng Android ang pagbabago sa estado ng pahintulot na ito.</string>
+    <string name="perm_supervision_system_prefix">[System]</string>
+    <string name="perm_supervision_granted_suffix">(ibinigay)</string>
+    <string name="perm_supervision_batch_revoke">Sabayang bawiin (mga app ng user)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Bawiin at tanggihan ang pahintulot na ito para sa lahat ng non-system app sa profile sa trabaho?</string>
+    <string name="perm_supervision_batch_revoked_count">Binawi para sa %d (na) app ng user.</string>
+    <string name="settings_adb_secure">ADB Secure (profile sa trabaho)</string>
+    <string name="settings_adb_secure_desc">Ipagbawal ang mga feature ng ADB debugging sa loob ng profile sa trabaho.</string>
+    <string name="settings_block_usb_file_transfer">Harangan ang paglilipat ng file sa USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Limitahan ang access sa paglilipat ng file sa USB kung sinusuportahan ng Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Hindi sinusuportahan para sa mga karaniwang BYOD profile sa trabaho sa bersyong ito ng Android.</string>
+    <string name="settings_security_confirmation">Kumpirmasyon sa seguridad</string>
+    <string name="settings_security_confirmation_desc">Mangailangan ng PIN, pattern, o biometric na pagpapatotoo ng device bago i-disable ang mga paghihigpit sa seguridad.</string>
+    <string name="security_confirmation_prompt">Kumpirmahin ang iyong pagkakakilanlan upang i-disable ang proteksyong ito.</string>
+    <string name="security_confirmation_failed">Kinansela o nabigo ang pagpapatotoo.</string>
+    <string name="settings_admin_support_message">Custom na impormasyong \"Hindi pinapayagan ang aksyon\"</string>
+    <string name="settings_admin_support_message_desc">Ipakita ang gabay ng Work Alcove sa mga dialog ng paghihigpit ng IT admin ng Android.</string>
+    <string name="settings_admin_support_message_text">Custom na mensahe ng dialog</string>
+    <string name="admin_support_message_short_default">Pinamamahalaan ng Work Alcove sa device na ito.</string>
+    <string name="admin_support_message_long_default">Ang paghihigpit na ito ay na-configure ng Work Alcove. Buksan ang Work Alcove → Mga Setting upang isaayos ang mga patakaran ng profile sa trabaho.</string>
+    <string name="settings_app_watcher">Mga notification ng App Watcher</string>
+    <string name="settings_app_watcher_desc">Magpakita ng mabilisang notification kapag na-unfreeze ang isang app sa trabaho upang i-freeze ito o bawiin ang mga pinangangasiwaang pahintulot.</string>
+    <string name="settings_profile_watcher">Notification ng Profile Watcher</string>
+    <string name="settings_profile_watcher_desc">Panatilihin ang isang patuloy na notification para sa mga mabilisang kontrol sa pag-pause/pagpatuloy at sabayang pag-freeze.</string>
+    <string name="settings_profile_lifecycle">Siklo ng buhay ng profile sa trabaho</string>
+    <string name="settings_export_backup">I-export ang mga setting (JSON)</string>
+    <string name="settings_export_backup_desc">I-save ang mga setting ng Work Alcove at ang listahan ng Awtomatikong I-freeze sa isang JSON file.</string>
+    <string name="settings_import_backup">I-import ang mga setting (JSON)</string>
+    <string name="settings_import_backup_desc">Ibalik ang mga setting ng Work Alcove at ang listahan ng Awtomatikong I-freeze mula sa isang JSON backup.</string>
+    <string name="settings_export_success">Na-export ang mga setting.</string>
+    <string name="settings_export_failed">Hindi ma-export ang mga setting.</string>
+    <string name="settings_import_success">Naibalik ang mga setting.</string>
+    <string name="settings_import_failed">Hindi mabasa ang backup file ng mga setting.</string>
+    <string name="settings_rename_work_profile">Palitan ang pangalan ng profile sa trabaho</string>
+    <string name="rename_work_profile_success">Na-update ang pangalan ng profile sa trabaho.</string>
+    <string name="settings_repair_work_profile">Ayusin ang profile sa trabaho</string>
+    <string name="settings_repair_work_profile_desc">Muling ilapat ang mga patakaran at paghihigpit sa pagitan ng mga profile nang hindi inaalis ang anumang app o data.</string>
+    <string name="repair_work_profile_success">Muling inilapat ang mga patakaran ng profile sa trabaho.</string>
+    <string name="repair_work_profile_failed">Hindi maayos ang profile sa trabaho.</string>
+    <string name="settings_destroy_work_profile">Wasakin ang profile sa trabaho</string>
+    <string name="settings_destroy_work_profile_desc">Permanenteng alisin ang profile sa trabaho at burahin ang lahat ng app at data sa loob nito.</string>
+    <string name="destroy_work_profile_warning">Permanenteng buburahin nito ang buong profile sa trabaho at LAHAT ng app at data sa loob nito. Hindi maaapektuhan ang mga app at file ng personal na profile.</string>
+    <string name="destroy_work_profile_confirm_title">Sigurado ka ba?</string>
+    <string name="destroy_work_profile_confirm_message">Hindi na mababawi ang aksyong ito. Magpatuloy sa pagwasak ng profile sa trabaho?</string>
+    <string name="destroy_work_profile_action">Wasakin</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">I-freeze at i-unfreeze ang mga app sa trabaho</string>
+    <string name="perm_api_freeze_desc">Pinapayagan ang app na ito na i-freeze at i-unfreeze ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="perm_api_launch_label">Ilunsad ang mga app sa trabaho</string>
+    <string name="perm_api_launch_desc">Pinapayagan ang app na ito na i-unfreeze at ilunsad ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="perm_api_suspend_label">I-suspend at i-unsuspend ang mga app sa trabaho</string>
+    <string name="perm_api_suspend_desc">Pinapayagan ang app na ito na i-pause o ipagpatuloy ang mga app sa loob ng iyong Work Alcove profile.</string>
+</resources>

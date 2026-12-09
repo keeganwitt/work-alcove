@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Ilipat ang profile sa trabaho</string>
+    <string name="migration_use_personal">Buksan ang Work Alcove sa iyong personal na profile upang mag-save ng mga file roon.</string>
+    <string name="migration_intro">Gamitin ang gabay na ito upang lumipat mula sa Shelter, Island, Insular, o ibang manager. Ilista ang mga app sa trabaho na gusto mong i-install muli. Gamitin ang sariling export o sync ng bawat app bago alisin ang lumang profile. Nangangailangan ng backup o sync mula sa app na iyon ang mga pag-sign in at pribadong data ng app.</string>
+    <string name="migration_checklist">Mga app na i-install muli</string>
+    <string name="migration_export_help">Pumili ng mga file mula sa iyong lumang profile sa trabaho kung lumalabas ang mga ito sa tagapili. Kung hindi, gamitin muna ang File Shuttle o aksyong Ibahagi ng iyong lumang manager upang kopyahin ang mga ito sa personal na profile. Nagse-save at nagve-verify ang Work Alcove ng kopya sa personal na storage ng app nito. Panatilihing naka-install ang Work Alcove hanggang sa maibalik mo ang iyong mga file.</string>
+    <string name="migration_backup">I-back up ang mga napiling file</string>
+    <string name="migration_copying">Kinokopya at vine-verify ang mga file…</string>
+    <string name="migration_verified">Mga na-verify na file: %1$d</string>
+    <string name="migration_failed">Hindi ma-verify: %1$s</string>
+    <string name="migration_no_files">Wala pang na-back up na file.</string>
+    <string name="migration_saved_files">Naka-save sa teleponong ito:\n%1$s</string>
+    <string name="migration_remove_help">Panatilihin ang lumang profile kung may nawawalang mahalagang export. Ang pag-alis nito sa Mga Setting ng Android ay permanenteng magbubura ng mga lokal na app, account, at file nito.</string>
+    <string name="migration_settings">Buksan ang Mga Setting ng Android</string>
+    <string name="migration_restore_help">Pagkatapos i-setup ang profile sa trabaho ng Work Alcove, i-install muli ang mga app sa iyong checklist at mag-sign in. I-enable ang File Shuttle at gamitin ang Ibalik ang mga file upang pumili ng folder sa trabaho. Ikonekta muli ang Google Calendar mula sa kopyang pang-trabaho ng Calendar.</string>
+    <string name="migration_restore">Ibalik ang mga file</string>
+    <string name="migration_scan_apps">I-scan ang mga app ng kasalukuyang profile sa trabaho</string>
+    <string name="migration_scan_no_profile">Walang nahanap na kasalukuyang profile sa trabaho sa device na ito.</string>
+    <string name="migration_scan_found">Nakahanap ng %1$d (na) app sa kasalukuyang profile sa trabaho. I-unfreeze muna ang anumang naka-freeze na app sa iyong lumang manager upang maisama ang mga ito.</string>
+    <string name="migration_scan_empty">Walang nahanap na app ng user sa kasalukuyang profile sa trabaho.</string>
+    <string name="migration_reclone_apps">I-clone muli ang mga na-scan na app</string>
+    <string name="migration_reclone_not_ready">I-setup muna ang profile sa trabaho ng Work Alcove bago i-clone muli ang mga app.</string>
+    <string name="migration_reclone_none_scanned">I-scan muna ang mga app ng iyong lumang profile sa trabaho bago ito alisin upang magamit ang isang-tap na pag-clone muli.</string>
+    <string name="migration_reclone_dialog_title">I-clone muli ang mga inilipat na app</string>
+    <string name="migration_reclone_plan_cloneable">Handang i-clone mula sa Personal: %1$d</string>
+    <string name="migration_reclone_plan_already">Nasa Work Alcove na: %1$d</string>
+    <string name="migration_reclone_plan_manual">Manu-manong i-install mula sa store o APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">I-clone ang %1$d (na) app</string>
+    <string name="migration_reclone_done">Na-clone ang %1$d sa %2$d (na) app sa Work Alcove.</string>
+    <string name="migration_done">Tapos na</string>
+</resources>

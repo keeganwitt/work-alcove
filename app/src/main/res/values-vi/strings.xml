@@ -1,108 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="setup_wizard_failed_text">Chúng tôi rất tiếc phải thông báo cho bạn rằng chúng tôi đã không thể thiết lập Work Alcove cho bạn.
-\n
-\nNếu thiết bị của bạn đã có một Hồ sơ công việc được tạo từ Work Alcove hoặc một ứng dụng khác, bạn sẽ phải xoá hồ sơ đó trong Cài đặt -&gt; Tài khoản trước khi Work Alcove có thể tiếp tục.
-\n
-\nNgoài ra, nếu bạn đã không huỷ thiết lập theo cách thủ công, thì lý do thất bại thường là do hệ thống bị sửa đổi sâu, hoặc có xung đột giữa Work Alcove và các trình quản lý Hồ sơ công việc khác. Không may mắn là chúng tôi không thể làm gì nhiều về điều này.
-\n
-\nNhấn Tiếp để thoát.</string>
-    <string name="setup_wizard_action_required_text">Bây giờ, bạn rất có thể đang thấy một thông báo từ Work Alcove. <b>Vui lòng nhấn vào thông báo đó</b> để hoàn thành quá trình thiết lập.
-\n
-\nNếu bạn không thấy thông báo đó, hãy chắc chắn là thiết bị của bạn đang không ở chế độ Không làm phiền và thử kéo trung tâm thông báo xuống.
-\n
-\nĐể đặt lại Work Alcove và bắt đầu lại, bạn có thể xoá dữ liệu của Work Alcove trong Cài đặt.</string>
-    <string name="service_auto_freeze_desc">Work Alcove sẽ tự động đóng băng các ứng dụng được chạy từ \"Huỷ đóng băng &amp; Chạy\" vào sự kiện khoá màn hình tiếp theo.</string>
-    <string name="unfreeze_app">Huỷ đóng băng</string>
-    <string name="allow_cross_profile_widgets">Cho phép tiện ích trong Hồ sơ chính</string>
-    <string name="install_app_to_profile_success">Đã hoàn thành cài đặt ứng dụng trong hồ sơ công việc.</string>
-    <string name="show_all_warning">Việc điều khiển các ứng dụng bị ẩn khỏi danh sách có thể sẽ gây ra dừng đột ngột và nhiều hành vi không mong đợi. Tuy nhiên, tính năng này có thể hữu ích khi các bản ROM có lỗi do hãng tuỳ biến không bật tất cả các ứng dụng hệ thống cần thiết trong hồ sơ công việc theo mặc định. Nếu bạn tiếp tục, bạn tự chịu trách nhiệm.</string>
+    <string name="setup_wizard_back">Quay lại</string>
+    <string name="setup_wizard_next">Tiếp</string>
+    <string name="first_run_alert_cancel">Tạm biệt</string>
     <string name="first_run_alert_continue">Tiếp tục</string>
     <string name="device_admin_desc">Dịch vụ cô lập ứng dụng</string>
-    <string name="setup_wizard_permissions">Một lời về các quyền</string>
-    <string name="setup_wizard_compatibility">Sự tương thích</string>
-    <string name="setup_wizard_ready">Sẵn sàng chưa?</string>
+    <string name="payment_stub_description">Dịch vụ thanh toán giả lập (KHÔNG SỬ DỤNG)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Chào mừng đến với Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove là một ứng dụng giúp bạn chạy các ứng dụng khác trong một hồ sơ cô lập. Ứng dụng thực hiện điều này bằng cách tận dụng tính năng <b>Hồ sơ công việc</b> của Android.\n\nNhấn \"Tiếp\", chúng tôi sẽ cung cấp cho bạn thêm thông tin về Work Alcove và hướng dẫn bạn qua quá trình thiết lập.\n\nChúng tôi khuyên bạn nên đọc kỹ tất cả các trang sau đây.</string>
+    <string name="setup_wizard_permissions">Đôi điều về quyền</string>
+    <string name="setup_wizard_permissions_text">Work Alcove sẽ trở thành <b>trình quản lý hồ sơ</b> cho hồ sơ công việc mà nó tạo ra. Điều này cấp cho ứng dụng quyền kiểm soát bên trong hồ sơ công việc mà không ảnh hưởng đến hồ sơ cá nhân của bạn.\n\nCác tính năng tùy chọn như File Shuttle hay Bỏ qua ứng dụng đang chạy nổi chỉ yêu cầu thêm quyền khi bạn bật chúng.</string>
+    <string name="setup_wizard_compatibility">Khả năng tương thích</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove dựa vào các API Hồ sơ công việc tích hợp sẵn của Android. Ứng dụng hoạt động tốt nhất trên AOSP, Pixel và các bản ROM tùy chỉnh tiêu chuẩn; các bản ROM của hãng bị chỉnh sửa sâu có thể hạn chế hoặc làm hỏng hoạt động của hồ sơ công việc.\n\nĐể gỡ cài đặt Work Alcove sau này, trước tiên hãy xóa hồ sơ công việc trong Cài đặt Android (hoặc Cài đặt → Hủy hồ sơ công việc).</string>
+    <string name="setup_wizard_ready">Thiết lập hồ sơ công việc</string>
+    <string name="setup_help">Trợ giúp thiết lập</string>
+    <string name="help_title">Trợ giúp</string>
+    <string name="help_topics">Tất cả chủ đề</string>
+    <string name="help_work_apps_title">Nhân bản ứng dụng</string>
+    <string name="help_work_apps_text">Trên thẻ <b>Chính</b>, nhấn vào một ứng dụng và chọn <b>Nhân bản sang hồ sơ công việc</b>. Mở bản sao công việc từ thẻ <b>Hồ sơ công việc</b> hoặc tìm biểu tượng có huy hiệu cặp tài liệu trong trình khởi chạy của bạn.\n\nBản sao công việc có dữ liệu ứng dụng và đăng nhập riêng. Hãy thiết lập nó với tài khoản bạn muốn dùng trong hồ sơ đó.</string>
+    <string name="help_freezing_title">Đóng băng &amp; tạm dừng ứng dụng</string>
+    <string name="help_freezing_text"><b>Đóng băng</b> sẽ ẩn ứng dụng công việc và chặn hoàn toàn hoạt động nền của nó nhưng vẫn giữ lại dữ liệu. Chọn <b>Hủy đóng băng</b> hoặc <b>Hủy đóng băng và Chạy</b> để sử dụng lại.\n\n<b>Tạm dừng</b> sẽ tạm ngưng ứng dụng công việc và tắt thông báo trong khi vẫn để biểu tượng hiển thị (chuyển màu xám).\n\n<b>Tự động đóng băng</b> sẽ đóng băng các ứng dụng đã đánh dấu sau khi khóa màn hình khi được mở từ Work Alcove hoặc lối tắt <b>Hủy đóng băng và Chạy</b>. Bật <b>App Watcher</b> trong Cài đặt để có thông báo nhanh giúp đóng băng ứng dụng đang hoạt động hoặc thu hồi các quyền được giám sát của nó.</string>
+    <string name="help_files_title">Tệp giữa các hồ sơ</string>
+    <string name="help_files_text"><b>Gửi tệp sang hồ sơ công việc</b> (trong menu) sao chép các tệp cá nhân đã chọn vào <b>Downloads/Work Alcove</b> bên Công việc mà không cần quyền đặc biệt.\n\n<b>Trình chọn tệp</b> (trong Cài đặt) cho phép ứng dụng mở từng tệp riêng lẻ bạn chọn từ hồ sơ còn lại.\n\n<b>File Shuttle</b> (trong Cài đặt) cho phép bạn duyệt và sao chép tệp theo cả hai chiều bên trong Android Tệp sau khi cấp quyền bộ nhớ và hiển thị trên ứng dụng khác cho cả hai bản sao Work Alcove.</string>
+    <string name="help_privacy_title">Quyền riêng tư &amp; bảo mật</string>
+    <string name="help_privacy_text"><b>Giám sát quyền</b> cho phép bạn ép từ chối các quyền toàn cục (Điện thoại, SMS, Vị trí, Bộ nhớ) đối với ứng dụng công việc hoặc thu hồi hàng loạt cho tất cả ứng dụng người dùng.\n\n<b>ADB Secure</b> và <b>Chặn truyền tệp qua USB</b> hạn chế tính năng gỡ lỗi và truy cập USB ở nơi được hỗ trợ, còn <b>Xác nhận bảo mật</b> yêu cầu mã PIN thiết bị hoặc sinh trắc học trước khi tắt các lớp bảo vệ.\n\nDùng <b>Lọc ứng dụng</b> trong menu để xem ứng dụng nào yêu cầu <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> hoặc sử dụng Scoped Storage.</string>
+    <string name="help_calendar_title">Lịch cá nhân</string>
+    <string name="help_calendar_text">Để xem lịch cá nhân trong bản sao công việc của Google Lịch, hãy cài đặt Lịch ở cả hai hồ sơ. Trong thẻ <b>Hồ sơ công việc</b> của Work Alcove, nhấn vào Lịch và bật <b>Cho phép yêu cầu từ ứng dụng được kết nối</b>.\n\nMở ứng dụng Lịch có huy hiệu cặp tài liệu rồi vào <b>Cài đặt → Lịch cá nhân</b>. Chọn <b>Kết nối các ứng dụng này</b> và làm theo lời nhắc của Android. Tùy chọn này phụ thuộc vào ứng dụng Lịch và tài khoản của bạn.</string>
+    <string name="setup_wizard_ready_text">Khi bạn nhấn “Tiếp”, Android sẽ yêu cầu bạn thiết lập một hồ sơ công việc.\n\nNếu Android nhắc đến <b>Quản trị viên CNTT</b> trong khi thiết lập, điều đó có nghĩa là Work Alcove. Bạn quyết định cách sử dụng hồ sơ và Work Alcove sẽ thay mặt bạn quản lý nó.</string>
     <string name="setup_wizard_please_wait">Vui lòng đợi…</string>
+    <string name="setup_wizard_please_wait_text">Chúng tôi đang cố gắng khởi tạo Hồ sơ công việc và thiết lập Work Alcove trên thiết bị của bạn.</string>
     <string name="setup_wizard_failed">Thiết lập thất bại</string>
+    <string name="setup_wizard_failed_text">Chúng tôi không thể thiết lập Work Alcove.\n\nNếu thiết bị này đã có sẵn một hồ sơ công việc từ Work Alcove hoặc ứng dụng quản lý khác, hãy xóa nó trong Cài đặt trước khi thử lại. Trên ROM tùy chỉnh, thiết lập cũng có thể thất bại khi thiếu thành phần giữ vai trò cấp phép hệ thống hoặc các thành phần thiết lập liên quan. Nhấn Sao chép chi tiết để thu thập thông tin thiết bị và trình xử lý cấp phép. Vui lòng gửi kèm thông tin này cùng logcat cấp phép (nếu có) khi báo cáo sự cố.\n\nNhấn OK để thoát.</string>
+    <string name="setup_copy_diagnostics">Sao chép chi tiết</string>
+    <string name="setup_diagnostics_copied">Đã sao chép chi tiết cấp phép.</string>
     <string name="setup_wizard_action_required">Yêu cầu hành động</string>
-    <string name="notifications_important">Work Alcove - Quan trọng</string>
+    <string name="setup_wizard_action_required_text">Bây giờ bạn sẽ thấy một thông báo từ Work Alcove. <b>Vui lòng nhấn vào thông báo đó</b> để hoàn tất quá trình thiết lập.\n\nNếu bạn không thấy thông báo, hãy đảm bảo thiết bị của bạn không ở chế độ Không làm phiền và thử kéo thanh thông báo xuống.\n\nĐể đặt lại Work Alcove và bắt đầu lại, bạn có thể xóa dữ liệu của Work Alcove trong Cài đặt.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Quan trọng</string>
     <string name="service_title">Dịch vụ Work Alcove</string>
-    <string name="service_desc">Work Alcove hiện đang chạy…</string>
+    <string name="service_desc">Work Alcove hiện đang chạy &#8230;</string>
     <string name="service_auto_freeze_title">Đang chờ tự động đóng băng</string>
+    <string name="service_auto_freeze_desc">Các ứng dụng đã chọn được xếp hàng để đóng băng sau khi màn hình tắt.</string>
     <string name="service_auto_freeze_now">Đóng băng ngay</string>
     <string name="app_installing">Đang cài đặt…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">Chính</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">Hồ sơ công việc</string>
     <string name="list_item_disabled">[Đã đóng băng] %s</string>
-    <string name="batch_operation">Hoạt động hàng loạt</string>
-    <string name="clone_to_work_profile">Nhân bản vào Work Alcove (Hồ sơ công việc)</string>
-    <string name="clone_to_main_profile">Nhân bản vào Hồ sơ chính</string>
+    <string name="batch_operation">Thao tác hàng loạt</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Nhân bản sang hồ sơ công việc</string>
+    <string name="clone_to_main_profile">Nhân bản sang Hồ sơ chính</string>
     <string name="uninstall_app">Gỡ cài đặt</string>
     <string name="freeze_app">Đóng băng</string>
+    <string name="freeze_app_action">Đóng băng (ẩn và dừng)</string>
+    <string name="unfreeze_app">Hủy đóng băng</string>
     <string name="launch">Chạy</string>
-    <string name="create_unfreeze_shortcut">Tạo lối tắt Huỷ đóng băng và/hoặc Chạy</string>
-    <string name="unfreeze_and_launch">Huỷ đóng băng và Chạy</string>
+    <string name="create_unfreeze_shortcut">Tạo lối tắt Hủy đóng băng và/hoặc Chạy</string>
+    <string name="unfreeze_and_launch">Hủy đóng băng và Chạy</string>
     <string name="auto_freeze">Tự động đóng băng</string>
+    <string name="allow_cross_profile_widgets">Cho phép tiện ích trong Hồ sơ chính</string>
+    <string name="allow_cross_profile_interaction">Cho phép yêu cầu từ ứng dụng được kết nối</string>
+    <string name="manage_app_restrictions">Quản lý hạn chế ứng dụng</string>
+
+    <!-- Action Bar Options Menu -->
     <string name="search">Tìm kiếm</string>
     <string name="freeze_all">Đóng băng hàng loạt</string>
     <string name="create_freeze_all_shortcut">Tạo lối tắt Đóng băng hàng loạt</string>
     <string name="freeze_all_shortcut">Đóng băng</string>
-    <string name="install_app_to_profile">Cài đặt APK vào Work Alcove</string>
+    <string name="install_app_to_profile">Cài đặt APK vào hồ sơ công việc</string>
+    <string name="install_app_to_profile_success">Đã hoàn tất cài đặt ứng dụng trong hồ sơ công việc.</string>
     <string name="show_all">Hiện tất cả ứng dụng</string>
-    <string name="documents_ui">Mở giao diện Tài liệu</string>
+    <string name="show_all_warning">Thao tác với các ứng dụng bị ẩn khỏi danh sách có thể gây ra lỗi sập ứng dụng và đủ loại hành vi không mong muốn. Tuy nhiên, tính năng này có thể hữu ích khi các bản ROM tùy biến bị lỗi của hãng không bật mặc định toàn bộ các ứng dụng hệ thống cần thiết trong hồ sơ công việc. Nếu bạn tiếp tục, bạn sẽ tự chịu rủi ro.</string>
+    <string name="documents_ui">Mở Documents UI</string>
+
+    <!-- Settings Options -->
     <string name="settings">Cài đặt</string>
     <string name="settings_interaction">Tương tác</string>
-    <string name="first_run_alert_cancel">Tạm biệt</string>
-    <string name="setup_wizard_welcome">Chào mừng đến Work Alcove</string>
-    <string name="setup_wizard_welcome_text">Work Alcove là một ứng dụng giúp bạn chạy các ứng dụng khác trong một hồ sơ được cô lập. Nó làm vậy bằng cách sử dụng tính năng <b>Hồ sơ công việc</b> của Android.
-\n
-\nNhấn \"Tiếp\", và chúng tôi sẽ cung cấp cho bạn thêm thông tin về Work Alcove, và hướng dẫn bạn qua quá trình thiết lập.
-\n
-\nChúng tôi khuyên bạn đọc tất cả những trang sau đây một cách cẩn thận.</string>
-    <string name="setup_wizard_permissions_text">Theo mặc định, Work Alcove sẽ không hỏi bất kỳ quyền riêng biệt nào. Tuy nhiên, khi bạn tiếp tục quá trình thiết lập, Work Alcove sẽ cố thiết lập một Hồ sơ công việc và do đó trở thành <b>người quản lý hồ sơ</b> của hồ sơ đó.
-\n
-\nViệc này sẽ cấp cho Work Alcove một danh sách dài các quyền ở trong hồ sơ, có thể so sánh với một Quản trị viên thiết bị, mặc dù bị giới hạn trong hồ sơ đó. Việc làm người quản lý hồ sơ là cần thiết cho đa số chức năng của Work Alcove.
-\n
-\nMột số tính năng nâng cao của Work Alcove có thể sẽ yêu cầu nhiều quyền hơn <b>ở ngoài</b> Hồ sơ công việc. Khi cần, Work Alcove sẽ hỏi các quyền đó một cách riêng biệt khi bạn bật các tính năng tương ứng.</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove được phát triển và thử nghiệm trên các biến thể Android giống AOSP. Những biến thể này bao gồm AOSP (Android Open Source Project), Google Android (trên các thiết bị Pixel), và <b>đa số các bản ROM tuỳ chỉnh mã nguồn mở dựa trên AOSP</b> như là LineageOS. Nếu điện thoại của bạn đang chạy một trong số những biến thể Android được liệt kê ở trên, thì chúc mừng! Work Alcove có thể sẽ hoạt động đúng trên thiết bị của bạn.
-\n
-\nMột số hãng thiết bị giới thiệu những tuỳ biến rất gây xâm hại vào mã nguồn của Android, việc này dẫn đến sự xung đột, không tương thích và hành vi không mong đợi. Một số bản ROM tuỳ chỉnh cũng có thể giới thiệu các thay đổi phá vỡ sự tương thích, nhưng nói chung thì chúng xảy ra hiếm hơn so với những sự không tương thích do hãng điện thoại gây ra.
-\n
-\nWork Alcove chỉ là một giao diện truy cập tính năng Hồ sơ công việc được hệ thống cung cấp. Nếu tính năng được hệ thống cung cấp bị hỏng hoặc phi tiêu chuẩn, <b>Work Alcove không thể tự giải quyết vấn đề một cách nhiệm màu</b>. Nếu bạn hiện đang sử dụng một phiên bản Android được hãng sửa đổi được biết là làm hỏng Hồ sơ công việc, <b>bạn đã được cảnh báo</b>. Bạn có thể vẫn tiếp tục, nhưng không có đảm bảo rằng Work Alcove sẽ hoạt động đúng dưới hoàn cảnh này.</string>
-    <string name="setup_wizard_ready_text">Chúng tôi bây giờ đã sẵn sàng thiết lập Work Alcove cho bạn. Trước hết, vui lòng chắc chắn rằng thiết bị của bạn đang <b>không</b> ở chế độ Không làm phiền nếu thiết bị đang chạy Android 7 hoặc thấp hơn, vì bạn sẽ cần phải <b>nhấn vào một thông báo</b> vào lúc sau để hoàn thành quá trình thiết lập.
-\n
-\nKhi bạn đã sẵn sàng, hãy nhấn vào \"Tiếp\" để bắt đầu quá trình thiết lập.</string>
-    <string name="setup_wizard_please_wait_text">Chúng tôi đang cố khởi tạo Hồ sơ công việc và thiết lập Work Alcove trên thiết bị của bạn.</string>
-    <string name="settings_auto_freeze_delay">Độ trễ tự động đóng băng</string>
-    <string name="settings_dont_freeze_foreground">Bỏ qua các ứng dụng ở trước</string>
-    <string name="settings_dont_freeze_foreground_desc">KHÔNG đóng băng các ứng dụng ở trước (có hoạt động có thể nhìn thấy được) khi bạn khoá màn hình. Việc này có thể hữu ích đối với các ứng dụng như trình phát nhạc, nhưng sau đó bạn sẽ cần phải đóng băng chúng theo cách thủ công qua \"Lối tắt Đóng băng hàng loạt\".</string>
-    <string name="settings_translate">Phiên dịch</string>
-    <string name="settings_bug_report">Báo cáo lỗi / Trình theo dõi vấn đề</string>
-    <string name="provision_finished">Thiết lập Work Alcove hoàn tất. Bây giờ đang khởi động lại Work Alcove. Nếu Work Alcove không tự động khởi động, bạn có thể chạy nó lại từ launcher của bạn.</string>
-    <string name="work_profile_not_found">Không tìm thấy hồ sơ công việc. Vui lòng khởi động lại ứng dụng để quản lý lại hồ sơ.</string>
-    <string name="work_mode_disabled">Có vẻ như bạn đã tắt Chế độ công việc trong khi đang khởi động Work Alcove. Nếu bạn đã bật nó ngay bây giờ, vui lòng khởi động lại Work Alcove.</string>
-    <string name="freeze_success">Đã đóng băng ứng dụng \"%s\" thành công</string>
-    <string name="clone_fail_system_app">Không thể nhân bản ứng dụng hệ thống vào một hồ sơ mà Work Alcove không thể kiểm soát.</string>
-    <string name="uninstall_fail_system_app">Không thể gỡ cài đặt ứng dụng hệ thống trong một hồ sơ mà Work Alcove không thể kiểm soát.</string>
-    <string name="freeze_all_success">Tất cả ứng dụng trong danh sách \"Tự động đóng băng\" đã được đóng băng thành công.</string>
-    <string name="request_usage_stats">Work Alcove cần quyền <b>Thống kê sử dụng</b> để làm việc này. Vui lòng bật quyền đó cho <b>CẢ HAI</b> ứng dụng Work Alcove được hiện trong hộp thoại sau khi bạn nhấn \"Ok\". Tính năng này sẽ không hoạt động đúng nếu bạn không làm vậy.</string>
-    <string name="settings_cross_profile_file_chooser">Chia sẻ tệp</string>
-    <string name="settings_cross_profile_file_chooser_desc">Khi được bật, bạn sẽ có thể duyệt / xem / chọn / sao chép các tệp trong Work Alcove từ hồ sơ chính và ngược lại, CHỈ qua Giao diện Tài liệu (có tên là Tệp hoặc Tài liệu trên launcher của bạn) hoặc các ứng dụng có hỗ trợ Giao diện Tài liệu (chúng chỉ có quyền truy cập tạm thời vào các tệp bạn chọn trong Giao diện Tài liệu), trong khi vẫn giữ sự cô lập hệ thống tệp.</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Duyệt và sao chép tệp giữa các hồ sơ trong Android Tệp.</string>
+    <string name="file_shuttle_setup_title">Thiết lập File Shuttle</string>
+    <string name="file_shuttle_setup_help">Cấp cả hai quyền cho Work Alcove và bản sao có huy hiệu cặp tài liệu của nó. Quay lại đây sau mỗi thay đổi.</string>
+    <string name="file_shuttle_setup_files">Truy cập tất cả tệp</string>
+    <string name="file_shuttle_setup_overlay">Hiển thị trên ứng dụng khác</string>
+    <string name="file_shuttle_setup_files_settings">Quản lý quyền truy cập tất cả tệp</string>
+    <string name="file_shuttle_setup_overlay_settings">Quản lý hiển thị trên ứng dụng khác</string>
+    <string name="file_shuttle_setup_profile_status">Cá nhân · %1$s\nCông việc · %2$s</string>
+    <string name="file_shuttle_setup_granted">Đã cấp</string>
+    <string name="file_shuttle_setup_needed">Cần thiết</string>
+    <string name="file_shuttle_setup_unavailable">Không khả dụng</string>
+    <string name="file_shuttle_setup_settings_unavailable">Không thể mở quyền này trong Cài đặt Android.</string>
+    <string name="settings_cross_profile_picker">Trình chọn tệp</string>
+    <string name="settings_cross_profile_picker_desc">Cho phép ứng dụng mở từng tệp riêng lẻ bạn chọn từ hồ sơ còn lại.</string>
+    <string name="managed_restrictions_title">Hạn chế được quản lý: %1$s</string>
+    <string name="managed_restrictions_none">Ứng dụng này không công bố các hạn chế được quản lý có thể chỉnh sửa.</string>
+    <string name="managed_restrictions_unsupported">Hạn chế này sử dụng định dạng lồng nhau mà Work Alcove chưa thể chỉnh sửa.</string>
+    <string name="managed_restrictions_saved">Đã lưu các hạn chế ứng dụng được quản lý.</string>
+    <string name="managed_restrictions_save_failed">Không thể lưu các hạn chế ứng dụng này.</string>
+    <string name="managed_restrictions_load_failed">Không thể tải các hạn chế được quản lý cho ứng dụng này.</string>
+    <string name="managed_restrictions_enabled">Bật</string>
+    <string name="managed_restrictions_disabled">Tắt</string>
     <string name="settings_block_contacts_searching">Chặn tìm kiếm danh bạ</string>
-    <string name="settings_block_contacts_searching_desc">Từ chối quyền truy cập danh bạ từ hồ sơ chính trong hồ sơ công việc.</string>
+    <string name="settings_block_contacts_searching_desc">Từ chối quyền truy cập từ hồ sơ chính tới danh bạ bên trong hồ sơ công việc.</string>
+    <string name="settings_payment_stub">Dịch vụ thanh toán giả lập</string>
+    <string name="settings_payment_stub_desc">Bật một dịch vụ thanh toán NFC giả lập trong hồ sơ chính, để tùy chọn \"thanh toán không tiếp xúc\" trong Cài đặt - NFC được kích hoạt nhằm cho phép bạn chọn ứng dụng thanh toán bên trong hồ sơ công việc. Điều này khắc phục lỗi của Android khiến bạn không thể chọn ứng dụng thanh toán trong hồ sơ công việc nếu hồ sơ chính không có ứng dụng nào.</string>
     <string name="settings_services">Dịch vụ</string>
-    <string name="settings_auto_freeze_service">Dịch vụ tự động đóng băng</string>
-    <string name="settings_auto_freeze_service_desc">Khi màn hình bị khoá, tự động đóng băng các ứng dụng được chạy từ \"Lối tắt Huỷ đóng băng &amp; Chạy\".</string>
+    <string name="settings_auto_freeze_service">Dịch vụ Tự động đóng băng</string>
+    <string name="settings_auto_freeze_service_desc">Sau khi màn hình tắt, đóng băng các ứng dụng được đánh dấu Tự động đóng băng mà bạn đã mở từ Work Alcove hoặc lối tắt Hủy đóng băng và Chạy.</string>
+    <string name="settings_auto_freeze_delay">Độ trễ Tự động đóng băng</string>
+    <string name="settings_dont_freeze_foreground">Bỏ qua ứng dụng đang chạy nổi</string>
+    <string name="settings_dont_freeze_foreground_desc">KHÔNG đóng băng các ứng dụng đang chạy nổi (có hoạt động hiển thị) khi bạn khóa màn hình. Điều này hữu ích cho các ứng dụng như trình phát nhạc, nhưng sau đó bạn sẽ cần tự đóng băng chúng thủ công thông qua \"Lối tắt Đóng băng hàng loạt\".</string>
     <string name="settings_about">Giới thiệu</string>
     <string name="settings_version">Phiên bản</string>
     <string name="settings_source_code">Mã nguồn</string>
+    <string name="settings_translate">Dịch thuật</string>
+    <string name="settings_bug_report">Báo lỗi / Theo dõi sự cố</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Thiết lập Work Alcove hoàn tất. Đang khởi động lại Work Alcove. Nếu Work Alcove không tự động khởi động, bạn có thể mở lại từ trình khởi chạy.</string>
+    <string name="work_profile_not_found">Không tìm thấy hồ sơ công việc. Vui lòng khởi động lại ứng dụng để cấp phép lại hồ sơ.</string>
+    <string name="work_mode_disabled">Có vẻ bạn đã tắt Chế độ công việc trong khi khởi động Work Alcove. Nếu bạn đã bật lại nó, vui lòng mở lại Work Alcove.</string>
+    <string name="work_profile_connection_failed">Work Alcove không thể kết nối tới hồ sơ công việc. Nếu các ứng dụng công việc đang tạm dừng, hãy bật lại và thử lần nữa.</string>
+    <string name="work_profile_connection_retry">Thử lại</string>
     <string name="clone_success">Đã nhân bản ứng dụng \"%s\" thành công</string>
     <string name="uninstall_success">Đã gỡ cài đặt ứng dụng \"%s\" thành công</string>
-    <string name="unfreeze_success">Đã huỷ đóng băng ứng dụng \"%s\" thành công</string>
-    <string name="unsupported_launcher">Không thể thêm lối tắt vào launcher. Vui lòng liên hệ với nhà phát triển để biết thêm thông tin.</string>
-    <string name="launch_app_fail">Không thể chạy ứng dụng %s vì nó không có giao diện đồ hoạ.</string>
-    <string name="request_storage_manager">Work Alcove cần quyền truy cập <b>Tất cả tệp</b> cho Chia sẻ tệp. Vui lòng bật quyền đó cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) được hiện trong hộp thoại sau khi bạn nhấn \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove cần <b>Hiện trên các ứng dụng khác</b> để Chia sẻ tệp hoạt động đúng. Vui lòng bật quyền đó cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) được hiện trong hộp thoại sau khi bạn nhấn \"Ok\". Quyền này được sử dụng để khởi động các dịch vụ Chia sẻ tệp trong nền.</string>
-    <string name="miui_cannot_clone">Việc nhân bản các ứng dụng không phải hệ thống vào một hồ sơ khác hiện chưa làm được trên MIUI. Vui lòng nhân bản cửa hàng ứng dụng của hệ thống (vd: <b>CH Play</b>) vào hồ sơ khác đó và sau đó là cài đặt các ứng dụng từ đó.</string>
+    <string name="freeze_success">Đã đóng băng ứng dụng \"%s\" thành công</string>
+    <string name="unfreeze_success">Đã hủy đóng băng ứng dụng \"%s\" thành công</string>
+    <string name="clone_fail_system_app">Không thể nhân bản ứng dụng hệ thống sang hồ sơ mà Work Alcove không có quyền kiểm soát.</string>
+    <string name="uninstall_fail_system_app">Không thể gỡ cài đặt ứng dụng hệ thống trong hồ sơ mà Work Alcove không có quyền kiểm soát.</string>
+    <string name="app_operation_cancelled">Thao tác ứng dụng đã bị hủy hoặc không thể bắt đầu. Vui lòng thử lại.</string>
+    <string name="unsupported_launcher">Không thể thêm lối tắt vào trình khởi chạy của bạn. Vui lòng liên hệ nhà phát triển để biết thêm thông tin.</string>
+    <string name="freeze_all_success">Tất cả ứng dụng trong danh sách \"Tự động đóng băng\" đã được đóng băng thành công.</string>
+    <string name="request_usage_stats">Work Alcove cần quyền <b>Dữ liệu sử dụng</b> để thực hiện việc này. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove hiển thị trong hộp thoại sau khi bạn nhấn \"OK\". Nếu không làm vậy, tính năng này sẽ không hoạt động đúng.</string>
+    <string name="launch_app_fail">Không thể chạy ứng dụng %s vì nó không có giao diện đồ họa.</string>
+    <string name="request_storage_manager">Work Alcove cần quyền truy cập <b>Tất cả tệp</b> cho File Shuttle. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) hiển thị trong hộp thoại sau khi bạn nhấn \"OK\".</string>
+    <string name="request_system_alert">Work Alcove cần quyền <b>Hiển thị trên ứng dụng khác</b> để File Shuttle hoạt động chính xác. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) hiển thị trong hộp thoại sau khi bạn nhấn \"OK\". Quyền này dùng để khởi chạy các dịch vụ File Shuttle ở chế độ nền.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Hiện không thể nhân bản các ứng dụng không phải hệ thống sang hồ sơ khác trên MIUI. Vui lòng nhân bản cửa hàng ứng dụng của hệ thống (ví dụ: <b>Play Store</b>) sang hồ sơ kia rồi cài đặt ứng dụng từ đó.</string>
     <string name="continue_anyway">Vẫn tiếp tục</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d phút</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Trạng thái hồ sơ công việc, truy cập nhanh Work Alcove và thao tác Đóng băng tất cả.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Đang kiểm tra hồ sơ…</string>
+    <string name="widget_work_profile_open_button">Mở</string>
+    <string name="widget_work_profile_freeze_button">Đóng băng</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">Đã chọn %1$d / %2$d</item>
+        <item quantity="other">Đã chọn %1$d / %2$d</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Chào mừng đến với Work Alcove</string>
+    <string name="welcome_alcove_intro">Thiết lập một hồ sơ công việc Android riêng biệt cho ứng dụng và tệp của bạn.</string>
+    <string name="welcome_alcove_setup">Thiết lập hồ sơ công việc</string>
+    <string name="work_widget_setup_required">Cần thiết lập hồ sơ công việc</string>
+    <string name="work_widget_paused">Hồ sơ công việc đang tạm dừng</string>
+    <string name="work_widget_app_counts">%1$d hoạt động · %2$d đã đóng băng</string>
+    <string name="work_widget_auto_freeze_count">Hoạt động · %1$d tự động đóng băng</string>
+    <string name="work_widget_active">Hồ sơ công việc đang hoạt động</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Đã tạm dừng] %s</string>
+    <string name="suspend_app">Tạm dừng (ngưng chạy mà không ẩn)</string>
+    <string name="unsuspend_app">Bỏ tạm dừng</string>
+    <string name="suspend_success">Đã tạm dừng ứng dụng \"%s\"</string>
+    <string name="unsuspend_success">Đã bỏ tạm dừng ứng dụng \"%s\"</string>
+    <string name="open_app_info">Thông tin ứng dụng</string>
+    <string name="batch_freeze_selected">Đóng băng mục đã chọn</string>
+    <string name="batch_unfreeze_selected">Hủy đóng băng mục đã chọn</string>
+    <string name="batch_uninstall_selected">Gỡ cài đặt mục đã chọn</string>
+    <string name="batch_freeze_done">Đã đóng băng %d ứng dụng</string>
+    <string name="batch_unfreeze_done">Đã hủy đóng băng %d ứng dụng</string>
+    <string name="batch_uninstall_none">Chưa chọn ứng dụng người dùng nào có thể gỡ bỏ</string>
+    <string name="menu_filter">Lọc ứng dụng</string>
+    <string name="filter_all_apps">Tất cả ứng dụng</string>
+    <string name="filter_frozen">Đã đóng băng</string>
+    <string name="filter_suspended">Đã tạm dừng</string>
+    <string name="filter_query_all_packages">Xem được ứng dụng khác (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Truy cập tất cả tệp (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Đã nhân bản</string>
+    <string name="app_badge_work_only">Chỉ công việc</string>
+    <string name="app_badge_critical">Quan trọng</string>
+    <string name="app_badge_query_all">Mọi ứng dụng</string>
+    <string name="app_badge_all_files">Tất cả tệp</string>
+    <string name="critical_component_warning_title">Thành phần hệ thống quan trọng</string>
+    <string name="critical_component_warning_message">Gói này rất quan trọng đối với Android hoặc các ứng dụng khác trong hồ sơ công việc. Đóng băng hoặc tạm dừng nó có thể gây mất ổn định. Vẫn tiếp tục?</string>
+    <string name="critical_component_recovery_title">Các thành phần quan trọng bị tắt</string>
+    <string name="critical_component_recovery_message">Các thành phần hệ thống quan trọng đang bị đóng băng hoặc tạm dừng trong hồ sơ công việc của bạn: %s. Bật lại chúng để tránh lỗi hoạt động?</string>
+    <string name="critical_component_recovery_action">Bật lại</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Tạm dừng / tiếp tục hồ sơ công việc</string>
+    <string name="quiet_mode_settings_hint">Bật/tắt công tắc hồ sơ công việc trong Cài đặt Android (Android giới hạn việc bật/tắt trực tiếp chỉ cho trình khởi chạy mặc định).</string>
+    <string name="send_files_to_work">Gửi tệp sang hồ sơ công việc</string>
+    <string name="send_files_to_work_success">Đã sao chép %d tệp vào Work Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">Đã sao chép %1$d trên %2$d tệp vào Work Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Hãy cho phép \"Cài đặt ứng dụng không xác định\" cho Work Alcove trong hồ sơ công việc nếu cài đặt thất bại.</string>
+    <string name="app_watcher_channel_name">App Watcher</string>
+    <string name="app_watcher_notification_title">%s đang hoạt động</string>
+    <string name="app_watcher_notification_desc">Nhấn để đóng băng hoặc thu hồi các quyền được giám sát.</string>
+    <string name="app_watcher_revoke_action">Thu hồi quyền</string>
+    <string name="app_watcher_permissions_revoked">Đã thu hồi các quyền được giám sát.</string>
+    <string name="profile_watcher_channel_name">Điều khiển nhanh Hồ sơ công việc</string>
+    <string name="profile_watcher_notification_desc">Truy cập nhanh để tạm dừng/tiếp tục hoặc đóng băng các ứng dụng công việc.</string>
+    <string name="profile_watcher_pause_action">Tạm dừng hồ sơ</string>
+    <string name="profile_watcher_resume_action">Tiếp tục hồ sơ</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Các quyền cần thiết</string>
+    <string name="settings_perm_install_unknown">Cài đặt ứng dụng không xác định</string>
+    <string name="settings_perm_notifications">Thông báo</string>
+    <string name="settings_perm_hyperos_start_apps">Khởi chạy ứng dụng khác (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Nhấn để cấu hình quyền khởi chạy nền trên thiết bị Xiaomi.</string>
+    <string name="perm_status_allowed">Đã cho phép</string>
+    <string name="perm_status_needed">Chưa cho phép · Nhấn để cấu hình</string>
+    <string name="settings_image_capture_provider">Ứng dụng chụp ảnh</string>
+    <string name="settings_image_capture_provider_default">Mặc định hệ thống</string>
+    <string name="settings_shortcut_prefix">Tiền tố lối tắt khởi chạy</string>
+    <string name="settings_shortcut_prefix_none">Không có</string>
+    <string name="settings_shortcut_prefix_hint">vd: Công việc &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Thêm vào trước tên các lối tắt khởi chạy đã ghim (hoặc chỉ khi đang đóng băng nếu bật Nhãn lối tắt động).</string>
+    <string name="settings_dynamic_shortcut_labels">Nhãn lối tắt động</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Thêm tiền tố (mặc định ❄) vào nhãn lối tắt đã ghim khi đang đóng băng và gỡ bỏ khi hủy đóng băng.</string>
+    <string name="shortcut_label_dialog_title">Tên lối tắt</string>
+    <string name="shortcut_label_dialog_message">Tùy chỉnh nhãn gốc cho lối tắt trên màn hình chính này.</string>
+    <string name="settings_security_privacy">Bảo mật &amp; quyền riêng tư</string>
+    <string name="settings_permission_supervision">Giám sát quyền</string>
+    <string name="settings_permission_supervision_desc">Ép từ chối các quyền toàn cục (Điện thoại, SMS, Vị trí, Bộ nhớ) đối với ứng dụng công việc.</string>
+    <string name="perm_supervision_phone_state">Trạng thái điện thoại &amp; danh tính thiết bị</string>
+    <string name="perm_supervision_read_sms">Đọc SMS</string>
+    <string name="perm_supervision_location">Vị trí thiết bị</string>
+    <string name="perm_supervision_storage">Bộ nhớ ngoài</string>
+    <string name="perm_supervision_dialog_title">Từ chối: %s</string>
+    <string name="perm_supervision_no_apps">Không có ứng dụng công việc nào yêu cầu quyền này.</string>
+    <string name="perm_supervision_load_failed">Không thể tải các ứng dụng công việc cho quyền này.</string>
+    <string name="perm_supervision_update_failed">Android đã từ chối thay đổi trạng thái quyền này.</string>
+    <string name="perm_supervision_system_prefix">[Hệ thống]</string>
+    <string name="perm_supervision_granted_suffix">(đã cấp)</string>
+    <string name="perm_supervision_batch_revoke">Thu hồi hàng loạt (ứng dụng người dùng)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Thu hồi và từ chối quyền này cho tất cả ứng dụng không phải hệ thống trong hồ sơ công việc?</string>
+    <string name="perm_supervision_batch_revoked_count">Đã thu hồi cho %d ứng dụng người dùng.</string>
+    <string name="settings_adb_secure">ADB Secure (hồ sơ công việc)</string>
+    <string name="settings_adb_secure_desc">Không cho phép các tính năng gỡ lỗi ADB bên trong hồ sơ công việc.</string>
+    <string name="settings_block_usb_file_transfer">Chặn truyền tệp qua USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Hạn chế quyền truy cập truyền tệp qua USB ở nơi Android hỗ trợ.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Không hỗ trợ cho hồ sơ công việc BYOD tiêu chuẩn trên phiên bản Android này.</string>
+    <string name="settings_security_confirmation">Xác nhận bảo mật</string>
+    <string name="settings_security_confirmation_desc">Yêu cầu mã PIN, hình vẽ hoặc xác thực sinh trắc học của thiết bị trước khi tắt các hạn chế bảo mật.</string>
+    <string name="security_confirmation_prompt">Xác nhận danh tính của bạn để tắt lớp bảo vệ này.</string>
+    <string name="security_confirmation_failed">Xác thực đã bị hủy hoặc thất bại.</string>
+    <string name="settings_admin_support_message">Thông tin \"Hành động không được phép\" tùy chỉnh</string>
+    <string name="settings_admin_support_message_desc">Hiển thị hướng dẫn của Work Alcove trong hộp thoại hạn chế quản trị viên CNTT của Android.</string>
+    <string name="settings_admin_support_message_text">Thông điệp hộp thoại tùy chỉnh</string>
+    <string name="admin_support_message_short_default">Được quản lý bởi Work Alcove trên thiết bị này.</string>
+    <string name="admin_support_message_long_default">Hạn chế này được cấu hình bởi Work Alcove. Mở Work Alcove → Cài đặt để điều chỉnh chính sách hồ sơ công việc.</string>
+    <string name="settings_app_watcher">Thông báo App Watcher</string>
+    <string name="settings_app_watcher_desc">Hiển thị thông báo nhanh khi một ứng dụng công việc được hủy đóng băng để đóng băng nó hoặc thu hồi các quyền được giám sát.</string>
+    <string name="settings_profile_watcher">Thông báo Profile Watcher</string>
+    <string name="settings_profile_watcher_desc">Giữ một thông báo cố định để tạm dừng/tiếp tục và đóng băng hàng loạt nhanh chóng.</string>
+    <string name="settings_profile_lifecycle">Vòng đời hồ sơ công việc</string>
+    <string name="settings_export_backup">Xuất cài đặt (JSON)</string>
+    <string name="settings_export_backup_desc">Lưu cài đặt Work Alcove và danh sách Tự động đóng băng vào tệp JSON.</string>
+    <string name="settings_import_backup">Nhập cài đặt (JSON)</string>
+    <string name="settings_import_backup_desc">Khôi phục cài đặt Work Alcove và danh sách Tự động đóng băng từ bản sao lưu JSON.</string>
+    <string name="settings_export_success">Đã xuất cài đặt.</string>
+    <string name="settings_export_failed">Không thể xuất cài đặt.</string>
+    <string name="settings_import_success">Đã khôi phục cài đặt.</string>
+    <string name="settings_import_failed">Không thể đọc tệp sao lưu cài đặt.</string>
+    <string name="settings_rename_work_profile">Đổi tên hồ sơ công việc</string>
+    <string name="rename_work_profile_success">Đã cập nhật tên hồ sơ công việc.</string>
+    <string name="settings_repair_work_profile">Sửa chữa hồ sơ công việc</string>
+    <string name="settings_repair_work_profile_desc">Áp dụng lại các chính sách và hạn chế liên hồ sơ mà không xóa bất kỳ ứng dụng hay dữ liệu nào.</string>
+    <string name="repair_work_profile_success">Đã áp dụng lại các chính sách hồ sơ công việc.</string>
+    <string name="repair_work_profile_failed">Không thể sửa chữa hồ sơ công việc.</string>
+    <string name="settings_destroy_work_profile">Hủy hồ sơ công việc</string>
+    <string name="settings_destroy_work_profile_desc">Xóa vĩnh viễn hồ sơ công việc và xóa sạch toàn bộ ứng dụng cùng dữ liệu bên trong.</string>
+    <string name="destroy_work_profile_warning">Thao tác này sẽ xóa vĩnh viễn toàn bộ hồ sơ công việc cùng TẤT CẢ ứng dụng và dữ liệu bên trong. Ứng dụng và tệp trong hồ sơ cá nhân không bị ảnh hưởng.</string>
+    <string name="destroy_work_profile_confirm_title">Bạn có chắc chắn không?</string>
+    <string name="destroy_work_profile_confirm_message">Hành động này không thể hoàn tác. Tiếp tục hủy hồ sơ công việc?</string>
+    <string name="destroy_work_profile_action">Hủy</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Đóng băng và hủy đóng băng ứng dụng công việc</string>
+    <string name="perm_api_freeze_desc">Cho phép ứng dụng này đóng băng và hủy đóng băng các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="perm_api_launch_label">Chạy ứng dụng công việc</string>
+    <string name="perm_api_launch_desc">Cho phép ứng dụng này hủy đóng băng và chạy các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="perm_api_suspend_label">Tạm dừng và bỏ tạm dừng ứng dụng công việc</string>
+    <string name="perm_api_suspend_desc">Cho phép ứng dụng này tạm dừng hoặc tiếp tục các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
 </resources>

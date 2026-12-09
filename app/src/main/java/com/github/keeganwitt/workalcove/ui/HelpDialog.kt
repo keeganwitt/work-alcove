@@ -52,6 +52,7 @@ class HelpDialog : AppCompatDialogFragment() {
         WORK_APPS(R.string.help_work_apps_title, R.string.help_work_apps_text),
         FREEZING(R.string.help_freezing_title, R.string.help_freezing_text),
         FILES(R.string.help_files_title, R.string.help_files_text),
+        PRIVACY(R.string.help_privacy_title, R.string.help_privacy_text),
         CALENDAR(R.string.help_calendar_title, R.string.help_calendar_text),
         SETUP(R.string.setup_help, null),
     }

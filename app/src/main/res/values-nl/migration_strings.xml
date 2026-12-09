@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Werkprofiel migreren</string>
+    <string name="migration_use_personal">Open Work Alcove in je persoonlijke profiel om bestanden daar op te slaan.</string>
+    <string name="migration_intro">Gebruik deze gids om over te stappen vanaf Shelter, Island, Insular of een andere beheerder. Maak een lijst van de werk-apps die je opnieuw wilt installeren. Gebruik de eigen export- of synchronisatiefunctie van elke app voordat je het oude profiel verwijdert. Voor aanmeldingen en privé-appgegevens is een back-up of synchronisatie vanuit die app vereist.</string>
+    <string name="migration_checklist">Apps om opnieuw te installeren</string>
+    <string name="migration_export_help">Kies bestanden uit je oude werkprofiel als ze in de kiezer verschijnen. Gebruik anders eerst de functie Bestandsshuttle of Delen van je oude beheerder om ze naar het persoonlijke profiel te kopiëren. Work Alcove slaat een kopie op in de persoonlijke app-opslag en verifieert deze. Houd Work Alcove geïnstalleerd totdat je je bestanden hebt hersteld.</string>
+    <string name="migration_backup">Geselecteerde bestanden back-uppen</string>
+    <string name="migration_copying">Bestanden kopiëren en verifiëren…</string>
+    <string name="migration_verified">Geverifieerde bestanden: %1$d</string>
+    <string name="migration_failed">Kon niet verifiëren: %1$s</string>
+    <string name="migration_no_files">Nog geen back-up van bestanden gemaakt.</string>
+    <string name="migration_saved_files">Opgeslagen op deze telefoon:\n%1$s</string>
+    <string name="migration_remove_help">Behoud het oude profiel als er nog een belangrijke export ontbreekt. Als je het in Android-instellingen verwijdert, worden de lokale apps, accounts en bestanden ervan permanent gewist.</string>
+    <string name="migration_settings">Android-instellingen openen</string>
+    <string name="migration_restore_help">Installeer na het instellen van het werkprofiel van Work Alcove de apps op je checklist opnieuw en meld je aan. Schakel Bestandsshuttle in en gebruik Bestanden herstellen om een werkmap te kiezen. Koppel Google Agenda opnieuw vanuit de werkkopie van Agenda.</string>
+    <string name="migration_restore">Bestanden herstellen</string>
+    <string name="migration_scan_apps">Bestaande werkprofiel-apps scannen</string>
+    <string name="migration_scan_no_profile">Geen bestaand werkprofiel gevonden op dit apparaat.</string>
+    <string name="migration_scan_found">%1$d app(s) gevonden in het bestaande werkprofiel. Ontdooi eventuele bevroren apps eerst in je oude beheerder om ze op te nemen.</string>
+    <string name="migration_scan_empty">Geen gebruikers-apps gevonden in het bestaande werkprofiel.</string>
+    <string name="migration_reclone_apps">Gescande apps opnieuw klonen</string>
+    <string name="migration_reclone_not_ready">Stel eerst het werkprofiel van Work Alcove in voordat je apps opnieuw kloont.</string>
+    <string name="migration_reclone_none_scanned">Scan je oude werkprofiel-apps voordat je het profiel verwijdert om opnieuw klonen met één tik te gebruiken.</string>
+    <string name="migration_reclone_dialog_title">Gemigreerde apps opnieuw klonen</string>
+    <string name="migration_reclone_plan_cloneable">Klaar om te klonen vanuit Persoonlijk: %1$d</string>
+    <string name="migration_reclone_plan_already">Al in Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Handmatig installeren via winkel of APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d app(s) klonen</string>
+    <string name="migration_reclone_done">%1$d van %2$d app(s) gekloond naar Work Alcove.</string>
+    <string name="migration_done">Klaar</string>
+</resources>

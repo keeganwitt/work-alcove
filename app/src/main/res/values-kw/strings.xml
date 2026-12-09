@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">War-dhelergh</string>
+    <string name="setup_wizard_next">Nessa</string>
+    <string name="first_run_alert_cancel">Dha weles</string>
+    <string name="first_run_alert_continue">Pesya</string>
+    <string name="device_admin_desc">Gonys Enyshe Appys</string>
+    <string name="payment_stub_description">Styb Gonys Pe (NA WREWGH USYA)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Dynnargh dhe Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove yw appen rag dha weres dhe resek appys erel yn profil enyshes. Ev a wra hemma dre usya an nas <b>Profil Ober</b> yn Android.\n\nKlyck \"Nessa\", ha ni a vydh ow ri moy a gedhlow a-dro dhe Work Alcove, ha dha gedya dre\'n argerdh settya.\n\nNi a gussul dhis redya oll an folennow a sew yn kettermyn hag yn poran.</string>
+    <string name="setup_wizard_permissions">Ger a-dro dhe gummyasyow</string>
+    <string name="setup_wizard_permissions_text">Work Alcove a dheu ha bos an <b>menystrer profil</b> rag an profil ober a wra ev. Hemm a re dhodho rewl a-ji dhe\'n profil ober heb kawsya effeyth war dha brofil personel.\n\nNasow dewisek kepar ha Karyer Restrennow po Hepkor Appys A-dherag a wovyn kummyasyow keworra saw pan wrewgh aga enabi.</string>
+    <string name="setup_wizard_compatibility">Kesparuster</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove a wra devnydh a APIs Profil Ober yn-berth Android. Ev a ober an gwella war AOSP, Pixel, ha ROMs personel savonek; ROMs gwrythyoryon chanjys yn krev a yll lettya po terri omdhegyans profil ober.\n\nRag distalea Work Alcove diwettha, dilea an profil ober yn Settyansow Android (po Settyansow → Distrui profil ober) kyns oll.</string>
+    <string name="setup_wizard_ready">Settya profil ober</string>
+    <string name="setup_help">Gweres settya</string>
+    <string name="help_title">Gweres</string>
+    <string name="help_topics">Oll an destennow</string>
+    <string name="help_work_apps_title">Klona appys</string>
+    <string name="help_work_apps_text">War an dab <b>Chif</b>, tapi appen ha dewis <b>Klona dhe brofil ober</b>. Ygor an gopi ober dhyworth an dab <b>Profil ober</b> po hwil rag y arwodh sagh-skrifow y\'th lanchyer.\n\nAn gopi ober a\'n jeves hy data appen ha\'y omgelmi hy honan. Set hi gans an akont a vynnydh usya y\'n profil na.</string>
+    <string name="help_freezing_title">Rewi hag astel appys</string>
+    <string name="help_freezing_text"><b>Rewi</b> a gudh appen ober hag a let hy gwrians war-dhelergh yn tien, ow kwitha hy data. Dewis <b>Disrewi</b> po <b>Disrewi ha dalleth</b> rag hy usya arta.\n\n<b>Astel</b> a bowes appen ober hag a gosk nothow tra ma whra gwitha hy arwodh hewel (loosys).\n\n<b>Rewi awtomatik</b> a rew appys merkys wosa an skrin dhe alhwedha pan vons ygerys dhyworth Work Alcove po keslamm <b>Disrewi ha dalleth</b>. Enabi <b>Golyer Appys</b> yn Settyansow rag noth skav dhe rewi appen vyw po dhe hedhya hy chummyasyow gorwolys.</string>
+    <string name="help_files_title">Restrennow ynter profilyow</string>
+    <string name="help_files_text"><b>Danvon restrennow dhe brofil ober</b> (y\'n rol) a gopi restrennow personel dewisys dhe Ober <b>Iskargansow/Work Alcove</b> heb res a gummyasyow arbenik.\n\n<b>Dewiser restrennow</b> (yn Settyansow) a as dhe appys ygeri restrennow unnek a dhewisyth dhyworth an profil aral.\n\n<b>Karyer Restrennow</b> (yn Settyansow) a as dhis peuri ha kopi restrennow yn pub tu a-ji dhe Restrennow Android wosa ri kummyasyow gwithva hag owrley dhe\'n dhew gopi a Work Alcove.</string>
+    <string name="help_privacy_title">Privetter ha sekerder</string>
+    <string name="help_privacy_text"><b>Gorwolyans kummyasyow</b> a as dhis nertha nagha kummyasyow ollvysel (Pellgowsell, SMS, Tyller, Gwithva) rag appys ober po aga hedhya yn bagas rag oll appys usyer.\n\n<b>ADB Seker</b> ha <b>Lettya treusperthi restrennow USB</b> a let difres ha hedhas USB le mayth yw skoodhys, hag <b>Afydhyans sekerder</b> a wovyn PIN po biometrek dha dhevis kyns disawtya difresyansow.\n\nUsya <b>Sidhla appys</b> y\'n rol rag gweles py appys a wovyn <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, po a wra devnydh a Gwithva Skopyes.</string>
+    <string name="help_calendar_title">Kalenderyow personel</string>
+    <string name="help_calendar_text">Rag gweles kalenderyow personel y\'n gopi ober a Google Kalender, instalea Kalender y\'n dhew brofil. Yn tab <b>Profil ober</b> a Work Alcove, tapi Kalender hag enabi <b>Alouwa Govynnow Appys Junyes</b>.\n\nYgor an Kalender gans arwodh sagh-skrifow ha ke dhe <b>Settyansow → Kalenderyow personel</b>. Dewis <b>Junnya an appys ma</b> ha sewya kedhlow Android. An dewis a gresyn war dha appen Kalender ha\'th akont.</string>
+    <string name="setup_wizard_ready_text">Pan dapi \"Nessa\", Android a wovyn dhis settya profil ober.\n\nMar kampoll Android <b>menystrer IT</b> dres an settya, y styrya Work Alcove. Ty a dhewis fatel usya an profil, ha Work Alcove a\'y venyster yn dha hanow.</string>
+    <string name="setup_wizard_please_wait">Gortowgh mar pleg…</string>
+    <string name="setup_wizard_please_wait_text">Ni a assay dalleth Profil Ober ha settya Work Alcove war dha dhevis.</string>
+    <string name="setup_wizard_failed">Settyans a fyllis</string>
+    <string name="setup_wizard_failed_text">Ny allsen ni settya Work Alcove.\n\nMar tevydh dhe\'n devis ma seulabrys profil ober dhyworth Work Alcove po menystrer aral, dilea ev yn Settyansow kyns assaya arta. War ROMs personel, settyans a yll fylli ynwedh pan wra fowt dalgher rol provizyona an system po darnow settya junyes. Tapi Kopi kedhlow rag kuntel kedhlow devis ha dyghtyer provizyona. Keverenna hemma, ha logcat provizyona mar pydh kavadow, pan wrewgh derivas an kudyn.\n\nTapi OK rag kwytya.</string>
+    <string name="setup_copy_diagnostics">Kopi kedhlow</string>
+    <string name="setup_diagnostics_copied">Kedhlow provizyona kopies.</string>
+    <string name="setup_wizard_action_required">Gwrians res</string>
+    <string name="setup_wizard_action_required_text">Ty a dal bos ow kweles noth dhyworth Work Alcove lemmyn. <b>Klyck war an noth na mar pleg</b> rag gorfenna an argerdh settya.\n\nMar ny welydh an noth, surha nag yw dha dhevis yn modh Na Dhorreygh hag assay tenna dhe-weles an kresen nothow.\n\nRag dassettya Work Alcove ha dalleth arta, ty a yll klerya data Work Alcove yn Settyansow.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Poesek</string>
+    <string name="service_title">Gonys Work Alcove</string>
+    <string name="service_desc">Work Alcove yw ow resek lemmyn &#8230;</string>
+    <string name="service_auto_freeze_title">Rewi awtomatik ow kortos</string>
+    <string name="service_auto_freeze_desc">Appys dewisys yw yn linenn rag bos rewys wosa an skrin dhe duedha.</string>
+    <string name="service_auto_freeze_now">Rewi lemmyn</string>
+    <string name="app_installing">Owth instalea…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Chif</string>
+    <string name="fragment_profile_work">Profil ober</string>
+    <string name="list_item_disabled">[Rewys] %s</string>
+    <string name="batch_operation">Gwrians bagas</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Klona dhe brofil ober</string>
+    <string name="clone_to_main_profile">Klona dhe chif-profil</string>
+    <string name="uninstall_app">Distalea</string>
+    <string name="freeze_app">Rewi</string>
+    <string name="freeze_app_action">Rewi (kudha ha hedhi)</string>
+    <string name="unfreeze_app">Disrewi</string>
+    <string name="launch">Dalleth</string>
+    <string name="create_unfreeze_shortcut">Gul keslamm disrewi ha/po dalleth</string>
+    <string name="unfreeze_and_launch">Disrewi ha dalleth</string>
+    <string name="auto_freeze">Rewi awtomatik</string>
+    <string name="allow_cross_profile_widgets">Alouwa wigettys yn chif-profil</string>
+    <string name="allow_cross_profile_interaction">Alouwa govynnow appys junyes</string>
+    <string name="manage_app_restrictions">Menystra lettow appen</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Hwilas</string>
+    <string name="freeze_all">Rewi yn bagas</string>
+    <string name="create_freeze_all_shortcut">Gul keslamm rewi yn bagas</string>
+    <string name="freeze_all_shortcut">Rewi</string>
+    <string name="install_app_to_profile">Instalea APK yn profil ober</string>
+    <string name="install_app_to_profile_success">Instaleans an appen gorfennys yn profil ober.</string>
+    <string name="show_all">Diskwedhes oll an appys</string>
+    <string name="show_all_warning">Dyghttya appys kudhys dhyworth an rol a yll kawsya krashys ha pub ehen a omdhegyans disawonys. Byttegyns, an nas ma a yll bos gweresek pan wra ROMs gwrythyoryon gwallus na enabyons oll an appys system res yn profil ober dre dhefowt. Mar pesyth, ty a wra war dha risya dha honan.</string>
+    <string name="documents_ui">Ygeri ynterfas Skrifennow</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Settyansow</string>
+    <string name="settings_interaction">Keskemysk</string>
+    <string name="settings_cross_profile_file_chooser">Karyer Restrennow</string>
+    <string name="settings_cross_profile_file_chooser_desc">Peuri ha kopi restrennow ynter profilyow yn Restrennow Android.</string>
+    <string name="file_shuttle_setup_title">Settya Karyer Restrennow</string>
+    <string name="file_shuttle_setup_help">Ri an dhew gummyas rag Work Alcove ha\'y gopi gans arwodh sagh-skrifow. Dehweles omma wosa pub chanj.</string>
+    <string name="file_shuttle_setup_files">Hedhas dhe oll an restrennow</string>
+    <string name="file_shuttle_setup_overlay">Diskwedhes dres appys erel</string>
+    <string name="file_shuttle_setup_files_settings">Menystra hedhas dhe oll an restrennow</string>
+    <string name="file_shuttle_setup_overlay_settings">Menystra diskwedhes dres appys erel</string>
+    <string name="file_shuttle_setup_profile_status">Personel · %1$s\nOber · %2$s</string>
+    <string name="file_shuttle_setup_granted">Rys</string>
+    <string name="file_shuttle_setup_needed">Res</string>
+    <string name="file_shuttle_setup_unavailable">Nyns yw kavadow</string>
+    <string name="file_shuttle_setup_settings_unavailable">Ny allas ygeri an kummyas ma yn Settyansow Android.</string>
+    <string name="settings_cross_profile_picker">Dewiser restrennow</string>
+    <string name="settings_cross_profile_picker_desc">As dhe appys ygeri restrennow unnek a dhewisyth dhyworth an profil aral.</string>
+    <string name="managed_restrictions_title">Lettow menystrys: %1$s</string>
+    <string name="managed_restrictions_none">An appen ma ny wra dyllo lettow menystrys chanjyadow.</string>
+    <string name="managed_restrictions_unsupported">An let ma a wra devnydh a furvas neythys na yll Work Alcove y chanjya hwath.</string>
+    <string name="managed_restrictions_saved">Lettow appen menystrys gwithys.</string>
+    <string name="managed_restrictions_save_failed">Ny allas gwitha an lettow appen ma.</string>
+    <string name="managed_restrictions_load_failed">Ny allas karga lettow menystrys rag an appen ma.</string>
+    <string name="managed_restrictions_enabled">Enabys</string>
+    <string name="managed_restrictions_disabled">Disabys</string>
+    <string name="settings_block_contacts_searching">Lettya hwilas kestavow</string>
+    <string name="settings_block_contacts_searching_desc">Nagha hedhas dhyworth an chif-profil dhe gestavow a-ji dhe\'n profil ober.</string>
+    <string name="settings_payment_stub">Styb Gonys Pe</string>
+    <string name="settings_payment_stub_desc">Enabi gonys pe NFC fals y\'n chif-profil, may fo an dewis \"pe heb kestav\" yn-dann Settyansow - NFC enabys rag alouwa dhis dewis appen pe a-ji dhe\'n profil ober. Hemma a wra dro dhe wall Android a wra anposybyl dewis appen pe y\'n profil ober mar nyns eus onan kavadow y\'n chif-profil.</string>
+    <string name="settings_services">Gonyow</string>
+    <string name="settings_auto_freeze_service">Gonys Rewi Awtomatik</string>
+    <string name="settings_auto_freeze_service_desc">Wosa an skrin dhe duedha, rewi appys merkys Rewi Awtomatik a ygerys dhyworth Work Alcove po keslamm Disrewi ha dalleth.</string>
+    <string name="settings_auto_freeze_delay">Hokya Rewi Awtomatik</string>
+    <string name="settings_dont_freeze_foreground">Hepkor appys a-dherag</string>
+    <string name="settings_dont_freeze_foreground_desc">NA rew appys a-dherag (gans gwrians hewel) pan alhwedhyth dha skrin. Hemma a yll bos gweresek rag appys kepar ha senioryon ilow, mes res vydh dhis aga rewi gans leuv dre \"Keslamm Rewi yn Bagas\" wosa henna.</string>
+    <string name="settings_about">A-dro dhe</string>
+    <string name="settings_version">Versyon</string>
+    <string name="settings_source_code">Koden fenten</string>
+    <string name="settings_translate">Trelya</string>
+    <string name="settings_bug_report">Derivas gwall / Helyer kudynow</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Settyans Work Alcove kowlwrys. Ow tastalleth Work Alcove lemmyn. Mar ny dhalleth Work Alcove yn awtomatik, ty a yll y lanchya arta dhyworth dha lanchyer.</string>
+    <string name="work_profile_not_found">Ny veu profil ober kefys. Dastalleth an appen mar pleg rag dassettya an profil.</string>
+    <string name="work_mode_disabled">Y haval bos ty re dhisabias Modh Ober hag ow talleth Work Alcove. Mar nyns yw enabys lemmyn, dalleth Work Alcove arta mar pleg.</string>
+    <string name="work_profile_connection_failed">Ny allas Work Alcove junnya orth an profil ober. Mar pydh appys ober powesys, enabi anedha hag assaya arta.</string>
+    <string name="work_profile_connection_retry">Assaya arta</string>
+    <string name="clone_success">Appen \"%s\" klonys yn sewen</string>
+    <string name="uninstall_success">Appen \"%s\" distales yn sewen</string>
+    <string name="freeze_success">Appen \"%s\" rewys yn sewen</string>
+    <string name="unfreeze_success">Appen \"%s\" disrewys yn sewen</string>
+    <string name="clone_fail_system_app">Ny yllir klona appys system dhe brofil na\'n jeves Work Alcove rewl warnedho.</string>
+    <string name="uninstall_fail_system_app">Ny yllir distalea appys system yn profil na\'n jeves Work Alcove rewl warnedho.</string>
+    <string name="app_operation_cancelled">An gwrians appen a veu hedhes po ny allas bos dallethys. Assaya arta mar pleg.</string>
+    <string name="unsupported_launcher">Ny yllir keworra keslammow dhe\'th lanchyer. Kestava orth an displegyer rag moy a gedhlow.</string>
+    <string name="freeze_all_success">Oll an appys y\'n rol \"Rewi awtomatik\" re beu rewys yn sewen.</string>
+    <string name="request_usage_stats">Work Alcove a\'n jeves edhom a gummyas <b>Statystek Devnydh</b> rag gul hemma. Enabi an kummyas rag <b>AN DHEW</b> appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\". Fylli dhe wul hemma a wra lettya an nas ma dhe oberi yn ewn.</string>
+    <string name="launch_app_fail">Ny yllir dalleth appen %s drefen na\'n jeves GUI.</string>
+    <string name="request_storage_manager">Work Alcove a\'n jeves edhom a hedhas dhe <b>Oll an Restrennow</b> rag Karyer Restrennow. Enabi an kummyas rag <b>AN DHEW</b> (Personel / Ober) appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\".</string>
+    <string name="request_system_alert">Work Alcove a\'n jeves edhom a <b>Diskwedhes dres appys erel</b> rag Karyer Restrennow dhe oberi yn ewn. Enabi an kummyas rag <b>AN DHEW</b> (Personel / Ober) appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\". An kummyas ma yw usys rag dalleth gonyow Karyer Restrennow war-dhelergh.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Klona appys nag yns system dhe brofil aral nyns yw posybyl war MIUI lemmyn. Klona gwerthji appys dha system (p.e. <b>Play Store</b>) dhe\'n profil aral hag instalea appys alena.</string>
+    <string name="continue_anyway">Pesya yn neb kas</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d myn</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Studh profil ober, hedhas skav dhe Work Alcove, ha gwrians Rewi Oll.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Ow checkya profil…</string>
+    <string name="widget_work_profile_open_button">Ygeri</string>
+    <string name="widget_work_profile_freeze_button">Rewi</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="zero">%1$d / %2$d dewisys</item>
+        <item quantity="one">%1$d / %2$d dewisys</item>
+        <item quantity="two">%1$d / %2$d dewisys</item>
+        <item quantity="few">%1$d / %2$d dewisys</item>
+        <item quantity="many">%1$d / %2$d dewisys</item>
+        <item quantity="other">%1$d / %2$d dewisys</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Dynnargh dhe Work Alcove</string>
+    <string name="welcome_alcove_intro">Settya profil ober Android dybarow rag dha appys ha\'th restrennow.</string>
+    <string name="welcome_alcove_setup">Settya profil ober</string>
+    <string name="work_widget_setup_required">Settya profil ober res</string>
+    <string name="work_widget_paused">Profil ober powesys</string>
+    <string name="work_widget_app_counts">%1$d byw · %2$d rewys</string>
+    <string name="work_widget_auto_freeze_count">Byw · %1$d rewi awtomatik</string>
+    <string name="work_widget_active">Profil ober byw</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Astellys] %s</string>
+    <string name="suspend_app">Astel (powes heb kudha)</string>
+    <string name="unsuspend_app">Disastel</string>
+    <string name="suspend_success">Appen \"%s\" astellys</string>
+    <string name="unsuspend_success">Appen \"%s\" disastellys</string>
+    <string name="open_app_info">Kedhlow appen</string>
+    <string name="batch_freeze_selected">Rewi an re dewisys</string>
+    <string name="batch_unfreeze_selected">Disrewi an re dewisys</string>
+    <string name="batch_uninstall_selected">Distalea an re dewisys</string>
+    <string name="batch_freeze_done">%d appen(ow) rewys</string>
+    <string name="batch_unfreeze_done">%d appen(ow) disrewys</string>
+    <string name="batch_uninstall_none">Nyns eus appys usyer dileadow dewisys</string>
+    <string name="menu_filter">Sidhla appys</string>
+    <string name="filter_all_apps">Oll an appys</string>
+    <string name="filter_frozen">Rewys</string>
+    <string name="filter_suspended">Astellys</string>
+    <string name="filter_query_all_packages">A yll gweles appys erel (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Hedhas dhe oll an restrennow (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Gwithva Skopyes (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Klonys</string>
+    <string name="app_badge_work_only">Ober yn unnik</string>
+    <string name="app_badge_critical">Poesek dres eghen</string>
+    <string name="app_badge_query_all">Oll an appys</string>
+    <string name="app_badge_all_files">Oll an restrennow</string>
+    <string name="critical_component_warning_title">Darn system poesek dres eghen</string>
+    <string name="critical_component_warning_message">An pakett ma yw poesek dres eghen rag Android po rag appys erel a-ji dhe\'n profil ober. Y rewi po y astel a yll kawsya disfaderezh. Pesya yn neb kas?</string>
+    <string name="critical_component_recovery_title">Darnow poesek disabys</string>
+    <string name="critical_component_recovery_message">Darnow system poesek dres eghen yw rewys po astellys y\'th profil ober: %s. Aga dasenabi rag lettya gwall-ober?</string>
+    <string name="critical_component_recovery_action">Dasenabi</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Powes / dalleth arta profil ober</string>
+    <string name="quiet_mode_settings_hint">Skwitchya an botton profil ober yn Settyansow Android (Android a let skwitchya didro saw dhe\'n lanchyer defowt).</string>
+    <string name="send_files_to_work">Danvon restrennow dhe brofil ober</string>
+    <string name="send_files_to_work_success">%d restren(ow) kopies dhe Ober Iskargansow/Work Alcove.</string>
+    <string name="send_files_to_work_partial">%1$d a %2$d restren(ow) kopies dhe Ober Iskargansow/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Alouwa \"Instalea appys anskonyes\" rag Work Alcove y\'n profil ober mar fyll an instaleans.</string>
+    <string name="app_watcher_channel_name">Golyer Appys</string>
+    <string name="app_watcher_notification_title">%s yw byw</string>
+    <string name="app_watcher_notification_desc">Tapi rag rewi po hedhya kummyasyow gorwolys.</string>
+    <string name="app_watcher_revoke_action">Hedhya kummyasyow</string>
+    <string name="app_watcher_permissions_revoked">Kummyasyow gorwolys hedhys.</string>
+    <string name="profile_watcher_channel_name">Rewlow Skav Profil Ober</string>
+    <string name="profile_watcher_notification_desc">Hedhas skav rag powes/dalleth arta po rewi appys ober.</string>
+    <string name="profile_watcher_pause_action">Powes profil</string>
+    <string name="profile_watcher_resume_action">Dalleth profil arta</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Kummyasyow res</string>
+    <string name="settings_perm_install_unknown">Instalea appys anskonyes</string>
+    <string name="settings_perm_notifications">Nothow</string>
+    <string name="settings_perm_hyperos_start_apps">Dalleth appys erel (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Tapi rag settya kummyasyow dalleth war-dhelergh war devisow Xiaomi.</string>
+    <string name="perm_status_allowed">Alouwys</string>
+    <string name="perm_status_needed">Nag alouwys · Tapi rag settya</string>
+    <string name="settings_image_capture_provider">Providyer synsi imajys</string>
+    <string name="settings_image_capture_provider_default">Defowt an system</string>
+    <string name="settings_shortcut_prefix">Rakger keslamm dalleth</string>
+    <string name="settings_shortcut_prefix_none">Nagonan</string>
+    <string name="settings_shortcut_prefix_hint">p.e. Ober &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Keworrys a-dherag keslammow dalleth pynnys (po saw tra vons rewys pan vo Labelow keslamm dynamek enabys).</string>
+    <string name="settings_dynamic_shortcut_labels">Labelow keslamm dynamek</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Keworra an rakger (defowt ❄) dhe labelow keslammow pynnys tra vons rewys ha\'y dhilea pan vons disrewys.</string>
+    <string name="shortcut_label_dialog_title">Hanow keslamm</string>
+    <string name="shortcut_label_dialog_message">Personela an label grond rag an keslamm skrin-tre ma.</string>
+    <string name="settings_security_privacy">Sekerder ha privetter</string>
+    <string name="settings_permission_supervision">Gorwolyans kummyasyow</string>
+    <string name="settings_permission_supervision_desc">Nertha nagha kummyasyow ollvysel (Pellgowsell, SMS, Tyller, Gwithva) rag appys ober.</string>
+    <string name="perm_supervision_phone_state">Studh pellgowsell hag honanieth devis</string>
+    <string name="perm_supervision_read_sms">Redya SMS</string>
+    <string name="perm_supervision_location">Tyller an devis</string>
+    <string name="perm_supervision_storage">Gwithva a-ves</string>
+    <string name="perm_supervision_dialog_title">Nagha: %s</string>
+    <string name="perm_supervision_no_apps">Nyns eus appen ober ow kovyn an kummyas ma.</string>
+    <string name="perm_supervision_load_failed">Ny allas karga appys ober rag an kummyas ma.</string>
+    <string name="perm_supervision_update_failed">Android a naghas chanjya studh an kummyas ma.</string>
+    <string name="perm_supervision_system_prefix">[System]</string>
+    <string name="perm_supervision_granted_suffix">(rys)</string>
+    <string name="perm_supervision_batch_revoke">Hedhya yn bagas (appys usyer)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Hedhya ha nagha an kummyas ma rag oll appys nag yns system y\'n profil ober?</string>
+    <string name="perm_supervision_batch_revoked_count">Hedhys rag %d appen(ow) usyer.</string>
+    <string name="settings_adb_secure">ADB Seker (profil ober)</string>
+    <string name="settings_adb_secure_desc">Disalouwa nasow difres ADB a-ji dhe\'n profil ober.</string>
+    <string name="settings_block_usb_file_transfer">Lettya treusperthi restrennow USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Lettya hedhas treusperthi restrennow USB le mayth yw skoodhys gans Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Nyns yw skoodhys rag profilyow ober BYOD savonek war an versyon ma a Android.</string>
+    <string name="settings_security_confirmation">Afydhyans sekerder</string>
+    <string name="settings_security_confirmation_desc">Govyn PIN, patron, po gwirheans biometrek an devis kyns disawtya lettow sekerder.</string>
+    <string name="security_confirmation_prompt">Afydhya dha honanieth rag disawtya an difresyans ma.</string>
+    <string name="security_confirmation_failed">Gwirheans hedhes po fyllis.</string>
+    <string name="settings_admin_support_message">Kedhlow personel \"Gwrians nag alouwys\"</string>
+    <string name="settings_admin_support_message_desc">Diskwedhes kedya Work Alcove yn dyalogow lettow menystrer IT Android.</string>
+    <string name="settings_admin_support_message_text">Messach dyalog personel</string>
+    <string name="admin_support_message_short_default">Menystrys gans Work Alcove war an devis ma.</string>
+    <string name="admin_support_message_long_default">An let ma yw settyes gans Work Alcove. Ygor Work Alcove → Settyansow rag adjustya polisow profil ober.</string>
+    <string name="settings_app_watcher">Nothow Golyer Appys</string>
+    <string name="settings_app_watcher_desc">Diskwedhes noth skav pan vo appen ober disrewys rag hy rewi po hedhya kummyasyow gorwolys.</string>
+    <string name="settings_profile_watcher">Noth Golyer Profil</string>
+    <string name="settings_profile_watcher_desc">Gwitha noth pesyans rag rewlow skav powes/dalleth arta ha rewi yn bagas.</string>
+    <string name="settings_profile_lifecycle">Kylgh bewnans profil ober</string>
+    <string name="settings_export_backup">Esperthi settyansow (JSON)</string>
+    <string name="settings_export_backup_desc">Gwitha settyansow Work Alcove ha\'n rol Rewi Awtomatik dhe restren JSON.</string>
+    <string name="settings_import_backup">Ymperthi settyansow (JSON)</string>
+    <string name="settings_import_backup_desc">Daswul settyansow Work Alcove ha\'n rol Rewi Awtomatik dhyworth restren with JSON.</string>
+    <string name="settings_export_success">Settyansow esperthys.</string>
+    <string name="settings_export_failed">Ny allas esperthi settyansow.</string>
+    <string name="settings_import_success">Settyansow daswulys.</string>
+    <string name="settings_import_failed">Ny allas redya restren with settyansow.</string>
+    <string name="settings_rename_work_profile">Dashenwel profil ober</string>
+    <string name="rename_work_profile_success">Hanow profil ober nowedhys.</string>
+    <string name="settings_repair_work_profile">Ewnhe profil ober</string>
+    <string name="settings_repair_work_profile_desc">Dasgorrys polisow ynter profilyow ha lettow heb dilea appys po data vyth.</string>
+    <string name="repair_work_profile_success">Polisow profil ober dasgorrys.</string>
+    <string name="repair_work_profile_failed">Ny allas ewnhe profil ober.</string>
+    <string name="settings_destroy_work_profile">Distrui profil ober</string>
+    <string name="settings_destroy_work_profile_desc">Dilea an profil ober yn tien ha skubya oll an appys ha data a-ji dhodho.</string>
+    <string name="destroy_work_profile_warning">Hemma a wra dilea yn tien an profil ober oll hag OLL an appys ha data a-ji dhodho. Appys ha restrennow y\'n profil personel ny vons tochys.</string>
+    <string name="destroy_work_profile_confirm_title">Osta sur?</string>
+    <string name="destroy_work_profile_confirm_message">Ny yllir diswul an gwrians ma. Pesya gans distrui an profil ober?</string>
+    <string name="destroy_work_profile_action">Distrui</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Rewi ha disrewi appys ober</string>
+    <string name="perm_api_freeze_desc">A as dhe\'n appen ma rewi ha disrewi appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="perm_api_launch_label">Dalleth appys ober</string>
+    <string name="perm_api_launch_desc">A as dhe\'n appen ma disrewi ha dalleth appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="perm_api_suspend_label">Astel ha disastel appys ober</string>
+    <string name="perm_api_suspend_desc">A as dhe\'n appen ma powes po dalleth arta appys a-ji dhe\'th profil Work Alcove.</string>
+</resources>

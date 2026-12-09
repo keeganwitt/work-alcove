@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">Артқа</string>
+    <string name="setup_wizard_next">Келесі</string>
+    <string name="first_run_alert_cancel">Шығу</string>
+    <string name="first_run_alert_continue">Жалғастыру</string>
+    <string name="device_admin_desc">Қолданбаларды оқшаулау қызметі</string>
+    <string name="payment_stub_description">Төлем қызметінің бітеуіші (ПАЙДАЛАНБАҢЫЗ)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Work Alcove қолданбасына қош келдіңіз</string>
+    <string name="setup_wizard_welcome_text">Work Alcove — Android жүйесінің <b>Жұмыс профилі</b> мүмкіндігін пайдаланып, басқа қолданбаларды оқшауланған профильде іске қосуға көмектесетін қолданба.\n\n\"Келесі\" түймесін түртіңіз, біз сізге Work Alcove туралы толығырақ ақпарат беріп, баптау үдерісінен өткіземіз.\n\nКелесі беттердің барлығын мұқият оқып шығуды ұсынамыз.</string>
+    <string name="setup_wizard_permissions">Рұқсаттар туралы</string>
+    <string name="setup_wizard_permissions_text">Work Alcove өзі жасайтын жұмыс профилінің <b>профиль басқарушысы</b> болады. Бұл жеке профиліңізге әсер етпей, жұмыс профилінің ішінде басқаруға мүмкіндік береді.\n\nFile Shuttle немесе Алдыңғы пландағы қолданбаларды өткізіп жіберу сияқты қосымша мүмкіндіктер оларды қосқан кезде ғана қосымша рұқсаттар сұрайды.</string>
+    <string name="setup_wizard_compatibility">Үйлесімділік</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove Android жүйесінің кіріктірілген Жұмыс профилі API интерфейстеріне сүйенеді. Ол AOSP, Pixel және стандартты реттелетін ROM нұсқаларында жақсы жұмыс істейді; өндірушілер қатты өзгерткен ROM жүйелері жұмыс профилінің әрекетін шектеуі немесе бұзуы мүмкін.\n\nWork Alcove қолданбасын кейінірек жою үшін алдымен Android Баптауларынан (немесе Баптаулар → Жұмыс профилін жою) жұмыс профилін өшіріңіз.</string>
+    <string name="setup_wizard_ready">Жұмыс профилін баптау</string>
+    <string name="setup_help">Баптау анықтамасы</string>
+    <string name="help_title">Анықтама</string>
+    <string name="help_topics">Барлық тақырыптар</string>
+    <string name="help_work_apps_title">Қолданбаларды клондау</string>
+    <string name="help_work_apps_text"><b>Негізгі</b> қойындысында қолданбаны түртіп, <b>Жұмыс профиліне клондау</b> пәрменін таңдаңыз. Жұмыс көшірмесін <b>Жұмыс профилі</b> қойындысынан ашыңыз немесе іске қосқышта портфель белгішесі бар таңбашаны іздеңіз.\n\nЖұмыс көшірмесінің өз қолданба деректері мен кіру тіркелгісі болады. Оны сол профильде пайдаланғыңыз келетін тіркелгімен баптаңыз.</string>
+    <string name="help_freezing_title">Қолданбаларды мұздату &amp; тоқтата тұру</string>
+    <string name="help_freezing_text"><b>Мұздату</b> жұмыс қолданбасын жасырып, деректерін сақтай отырып оның фондық белсенділігін толығымен бұғаттайды. Қайта пайдалану үшін <b>Еріту</b> немесе <b>Еріту және іске қосу</b> пәрменін таңдаңыз.\n\n<b>Тоқтата тұру</b> жұмыс қолданбасын кідіртіп, хабарландыруларын өшіреді, ал белгішесін көрінетін күйде (сұр түсте) қалдырады.\n\n<b>Автоматты мұздату</b> Work Alcove ішінен немесе <b>Еріту және іске қосу</b> таңбашасынан ашылған белгіленген қолданбаларды экран құлыпталғаннан кейін мұздатады. Белсенді қолданбаны мұздату немесе қадағаланатын рұқсаттарын қайтарып алу үшін жылдам хабарландыру алу мақсатында Баптаулардан <b>Қолданба бақылаушысын</b> қосыңыз.</string>
+    <string name="help_files_title">Профильдер арасындағы файлдар</string>
+    <string name="help_files_text"><b>Жұмыс профиліне файлдар жіберу</b> (мәзірде) таңдалған жеке файлдарды арнайы рұқсаттарды талап етпей Жұмыс <b>Downloads/Work Alcove</b> қалтасына көшіреді.\n\n<b>Файл таңдағыш</b> (Баптауларда) қолданбаларға басқа профильден сіз таңдаған жеке файлдарды ашуға мүмкіндік береді.\n\n<b>File Shuttle</b> (Баптауларда) Work Alcove қолданбасының екі көшірмесіне де жад және қабаттасу рұқсаттарын бергеннен кейін Android Файлдар ішінде екі бағытта файлдарды шолуға және көшіруге мүмкіндік береді.</string>
+    <string name="help_privacy_title">Құпиялылық &amp; қауіпсіздік</string>
+    <string name="help_privacy_text"><b>Рұқсаттарды қадағалау</b> жұмыс қолданбалары үшін жаһандық рұқсаттарды (Телефон, SMS, Орналасу, Жад) мәжбүрлі түрде тыюға немесе барлық пайдаланушы қолданбаларынан топтап қайтарып алуға мүмкіндік береді.\n\n<b>ADB Secure</b> және <b>USB файл тасымалдауын бұғаттау</b> қолдау көрсетілетін құрылғыларда жөндеу мен USB қатынасын шектейді, ал <b>Қауіпсіздікті растау</b> қорғауды өшірмес бұрын құрылғы PIN кодын немесе биометрияны талап етеді.\n\nҚай қолданбалардың <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> сұрайтынын немесе Scoped Storage пайдаланатынын көру үшін мәзірдегі <b>Қолданбаларды сүзу</b> пәрменін пайдаланыңыз.</string>
+    <string name="help_calendar_title">Жеке күнтізбелер</string>
+    <string name="help_calendar_text">Google Calendar қолданбасының жұмыс көшірмесінде жеке күнтізбелерді көру үшін Күнтізбені екі профильге де орнатыңыз. Work Alcove қолданбасының <b>Жұмыс профилі</b> қойындысында Күнтізбені түртіп, <b>Байланысқан қолданба сұрауларына рұқсат ету</b> опциясын қосыңыз.\n\nПортфель белгішесі бар Күнтізбені ашып, <b>Баптаулар → Жеке күнтізбелер</b> бөліміне өтіңіз. <b>Осы қолданбаларды байланыстыру</b> пәрменін таңдап, Android нұсқауларын орындаңыз. Бұл опция Күнтізбе қолданбасы мен тіркелгіңізге байланысты.</string>
+    <string name="setup_wizard_ready_text">\"Келесі\" түймесін түрткенде, Android сізден жұмыс профилін баптауды сұрайды.\n\nБаптау кезінде Android <b>IT әкімшісі</b> туралы айтса, бұл Work Alcove дегенді білдіреді. Профильді қалай пайдалануды өзіңіз шешесіз, ал Work Alcove оны сіздің атыңыздан басқарады.</string>
+    <string name="setup_wizard_please_wait">Күте тұрыңыз…</string>
+    <string name="setup_wizard_please_wait_text">Құрылғыңызда Жұмыс профилін іске қосып, Work Alcove қолданбасын баптауға тырысудамыз.</string>
+    <string name="setup_wizard_failed">Баптау сәтсіз аяқталды</string>
+    <string name="setup_wizard_failed_text">Work Alcove қолданбасын баптау мүмкін болмады.\n\nЕгер бұл құрылғыда Work Alcove немесе басқа басқару қолданбасынан қалған жұмыс профилі бар болса, қайта әрекет етпес бұрын оны Баптаулардан жойыңыз. Реттелетін ROM нұсқаларында жүйелік қамтамасыз ету рөлінің иесі немесе қатысты баптау құрамдастары жоқ болса да баптау сәтсіз болуы мүмкін. Құрылғы және қамтамасыз ету өңдегіші туралы ақпаратты жинау үшін Мәліметтерді көшіру түймесін түртіңіз. Мәселе туралы хабарлағанда осыны және қолжетімді болса қамтамасыз ету logcat журналын қосыңыз.\n\nШығу үшін OK түймесін түртіңіз.</string>
+    <string name="setup_copy_diagnostics">Мәліметтерді көшіру</string>
+    <string name="setup_diagnostics_copied">Қамтамасыз ету мәліметтері көшірілді.</string>
+    <string name="setup_wizard_action_required">Әрекет қажет</string>
+    <string name="setup_wizard_action_required_text">Енді Work Alcove қолданбасынан хабарландыру көріп тұруыңыз керек. Баптау үдерісін аяқтау үшін <b>сол хабарландыруды түртіңіз</b>.\n\nЕгер хабарландыруды көрмесеңіз, құрылғыңыз \"Мазаламау\" режимінде емес екеніне көз жеткізіп, хабарландыру орталығын төмен сырғытып көріңіз.\n\nWork Alcove қолданбасын бастапқы күйіне қайтарып, қайта бастау үшін Баптауларда Work Alcove деректерін тазалауға болады.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove маңызды</string>
+    <string name="service_title">Work Alcove қызметі</string>
+    <string name="service_desc">Work Alcove қазір жұмыс істеуде &#8230;</string>
+    <string name="service_auto_freeze_title">Автоматты мұздату күтуде</string>
+    <string name="service_auto_freeze_desc">Таңдалған қолданбалар экран өшкеннен кейін мұздату кезегіне қойылды.</string>
+    <string name="service_auto_freeze_now">Қазір мұздату</string>
+    <string name="app_installing">Орнатылуда…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Негізгі</string>
+    <string name="fragment_profile_work">Жұмыс профилі</string>
+    <string name="list_item_disabled">[Мұздатылған] %s</string>
+    <string name="batch_operation">Топтық әрекет</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Жұмыс профиліне клондау</string>
+    <string name="clone_to_main_profile">Негізгі профильге клондау</string>
+    <string name="uninstall_app">Жою</string>
+    <string name="freeze_app">Мұздату</string>
+    <string name="freeze_app_action">Мұздату (жасыру және тоқтату)</string>
+    <string name="unfreeze_app">Еріту</string>
+    <string name="launch">Іске қосу</string>
+    <string name="create_unfreeze_shortcut">Еріту және/немесе іске қосу таңбашасын жасау</string>
+    <string name="unfreeze_and_launch">Еріту және іске қосу</string>
+    <string name="auto_freeze">Автоматты мұздату</string>
+    <string name="allow_cross_profile_widgets">Негізгі профильде виджеттерге рұқсат ету</string>
+    <string name="allow_cross_profile_interaction">Байланысқан қолданба сұрауларына рұқсат ету</string>
+    <string name="manage_app_restrictions">Қолданба шектеулерін басқару</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Іздеу</string>
+    <string name="freeze_all">Топтық мұздату</string>
+    <string name="create_freeze_all_shortcut">Топтық мұздату таңбашасын жасау</string>
+    <string name="freeze_all_shortcut">Мұздату</string>
+    <string name="install_app_to_profile">Жұмыс профиліне APK орнату</string>
+    <string name="install_app_to_profile_success">Жұмыс профилінде қолданбаны орнату аяқталды.</string>
+    <string name="show_all">Барлық қолданбаларды көрсету</string>
+    <string name="show_all_warning">Тізімнен жасырылған қолданбаларды өзгерту істен шығуларға және әртүрлі күтпеген әрекеттерге әкелуі мүмкін. Дегенмен, бұл мүмкіндік өндіруші теңшеген ақаулы ROM жүйелері жұмыс профилінде барлық қажетті жүйелік қолданбаларды әдепкі бойынша қоспаған жағдайда пайдалы болуы мүмкін. Жалғастырсаңыз, жауапкершілік өзіңізде.</string>
+    <string name="documents_ui">Құжаттар интерфейсін ашу</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Баптаулар</string>
+    <string name="settings_interaction">Өзара әрекеттесу</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Android Файлдар ішінде профильдер арасында файлдарды шолыңыз және көшіріңіз.</string>
+    <string name="file_shuttle_setup_title">File Shuttle баптау</string>
+    <string name="file_shuttle_setup_help">Work Alcove және оның портфель белгішелі көшірмесі үшін екі рұқсатты да беріңіз. Әр өзгертуден кейін осында оралыңыз.</string>
+    <string name="file_shuttle_setup_files">Барлық файлдарға қатынас</string>
+    <string name="file_shuttle_setup_overlay">Басқа қолданбалардың үстінен көрсету</string>
+    <string name="file_shuttle_setup_files_settings">Барлық файлдарға қатынасты басқару</string>
+    <string name="file_shuttle_setup_overlay_settings">Басқа қолданбалардың үстінен көрсетуді басқару</string>
+    <string name="file_shuttle_setup_profile_status">Жеке · %1$s\nЖұмыс · %2$s</string>
+    <string name="file_shuttle_setup_granted">Берілді</string>
+    <string name="file_shuttle_setup_needed">Қажет</string>
+    <string name="file_shuttle_setup_unavailable">Қолжетімсіз</string>
+    <string name="file_shuttle_setup_settings_unavailable">Бұл рұқсатты Android Баптауларында ашу мүмкін болмады.</string>
+    <string name="settings_cross_profile_picker">Файл таңдағыш</string>
+    <string name="settings_cross_profile_picker_desc">Қолданбаларға басқа профильден сіз таңдаған жеке файлдарды ашуға рұқсат ету.</string>
+    <string name="managed_restrictions_title">Басқарылатын шектеулер: %1$s</string>
+    <string name="managed_restrictions_none">Бұл қолданба өңделетін басқарылатын шектеулерді жарияламайды.</string>
+    <string name="managed_restrictions_unsupported">Бұл шектеу Work Alcove әзірше өңдей алмайтын кірістірілген пішімді пайдаланады.</string>
+    <string name="managed_restrictions_saved">Басқарылатын қолданба шектеулері сақталды.</string>
+    <string name="managed_restrictions_save_failed">Бұл қолданба шектеулерін сақтау мүмкін болмады.</string>
+    <string name="managed_restrictions_load_failed">Бұл қолданба үшін басқарылатын шектеулерді жүктеу мүмкін болмады.</string>
+    <string name="managed_restrictions_enabled">Қосулы</string>
+    <string name="managed_restrictions_disabled">Өшірулі</string>
+    <string name="settings_block_contacts_searching">Контактілерді іздеуді бұғаттау</string>
+    <string name="settings_block_contacts_searching_desc">Негізгі профильден жұмыс профиліндегі контактілерге қатынасуға тыйым салу.</string>
+    <string name="settings_payment_stub">Төлем қызметінің бітеуіші</string>
+    <string name="settings_payment_stub_desc">Баптаулар - NFC астындағы \"байланыссыз төлемдер\" опциясы қосылып, жұмыс профилі ішіндегі төлем қолданбасын таңдауға мүмкіндік беруі үшін негізгі профильде жалған NFC төлем қызметін қосыңыз. Бұл негізгі профильде ешқандай төлем қолданбасы болмаса жұмыс профиліндегі төлем қолданбасын таңдауға кедергі келтіретін Android қатесін айналып өтеді.</string>
+    <string name="settings_services">Қызметтер</string>
+    <string name="settings_auto_freeze_service">Автоматты мұздату қызметі</string>
+    <string name="settings_auto_freeze_service_desc">Экран өшкеннен кейін Work Alcove ішінен немесе Еріту және іске қосу таңбашасынан ашқан Автоматты мұздату белгісі бар қолданбаларды мұздату.</string>
+    <string name="settings_auto_freeze_delay">Автоматты мұздату кідірісі</string>
+    <string name="settings_dont_freeze_foreground">Алдыңғы пландағы қолданбаларды өткізіп жіберу</string>
+    <string name="settings_dont_freeze_foreground_desc">Экранды құлыптаған кезде алдыңғы пландағы (көрінетін әрекеті бар) қолданбаларды МҰЗДАТПАҢЫЗ. Бұл музыка ойнатқыштары сияқты қолданбалар үшін пайдалы болуы мүмкін, бірақ кейін оларды \"Топтық мұздату таңбашасы\" арқылы қолмен мұздату қажет болады.</string>
+    <string name="settings_about">Қолданба туралы</string>
+    <string name="settings_version">Нұсқасы</string>
+    <string name="settings_source_code">Бастапқы код</string>
+    <string name="settings_translate">Аудару</string>
+    <string name="settings_bug_report">Қате туралы хабарлау / Мәселелерді бақылау</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove баптауы аяқталды. Work Alcove қазір қайта іске қосылуда. Егер Work Alcove автоматты түрде іске қосылмаса, оны іске қосқыштан қайта ашуға болады.</string>
+    <string name="work_profile_not_found">Жұмыс профилі табылмады. Профильді қайта қамтамасыз ету үшін қолданбаны қайта іске қосыңыз.</string>
+    <string name="work_mode_disabled">Work Alcove іске қосылған кезде Жұмыс режимін өшіріп тастаған сияқтысыз. Егер оны қазір қосқан болсаңыз, Work Alcove қолданбасын қайта іске қосыңыз.</string>
+    <string name="work_profile_connection_failed">Work Alcove жұмыс профиліне қосыла алмады. Егер жұмыс қолданбалары кідіртілген болса, оларды қосып, қайта әрекет етіңіз.</string>
+    <string name="work_profile_connection_retry">Қайталау</string>
+    <string name="clone_success">\"%s\" қолданбасы сәтті клондалды</string>
+    <string name="uninstall_success">\"%s\" қолданбасы сәтті жойылды</string>
+    <string name="freeze_success">\"%s\" қолданбасы сәтті мұздатылды</string>
+    <string name="unfreeze_success">\"%s\" қолданбасы сәтті ерітілді</string>
+    <string name="clone_fail_system_app">Work Alcove бақылауында емес профильге жүйелік қолданбаларды клондау мүмкін емес.</string>
+    <string name="uninstall_fail_system_app">Work Alcove бақылауында емес профильдегі жүйелік қолданбаларды жою мүмкін емес.</string>
+    <string name="app_operation_cancelled">Қолданба әрекеті тоқтатылды немесе бастау мүмкін болмады. Қайта әрекет етіңіз.</string>
+    <string name="unsupported_launcher">Іске қосқышыңызға таңбашаларды қосу мүмкін емес. Қосымша ақпарат алу үшін әзірлеушіге хабарласыңыз.</string>
+    <string name="freeze_all_success">\"Автоматты мұздату\" тізіміндегі барлық қолданба сәтті мұздатылды.</string>
+    <string name="request_usage_stats">Мұны орындау үшін Work Alcove қолданбасына <b>Пайдалану статистикасы</b> рұқсаты қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> Work Alcove қолданбасына да рұқсатты қосыңыз. Олай істемесеңіз, бұл мүмкіндік дұрыс жұмыс істемейді.</string>
+    <string name="launch_app_fail">Графикалық интерфейсі болмағандықтан %s қолданбасын іске қосу мүмкін емес.</string>
+    <string name="request_storage_manager">Work Alcove қолданбасына File Shuttle үшін <b>Барлық файлдарға</b> қатынас қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> (Жеке / Жұмыс) Work Alcove қолданбасына да рұқсатты қосыңыз.</string>
+    <string name="request_system_alert">File Shuttle дұрыс жұмыс істеуі үшін Work Alcove қолданбасына <b>Басқа қолданбалардың үстінен көрсету</b> рұқсаты қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> (Жеке / Жұмыс) Work Alcove қолданбасына да рұқсатты қосыңыз. Бұл рұқсат File Shuttle қызметтерін фонда іске қосу үшін пайдаланылады.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Қазіргі уақытта MIUI жүйесінде жүйелік емес қолданбаларды басқа профильге клондау мүмкін емес. Жүйеңіздің қолданбалар дүкенін (мыс., <b>Play Store</b>) басқа профильге клондап, қолданбаларды сол жерден орнатыңыз.</string>
+    <string name="continue_anyway">Бәрібір жалғастыру</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d мин</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Жұмыс профилінің күйі, Work Alcove қолданбасына жылдам қатынас және Барлығын мұздату әрекеті.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Профиль тексерілуде…</string>
+    <string name="widget_work_profile_open_button">Ашу</string>
+    <string name="widget_work_profile_freeze_button">Мұздату</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d таңдалды</item>
+        <item quantity="other">%1$d / %2$d таңдалды</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Work Alcove қолданбасына қош келдіңіз</string>
+    <string name="welcome_alcove_intro">Қолданбаларыңыз бен файлдарыңыз үшін бөлек Android жұмыс профилін баптаңыз.</string>
+    <string name="welcome_alcove_setup">Жұмыс профилін баптау</string>
+    <string name="work_widget_setup_required">Жұмыс профилін баптау қажет</string>
+    <string name="work_widget_paused">Жұмыс профилі кідіртілді</string>
+    <string name="work_widget_app_counts">%1$d белсенді · %2$d мұздатылған</string>
+    <string name="work_widget_auto_freeze_count">Белсенді · %1$d автоматты мұздату</string>
+    <string name="work_widget_active">Жұмыс профилі белсенді</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Тоқтатыла тұрған] %s</string>
+    <string name="suspend_app">Тоқтата тұру (жасырмай кідірту)</string>
+    <string name="unsuspend_app">Тоқтата тұруды болдырмау</string>
+    <string name="suspend_success">\"%s\" қолданбасы тоқтатыла тұрды</string>
+    <string name="unsuspend_success">\"%s\" қолданбасының тоқтатыла тұруы алынды</string>
+    <string name="open_app_info">Қолданба туралы</string>
+    <string name="batch_freeze_selected">Таңдалғандарды мұздату</string>
+    <string name="batch_unfreeze_selected">Таңдалғандарды еріту</string>
+    <string name="batch_uninstall_selected">Таңдалғандарды жою</string>
+    <string name="batch_freeze_done">%d қолданба мұздатылды</string>
+    <string name="batch_unfreeze_done">%d қолданба ерітілді</string>
+    <string name="batch_uninstall_none">Жойылатын пайдаланушы қолданбалары таңдалмады</string>
+    <string name="menu_filter">Қолданбаларды сүзу</string>
+    <string name="filter_all_apps">Барлық қолданбалар</string>
+    <string name="filter_frozen">Мұздатылған</string>
+    <string name="filter_suspended">Тоқтатыла тұрған</string>
+    <string name="filter_query_all_packages">Басқа қолданбаларды көре алады (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Барлық файлдарға қатынас (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Клондалған</string>
+    <string name="app_badge_work_only">Тек жұмыс</string>
+    <string name="app_badge_critical">Маңызды</string>
+    <string name="app_badge_query_all">Барлық қолданба</string>
+    <string name="app_badge_all_files">Барлық файл</string>
+    <string name="critical_component_warning_title">Маңызды жүйелік құрамдас</string>
+    <string name="critical_component_warning_message">Бұл бума Android немесе жұмыс профилі ішіндегі басқа қолданбалар үшін маңызды. Оны мұздату немесе тоқтата тұру тұрақсыздыққа әкелуі мүмкін. Бәрібір жалғастыру керек пе?</string>
+    <string name="critical_component_recovery_title">Өшірілген маңызды құрамдастар</string>
+    <string name="critical_component_recovery_message">Жұмыс профиліңізде маңызды жүйелік құрамдастар мұздатылған немесе тоқтатыла тұрған: %s. Ақаулардың алдын алу үшін оларды қайта қосу керек пе?</string>
+    <string name="critical_component_recovery_action">Қайта қосу</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Жұмыс профилін кідірту / жалғастыру</string>
+    <string name="quiet_mode_settings_hint">Android Баптауларында жұмыс профилі қосқышын ауыстырыңыз (Android тікелей ауыстыруды әдепкі іске қосқышпен шектейді).</string>
+    <string name="send_files_to_work">Жұмыс профиліне файлдар жіберу</string>
+    <string name="send_files_to_work_success">%d файл Жұмыс Downloads/Work Alcove қалтасына көшірілді.</string>
+    <string name="send_files_to_work_partial">%2$d файлдың %1$d файлы Жұмыс Downloads/Work Alcove қалтасына көшірілді.</string>
+    <string name="install_unknown_apps_required">Орнату сәтсіз болса, жұмыс профилінде Work Alcove үшін \"Белгісіз қолданбаларды орнату\" рұқсатын беріңіз.</string>
+    <string name="app_watcher_channel_name">Қолданба бақылаушысы</string>
+    <string name="app_watcher_notification_title">%s белсенді</string>
+    <string name="app_watcher_notification_desc">Мұздату немесе қадағаланатын рұқсаттарды қайтарып алу үшін түртіңіз.</string>
+    <string name="app_watcher_revoke_action">Рұқсатты алу</string>
+    <string name="app_watcher_permissions_revoked">Қадағаланатын рұқсаттар қайтарып алынды.</string>
+    <string name="profile_watcher_channel_name">Жұмыс профилінің жылдам басқару элементтері</string>
+    <string name="profile_watcher_notification_desc">Жұмыс қолданбаларын кідірту/жалғастыру немесе мұздату үшін жылдам қатынас.</string>
+    <string name="profile_watcher_pause_action">Профильді кідірту</string>
+    <string name="profile_watcher_resume_action">Профильді жалғастыру</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Қажетті рұқсаттар</string>
+    <string name="settings_perm_install_unknown">Белгісіз қолданбаларды орнату</string>
+    <string name="settings_perm_notifications">Хабарландырулар</string>
+    <string name="settings_perm_hyperos_start_apps">Басқа қолданбаларды іске қосу (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Xiaomi құрылғыларында фонда іске қосу рұқсаттарын баптау үшін түртіңіз.</string>
+    <string name="perm_status_allowed">Рұқсат етілген</string>
+    <string name="perm_status_needed">Рұқсат етілмеген · Баптау үшін түртіңіз</string>
+    <string name="settings_image_capture_provider">Кескін түсіру провайдері</string>
+    <string name="settings_image_capture_provider_default">Жүйелік әдепкі</string>
+    <string name="settings_shortcut_prefix">Іске қосу таңбашасының префиксі</string>
+    <string name="settings_shortcut_prefix_none">Жоқ</string>
+    <string name="settings_shortcut_prefix_hint">мыс., Жұмыс &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Бекітілген іске қосу таңбашаларының алдына қосылады (немесе Динамикалық таңбаша белгілері қосылғанда тек мұздатылған кезде).</string>
+    <string name="settings_dynamic_shortcut_labels">Динамикалық таңбаша белгілері</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Мұздатылған кезде бекітілген таңбаша белгілеріне префиксті (әдепкі ❄) қосып, ерітілгенде алып тастаңыз.</string>
+    <string name="shortcut_label_dialog_title">Таңбаша атауы</string>
+    <string name="shortcut_label_dialog_message">Осы негізгі экран таңбашасы үшін базалық белгіні теңшеңіз.</string>
+    <string name="settings_security_privacy">Қауіпсіздік &amp; құпиялылық</string>
+    <string name="settings_permission_supervision">Рұқсаттарды қадағалау</string>
+    <string name="settings_permission_supervision_desc">Жұмыс қолданбалары үшін жаһандық рұқсаттарды (Телефон, SMS, Орналасу, Жад) мәжбүрлі түрде тыю.</string>
+    <string name="perm_supervision_phone_state">Телефон күйі &amp; құрылғы сәйкестігі</string>
+    <string name="perm_supervision_read_sms">SMS оқу</string>
+    <string name="perm_supervision_location">Құрылғы орналасуы</string>
+    <string name="perm_supervision_storage">Сыртқы жад</string>
+    <string name="perm_supervision_dialog_title">Тыю: %s</string>
+    <string name="perm_supervision_no_apps">Бұл рұқсатты сұрайтын жұмыс қолданбалары жоқ.</string>
+    <string name="perm_supervision_load_failed">Бұл рұқсат үшін жұмыс қолданбаларын жүктеу мүмкін болмады.</string>
+    <string name="perm_supervision_update_failed">Android бұл рұқсат күйін өзгертуден бас тартты.</string>
+    <string name="perm_supervision_system_prefix">[Жүйе]</string>
+    <string name="perm_supervision_granted_suffix">(берілген)</string>
+    <string name="perm_supervision_batch_revoke">Топтап қайтарып алу (пайдаланушы қолданбалары)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Жұмыс профиліндегі барлық жүйелік емес қолданбалар үшін бұл рұқсатты қайтарып алып, тыю керек пе?</string>
+    <string name="perm_supervision_batch_revoked_count">%d пайдаланушы қолданбасынан қайтарып алынды.</string>
+    <string name="settings_adb_secure">ADB Secure (жұмыс профилі)</string>
+    <string name="settings_adb_secure_desc">Жұмыс профилі ішінде ADB жөндеу мүмкіндіктеріне тыйым салу.</string>
+    <string name="settings_block_usb_file_transfer">USB файл тасымалдауын бұғаттау</string>
+    <string name="settings_block_usb_file_transfer_desc">Android қолдайтын жерде USB файл тасымалдау қатынасын шектеу.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Осы Android нұсқасындағы стандартты BYOD жұмыс профильдері үшін қолдау көрсетілмейді.</string>
+    <string name="settings_security_confirmation">Қауіпсіздікті растау</string>
+    <string name="settings_security_confirmation_desc">Қауіпсіздік шектеулерін өшірмес бұрын құрылғының PIN кодын, өрнегін немесе биометриялық аутентификациясын талап ету.</string>
+    <string name="security_confirmation_prompt">Бұл қорғауды өшіру үшін жеке басыңызды растаңыз.</string>
+    <string name="security_confirmation_failed">Аутентификация тоқтатылды немесе сәтсіз аяқталды.</string>
+    <string name="settings_admin_support_message">Арнайы \"Әрекетке рұқсат етілмеген\" ақпараты</string>
+    <string name="settings_admin_support_message_desc">Android жүйесінің IT әкімшісі шектеу диалогтарында Work Alcove нұсқаулығын көрсету.</string>
+    <string name="settings_admin_support_message_text">Арнайы диалог хабарламасы</string>
+    <string name="admin_support_message_short_default">Бұл құрылғыда Work Alcove арқылы басқарылады.</string>
+    <string name="admin_support_message_long_default">Бұл шектеуді Work Alcove баптаған. Жұмыс профилі саясаттарын реттеу үшін Work Alcove → Баптаулар бөлімін ашыңыз.</string>
+    <string name="settings_app_watcher">Қолданба бақылаушысы хабарландырулары</string>
+    <string name="settings_app_watcher_desc">Жұмыс қолданбасы ерітілгенде оны мұздату немесе қадағаланатын рұқсаттарды қайтарып алу үшін жылдам хабарландыру көрсету.</string>
+    <string name="settings_profile_watcher">Профиль бақылаушысы хабарландыруы</string>
+    <string name="settings_profile_watcher_desc">Жылдам кідірту/жалғастыру және топтық мұздату басқару элементтері үшін тұрақты хабарландыруды сақтау.</string>
+    <string name="settings_profile_lifecycle">Жұмыс профилінің өмірлік циклі</string>
+    <string name="settings_export_backup">Баптауларды экспорттау (JSON)</string>
+    <string name="settings_export_backup_desc">Work Alcove баптауларын және Автоматты мұздату тізімін JSON файлына сақтау.</string>
+    <string name="settings_import_backup">Баптауларды импорттау (JSON)</string>
+    <string name="settings_import_backup_desc">Work Alcove баптауларын және Автоматты мұздату тізімін JSON сақтық көшірмесінен қалпына келтіру.</string>
+    <string name="settings_export_success">Баптаулар экспортталды.</string>
+    <string name="settings_export_failed">Баптауларды экспорттау мүмкін болмады.</string>
+    <string name="settings_import_success">Баптаулар қалпына келтірілді.</string>
+    <string name="settings_import_failed">Баптаулардың сақтық көшірме файлын оқу мүмкін болмады.</string>
+    <string name="settings_rename_work_profile">Жұмыс профилінің атын өзгерту</string>
+    <string name="rename_work_profile_success">Жұмыс профилінің атауы жаңартылды.</string>
+    <string name="settings_repair_work_profile">Жұмыс профилін жөндеу</string>
+    <string name="settings_repair_work_profile_desc">Ешбір қолданбаны немесе деректі жоймай, профильдер арасындағы саясаттар мен шектеулерді қайта қолдану.</string>
+    <string name="repair_work_profile_success">Жұмыс профилі саясаттары қайта қолданылды.</string>
+    <string name="repair_work_profile_failed">Жұмыс профилін жөндеу мүмкін болмады.</string>
+    <string name="settings_destroy_work_profile">Жұмыс профилін жою</string>
+    <string name="settings_destroy_work_profile_desc">Жұмыс профилін біржола алып тастап, оның ішіндегі барлық қолданбалар мен деректерді өшіру.</string>
+    <string name="destroy_work_profile_warning">Бұл бүкіл жұмыс профилін және оның ішіндегі БАРЛЫҚ қолданбалар мен деректерді біржола жояды. Жеке профильдегі қолданбалар мен файлдарға әсер етпейді.</string>
+    <string name="destroy_work_profile_confirm_title">Сенімдісіз бе?</string>
+    <string name="destroy_work_profile_confirm_message">Бұл әрекетті қайтару мүмкін емес. Жұмыс профилін жоюды жалғастыру керек пе?</string>
+    <string name="destroy_work_profile_action">Жою</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Жұмыс қолданбаларын мұздату және еріту</string>
+    <string name="perm_api_freeze_desc">Бұл қолданбаға Work Alcove профиліңіздің ішіндегі қолданбаларды мұздатуға және ерітуге рұқсат береді.</string>
+    <string name="perm_api_launch_label">Жұмыс қолданбаларын іске қосу</string>
+    <string name="perm_api_launch_desc">Бұл қолданбаға Work Alcove профиліңіздің ішіндегі қолданбаларды ерітуге және іске қосуға рұқсат береді.</string>
+    <string name="perm_api_suspend_label">Жұмыс қолданбаларын тоқтата тұру және қайта қосу</string>
+    <string name="perm_api_suspend_desc">Бұл қолданбаға Work Alcove профиліңіздің ішіндегі қолданбаларды кідіртуге немесе жалғастыруға рұқсат береді.</string>
+</resources>

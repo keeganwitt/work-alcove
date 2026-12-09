@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrace pracovního profilu</string>
+    <string name="migration_use_personal">Otevřete Work Alcove ve svém osobním profilu, abyste tam mohli ukládat soubory.</string>
+    <string name="migration_intro">Pomocí tohoto průvodce můžete přejít ze Shelteru, Islandu, Insularu nebo jiného správce. Vytvořte si seznam pracovních aplikací, které chcete znovu nainstalovat. Před odebráním starého profilu použijte vlastní export nebo synchronizaci každé aplikace. Přihlášení a soukromá data aplikací vyžadují zálohu nebo synchronizaci z dané aplikace.</string>
+    <string name="migration_checklist">Aplikace k opětovné instalaci</string>
+    <string name="migration_export_help">Pokud se soubory ze starého pracovního profilu zobrazí ve výběru, vyberte je. Jinak je nejprve zkopírujte do osobního profilu pomocí funkce Výměna souborů nebo Sdílet ve starém správci. Work Alcove uloží a ověří kopii ve svém úložišti osobní aplikace. Ponechte Work Alcove nainstalovaný, dokud soubory neobnovíte.</string>
+    <string name="migration_backup">Zálohovat vybrané soubory</string>
+    <string name="migration_copying">Kopírování a ověřování souborů…</string>
+    <string name="migration_verified">Ověřené soubory: %1$d</string>
+    <string name="migration_failed">Nepodařilo se ověřit: %1$s</string>
+    <string name="migration_no_files">Zatím nebyly zálohovány žádné soubory.</string>
+    <string name="migration_saved_files">Uloženo v tomto telefonu:\n%1$s</string>
+    <string name="migration_remove_help">Ponechte starý profil, pokud chybí některý důležitý export. Jeho odebráním v Nastavení Androidu trvale smažete místní aplikace, účty i soubory.</string>
+    <string name="migration_settings">Otevřít Nastavení Androidu</string>
+    <string name="migration_restore_help">Po nastavení pracovního profilu Work Alcove znovu nainstalujte aplikace ze svého seznamu a přihlaste se. Zapněte Výměnu souborů a pomocí Obnovit soubory vyberte pracovní složku. Znovu propojte Kalendář Google z pracovní kopie Kalendáře.</string>
+    <string name="migration_restore">Obnovit soubory</string>
+    <string name="migration_scan_apps">Prohledat stávající aplikace pracovního profilu</string>
+    <string name="migration_scan_no_profile">V tomto zařízení nebyl nalezen žádný stávající pracovní profil.</string>
+    <string name="migration_scan_found">Ve stávajícím pracovním profilu nalezeno aplikací: %1$d. Chcete-li zahrnout i zmrazené aplikace, nejprve je rozmrazte ve starém správci.</string>
+    <string name="migration_scan_empty">Ve stávajícím pracovním profilu nebyly nalezeny žádné uživatelské aplikace.</string>
+    <string name="migration_reclone_apps">Znovu naklonovat nalezené aplikace</string>
+    <string name="migration_reclone_not_ready">Před opětovným klonováním aplikací nejprve nastavte pracovní profil Work Alcove.</string>
+    <string name="migration_reclone_none_scanned">Chcete-li použít opětovné klonování jedním klepnutím, prohledejte aplikace ze starého pracovního profilu ještě před jeho odebráním.</string>
+    <string name="migration_reclone_dialog_title">Znovu naklonovat migrované aplikace</string>
+    <string name="migration_reclone_plan_cloneable">Připraveno k naklonování z osobního profilu: %1$d</string>
+    <string name="migration_reclone_plan_already">Již v Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Nainstalovat ručně z obchodu nebo APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Naklonovat %1$d aplikací</string>
+    <string name="migration_reclone_done">Naklonováno %1$d z %2$d aplikací do Work Alcove.</string>
+    <string name="migration_done">Hotovo</string>
+</resources>

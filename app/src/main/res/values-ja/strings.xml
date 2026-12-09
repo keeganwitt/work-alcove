@@ -1,108 +1,302 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="setup_wizard_back">戻る</string>
+    <string name="setup_wizard_next">次へ</string>
     <string name="first_run_alert_cancel">終了</string>
     <string name="first_run_alert_continue">続行</string>
     <string name="device_admin_desc">アプリ隔離サービス</string>
-    <string name="notifications_important">Work Alcoveの重要な通知</string>
-    <string name="service_title">Work Alcoveサービス</string>
-    <string name="service_desc">Work Alcoveは実行中です…</string>
-    <string name="service_auto_freeze_title">自動凍結は保留中です</string>
+    <string name="payment_stub_description">決済サービススタブ（使用しないでください）</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Work Alcove へようこそ</string>
+    <string name="setup_wizard_welcome_text">Work Alcove は、他のアプリを隔離されたプロファイル内で実行できるようにするアプリです。Android の<b>仕事用プロファイル</b>機能を利用して実現しています。\n\n「次へ」をタップすると、Work Alcove の詳細説明とセットアップ手順をご案内します。\n\n続くページの内容をすべてよくお読みになることをおすすめします。</string>
+    <string name="setup_wizard_permissions">権限について</string>
+    <string name="setup_wizard_permissions_text">Work Alcove は、作成した仕事用プロファイルの<b>プロファイルマネージャー</b>になります。これにより、個人用プロファイルに影響を与えることなく仕事用プロファイル内を制御できます。\n\nファイルシャトルやフォアグラウンドアプリのスキップなどの任意機能は、有効にしたときにのみ追加の権限を求めます。</string>
+    <string name="setup_wizard_compatibility">互換性</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove は Android 組み込みの仕事用プロファイル API に依存しています。AOSP、Pixel、および標準的なカスタム ROM で最適に動作しますが、大幅に変更されたメーカー独自の ROM では仕事用プロファイルの動作が制限されたり破損したりする場合があります。\n\n後で Work Alcove をアンインストールするには、先に Android の「設定」（または「設定 → 仕事用プロファイルを削除」）から仕事用プロファイルを削除してください。</string>
+    <string name="setup_wizard_ready">仕事用プロファイルのセットアップ</string>
+    <string name="setup_help">セットアップのヘルプ</string>
+    <string name="help_title">ヘルプ</string>
+    <string name="help_topics">すべてのトピック</string>
+    <string name="help_work_apps_title">アプリの複製</string>
+    <string name="help_work_apps_text"><b>メイン</b>タブでアプリをタップし、<b>仕事用プロファイルに複製</b>を選択します。仕事用コピーは<b>仕事用プロファイル</b>タブから開くか、ランチャー上のブリーフケースバッジ付きアイコンから起動してください。\n\n仕事用コピーは独自のアプリデータとログイン状態を持ちます。そのプロファイルで使いたいアカウントで設定してください。</string>
+    <string name="help_freezing_title">アプリの凍結と一時停止</string>
+    <string name="help_freezing_text"><b>凍結</b>は、アプリデータを保持したまま仕事用アプリを非表示にし、バックグラウンド動作を完全に停止します。再び使うときは<b>凍結解除</b>または<b>凍結解除して起動</b>を選択してください。\n\n<b>一時停止</b>は、アイコンをグレー表示のまま残して仕事用アプリを一時停止し、通知をミュートします。\n\n<b>自動凍結</b>は、Work Alcove または<b>凍結解除して起動</b>ショートカットから開いたマーク済みアプリを、画面ロック後に自動で凍結します。「設定」で<b>アプリウォッチャー</b>を有効にすると、実行中のアプリを凍結したり監視対象の権限を取り消したりできるクイック通知が表示されます。</string>
+    <string name="help_files_title">プロファイル間のファイル操作</string>
+    <string name="help_files_text">メニューの<b>仕事用プロファイルにファイルを送信</b>を使うと、特別な権限なしで選択した個人用ファイルを仕事用の <b>Downloads/Work Alcove</b> にコピーできます。\n\n設定の<b>ファイルピッカー</b>を使うと、別のプロファイルから選んだ個別のファイルをアプリで開けます。\n\n設定の<b>ファイルシャトル</b>は、個人用・仕事用両方の Work Alcove にストレージ権限とオーバーレイ権限を付与すると、Android の「ファイル」アプリ内で双方向にファイルを閲覧・コピーできるようになります。</string>
+    <string name="help_privacy_title">プライバシーとセキュリティ</string>
+    <string name="help_privacy_text"><b>権限の監視</b>を使うと、仕事用アプリのグローバル権限（電話、SMS、位置情報、ストレージ）を強制拒否したり、すべてのユーザーアプリから一括で取り消したりできます。\n\n<b>ADB セキュア</b>と<b>USB ファイル転送をブロック</b>は対応端末でデバッグと USB アクセスを制限し、<b>セキュリティ確認</b>は保護機能をオフにする前に端末の PIN や生体認証を要求します。\n\nメニューの<b>アプリを絞り込み</b>を使うと、<b>QUERY_ALL_PACKAGES</b> や <b>MANAGE_EXTERNAL_STORAGE</b> を要求するアプリ、または Scoped Storage を使用しているアプリを確認できます。</string>
+    <string name="help_calendar_title">個人用カレンダー</string>
+    <string name="help_calendar_text">仕事用コピーの Google カレンダーで個人用カレンダーを表示するには、両方のプロファイルにカレンダーをインストールしてください。Work Alcove の<b>仕事用プロファイル</b>タブでカレンダーをタップし、<b>連携アプリのリクエストを許可</b>を有効にします。\n\nブリーフケースバッジ付きのカレンダーを開き、<b>設定 → 個人用カレンダー</b>へ進み、<b>これらのアプリを接続</b>を選んで Android の指示に従ってください。この項目が表示されるかどうかは、カレンダーアプリとアカウントによって異なります。</string>
+    <string name="setup_wizard_ready_text">「次へ」をタップすると、Android が仕事用プロファイルのセットアップ画面を表示します。\n\nセットアップ中に Android が <b>IT 管理者</b> に言及した場合、それは Work Alcove を指します。プロファイルの使い方はあなたが決め、Work Alcove があなたに代わって管理を行います。</string>
+    <string name="setup_wizard_please_wait">お待ちください…</string>
+    <string name="setup_wizard_please_wait_text">仕事用プロファイルを初期化し、端末に Work Alcove をセットアップしています。</string>
+    <string name="setup_wizard_failed">セットアップに失敗しました</string>
+    <string name="setup_wizard_failed_text">Work Alcove をセットアップできませんでした。\n\nこの端末に Work Alcove や他の管理アプリによる仕事用プロファイルがすでにある場合は、先に「設定」から削除してからやり直してください。カスタム ROM では、システムのプロビジョニングロール保持者や関連コンポーネントが不足している場合もセットアップに失敗することがあります。「詳細をコピー」をタップして端末とプロビジョニングハンドラーの情報を取得し、問題を報告する際に（取得可能であればプロビジョニングの logcat とあわせて）添付してください。\n\n「OK」をタップして終了します。</string>
+    <string name="setup_copy_diagnostics">詳細をコピー</string>
+    <string name="setup_diagnostics_copied">プロビジョニング詳細をコピーしました。</string>
+    <string name="setup_wizard_action_required">操作が必要です</string>
+    <string name="setup_wizard_action_required_text">Work Alcove からの通知が表示されているはずです。セットアップを完了するには<b>その通知をタップしてください</b>。\n\n通知が表示されない場合は、端末が「サイレントモード」になっていないか確認し、通知シェードを引き下げてみてください。\n\nWork Alcove をリセットして最初からやり直すには、「設定」から Work Alcove のデータを消去してください。</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove の重要な通知</string>
+    <string name="service_title">Work Alcove サービス</string>
+    <string name="service_desc">Work Alcove は実行中です…</string>
+    <string name="service_auto_freeze_title">自動凍結を待機中</string>
+    <string name="service_auto_freeze_desc">選択したアプリは画面消灯後に凍結されるようキューに入っています。</string>
     <string name="service_auto_freeze_now">今すぐ凍結</string>
-    <string name="service_auto_freeze_desc">Work Alcoveは、次の画面ロック時に「凍結解除＆起動」から実行したアプリを自動でフリーズさせます。</string>
     <string name="app_installing">インストール中…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">メイン</string>
-    <string name="fragment_profile_work">Work Alcove</string>
-    <string name="list_item_disabled">[凍結中%s]</string>
-    <string name="batch_operation">一括処理</string>
-    <string name="clone_to_main_profile">標準プロファイルに複製</string>
+    <string name="fragment_profile_work">仕事用プロファイル</string>
+    <string name="list_item_disabled">[凍結中] %s</string>
+    <string name="batch_operation">一括操作</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">仕事用プロファイルに複製</string>
+    <string name="clone_to_main_profile">メインプロファイルに複製</string>
     <string name="uninstall_app">アンインストール</string>
     <string name="freeze_app">凍結</string>
+    <string name="freeze_app_action">凍結（非表示にして停止）</string>
     <string name="unfreeze_app">凍結解除</string>
     <string name="launch">起動</string>
+    <string name="create_unfreeze_shortcut">凍結解除・起動ショートカットを作成</string>
     <string name="unfreeze_and_launch">凍結解除して起動</string>
     <string name="auto_freeze">自動凍結</string>
-    <string name="allow_cross_profile_widgets">メインプロファイル内でウィジェットの作成を許可する</string>
+    <string name="allow_cross_profile_widgets">メインプロファイルでのウィジェットを許可</string>
+    <string name="allow_cross_profile_interaction">連携アプリのリクエストを許可</string>
+    <string name="manage_app_restrictions">アプリの制限を管理</string>
+
+    <!-- Action Bar Options Menu -->
     <string name="search">検索</string>
     <string name="freeze_all">一括凍結</string>
-    <string name="create_freeze_all_shortcut">自動凍結するショートカットを作成</string>
+    <string name="create_freeze_all_shortcut">一括凍結ショートカットを作成</string>
     <string name="freeze_all_shortcut">凍結</string>
-    <string name="install_app_to_profile">APKをWork Alcove内にインストール</string>
-    <string name="show_all">全てのアプリを表示</string>
-    <string name="documents_ui">標準ファイラーを開く</string>
+    <string name="install_app_to_profile">仕事用プロファイルに APK をインストール</string>
+    <string name="install_app_to_profile_success">仕事用プロファイルへのアプリインストールが完了しました。</string>
+    <string name="show_all">すべてのアプリを表示</string>
+    <string name="show_all_warning">リストから隠されているアプリを操作すると、クラッシュや予期しない動作を引き起こす可能性があります。ただし、不具合のあるメーカー製カスタム ROM が仕事用プロファイルに必要なシステムアプリを既定で有効にしていない場合に役立つことがあります。続行する場合は自己責任でお願いします。</string>
+    <string name="documents_ui">ドキュメント UI を開く</string>
+
+    <!-- Settings Options -->
     <string name="settings">設定</string>
+    <string name="settings_interaction">連携機能</string>
+    <string name="settings_cross_profile_file_chooser">ファイルシャトル</string>
+    <string name="settings_cross_profile_file_chooser_desc">Android の「ファイル」アプリでプロファイル間のファイルを閲覧・コピーします。</string>
+    <string name="file_shuttle_setup_title">ファイルシャトルを設定</string>
+    <string name="file_shuttle_setup_help">Work Alcove とブリーフケースバッジ付きのコピーの両方に、以下の2つの権限を付与してください。変更するたびにこの画面に戻ってください。</string>
+    <string name="file_shuttle_setup_files">すべてのファイルへのアクセス</string>
+    <string name="file_shuttle_setup_overlay">他のアプリの上に重ねて表示</string>
+    <string name="file_shuttle_setup_files_settings">すべてのファイルへのアクセスを管理</string>
+    <string name="file_shuttle_setup_overlay_settings">他のアプリの上に重ねて表示を管理</string>
+    <string name="file_shuttle_setup_profile_status">個人用 · %1$s\n仕事用 · %2$s</string>
+    <string name="file_shuttle_setup_granted">許可済み</string>
+    <string name="file_shuttle_setup_needed">必要</string>
+    <string name="file_shuttle_setup_unavailable">利用不可</string>
+    <string name="file_shuttle_setup_settings_unavailable">Android の設定でこの権限画面を開けませんでした。</string>
+    <string name="settings_cross_profile_picker">ファイルピッカー</string>
+    <string name="settings_cross_profile_picker_desc">別のプロファイルから選択した個別のファイルをアプリで開けるようにします。</string>
+    <string name="managed_restrictions_title">管理制限: %1$s</string>
+    <string name="managed_restrictions_none">このアプリは編集可能な管理制限を公開していません。</string>
+    <string name="managed_restrictions_unsupported">この制限は、Work Alcove がまだ編集に対応していないネストされた形式を使用しています。</string>
+    <string name="managed_restrictions_saved">アプリの管理制限を保存しました。</string>
+    <string name="managed_restrictions_save_failed">これらのアプリ制限を保存できませんでした。</string>
+    <string name="managed_restrictions_load_failed">このアプリの管理制限を読み込めませんでした。</string>
+    <string name="managed_restrictions_enabled">オン</string>
+    <string name="managed_restrictions_disabled">オフ</string>
     <string name="settings_block_contacts_searching">連絡先の検索をブロック</string>
+    <string name="settings_block_contacts_searching_desc">メインプロファイルから仕事用プロファイル内の連絡先へのアクセスを拒否します。</string>
+    <string name="settings_payment_stub">決済サービススタブ</string>
+    <string name="settings_payment_stub_desc">メインプロファイルにダミーの NFC 決済サービスを有効化し、「設定 - NFC」の「非接触型決済」オプションを有効にして仕事用プロファイル内の決済アプリを選択できるようにします。これは、メインプロファイルに決済アプリがない場合に仕事用プロファイルの決済アプリを選択できない Android のバグを回避します。</string>
     <string name="settings_services">サービス</string>
     <string name="settings_auto_freeze_service">自動凍結サービス</string>
-    <string name="settings_dont_freeze_foreground">フォアグラウンドで実行中のアプリをスキップ</string>
-    <string name="settings_about">このアプリについて</string>
+    <string name="settings_auto_freeze_service_desc">画面消灯後、Work Alcove または「凍結解除して起動」ショートカットから開いた自動凍結マーク付きアプリを凍結します。</string>
+    <string name="settings_auto_freeze_delay">自動凍結の遅延</string>
+    <string name="settings_dont_freeze_foreground">フォアグラウンドアプリをスキップ</string>
+    <string name="settings_dont_freeze_foreground_desc">画面ロック時にフォアグラウンドアプリ（表示中のアクティビティがあるアプリ）を凍結しません。音楽プレーヤーなどに便利ですが、使用後は「一括凍結ショートカット」で手動凍結する必要があります。</string>
+    <string name="settings_about">アプリについて</string>
     <string name="settings_version">バージョン</string>
     <string name="settings_source_code">ソースコード</string>
     <string name="settings_translate">翻訳</string>
-    <string name="settings_interaction">対話型</string>
-    <string name="settings_auto_freeze_delay">自動凍結する時間</string>
-    <string name="show_all_warning">リストから非表示になっているアプリを操作すると、クラッシュや予期せぬ動作を引き起こす可能性があります。この機能は、ベンダーによって欠陥のあるカスタマイズされたROMがデフォルトで作業プロファイルで必要なシステムアプリをすべて有効にしていない場合に便利です。自己責任で続行してください。</string>
-    <string name="settings_auto_freeze_service_desc">画面ロック中に「凍結解除＆起動」のショートカットから実行されたアプリを自動的に凍結します。</string>
-    <string name="provision_finished">Work Alcoveのセットアップが完了しました。Work Alcoveを再起動しています。Work Alcoveが自動的に再度立ち上がらない場合ランチャーから手動で起動してください。</string>
-    <string name="continue_anyway">無視して続行</string>
-    <string name="work_profile_not_found">仕事用プロファイルが見つかりません。プロファイルを再生成するためにアプリを再起動してください。</string>
-    <string name="work_mode_disabled">Work Alcoveの実行中に仕事用プロファイルが無効になりました。再度有効にした後Work Alcoveを再起動してください。</string>
-    <string name="clone_success">アプリ「%s」は正常に複製されました</string>
-    <string name="uninstall_success">アプリ「%s」は正常にアンインストールされました</string>
-    <string name="freeze_success">アプリ「%s」は正常に凍結されました</string>
-    <string name="unfreeze_success">アプリ「%s」は正常に凍結解除されました</string>
-    <string name="clone_fail_system_app">Work Alcoveに制御できないシステムアプリを複製することができませんでした。</string>
-    <string name="uninstall_fail_system_app">Work Alcoveに制御できないシステムアプリをアンインストールすることができませんでした。</string>
-    <string name="unsupported_launcher">ホーム画面ショートカットを追加できませんでした。詳細な情報は開発者にご確認ください。</string>
-    <string name="freeze_all_success">自動凍結リストにある全てのアプリは正常に凍結されました。</string>
-    <string name="request_usage_stats">この操作を行うためにはWork Alcoveに<b>使用状況へのアクセス</b>を許可する必要があります。OKをタップした後、表示されるWork Alcoveアプリの<b>二つとも</b>に権限を付与してください。これを行わないとこの機能は正常に動作しません。</string>
-    <string name="launch_app_fail">GUIが見つからないためアプリ%sを起動することができません。</string>
-    <string name="request_storage_manager">ファイル同期を利用するにはWork Alcoveに<b>全てのファイルへのアクセス</b>を許可する必要があります。OKをタップした後、表示されるWork Alcoveアプリの個人用/仕事用の<b>二つとも</b>に権限を付与してください。</string>
-    <string name="miui_cannot_clone">MIUIでは現在非システムアプリを別のプロファイルに複製できません。システムのアプリストア（<b>Playストア</b>など）を別のプロファイルに複製してそこからアプリをインストールしてください。</string>
-    <string name="clone_to_work_profile">Work Alcove(仕事用プロファイル)内に複製</string>
-    <string name="create_unfreeze_shortcut">凍結解除・起動するショートカットを作成する</string>
-    <string name="install_app_to_profile_success">仕事用プロファイル内にアプリがインストールされました。</string>
-    <string name="settings_block_contacts_searching_desc">メインプロファイルから仕事用プロファイル内の連絡先へのアクセスを拒否します。</string>
-    <string name="settings_bug_report">バグレポート/イシュートラッカー</string>
-    <string name="settings_cross_profile_file_chooser">ファイル同期</string>
-    <string name="settings_cross_profile_file_chooser_desc">有効にした場合、メインプロファイルからWork Alcove内のファイルを管理できるようになります。Work Alcove内のファイルへはDocument UI（標準ファイラー）のみから隔離されたファイルシステムにアクセスできます。</string>
-    <string name="request_system_alert">ファイル同期が正常に機能するためにWork Alcoveに<b>他のアプリに重ねて表示</b>を許可する必要があります。OKをタップした後、表示されるWork Alcoveアプリの個人用/仕事用の<b>二つとも</b>に権限を付与してください。この権限はファイル同期サービスがバックグラウンドで動作するために使われます。</string>
-    <string name="setup_wizard_welcome_text">Work Alcoveはアプリを隔離されたプロファイル内で実行するためのツールです。このアプリではAndroidの <b>仕事用プロファイル</b> 機能を利用しています。
-\n
-\n「次へ」をタップするとWork Alcoveの詳細が表示されセットアップに進みます。
-\n
-\n次のページの項目をよく読んでおくことを推奨します。</string>
-    <string name="setup_wizard_compatibility">互換性</string>
-    <string name="setup_wizard_ready">準備はよろしいですか？</string>
-    <string name="setup_wizard_please_wait">しばらくお待ちください…</string>
-    <string name="setup_wizard_please_wait_text">仕事用プロファイルを設定してWork Alcoveをセットアップしようとしています。</string>
-    <string name="setup_wizard_failed">セットアップに失敗しました</string>
-    <string name="setup_wizard_action_required">操作が必要です</string>
-    <string name="setup_wizard_welcome">Work Alcoveへようこそ</string>
-    <string name="settings_dont_freeze_foreground_desc">画面をロックしたときに、フォアグラウンドのアプリ（アクティビティが表示されているもの）を凍結しない。これは音楽プレーヤーなどのアプリには便利ですが、その後「バッチフリーズ・ショートカット」を使って手動で凍結する必要があります。</string>
-    <string name="setup_wizard_ready_text">これで、Work Alcoveの設定が完了しました。Android 7以下の端末の場合、セットアッププロセスを完了させるには、後で<b>通知をタップ</b>する必要があるため、まずお使いのデバイスが<b>サイレントモードになっていない</b>ことを確認してください。
-\n
-\n準備ができたら、「次へ」をタップして、セットアッププロセスを開始します。</string>
-    <string name="setup_wizard_permissions">権限についてひとこと</string>
-    <string name="setup_wizard_action_required_text">これで、Work Alcoveからの通知が表示されるはずです。<b>通知をタップして</b>、セットアッププロセスを終了してください。
-\n
-\n通知が表示されない場合は、デバイスが「サイレントモード」になっていないことを確認し、通知センターを下げてみてください。
-\n
-\nWork Alcoveをリセットして最初からやり直すには、「設定」でWork Alcoveのデータを消去してください。</string>
-    <string name="setup_wizard_permissions_text">デフォルトでは、Work Alcoveは個々の権限を要求しません。しかし、セットアッププロセスを進めると、Work Alcoveは仕事用プロファイルを設定しようとします。設定が完了すると、そのプロファイルの<b>プロファイルマネージャー</b>になります。
-\n
-\nこれにより、Work Alcoveには、プロファイル内に限定されてはいるものの、デバイス管理者に匹敵する幅広い権限が与えられます。プロファイルマネージャーになることは、Work Alcoveのほとんどの機能に必要です。
-\n
-\nWork Alcoveの高度な機能の中には、仕事用プロファイル<b>以外</b>のより多くの権限を必要とするものがあります。必要な場合は、あなたが対応する機能を有効したときに、Work Alcoveはそれらの権限を別途要求します。</string>
-    <string name="setup_wizard_compatibility_text">Work Alcoveは、AOSPライクなAndroid派生機種で開発・テストされています。これには、AOSP（Android Open Source Project）、Google Android（Pixel）、およびLineageOSなどの<b>ほとんどのAOSPベースのオープンソース・カスタムROM</b>が含まれます。お使いの携帯電話が上記のAndroid派生機種のいずれかを搭載しているのであれば、おめでとうございます。Work Alcoveはおそらくあなたの端末で正しく動作するでしょう。
-\n
-\n一部の端末ベンダーは、Androidのコードベースに非常に侵襲的なカスタマイズを導入しているため、競合や非互換性、予期せぬ動作が発生することがあります。また、カスタムROMの中には、互換性を壊すような変更を加えるものもありますが、一般的には、端末ベンダーが導入した非互換性に比べれば、そのようなことはほとんどありません。
-\n
-\nWork Alcoveは、システムが提供する機能のインターフェイスに過ぎません。システムが提供する機能が壊れていたり、非標準であったりした場合、<b>Work Alcove は魔法のように独自に問題を解決することはできません。</b>仕事用プロファイルが壊れることが知られているベンダー修正の Android バージョンを現在使用している場合は、<b>警告</b>されます。いずれにしても続行しても構いませんが、このような状況下でWork Alcoveが正しく動作するという保証はありません。</string>
-    <string name="setup_wizard_failed_text">Work Alcoveのセットアップを行うことができませんでした。
-\n
-\nお使いのデバイスに、以前にWork Alcoveをインストールしたことがある場合や、他のアプリケーションで作成した仕事用プロファイルがすでに設定されている場合は、Work Alcoveの設定を始める前に、「設定」→「アカウント」→「仕事用」でそのプロファイルを削除する必要があります。
-\n
-\nそうでなければ、あなたが途中でセットアップをキャンセルしたわけではない場合、失敗の原因は、システムが大きく変更されているか、Work Alcoveと他の仕事用プロファイルマネージャーとの間で競合が発生していることがほとんどです。残念ながら、これに対してできることはあまりありません。
-\n
-\nNext \"をタップして終了します。</string>
+    <string name="settings_bug_report">バグ報告 / イシュートラッカー</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove のセットアップが完了しました。Work Alcove を再起動しています。自動的に再起動しない場合は、ランチャーから再度起動してください。</string>
+    <string name="work_profile_not_found">仕事用プロファイルが見つかりません。アプリを再起動してプロファイルを再構成してください。</string>
+    <string name="work_mode_disabled">Work Alcove の起動中に仕事モードを無効にしたようです。すでに再度有効にしている場合は、Work Alcove をもう一度起動してください。</string>
+    <string name="work_profile_connection_failed">Work Alcove は仕事用プロファイルに接続できませんでした。仕事用アプリが一時停止されている場合は、オンにしてから再試行してください。</string>
+    <string name="work_profile_connection_retry">再試行</string>
+    <string name="clone_success">アプリ「%s」を複製しました</string>
+    <string name="uninstall_success">アプリ「%s」をアンインストールしました</string>
+    <string name="freeze_success">アプリ「%s」を凍結しました</string>
+    <string name="unfreeze_success">アプリ「%s」の凍結を解除しました</string>
+    <string name="clone_fail_system_app">Work Alcove が制御できないプロファイルへシステムアプリを複製することはできません。</string>
+    <string name="uninstall_fail_system_app">Work Alcove が制御できないプロファイルのシステムアプリはアンインストールできません。</string>
+    <string name="app_operation_cancelled">アプリ操作がキャンセルされたか開始できませんでした。もう一度お試しください。</string>
+    <string name="unsupported_launcher">ランチャーにショートカットを追加できません。詳しくは開発者にお問い合わせください。</string>
+    <string name="freeze_all_success">「自動凍結」リスト内のすべてのアプリを凍結しました。</string>
+    <string name="request_usage_stats">この機能を使うには Work Alcove に<b>使用状況へのアクセス</b>権限が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>の Work Alcove アプリに権限を許可してください。許可しない場合、この機能は正常に動作しません。</string>
+    <string name="launch_app_fail">GUI がないためアプリ %s を起動できません。</string>
+    <string name="request_storage_manager">ファイルシャトルには<b>すべてのファイル</b>へのアクセス権が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>（個人用 / 仕事用）の Work Alcove アプリに権限を許可してください。</string>
+    <string name="request_system_alert">ファイルシャトルを正常に動作させるには、Work Alcove に<b>他のアプリの上に重ねて表示</b>権限が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>（個人用 / 仕事用）の Work Alcove アプリに権限を許可してください。この権限はファイルシャトルサービスをバックグラウンドで開始するために使用されます。</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">MIUI では現在、非システムアプリを別プロファイルへ複製できません。システムのアプリストア（例: <b>Play ストア</b>）を別プロファイルに複製し、そこからアプリをインストールしてください。</string>
+    <string name="continue_anyway">このまま続行</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d 分</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">仕事用プロファイルの状態表示、Work Alcove へのクイックアクセス、および一括凍結操作。</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">プロファイルを確認中…</string>
+    <string name="widget_work_profile_open_button">開く</string>
+    <string name="widget_work_profile_freeze_button">凍結</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="other">%1$d / %2$d 件選択中</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Work Alcove へようこそ</string>
+    <string name="welcome_alcove_intro">アプリとファイル用に独立した Android 仕事用プロファイルをセットアップします。</string>
+    <string name="welcome_alcove_setup">仕事用プロファイルをセットアップ</string>
+    <string name="work_widget_setup_required">仕事用プロファイルのセットアップが必要です</string>
+    <string name="work_widget_paused">仕事用プロファイルは一時停止中</string>
+    <string name="work_widget_app_counts">有効 %1$d 件 · 凍結 %2$d 件</string>
+    <string name="work_widget_auto_freeze_count">有効 · 自動凍結 %1$d 件</string>
+    <string name="work_widget_active">仕事用プロファイル有効</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[一時停止中] %s</string>
+    <string name="suspend_app">一時停止（非表示にせず停止）</string>
+    <string name="unsuspend_app">一時停止を解除</string>
+    <string name="suspend_success">アプリ「%s」を一時停止しました</string>
+    <string name="unsuspend_success">アプリ「%s」の一時停止を解除しました</string>
+    <string name="open_app_info">アプリ情報</string>
+    <string name="batch_freeze_selected">選択したアプリを凍結</string>
+    <string name="batch_unfreeze_selected">選択したアプリの凍結を解除</string>
+    <string name="batch_uninstall_selected">選択したアプリをアンインストール</string>
+    <string name="batch_freeze_done">%d 個のアプリを凍結しました</string>
+    <string name="batch_unfreeze_done">%d 個のアプリの凍結を解除しました</string>
+    <string name="batch_uninstall_none">削除可能なユーザーアプリが選択されていません</string>
+    <string name="menu_filter">アプリを絞り込み</string>
+    <string name="filter_all_apps">すべてのアプリ</string>
+    <string name="filter_frozen">凍結中</string>
+    <string name="filter_suspended">一時停止中</string>
+    <string name="filter_query_all_packages">他アプリを参照可能 (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">全ファイルアクセス (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">複製済み</string>
+    <string name="app_badge_work_only">仕事用のみ</string>
+    <string name="app_badge_critical">重要</string>
+    <string name="app_badge_query_all">全アプリ</string>
+    <string name="app_badge_all_files">全ファイル</string>
+    <string name="critical_component_warning_title">重要なシステムコンポーネント</string>
+    <string name="critical_component_warning_message">このパッケージは、仕事用プロファイル内の Android や他のアプリにとって不可欠です。凍結または一時停止すると不安定になる可能性があります。このまま続行しますか？</string>
+    <string name="critical_component_recovery_title">無効化された重要コンポーネント</string>
+    <string name="critical_component_recovery_message">仕事用プロファイル内の重要なシステムコンポーネントが凍結または一時停止されています: %s。不具合を防ぐため再度有効にしますか？</string>
+    <string name="critical_component_recovery_action">再度有効にする</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">仕事用プロファイルの一時停止 / 再開</string>
+    <string name="quiet_mode_settings_hint">Android の設定で仕事用プロファイルのスイッチを切り替えてください（Android は直接の切り替えを既定のランチャーのみに制限しています）。</string>
+    <string name="send_files_to_work">仕事用プロファイルにファイルを送信</string>
+    <string name="send_files_to_work_success">%d 個のファイルを仕事用の Downloads/Work Alcove にコピーしました。</string>
+    <string name="send_files_to_work_partial">%2$d 個中 %1$d 個のファイルを仕事用の Downloads/Work Alcove にコピーしました。</string>
+    <string name="install_unknown_apps_required">インストールに失敗する場合は、仕事用プロファイル内の Work Alcove に「不明なアプリのインストール」を許可してください。</string>
+    <string name="app_watcher_channel_name">アプリウォッチャー</string>
+    <string name="app_watcher_notification_title">%s が起動中</string>
+    <string name="app_watcher_notification_desc">タップして凍結、または監視対象の権限を取り消します。</string>
+    <string name="app_watcher_revoke_action">権限を取り消す</string>
+    <string name="app_watcher_permissions_revoked">監視対象の権限を取り消しました。</string>
+    <string name="profile_watcher_channel_name">仕事用プロファイル クイック操作</string>
+    <string name="profile_watcher_notification_desc">プロファイルの一時停止/再開や仕事用アプリの凍結へのクイックアクセス。</string>
+    <string name="profile_watcher_pause_action">プロファイルを一時停止</string>
+    <string name="profile_watcher_resume_action">プロファイルを再開</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">必要な権限</string>
+    <string name="settings_perm_install_unknown">不明なアプリのインストール</string>
+    <string name="settings_perm_notifications">通知</string>
+    <string name="settings_perm_hyperos_start_apps">他のアプリを起動（HyperOS / MIUI）</string>
+    <string name="settings_perm_hyperos_start_apps_desc">タップして Xiaomi 端末のバックグラウンド起動権限を設定します。</string>
+    <string name="perm_status_allowed">許可済み</string>
+    <string name="perm_status_needed">未許可 · タップして設定</string>
+    <string name="settings_image_capture_provider">画像キャプチャプロバイダー</string>
+    <string name="settings_image_capture_provider_default">システムの既定</string>
+    <string name="settings_shortcut_prefix">起動ショートカットの接頭辞</string>
+    <string name="settings_shortcut_prefix_none">なし</string>
+    <string name="settings_shortcut_prefix_hint">例: 仕事 &#160;</string>
+    <string name="settings_shortcut_prefix_desc">固定した起動ショートカット名の先頭に付けます（「動的ショートカットラベル」が有効な場合は凍結中のみ表示）。</string>
+    <string name="settings_dynamic_shortcut_labels">動的ショートカットラベル</string>
+    <string name="settings_dynamic_shortcut_labels_desc">凍結中は固定ショートカットのラベルに接頭辞（既定は ❄）を付け、凍結解除時に削除します。</string>
+    <string name="shortcut_label_dialog_title">ショートカット名</string>
+    <string name="shortcut_label_dialog_message">このホーム画面ショートカットの基本ラベルをカスタマイズします。</string>
+    <string name="settings_security_privacy">セキュリティとプライバシー</string>
+    <string name="settings_permission_supervision">権限の監視</string>
+    <string name="settings_permission_supervision_desc">仕事用アプリのグローバル権限（電話、SMS、位置情報、ストレージ）を強制的に拒否します。</string>
+    <string name="perm_supervision_phone_state">電話の状態と端末識別子</string>
+    <string name="perm_supervision_read_sms">SMS の読み取り</string>
+    <string name="perm_supervision_location">端末の位置情報</string>
+    <string name="perm_supervision_storage">外部ストレージ</string>
+    <string name="perm_supervision_dialog_title">拒否: %s</string>
+    <string name="perm_supervision_no_apps">この権限を要求している仕事用アプリはありません。</string>
+    <string name="perm_supervision_load_failed">この権限の仕事用アプリを読み込めませんでした。</string>
+    <string name="perm_supervision_update_failed">Android がこの権限状態の変更を拒否しました。</string>
+    <string name="perm_supervision_system_prefix">[システム]</string>
+    <string name="perm_supervision_granted_suffix">（許可済み）</string>
+    <string name="perm_supervision_batch_revoke">一括取り消し（ユーザーアプリ）</string>
+    <string name="perm_supervision_batch_revoke_confirm">仕事用プロファイル内のすべての非システムアプリに対して、この権限を取り消して拒否しますか？</string>
+    <string name="perm_supervision_batch_revoked_count">%d 個のユーザーアプリから取り消しました。</string>
+    <string name="settings_adb_secure">ADB セキュア（仕事用プロファイル）</string>
+    <string name="settings_adb_secure_desc">仕事用プロファイル内での ADB デバッグ機能を禁止します。</string>
+    <string name="settings_block_usb_file_transfer">USB ファイル転送をブロック</string>
+    <string name="settings_block_usb_file_transfer_desc">Android が対応している場合に USB ファイル転送アクセスを制限します。</string>
+    <string name="settings_block_usb_file_transfer_unsupported">この Android バージョンの標準 BYOD 仕事用プロファイルではサポートされていません。</string>
+    <string name="settings_security_confirmation">セキュリティ確認</string>
+    <string name="settings_security_confirmation_desc">セキュリティ制限を無効にする前に、端末の PIN、パターン、または生体認証を要求します。</string>
+    <string name="security_confirmation_prompt">この保護機能を無効にするには本人確認を行ってください。</string>
+    <string name="security_confirmation_failed">認証がキャンセルされたか失敗しました。</string>
+    <string name="settings_admin_support_message">カスタムの「操作は許可されていません」情報</string>
+    <string name="settings_admin_support_message_desc">Android の IT 管理者制限ダイアログに Work Alcove の案内を表示します。</string>
+    <string name="settings_admin_support_message_text">カスタムダイアログメッセージ</string>
+    <string name="admin_support_message_short_default">この端末の Work Alcove によって管理されています。</string>
+    <string name="admin_support_message_long_default">この制限は Work Alcove によって設定されています。仕事用プロファイルのポリシーを調整するには Work Alcove → 設定 を開いてください。</string>
+    <string name="settings_app_watcher">アプリウォッチャー通知</string>
+    <string name="settings_app_watcher_desc">仕事用アプリが凍結解除された際、すぐに凍結したり監視対象の権限を取り消したりできるクイック通知を表示します。</string>
+    <string name="settings_profile_watcher">プロファイルウォッチャー通知</string>
+    <string name="settings_profile_watcher_desc">一時停止/再開や一括凍結を素早く操作できる常駐通知を表示します。</string>
+    <string name="settings_profile_lifecycle">仕事用プロファイルのライフサイクル</string>
+    <string name="settings_export_backup">設定をエクスポート（JSON）</string>
+    <string name="settings_export_backup_desc">Work Alcove の設定と自動凍結リストを JSON ファイルに保存します。</string>
+    <string name="settings_import_backup">設定をインポート（JSON）</string>
+    <string name="settings_import_backup_desc">JSON バックアップから Work Alcove の設定と自動凍結リストを復元します。</string>
+    <string name="settings_export_success">設定をエクスポートしました。</string>
+    <string name="settings_export_failed">設定をエクスポートできませんでした。</string>
+    <string name="settings_import_success">設定を復元しました。</string>
+    <string name="settings_import_failed">設定バックアップファイルを読み込めませんでした。</string>
+    <string name="settings_rename_work_profile">仕事用プロファイルの名前を変更</string>
+    <string name="rename_work_profile_success">仕事用プロファイル名を更新しました。</string>
+    <string name="settings_repair_work_profile">仕事用プロファイルを修復</string>
+    <string name="settings_repair_work_profile_desc">アプリやデータを削除せずに、プロファイル間ポリシーと制限を再適用します。</string>
+    <string name="repair_work_profile_success">仕事用プロファイルのポリシーを再適用しました。</string>
+    <string name="repair_work_profile_failed">仕事用プロファイルを修復できませんでした。</string>
+    <string name="settings_destroy_work_profile">仕事用プロファイルを削除</string>
+    <string name="settings_destroy_work_profile_desc">仕事用プロファイルを完全に削除し、内部のすべてのアプリとデータを消去します。</string>
+    <string name="destroy_work_profile_warning">仕事用プロファイル全体と、その中の「すべて」のアプリおよびデータが完全に削除されます。個人用プロファイルのアプリやファイルは影響を受けません。</string>
+    <string name="destroy_work_profile_confirm_title">本当によろしいですか？</string>
+    <string name="destroy_work_profile_confirm_message">この操作は元に戻せません。仕事用プロファイルの削除を続行しますか？</string>
+    <string name="destroy_work_profile_action">削除</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">仕事用アプリの凍結と凍結解除</string>
+    <string name="perm_api_freeze_desc">このアプリが Work Alcove プロファイル内のアプリを凍結および凍結解除することを許可します。</string>
+    <string name="perm_api_launch_label">仕事用アプリの起動</string>
+    <string name="perm_api_launch_desc">このアプリが Work Alcove プロファイル内のアプリを凍結解除して起動することを許可します。</string>
+    <string name="perm_api_suspend_label">仕事用アプリの一時停止と解除</string>
+    <string name="perm_api_suspend_desc">このアプリが Work Alcove プロファイル内のアプリを一時停止または再開することを許可します。</string>
 </resources>

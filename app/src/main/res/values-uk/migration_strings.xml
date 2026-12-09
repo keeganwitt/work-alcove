@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Перенесення робочого профілю</string>
+    <string name="migration_use_personal">Відкрийте Work Alcove в особистому профілі, щоб зберегти туди файли.</string>
+    <string name="migration_intro">Скористайтеся цим посібником, щоб перейти із Shelter, Island, Insular або іншого менеджера. Складіть список робочих додатків, які потрібно перевстановити. Використовуйте власний експорт або синхронізацію кожного додатка перед видаленням старого профілю. Входи в акаунти та приватні дані додатків потребують резервної копії або синхронізації самого додатка.</string>
+    <string name="migration_checklist">Додатки для перевстановлення</string>
+    <string name="migration_export_help">Виберіть файли зі старого робочого профілю, якщо вони з\'являються у вікні вибору. Інакше спершу скористайтеся функцією Перенесення файлів або \"Поділитися\" в старому менеджері, щоб скопіювати їх до особистого профілю. Work Alcove збереже й перевірить копію у своєму сховищі в особистому профілі. Не видаляйте Work Alcove, доки не відновите файли.</string>
+    <string name="migration_backup">Зберегти вибрані файли</string>
+    <string name="migration_copying">Копіювання та перевірка файлів…</string>
+    <string name="migration_verified">Перевірено файлів: %1$d</string>
+    <string name="migration_failed">Не вдалося перевірити: %1$s</string>
+    <string name="migration_no_files">Ще не збережено жодного файлу.</string>
+    <string name="migration_saved_files">Збережено на цьому телефоні:\n%1$s</string>
+    <string name="migration_remove_help">Залиште старий профіль, якщо важливий експорт ще не виконано. Видалення його в Налаштуваннях Android назавжди видаляє його локальні додатки, облікові записи та файли.</string>
+    <string name="migration_settings">Відкрити Налаштування Android</string>
+    <string name="migration_restore_help">Після налаштування робочого профілю Work Alcove перевстановіть додатки зі списку та увійдіть в облікові записи. Увімкніть Перенесення файлів і скористайтеся \"Відновити файли\", щоб вибрати робочу теку. Повторно підключіть Google Календар із робочої копії Календаря.</string>
+    <string name="migration_restore">Відновити файли</string>
+    <string name="migration_scan_apps">Сканувати додатки наявного робочого профілю</string>
+    <string name="migration_scan_no_profile">На цьому пристрої не знайдено наявного робочого профілю.</string>
+    <string name="migration_scan_found">Знайдено додатків у наявному робочому профілі: %1$d. Спершу розморозьте заморожені додатки в старому менеджері, щоб включити їх до списку.</string>
+    <string name="migration_scan_empty">У наявному робочому профілі не знайдено користувацьких додатків.</string>
+    <string name="migration_reclone_apps">Повторно клонувати знайдені додатки</string>
+    <string name="migration_reclone_not_ready">Спочатку налаштуйте робочий профіль Work Alcove перед повторним клонуванням додатків.</string>
+    <string name="migration_reclone_none_scanned">Проскануйте додатки старого робочого профілю перед його видаленням, щоб скористатися повторним клонуванням в один дотик.</string>
+    <string name="migration_reclone_dialog_title">Повторне клонування перенесених додатків</string>
+    <string name="migration_reclone_plan_cloneable">Готово до клонування з особистого профілю: %1$d</string>
+    <string name="migration_reclone_plan_already">Уже в Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Установити вручну з магазину або APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Клонувати %1$d дод.</string>
+    <string name="migration_reclone_done">Клоновано %1$d із %2$d додатків до Work Alcove.</string>
+    <string name="migration_done">Готово</string>
+</resources>

@@ -1,112 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="first_run_alert_cancel">Selamat tinggal</string>
+    <string name="setup_wizard_back">Kembali</string>
+    <string name="setup_wizard_next">Berikutnya</string>
+    <string name="first_run_alert_cancel">Keluar</string>
     <string name="first_run_alert_continue">Lanjutkan</string>
     <string name="device_admin_desc">Layanan Isolasi Aplikasi</string>
+    <string name="payment_stub_description">Stub Layanan Pembayaran (JANGAN DIGUNAKAN)</string>
+
+    <!-- Setup Wizard -->
     <string name="setup_wizard_welcome">Selamat datang di Work Alcove</string>
-    <string name="setup_wizard_permissions">Sepatah kata tentang izin</string>
-    <string name="setup_wizard_welcome_text">Work Alcove adalah aplikasi untuk membantu Anda menjalankan aplikasi lain dalam profil yang terisolasi. Ia melakukannya dengan memanfaatkan fitur <b>Profil Kerja</b> Android.
-\n
-\nKlik \"Selanjutnya\", dan kami akan memberi Anda informasi tentang Work Alcove dan petunjuk untuk menyelesaikan proses pengaturan.
-\n
-\nKami menyarankan Anda membaca semua halaman berikut dengan cermat.</string>
-    <string name="documents_ui">Buka Aplikasi Dokumen</string>
-    <string name="settings">Pengaturan</string>
-    <string name="settings_interaction">Interaksi</string>
-    <string name="settings_cross_profile_file_chooser">Penyimpanan Shuttle</string>
-    <string name="uninstall_fail_system_app">Tidak dapat mencopot pemasangan aplikasi sistem di profil yang tidak dapat dikontrol oleh Work Alcove.</string>
-    <string name="auto_freeze">Otomatis Bekukan</string>
-    <string name="allow_cross_profile_widgets">Izinkan Widget di Profil Utama</string>
-    <string name="search">Pencarian</string>
-    <string name="freeze_all">Pengelompokan Pembekuan</string>
-    <string name="create_freeze_all_shortcut">Buat Kelompok Pintasan Pembekuan</string>
-    <string name="freeze_all_shortcut">Bekukan</string>
-    <string name="install_app_to_profile">Pasang APK ke Work Alcove</string>
-    <string name="install_app_to_profile_success">Penginstalan aplikasi selesai di profil kerja.</string>
-    <string name="show_all">Lihat Semua Aplikasi</string>
-    <string name="setup_wizard_compatibility">Kesesuaian</string>
-    <string name="setup_wizard_ready">Siap?</string>
-    <string name="setup_wizard_please_wait">Silakan tunggu. . .</string>
-    <string name="setup_wizard_please_wait_text">Kami mencoba menginisialisasi Work Profile dan menyiapkan Work Alcove di perangkat Anda.</string>
+    <string name="setup_wizard_welcome_text">Work Alcove adalah aplikasi yang membantu Anda menjalankan aplikasi lain di dalam profil terisolasi dengan memanfaatkan fitur <b>Profil Kerja</b> Android.\n\nKetuk \"Berikutnya\", dan kami akan memberikan informasi lebih lanjut tentang Work Alcove serta memandu Anda melalui proses penyiapan.\n\nKami menyarankan Anda membaca seluruh halaman berikut dengan saksama.</string>
+    <string name="setup_wizard_permissions">Sekilas tentang izin</string>
+    <string name="setup_wizard_permissions_text">Work Alcove menjadi <b>pengelola profil</b> untuk profil kerja yang dibuatnya. Hal ini memberinya kendali di dalam profil kerja tanpa memengaruhi profil pribadi Anda.\n\nFitur opsional seperti File Shuttle atau Lewati Aplikasi Latar Depan hanya meminta izin tambahan saat Anda mengaktifkannya.</string>
+    <string name="setup_wizard_compatibility">Kompatibilitas</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove mengandalkan API Profil Kerja bawaan Android. Aplikasi ini bekerja paling baik di AOSP, Pixel, dan ROM kustom standar; ROM vendor yang banyak dimodifikasi dapat membatasi atau merusak perilaku profil kerja.\n\nUntuk mencopot pemasangan Work Alcove nanti, hapus profil kerja di Setelan Android (atau Setelan → Hancurkan profil kerja) terlebih dahulu.</string>
+    <string name="setup_wizard_ready">Siapkan profil kerja</string>
+    <string name="setup_help">Bantuan penyiapan</string>
+    <string name="help_title">Bantuan</string>
+    <string name="help_topics">Semua topik</string>
+    <string name="help_work_apps_title">Menggandakan aplikasi</string>
+    <string name="help_work_apps_text">Di tab <b>Utama</b>, ketuk aplikasi lalu pilih <b>Gandakan ke profil kerja</b>. Buka salinan kerja dari tab <b>Profil kerja</b> atau cari lencana tas kerjanya di peluncur Anda.\n\nSalinan kerja memiliki data aplikasi dan akun masuknya sendiri. Siapkan dengan akun yang ingin Anda gunakan di profil tersebut.</string>
+    <string name="help_freezing_title">Membekukan &amp; menangguhkan aplikasi</string>
+    <string name="help_freezing_text"><b>Bekukan</b> menyembunyikan aplikasi kerja dan memblokir sepenuhnya aktivitas latar belakangnya sambil tetap menyimpan datanya. Pilih <b>Cairkan</b> atau <b>Cairkan dan Luncurkan</b> untuk menggunakannya lagi.\n\n<b>Tangguhkan</b> menjeda aplikasi kerja dan membisukan notifikasinya sambil membiarkan ikonnya tetap terlihat (berwarna abu-abu).\n\n<b>Bekukan Otomatis</b> membekukan aplikasi yang ditandai setelah layar terkunci saat dibuka dari Work Alcove atau pintasan <b>Cairkan dan Luncurkan</b>. Aktifkan <b>Pemantau Aplikasi</b> di Setelan untuk notifikasi cepat guna membekukan aplikasi aktif atau mencabut izin yang diawasinya.</string>
+    <string name="help_files_title">File antar profil</string>
+    <string name="help_files_text"><b>Kirim file ke profil kerja</b> (di menu) menyalin file pribadi yang dipilih ke <b>Downloads/Work Alcove</b> kerja tanpa memerlukan izin khusus.\n\n<b>Pemilih file</b> (di Setelan) memungkinkan aplikasi membuka file individual yang Anda pilih dari profil lain.\n\n<b>File Shuttle</b> (di Setelan) memungkinkan Anda menelusuri dan menyalin file ke kedua arah di dalam File Android setelah memberikan izin penyimpanan dan hamparan ke kedua salinan Work Alcove.</string>
+    <string name="help_privacy_title">Privasi &amp; keamanan</string>
+    <string name="help_privacy_text"><b>Pengawasan izin</b> memungkinkan Anda memaksa tolak izin global (Telepon, SMS, Lokasi, Penyimpanan) untuk aplikasi kerja atau mencabutnya secara massal untuk semua aplikasi pengguna.\n\n<b>ADB Secure</b> dan <b>Blokir transfer file USB</b> membatasi debugging dan akses USB jika didukung, dan <b>Konfirmasi keamanan</b> memerlukan PIN perangkat atau biometrik Anda sebelum menonaktifkan perlindungan.\n\nGunakan <b>Filter aplikasi</b> di menu untuk melihat aplikasi mana yang meminta <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, atau menggunakan Scoped Storage.</string>
+    <string name="help_calendar_title">Kalender pribadi</string>
+    <string name="help_calendar_text">Untuk melihat kalender pribadi di salinan kerja Google Kalender, instal Kalender di kedua profil. Di tab <b>Profil kerja</b> Work Alcove, ketuk Kalender lalu aktifkan <b>Izinkan Permintaan Aplikasi Terhubung</b>.\n\nBuka Kalender berlencana tas kerja lalu buka <b>Setelan → Kalender pribadi</b>. Pilih <b>Hubungkan aplikasi ini</b> dan ikuti perintah Android. Opsi ini bergantung pada aplikasi Kalender dan akun Anda.</string>
+    <string name="setup_wizard_ready_text">Saat Anda mengetuk \"Berikutnya,\" Android akan meminta Anda menyiapkan profil kerja.\n\nJika Android menyebutkan <b>administrator TI</b> selama penyiapan, yang dimaksud adalah Work Alcove. Anda memutuskan cara menggunakan profil, dan Work Alcove mengelolanya atas nama Anda.</string>
+    <string name="setup_wizard_please_wait">Harap tunggu…</string>
+    <string name="setup_wizard_please_wait_text">Kami sedang mencoba menginisialisasi Profil Kerja dan menyiapkan Work Alcove di perangkat Anda.</string>
     <string name="setup_wizard_failed">Penyiapan gagal</string>
-    <string name="setup_wizard_action_required">Diperlukan tindakan</string>
-    <string name="setup_wizard_action_required_text">Anda sekarang akan melihat notifikasi dari Work Alcove. <b>Silakan klik notifikasi itu</b> untuk menyelesaikan proses penyiapan.
-\n
-\nJika Anda tidak melihat notifikasi, pastikan perangkat Anda tidak dalam mode Jangan Ganggu dan coba turunkan pusat notifikasi.
-\n
-\nUntuk menyetel ulang Work Alcove dan memulai kembali, Anda dapat menghapus data Work Alcove di Setelan.</string>
-    <string name="notifications_important">Penampungan Penting</string>
+    <string name="setup_wizard_failed_text">Kami tidak dapat menyiapkan Work Alcove.\n\nJika perangkat ini sudah memiliki profil kerja dari Work Alcove atau aplikasi pengelola lain, hapus di Setelan sebelum mencoba lagi. Pada ROM kustom, penyiapan juga dapat gagal jika pemegang peran penyediaan sistem atau komponen penyiapan terkait tidak ada. Ketuk Salin detail untuk mengumpulkan informasi perangkat dan penangan penyediaan. Sertakan informasi ini, dan logcat penyediaan jika tersedia, saat melaporkan masalah.\n\nKetuk OK untuk keluar.</string>
+    <string name="setup_copy_diagnostics">Salin detail</string>
+    <string name="setup_diagnostics_copied">Detail penyediaan disalin.</string>
+    <string name="setup_wizard_action_required">Tindakan diperlukan</string>
+    <string name="setup_wizard_action_required_text">Anda seharusnya sekarang melihat notifikasi dari Work Alcove. <b>Silakan ketuk notifikasi tersebut</b> untuk menyelesaikan proses penyiapan.\n\nJika Anda tidak melihat notifikasi tersebut, pastikan perangkat Anda tidak dalam mode Jangan Ganggu dan coba tarik panel notifikasi ke bawah.\n\nUntuk menyetel ulang Work Alcove dan memulai ulang, Anda dapat menghapus data Work Alcove di Setelan.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Penting</string>
     <string name="service_title">Layanan Work Alcove</string>
-    <string name="service_desc">Work Alcove sekarang berjalan …</string>
+    <string name="service_desc">Work Alcove sedang berjalan &#8230;</string>
     <string name="service_auto_freeze_title">Pembekuan otomatis tertunda</string>
-    <string name="service_auto_freeze_desc">Work Alcove akan membekukan aplikasi secara otomatis yang diluncurkan dari \"Cairan &amp; Luncurkan\" pada acara penguncian layar berikutnya.</string>
+    <string name="service_auto_freeze_desc">Aplikasi terpilih berada dalam antrean untuk dibekukan setelah layar mati.</string>
     <string name="service_auto_freeze_now">Bekukan Sekarang</string>
     <string name="app_installing">Memasang…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">Utama</string>
-    <string name="fragment_profile_work">Work Alcove</string>
-    <string name="list_item_disabled">[Bekukan] %s</string>
-    <string name="batch_operation">Kelompok operasi</string>
-    <string name="clone_to_work_profile">Salin ke Work Alcove (Profil Kerja)</string>
-    <string name="clone_to_main_profile">Salin ke Profil Utama</string>
-    <string name="uninstall_app">Copot</string>
+    <string name="fragment_profile_work">Profil kerja</string>
+    <string name="list_item_disabled">[Dibekukan] %s</string>
+    <string name="batch_operation">Operasi massal</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Gandakan ke profil kerja</string>
+    <string name="clone_to_main_profile">Gandakan ke Profil Utama</string>
+    <string name="uninstall_app">Copot pemasangan</string>
     <string name="freeze_app">Bekukan</string>
+    <string name="freeze_app_action">Bekukan (sembunyikan dan hentikan)</string>
     <string name="unfreeze_app">Cairkan</string>
-    <string name="launch">Jalankan</string>
-    <string name="create_unfreeze_shortcut">Buat Pencairan dan/atau Luncurkan Pintasan</string>
+    <string name="launch">Luncurkan</string>
+    <string name="create_unfreeze_shortcut">Buat Pintasan Cairkan dan/atau Luncurkan</string>
     <string name="unfreeze_and_launch">Cairkan dan Luncurkan</string>
+    <string name="auto_freeze">Bekukan Otomatis</string>
+    <string name="allow_cross_profile_widgets">Izinkan Widget di Profil Utama</string>
+    <string name="allow_cross_profile_interaction">Izinkan Permintaan Aplikasi Terhubung</string>
+    <string name="manage_app_restrictions">Kelola batasan aplikasi</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Cari</string>
+    <string name="freeze_all">Bekukan Massal</string>
+    <string name="create_freeze_all_shortcut">Buat Pintasan Bekukan Massal</string>
+    <string name="freeze_all_shortcut">Bekukan</string>
+    <string name="install_app_to_profile">Pasang APK di profil kerja</string>
+    <string name="install_app_to_profile_success">Pemasangan aplikasi selesai di profil kerja.</string>
+    <string name="show_all">Tampilkan Semua Aplikasi</string>
+    <string name="show_all_warning">Memanipulasi aplikasi yang disembunyikan dari daftar dapat menyebabkan crash dan berbagai perilaku tak terduga. Namun, fitur ini dapat berguna ketika ROM yang disesuaikan vendor tidak mengaktifkan semua aplikasi sistem yang diperlukan di profil kerja secara bawaan. Jika Anda melanjutkan, risiko ditanggung sendiri.</string>
+    <string name="documents_ui">Buka UI Dokumen</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Setelan</string>
+    <string name="settings_interaction">Interaksi</string>
+    <string name="settings_cross_profile_file_chooser">File Shuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Telusuri dan salin file antar profil di File Android.</string>
+    <string name="file_shuttle_setup_title">Siapkan File Shuttle</string>
+    <string name="file_shuttle_setup_help">Berikan kedua izin untuk Work Alcove dan salinan berlencana tas kerjanya. Kembali ke sini setelah setiap perubahan.</string>
+    <string name="file_shuttle_setup_files">Akses semua file</string>
+    <string name="file_shuttle_setup_overlay">Tampilkan di atas aplikasi lain</string>
+    <string name="file_shuttle_setup_files_settings">Kelola akses semua file</string>
+    <string name="file_shuttle_setup_overlay_settings">Kelola tampilkan di atas aplikasi lain</string>
+    <string name="file_shuttle_setup_profile_status">Pribadi · %1$s\nKerja · %2$s</string>
+    <string name="file_shuttle_setup_granted">Diberikan</string>
+    <string name="file_shuttle_setup_needed">Diperlukan</string>
+    <string name="file_shuttle_setup_unavailable">Tidak tersedia</string>
+    <string name="file_shuttle_setup_settings_unavailable">Tidak dapat membuka izin ini di Setelan Android.</string>
+    <string name="settings_cross_profile_picker">Pemilih file</string>
+    <string name="settings_cross_profile_picker_desc">Izinkan aplikasi membuka file individual yang Anda pilih dari profil lain.</string>
+    <string name="managed_restrictions_title">Batasan terkelola: %1$s</string>
+    <string name="managed_restrictions_none">Aplikasi ini tidak memublikasikan batasan terkelola yang dapat diedit.</string>
+    <string name="managed_restrictions_unsupported">Batasan ini menggunakan format bersarang yang belum dapat diedit oleh Work Alcove.</string>
+    <string name="managed_restrictions_saved">Batasan aplikasi terkelola disimpan.</string>
+    <string name="managed_restrictions_save_failed">Tidak dapat menyimpan batasan aplikasi ini.</string>
+    <string name="managed_restrictions_load_failed">Tidak dapat memuat batasan terkelola untuk aplikasi ini.</string>
+    <string name="managed_restrictions_enabled">Aktif</string>
+    <string name="managed_restrictions_disabled">Nonaktif</string>
     <string name="settings_block_contacts_searching">Blokir Pencarian Kontak</string>
     <string name="settings_block_contacts_searching_desc">Tolak akses dari profil utama ke kontak di dalam profil kerja.</string>
+    <string name="settings_payment_stub">Stub Layanan Pembayaran</string>
+    <string name="settings_payment_stub_desc">Aktifkan layanan pembayaran NFC palsu di profil utama, sehingga opsi \"pembayaran nirsentuh\" di bawah Setelan - NFC aktif agar Anda dapat memilih aplikasi pembayaran di dalam profil kerja. Ini mengatasi bug Android yang membuat aplikasi pembayaran di dalam profil kerja tidak dapat dipilih jika tidak ada yang tersedia di profil utama.</string>
     <string name="settings_services">Layanan</string>
-    <string name="settings_auto_freeze_service">Layanan Pembekuan Otomatis</string>
-    <string name="settings_auto_freeze_service_desc">Saat layar terkunci, secara otomatis bekukan aplikasi yang diluncurkan dari \"Cabut &amp; Luncurkan Pintasan\".</string>
-    <string name="settings_auto_freeze_delay">Penundaan Pembekuan Otomatis</string>
+    <string name="settings_auto_freeze_service">Layanan Bekukan Otomatis</string>
+    <string name="settings_auto_freeze_service_desc">Setelah layar mati, bekukan aplikasi bertanda Bekukan Otomatis yang Anda buka dari Work Alcove atau pintasan Cairkan dan Luncurkan.</string>
+    <string name="settings_auto_freeze_delay">Jeda Bekukan Otomatis</string>
     <string name="settings_dont_freeze_foreground">Lewati Aplikasi Latar Depan</string>
+    <string name="settings_dont_freeze_foreground_desc">JANGAN bekukan aplikasi latar depan (dengan aktivitas yang terlihat) saat Anda mengunci layar. Ini berguna untuk aplikasi seperti pemutar musik, tetapi Anda perlu membekukannya secara manual melalui \"Pintasan Bekukan Massal\" setelahnya.</string>
     <string name="settings_about">Tentang</string>
     <string name="settings_version">Versi</string>
-    <string name="settings_source_code">Kode Sumber</string>
-    <string name="settings_translate">Terjemah</string>
-    <string name="settings_bug_report">Laporan Masalah / Pelacak Masalah</string>
-    <string name="provision_finished">Pengaturan tempat berlindung selesai. Sekarang memulai kembali Work Alcove. Jika Work Alcove tidak memulai secara otomatis, Anda dapat meluncurkannya lagi dari peluncur.</string>
-    <string name="work_profile_not_found">Profil kerja tidak ditemukan. Mulai ulang aplikasi untuk menyediakan ulang profil.</string>
+    <string name="settings_source_code">Kode sumber</string>
+    <string name="settings_translate">Terjemahkan</string>
+    <string name="settings_bug_report">Laporan Bug / Pelacak Masalah</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Penyiapan Work Alcove selesai. Sekarang memulai ulang Work Alcove. Jika Work Alcove tidak berjalan otomatis, Anda dapat meluncurkannya lagi dari peluncur.</string>
+    <string name="work_profile_not_found">Profil kerja tidak ditemukan. Harap mulai ulang aplikasi untuk menyediakan ulang profil.</string>
+    <string name="work_mode_disabled">Sepertinya Anda telah menonaktifkan Mode Kerja saat memulai Work Alcove. Jika Anda sudah mengaktifkannya sekarang, silakan mulai Work Alcove lagi.</string>
+    <string name="work_profile_connection_failed">Work Alcove tidak dapat terhubung ke profil kerja. Jika aplikasi kerja dijeda, aktifkan lalu coba lagi.</string>
+    <string name="work_profile_connection_retry">Coba lagi</string>
     <string name="clone_success">Aplikasi \"%s\" berhasil digandakan</string>
-    <string name="uninstall_success">Aplikasi \"%s\" berhasil dihapus instalasinya</string>
+    <string name="uninstall_success">Aplikasi \"%s\" berhasil dicopot</string>
     <string name="freeze_success">Aplikasi \"%s\" berhasil dibekukan</string>
     <string name="unfreeze_success">Aplikasi \"%s\" berhasil dicairkan</string>
-    <string name="clone_fail_system_app">Tidak dapat mengkloning aplikasi sistem ke profil yang tidak dapat dikontrol oleh Work Alcove.</string>
+    <string name="clone_fail_system_app">Tidak dapat menggandakan aplikasi sistem ke profil yang tidak berada di bawah kendali Work Alcove.</string>
+    <string name="uninstall_fail_system_app">Tidak dapat mencopot pemasangan aplikasi sistem di profil yang tidak berada di bawah kendali Work Alcove.</string>
+    <string name="app_operation_cancelled">Operasi aplikasi dibatalkan atau tidak dapat dimulai. Silakan coba lagi.</string>
     <string name="unsupported_launcher">Tidak dapat menambahkan pintasan ke peluncur Anda. Silakan hubungi pengembang untuk informasi lebih lanjut.</string>
-    <string name="freeze_all_success">Semua aplikasi dalam daftar \"Bekukan Otomatis\" telah berhasil dibekukan.</string>
+    <string name="freeze_all_success">Semua aplikasi di daftar \"Bekukan Otomatis\" telah berhasil dibekukan.</string>
+    <string name="request_usage_stats">Work Alcove memerlukan izin <b>Statistik Penggunaan</b> untuk melakukan ini. Harap aktifkan izin untuk <b>KEDUA</b> aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\". Jika tidak dilakukan, fitur ini tidak akan berfungsi dengan baik.</string>
     <string name="launch_app_fail">Tidak dapat meluncurkan aplikasi %s karena tidak memiliki GUI.</string>
+    <string name="request_storage_manager">Work Alcove memerlukan akses ke <b>Semua File</b> untuk File Shuttle. Harap aktifkan izin untuk <b>KEDUA</b> (Pribadi / Kerja) aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\".</string>
+    <string name="request_system_alert">Work Alcove memerlukan izin <b>Tampilkan di Atas Aplikasi Lain</b> agar File Shuttle berfungsi dengan benar. Harap aktifkan izin untuk <b>KEDUA</b> (Pribadi / Kerja) aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\". Izin ini digunakan untuk memulai layanan File Shuttle di latar belakang.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Menggandakan aplikasi non-sistem ke profil lain saat ini tidak dimungkinkan di MIUI. Harap gandakan toko aplikasi sistem Anda (mis. <b>Play Store</b>) ke profil lain lalu instal aplikasi dari sana.</string>
     <string name="continue_anyway">Tetap lanjutkan</string>
-    <string name="setup_wizard_permissions_text">Secara bawaan, Work Alcove tidak akan meminta izin individu apa pun. Namun, setelah Anda melanjutkan proses penyiapan, Work Alcove akan mencoba menyiapkan Profil Kerja dan karenanya menjadi <b>pengelola profil</b> profil tersebut.
-\n
-\nIni akan memberi Work Alcove daftar panjang izin di dalam profil, sebanding dengan Admin Perangkat, meskipun terbatas pada profil. Menjadi pengelola profil diperlukan untuk sebagian besar fungsi Work Alcove.
-\n
-\nBeberapa fitur lanjutan Work Alcove mungkin memerlukan lebih banyak izin <b>di luar</b> Profil Kerja. Saat dibutuhkan, Work Alcove akan meminta izin tersebut secara terpisah saat Anda mengaktifkan fitur yang sesuai.</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove dikembangkan dan diuji pada turunan Android mirip AOSP. Ini termasuk AOSP (Proyek Sumber Terbuka Android), Google Android (pada Piksel), dan <b>kebanyakan ROM kustom sumber terbuka berbasis AOSP</b> seperti LineageOS. Jika ponsel Anda menjalankan salah satu turunan Android yang tercantum di atas, selamat! Work Alcove mungkin akan berfungsi dengan benar di perangkat Anda.
-\n
-\nBeberapa vendor perangkat memperkenalkan penyesuaian yang sangat invasif ke dalam basis kode Android, yang mengakibatkan konflik, ketidakcocokan, dan perilaku yang tidak terduga. Beberapa ROM kustom juga dapat memperkenalkan perubahan yang merusak kompatibilitas, tetapi umumnya ini jarang terjadi dibandingkan dengan ketidakcocokan yang diperkenalkan oleh vendor ponsel.
-\n
-\nWork Alcove hanyalah antarmuka ke fitur Work Profile yang disediakan oleh sistem. Jika fitur yang disediakan oleh sistem rusak atau tidak standar, <b>Work Alcove tidak dapat secara ajaib menyelesaikan masalahnya sendiri</b>. Jika saat ini Anda menggunakan versi Android modifikasi vendor yang diketahui dapat merusak Profil Kerja, <b>Anda telah diperingatkan</b>. Anda tetap dapat melanjutkan, tetapi tidak ada jaminan bahwa Work Alcove akan bertindak dengan benar dalam situasi seperti ini.</string>
-    <string name="setup_wizard_ready_text">Kami sekarang siap menyiapkan Work Alcove untuk Anda. Jika perangkat Anda menjalankan Android 7 atau lebih rendah, pertama-tama pastikan bahwa perangkat Anda <b>tidak</b> dalam mode Jangan Ganggu, karena nanti Anda harus <b>mengeklik pemberitahuan</b> untuk menyelesaikan proses penyetelan.
-\n
-\nSaat Anda siap, klik \"Berikutnya\" untuk memulai proses penyiapan.</string>
-    <string name="setup_wizard_failed_text">Dengan menyesal kami memberi tahu Anda bahwa kami tidak dapat menyiapkan Work Alcove untuk Anda.
-\n
-\nJika perangkat Anda sudah memiliki Profil Kerja, baik dari penginstalan Work Alcove sebelumnya atau dari aplikasi lain, Anda harus menghapus profil tersebut di Pengaturan -&gt; Akun sebelum Work Alcove dapat melanjutkan.
-\n
-\nJika tidak, jika Anda tidak membatalkan penyiapan secara manual, maka penyebab kegagalan biasanya karena sistem yang banyak dimodifikasi, atau konflik antara Work Alcove dan pengelola Work Profile lainnya. Sayangnya, tidak banyak yang bisa kami lakukan terkait hal ini.
-\n
-\nKlik \"Selanjutnya\" untuk keluar.</string>
-    <string name="show_all_warning">Memanipulasi aplikasi yang disembunyikan dari daftar dapat menyebabkan crash dan segala macam perilaku tak terduga. Namun, fitur ini dapat berguna saat ROM yang disesuaikan dengan vendor tidak mengaktifkan semua aplikasi sistem yang diperlukan di profil kerja secara default. Jika Anda melanjutkan, Anda sendirian.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Saat diaktifkan, Anda akan dapat menelusuri/melihat/memilih/menyalin file di Work Alcove dari profil utama dan sebaliknya, HANYA melalui UI Dokumen (bernama File atau Dokumen di peluncur Anda) atau aplikasi dengan dukungan UI Dokumen (mereka hanya mendapatkan akses sementara ke file yang Anda pilih di Documents UI), sementara masih berkaitan dengan isolasi sistem file.</string>
-    <string name="settings_dont_freeze_foreground_desc">JANGAN membekukan aplikasi latar depan (dengan aktivitas yang terlihat) saat Anda mengunci layar. Ini dapat berguna untuk aplikasi seperti pemutar musik, tetapi Anda harus membekukannya secara manual melalui \"Pintasan Pembekuan Batch\" setelahnya.</string>
-    <string name="work_mode_disabled">Sepertinya Anda telah menonaktifkan Mode Kerja saat memulai Work Alcove. Jika Anda telah mengaktifkannya sekarang, harap mulai kembali Work Alcove.</string>
-    <string name="request_usage_stats">Work Alcove memerlukan izin <b>Statistik Penggunaan</b> untuk melakukan ini. Harap aktifkan izin untuk <b>KESELURUHAN</b> aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\". Gagal melakukannya akan menyebabkan fitur ini tidak berfungsi dengan baik.</string>
-    <string name="request_storage_manager">Work Alcove memerlukan akses ke <b>Semua File</b> untuk File Shuttle. Harap aktifkan izin untuk <b>KESELURUHAN </b> (Pribadi / Kantor) aplikasi Work Alcove yang ditampilkan dalam dialog setelah Anda menekan \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove harus <b>Draw over Other Apps</b> agar File Shuttle berfungsi dengan benar. Harap aktifkan izin untuk <b>KESELURUHAN </b> (Pribadi / Kantor) aplikasi Work Alcove yang ditampilkan dalam dialog setelah Anda menekan \"Ok\". Izin ini digunakan untuk memulai layanan File Shuttle di latar belakang.</string>
-    <string name="miui_cannot_clone">Mengkloning aplikasi non-sistem ke profil lain saat ini tidak dimungkinkan di MIUI. Harap gandakan toko aplikasi sistem Anda (mis. <b>Play Store</b>) ke profil lain, lalu instal aplikasi dari sana.</string>
-    <string name="payment_stub_description">Rintisan Layanan Pembayaran (JANGAN GUNAKAN)</string>
-    <string name="settings_payment_stub">Rintisan Layanan Pembayaran</string>
-    <string name="settings_payment_stub_desc">Aktifkan layanan pembayaran NFC palsu di profil utama, sehingga opsi pembayaran nirsentuh di bawah Pengaturan - NFC diaktifkan untuk memungkinkan Anda memilih aplikasi pembayaran di dalam profil kerja. Ini mengatasi bug Android yang membuat aplikasi pembayaran di dalam profil kerja tidak dapat dipilih jika tidak ada yang tersedia di profil utama.</string>
-    <string name="allow_cross_profile_interaction">Izinkan Interaksi Lintas Profil</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d mnt</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Status profil kerja, akses cepat ke Work Alcove, dan tindakan Bekukan Semua.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Memeriksa profil…</string>
+    <string name="widget_work_profile_open_button">Buka</string>
+    <string name="widget_work_profile_freeze_button">Bekukan</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d dipilih</item>
+        <item quantity="other">%1$d / %2$d dipilih</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Selamat datang di Work Alcove</string>
+    <string name="welcome_alcove_intro">Siapkan profil kerja Android terpisah untuk aplikasi dan file Anda.</string>
+    <string name="welcome_alcove_setup">Siapkan profil kerja</string>
+    <string name="work_widget_setup_required">Penyiapan profil kerja diperlukan</string>
+    <string name="work_widget_paused">Profil kerja dijeda</string>
+    <string name="work_widget_app_counts">%1$d aktif · %2$d dibekukan</string>
+    <string name="work_widget_auto_freeze_count">Aktif · %1$d bekukan otomatis</string>
+    <string name="work_widget_active">Profil kerja aktif</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Ditangguhkan] %s</string>
+    <string name="suspend_app">Tangguhkan (jeda tanpa menyembunyikan)</string>
+    <string name="unsuspend_app">Batalkan penangguhan</string>
+    <string name="suspend_success">Aplikasi \"%s\" ditangguhkan</string>
+    <string name="unsuspend_success">Penangguhan aplikasi \"%s\" dibatalkan</string>
+    <string name="open_app_info">Info aplikasi</string>
+    <string name="batch_freeze_selected">Bekukan yang dipilih</string>
+    <string name="batch_unfreeze_selected">Cairkan yang dipilih</string>
+    <string name="batch_uninstall_selected">Copot yang dipilih</string>
+    <string name="batch_freeze_done">%d aplikasi dibekukan</string>
+    <string name="batch_unfreeze_done">%d aplikasi dicairkan</string>
+    <string name="batch_uninstall_none">Tidak ada aplikasi pengguna yang dapat dihapus yang dipilih</string>
+    <string name="menu_filter">Filter aplikasi</string>
+    <string name="filter_all_apps">Semua aplikasi</string>
+    <string name="filter_frozen">Dibekukan</string>
+    <string name="filter_suspended">Ditangguhkan</string>
+    <string name="filter_query_all_packages">Dapat melihat aplikasi lain (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Akses semua file (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Digandakan</string>
+    <string name="app_badge_work_only">Khusus kerja</string>
+    <string name="app_badge_critical">Kritis</string>
+    <string name="app_badge_query_all">Semua aplikasi</string>
+    <string name="app_badge_all_files">Semua file</string>
+    <string name="critical_component_warning_title">Komponen sistem kritis</string>
+    <string name="critical_component_warning_message">Paket ini sangat penting bagi Android atau aplikasi lain di dalam profil kerja. Membekukan atau menangguhkannya dapat menyebabkan ketidakstabilan. Tetap lanjutkan?</string>
+    <string name="critical_component_recovery_title">Komponen kritis dinonaktifkan</string>
+    <string name="critical_component_recovery_message">Komponen sistem kritis dibekukan atau ditangguhkan di profil kerja Anda: %s. Aktifkan kembali untuk mencegah kerusakan?</string>
+    <string name="critical_component_recovery_action">Aktifkan kembali</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Jeda / lanjutkan profil kerja</string>
+    <string name="quiet_mode_settings_hint">Aktifkan atau nonaktifkan tombol profil kerja di Setelan Android (Android membatasi pengalihan langsung hanya untuk peluncur bawaan).</string>
+    <string name="send_files_to_work">Kirim file ke profil kerja</string>
+    <string name="send_files_to_work_success">Menyalin %d file ke Downloads/Work Alcove kerja.</string>
+    <string name="send_files_to_work_partial">Menyalin %1$d dari %2$d file ke Downloads/Work Alcove kerja.</string>
+    <string name="install_unknown_apps_required">Izinkan \"Pasang aplikasi tidak dikenal\" untuk Work Alcove di profil kerja jika pemasangan gagal.</string>
+    <string name="app_watcher_channel_name">Pemantau Aplikasi</string>
+    <string name="app_watcher_notification_title">%s sedang aktif</string>
+    <string name="app_watcher_notification_desc">Ketuk untuk membekukan atau mencabut izin yang diawasi.</string>
+    <string name="app_watcher_revoke_action">Cabut izin</string>
+    <string name="app_watcher_permissions_revoked">Izin yang diawasi dicabut.</string>
+    <string name="profile_watcher_channel_name">Kontrol Cepat Profil Kerja</string>
+    <string name="profile_watcher_notification_desc">Akses cepat untuk menjeda/melanjutkan atau membekukan aplikasi kerja.</string>
+    <string name="profile_watcher_pause_action">Jeda profil</string>
+    <string name="profile_watcher_resume_action">Lanjutkan profil</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Izin yang diperlukan</string>
+    <string name="settings_perm_install_unknown">Pasang aplikasi tidak dikenal</string>
+    <string name="settings_perm_notifications">Notifikasi</string>
+    <string name="settings_perm_hyperos_start_apps">Mulai aplikasi lain (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Ketuk untuk mengonfigurasi izin mulai latar belakang pada perangkat Xiaomi.</string>
+    <string name="perm_status_allowed">Diizinkan</string>
+    <string name="perm_status_needed">Tidak diizinkan · Ketuk untuk mengonfigurasi</string>
+    <string name="settings_image_capture_provider">Penyedia pengambilan gambar</string>
+    <string name="settings_image_capture_provider_default">Bawaan sistem</string>
+    <string name="settings_shortcut_prefix">Awalan pintasan peluncuran</string>
+    <string name="settings_shortcut_prefix_none">Tidak ada</string>
+    <string name="settings_shortcut_prefix_hint">mis. Kerja &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Ditambahkan di awal pintasan peluncuran yang disematkan (atau hanya saat dibekukan ketika Label pintasan dinamis diaktifkan).</string>
+    <string name="settings_dynamic_shortcut_labels">Label pintasan dinamis</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Tambahkan awalan (bawaan ❄) ke label pintasan yang disematkan saat dibekukan dan hapus saat dicairkan.</string>
+    <string name="shortcut_label_dialog_title">Nama pintasan</string>
+    <string name="shortcut_label_dialog_message">Sesuaikan label dasar untuk pintasan layar utama ini.</string>
+    <string name="settings_security_privacy">Keamanan &amp; privasi</string>
+    <string name="settings_permission_supervision">Pengawasan izin</string>
+    <string name="settings_permission_supervision_desc">Paksa tolak izin global (Telepon, SMS, Lokasi, Penyimpanan) untuk aplikasi kerja.</string>
+    <string name="perm_supervision_phone_state">Status telepon &amp; identitas perangkat</string>
+    <string name="perm_supervision_read_sms">Baca SMS</string>
+    <string name="perm_supervision_location">Lokasi perangkat</string>
+    <string name="perm_supervision_storage">Penyimpanan eksternal</string>
+    <string name="perm_supervision_dialog_title">Tolak: %s</string>
+    <string name="perm_supervision_no_apps">Tidak ada aplikasi kerja yang meminta izin ini.</string>
+    <string name="perm_supervision_load_failed">Tidak dapat memuat aplikasi kerja untuk izin ini.</string>
+    <string name="perm_supervision_update_failed">Android menolak perubahan status izin ini.</string>
+    <string name="perm_supervision_system_prefix">[Sistem]</string>
+    <string name="perm_supervision_granted_suffix">(diberikan)</string>
+    <string name="perm_supervision_batch_revoke">Cabut massal (aplikasi pengguna)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Cabut dan tolak izin ini untuk semua aplikasi non-sistem di profil kerja?</string>
+    <string name="perm_supervision_batch_revoked_count">Dicabut untuk %d aplikasi pengguna.</string>
+    <string name="settings_adb_secure">ADB Secure (profil kerja)</string>
+    <string name="settings_adb_secure_desc">Larang fitur debugging ADB di dalam profil kerja.</string>
+    <string name="settings_block_usb_file_transfer">Blokir transfer file USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Batasi akses transfer file USB jika didukung oleh Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Tidak didukung untuk profil kerja BYOD standar pada versi Android ini.</string>
+    <string name="settings_security_confirmation">Konfirmasi keamanan</string>
+    <string name="settings_security_confirmation_desc">Wajibkan PIN perangkat, pola, atau autentikasi biometrik sebelum menonaktifkan pembatasan keamanan.</string>
+    <string name="security_confirmation_prompt">Konfirmasi identitas Anda untuk menonaktifkan perlindungan ini.</string>
+    <string name="security_confirmation_failed">Autentikasi dibatalkan atau gagal.</string>
+    <string name="settings_admin_support_message">Info \"Tindakan tidak diizinkan\" kustom</string>
+    <string name="settings_admin_support_message_desc">Tampilkan panduan Work Alcove di dialog pembatasan admin TI Android.</string>
+    <string name="settings_admin_support_message_text">Pesan dialog kustom</string>
+    <string name="admin_support_message_short_default">Dikelola oleh Work Alcove di perangkat ini.</string>
+    <string name="admin_support_message_long_default">Pembatasan ini dikonfigurasi oleh Work Alcove. Buka Work Alcove → Setelan untuk menyesuaikan kebijakan profil kerja.</string>
+    <string name="settings_app_watcher">Notifikasi Pemantau Aplikasi</string>
+    <string name="settings_app_watcher_desc">Tampilkan notifikasi cepat saat aplikasi kerja dicairkan untuk membekukannya atau mencabut izin yang diawasi.</string>
+    <string name="settings_profile_watcher">Notifikasi Pemantau Profil</string>
+    <string name="settings_profile_watcher_desc">Pertahankan notifikasi persisten untuk kontrol cepat jeda/lanjutkan dan pembekuan massal.</string>
+    <string name="settings_profile_lifecycle">Siklus hidup profil kerja</string>
+    <string name="settings_export_backup">Ekspor setelan (JSON)</string>
+    <string name="settings_export_backup_desc">Simpan setelan Work Alcove dan daftar Bekukan Otomatis ke file JSON.</string>
+    <string name="settings_import_backup">Impor setelan (JSON)</string>
+    <string name="settings_import_backup_desc">Pulihkan setelan Work Alcove dan daftar Bekukan Otomatis dari cadangan JSON.</string>
+    <string name="settings_export_success">Setelan diekspor.</string>
+    <string name="settings_export_failed">Tidak dapat mengekspor setelan.</string>
+    <string name="settings_import_success">Setelan dipulihkan.</string>
+    <string name="settings_import_failed">Tidak dapat membaca file cadangan setelan.</string>
+    <string name="settings_rename_work_profile">Ubah nama profil kerja</string>
+    <string name="rename_work_profile_success">Nama profil kerja diperbarui.</string>
+    <string name="settings_repair_work_profile">Perbaiki profil kerja</string>
+    <string name="settings_repair_work_profile_desc">Terapkan ulang kebijakan dan pembatasan lintas profil tanpa menghapus aplikasi atau data apa pun.</string>
+    <string name="repair_work_profile_success">Kebijakan profil kerja diterapkan ulang.</string>
+    <string name="repair_work_profile_failed">Tidak dapat memperbaiki profil kerja.</string>
+    <string name="settings_destroy_work_profile">Hancurkan profil kerja</string>
+    <string name="settings_destroy_work_profile_desc">Hapus profil kerja secara permanen dan bersihkan semua aplikasi serta data di dalamnya.</string>
+    <string name="destroy_work_profile_warning">Tindakan ini akan menghapus seluruh profil kerja secara permanen beserta SEMUA aplikasi dan data di dalamnya. Aplikasi dan file profil pribadi tidak terpengaruh.</string>
+    <string name="destroy_work_profile_confirm_title">Apakah Anda yakin?</string>
+    <string name="destroy_work_profile_confirm_message">Tindakan ini tidak dapat dibatalkan. Lanjutkan menghancurkan profil kerja?</string>
+    <string name="destroy_work_profile_action">Hancurkan</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Bekukan dan cairkan aplikasi kerja</string>
+    <string name="perm_api_freeze_desc">Mengizinkan aplikasi ini membekukan dan mencairkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="perm_api_launch_label">Luncurkan aplikasi kerja</string>
+    <string name="perm_api_launch_desc">Mengizinkan aplikasi ini mencairkan dan meluncurkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="perm_api_suspend_label">Tangguhkan dan batalkan penangguhan aplikasi kerja</string>
+    <string name="perm_api_suspend_desc">Mengizinkan aplikasi ini menjeda atau melanjutkan aplikasi di dalam profil Work Alcove Anda.</string>
 </resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migra un profilo di lavoro</string>
+    <string name="migration_use_personal">Apri Work Alcove nel tuo profilo personale per salvare i file lì.</string>
+    <string name="migration_intro">Usa questa guida per passare da Shelter, Island, Insular o un altro gestore. Elenca le app di lavoro che vuoi reinstallare. Usa l\'esportazione o la sincronizzazione propria di ciascuna app prima di rimuovere il vecchio profilo. Gli accessi e i dati privati delle app richiedono un backup o una sincronizzazione da quell\'app.</string>
+    <string name="migration_checklist">App da reinstallare</string>
+    <string name="migration_export_help">Scegli i file dal tuo vecchio profilo di lavoro se appaiono nel selettore. Altrimenti, usa l\'azione Navetta file o Condividi del tuo vecchio gestore per copiarli prima nel profilo personale. Work Alcove salva e verifica una copia nella sua memoria app personale. Mantieni Work Alcove installato finché non avrai ripristinato i tuoi file.</string>
+    <string name="migration_backup">Esegui backup dei file selezionati</string>
+    <string name="migration_copying">Copia e verifica dei file in corso…</string>
+    <string name="migration_verified">File verificati: %1$d</string>
+    <string name="migration_failed">Impossibile verificare: %1$s</string>
+    <string name="migration_no_files">Nessun file salvato ancora.</string>
+    <string name="migration_saved_files">Salvati su questo telefono:\n%1$s</string>
+    <string name="migration_remove_help">Conserva il vecchio profilo se manca un\'esportazione importante. Rimuoverlo nelle Impostazioni di Android elimina definitivamente le sue app locali, gli account e i file.</string>
+    <string name="migration_settings">Apri Impostazioni Android</string>
+    <string name="migration_restore_help">Dopo aver configurato il profilo di lavoro di Work Alcove, reinstalla le app della tua lista e accedi. Abilita Navetta file e usa Ripristina file per scegliere una cartella di lavoro. Ricollega Google Calendar dalla copia di lavoro di Calendar.</string>
+    <string name="migration_restore">Ripristina file</string>
+    <string name="migration_scan_apps">Scansiona app del profilo di lavoro esistente</string>
+    <string name="migration_scan_no_profile">Nessun profilo di lavoro esistente trovato su questo dispositivo.</string>
+    <string name="migration_scan_found">Trovata/e %1$d app nel profilo di lavoro esistente. Scongela prima eventuali app congelate nel tuo vecchio gestore per includerle.</string>
+    <string name="migration_scan_empty">Nessuna app utente trovata nel profilo di lavoro esistente.</string>
+    <string name="migration_reclone_apps">Riclona app scansionate</string>
+    <string name="migration_reclone_not_ready">Configura prima il profilo di lavoro di Work Alcove prima di riclonare le app.</string>
+    <string name="migration_reclone_none_scanned">Scansiona le app del tuo vecchio profilo di lavoro prima di rimuoverlo per usare la riclonazione con un tocco.</string>
+    <string name="migration_reclone_dialog_title">Riclona app migrate</string>
+    <string name="migration_reclone_plan_cloneable">Pronte per la clonazione da Personale: %1$d</string>
+    <string name="migration_reclone_plan_already">Già in Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Installa manualmente dallo store o da APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Clona %1$d app</string>
+    <string name="migration_reclone_done">Clonata/e %1$d di %2$d app in Work Alcove.</string>
+    <string name="migration_done">Fatto</string>
+</resources>

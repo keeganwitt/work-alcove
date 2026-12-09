@@ -1,75 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="first_run_alert_cancel">Tot ziens</string>
-    <string name="first_run_alert_continue">Ga verder</string>
-    <string name="notifications_important">Work Alcove belangrijk</string>
-    <string name="device_admin_desc">App isolatiedienst</string>
-    <string name="service_title">Work Alcove Service</string>
-    <string name="service_desc">Work Alcove is nu actief …</string>
-    <string name="auto_freeze">Bevries automatisch</string>
-    <string name="allow_cross_profile_widgets">Widgets toestaan in Hoofdprofiel</string>
-    <string name="search">Zoeken</string>
-    <string name="freeze_all">Reeks Bevriezen</string>
-    <string name="create_freeze_all_shortcut">Creëer Reeks Bevriezing Snelkoppeling</string>
-    <string name="freeze_all_shortcut">Bevriezen</string>
-    <string name="install_app_to_profile">Installeer APK in Work Alcove</string>
-    <string name="show_all">Toon Alle Apps</string>
-    <string name="install_app_to_profile_success">Installatie applicatie voltooid in werkprofiel.</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove is ontwikkeld en getest op AOSP-achtige Android-afgeleiden. Dit omvat AOSP (Android Open Source Project), Google Android (op Pixels), en <b>de meeste op AOSP gebaseerde open-source custom ROM\'s</b> zoals LineageOS. Als je telefoon draait op één van de Android afgeleiden hierboven vermeld: gefeliciteerd! Work Alcove zal waarschijnlijk goed werken op je telefoon.
-\n
-\nSommige leveranciers van toestellen voegen zeer ingrijpende aanpassingen aan de Android grondslag code toe, met conflicten, incompatibiliteit en onverwacht gedrag als gevolg. Sommige aangepaste ROM\'s kunnen ook veranderingen toevoegen die de compatibiliteit vernietigen, maar over het algemeen zijn dit zeldzame voorvallen in vergelijking met door de telefoonleverancier toegevoegde incompatibiliteiten.
-\n
-\nWork Alcove is slechts een interface naar de functie Werkprofiel die door het systeem wordt geleverd. Als het Werkprofiel dat door het systeem wordt geleverd kapot of niet standaard is, kan <b>Work Alcove het probleem niet op magische wijze zelf oplossen</b>. Als je momenteel een Android-versie gebruikt die door de leverancier is aangepast, waarvan bekend is dat deze werkprofielen stuk maakt, dan <b>ben je gewaarschuwd</b>. Je kunt toch doorgaan, maar er is geen garantie dat Work Alcove zich onder deze omstandigheden correct zou gedragen.</string>
-    <string name="service_auto_freeze_desc">Work Alcove zal automatisch apps invriezen die zijn gestart vanuit \"Ontdooien &amp; Start\" bij de volgende schermvergrendelingsgebeurtenis.</string>
-    <string name="create_unfreeze_shortcut">Snelkoppeling voor ontdooien en/of starten maken</string>
-    <string name="unfreeze_and_launch">Ontdooien en starten</string>
+    <string name="setup_wizard_back">Terug</string>
+    <string name="setup_wizard_next">Volgende</string>
+    <string name="first_run_alert_cancel">Afsluiten</string>
+    <string name="first_run_alert_continue">Doorgaan</string>
+    <string name="device_admin_desc">App-isolatiedienst</string>
+    <string name="payment_stub_description">Stub voor betaaldienst (NIET GEBRUIKEN)</string>
+
+    <!-- Setup Wizard -->
     <string name="setup_wizard_welcome">Welkom bij Work Alcove</string>
-    <string name="setup_wizard_welcome_text">Work Alcove is een applicatie om je te helpen andere applicaties te draaien in een geïsoleerd profiel. Het doet dit door gebruik te maken van de functie <b>Werkprofiel</b> van Android.
-\n
-\nKlik op \"Volgende\", en we zullen je meer informatie geven over Work Alcove en je door het installatieproces leiden.
-\n
-\nWe raden u aan alle volgende pagina\'s zorgvuldig door te lezen.</string>
-    <string name="setup_wizard_permissions">Even dit over rechten</string>
-    <string name="setup_wizard_permissions_text">Work Alcove zal standaard niet om individuele toegangsrechten vragen. Echter, zodra je verder gaat met het installatieproces, zal Work Alcove proberen een Werkprofiel op te zetten en daarmee de <b>profielmanager</b> van dat profiel worden.
-\n
-\nDit geeft Work Alcove een uitgebreide lijst van toegangsrechten <b>binnen</b> het profiel, vergelijkbaar met die van een apparaatbeheerder, maar dan beperkt tot het profiel. Profielbeheerder zijn is noodzakelijk voor de meeste functies van Work Alcove.
-\n
-\nSommige geavanceerde functies van Work Alcove kunnen meer toegangsrechten <b>buiten</b> het werkprofiel vereisen. Indien nodig, zal Work Alcove apart om die rechten vragen wanneer u de betreffende functies inschakelt.</string>
+    <string name="setup_wizard_welcome_text">Work Alcove is een app waarmee je andere apps in een geïsoleerd profiel kunt gebruiken. Dit gebeurt via de functie <b>Werkprofiel</b> van Android.\n\nTik op \"Volgende\" voor meer informatie over Work Alcove en om de installatie te doorlopen.\n\nWe raden aan alle volgende pagina\'s zorgvuldig te lezen.</string>
+    <string name="setup_wizard_permissions">Over machtigingen</string>
+    <string name="setup_wizard_permissions_text">Work Alcove wordt de <b>profielbeheerder</b> voor het werkprofiel dat het aanmaakt. Dat geeft de app controle binnen het werkprofiel zonder je persoonlijke profiel te beïnvloeden.\n\nOptionele functies zoals Bestandsshuttle of Voorgrond-apps overslaan vragen alleen om extra machtigingen wanneer je ze inschakelt.</string>
     <string name="setup_wizard_compatibility">Compatibiliteit</string>
-    <string name="setup_wizard_ready">Klaar?</string>
-    <string name="setup_wizard_ready_text">We zijn nu klaar om Work Alcove voor je in te stellen. Zorg er eerst voor dat jouw toestel <b>niet</b> in Niet Storen modus staat, omdat je later <b>op een melding moet klikken</b> om het installatieproces af te ronden.
-\n
-\nAls je klaar bent, klik op \"Volgende\" om het installatieproces te beginnen.</string>
-    <string name="setup_wizard_please_wait">Wacht alstublieft…</string>
-    <string name="setup_wizard_please_wait_text">We proberen het Werkprofiel te initialiseren en Work Alcove op jouw toestel in te stellen.</string>
-    <string name="setup_wizard_failed">Setup mislukt</string>
-    <string name="setup_wizard_failed_text">Tot onze spijt moeten wij u meedelen dat wij niet in staat waren Work Alcove voor je in te stellen.
-\n
-\nAls u de setup niet handmatig heeft geannuleerd, dan is de reden voor het mislukken meestal te wijten aan een sterk gewijzigd systeem of een conflict tussen Work Alcove en andere werkprofiel-managers. Helaas is hier niet veel aan te doen.
-\n
-\nKlik op Volgende om af te sluiten.</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove maakt gebruik van de ingebouwde Werkprofiel-API\'s van Android. Het werkt het beste op AOSP, Pixel en standaard custom ROM\'s; sterk aangepaste fabrikant-ROM\'s kunnen het gedrag van werkprofielen beperken of verstoren.\n\nOm Work Alcove later te verwijderen, moet je eerst het werkprofiel verwijderen in Android-instellingen (of Instellingen → Werkprofiel vernietigen).</string>
+    <string name="setup_wizard_ready">Werkprofiel instellen</string>
+    <string name="setup_help">Hulp bij instellen</string>
+    <string name="help_title">Help</string>
+    <string name="help_topics">Alle onderwerpen</string>
+    <string name="help_work_apps_title">Apps klonen</string>
+    <string name="help_work_apps_text">Tik op het tabblad <b>Hoofd</b> op een app en kies <b>Klonen naar werkprofiel</b>. Open de werkkopie vanaf het tabblad <b>Werkprofiel</b> of zoek naar het aktetas-icoon in je launcher.\n\nDe werkkopie heeft eigen app-gegevens en een eigen aanmelding. Stel deze in met het account dat je in dat profiel wilt gebruiken.</string>
+    <string name="help_freezing_title">Apps bevriezen en onderbreken</string>
+    <string name="help_freezing_text"><b>Bevriezen</b> verbergt een werk-app en blokkeert alle achtergrondactiviteit volledig, terwijl de gegevens behouden blijven. Kies <b>Ontdooien</b> of <b>Ontdooien en starten</b> om de app weer te gebruiken.\n\n<b>Onderbreken</b> pauzeert een werk-app en dempt meldingen, terwijl het pictogram zichtbaar blijft (uitgegrijsd).\n\n<b>Automatisch bevriezen</b> bevriest gemarkeerde apps nadat het scherm wordt vergrendeld wanneer ze zijn geopend vanuit Work Alcove of via een snelkoppeling <b>Ontdooien en starten</b>. Schakel <b>App-bewaker</b> in Instellingen in voor een snelle melding om een actieve app te bevriezen of bewaakte machtigingen in te trekken.</string>
+    <string name="help_files_title">Bestanden tussen profielen</string>
+    <string name="help_files_text"><b>Bestanden naar werkprofiel verzenden</b> (in het menu) kopieert geselecteerde persoonlijke bestanden naar Werk <b>Downloads/Work Alcove</b> zonder speciale machtigingen.\n\n<b>Bestandskiezer</b> (in Instellingen) laat apps afzonderlijke bestanden openen die je uit het andere profiel kiest.\n\n<b>Bestandsshuttle</b> (in Instellingen) laat je bestanden in beide richtingen bekijken en kopiëren in Android Bestanden nadat je opslag- en overlay-machtigingen hebt verleend aan beide exemplaren van Work Alcove.</string>
+    <string name="help_privacy_title">Privacy en beveiliging</string>
+    <string name="help_privacy_text"><b>Machtigingstoezicht</b> laat je algemene machtigingen (Telefoon, SMS, Locatie, Opslag) geforceerd weigeren voor werk-apps of ze in één keer intrekken voor alle gebruikers-apps.\n\n<b>ADB-beveiliging</b> en <b>USB-bestandsoverdracht blokkeren</b> beperken foutopsporing en USB-toegang waar ondersteund, en <b>Beveiligingsbevestiging</b> vereist de pincode of biometrie van je apparaat voordat beveiligingsmaatregelen worden uitgeschakeld.\n\nGebruik <b>Apps filteren</b> in het menu om te zien welke apps <b>QUERY_ALL_PACKAGES</b> of <b>MANAGE_EXTERNAL_STORAGE</b> aanvragen, of Scoped Storage gebruiken.</string>
+    <string name="help_calendar_title">Persoonlijke agenda\'s</string>
+    <string name="help_calendar_text">Om persoonlijke agenda\'s te zien in de werkkopie van Google Agenda, installeer je Agenda in beide profielen. Tik op het tabblad <b>Werkprofiel</b> van Work Alcove op Agenda en schakel <b>Verzoeken van gekoppelde apps toestaan</b> in.\n\nOpen de Agenda met het aktetas-icoon en ga naar <b>Instellingen → Persoonlijke agenda\'s</b>. Kies <b>Deze apps koppelen</b> en volg de aanwijzingen van Android. Deze optie hangt af van je Agenda-app en account.</string>
+    <string name="setup_wizard_ready_text">Wanneer je op \"Volgende\" tikt, vraagt Android je om een werkprofiel in te stellen.\n\nAls Android tijdens de installatie een <b>IT-beheerder</b> noemt, wordt daarmee Work Alcove bedoeld. Jij bepaalt hoe je het profiel gebruikt en Work Alcove beheert het namens jou.</string>
+    <string name="setup_wizard_please_wait">Even geduld…</string>
+    <string name="setup_wizard_please_wait_text">We proberen het Werkprofiel te initialiseren en Work Alcove op je apparaat in te stellen.</string>
+    <string name="setup_wizard_failed">Instellen mislukt</string>
+    <string name="setup_wizard_failed_text">We konden Work Alcove niet instellen.\n\nAls dit apparaat al een werkprofiel van Work Alcove of een andere beheer-app heeft, verwijder dat dan eerst in Instellingen voordat je het opnieuw probeert. Op custom ROM\'s kan het instellen ook mislukken als de systeemrolhouder voor provisioning of verwante installatieonderdelen ontbreken. Tik op Details kopiëren om apparaat- en provisioninggegevens te verzamelen. Voeg dit, en indien beschikbaar een provisioning-logcat, toe bij het melden van het probleem.\n\nTik op OK om af te sluiten.</string>
+    <string name="setup_copy_diagnostics">Details kopiëren</string>
+    <string name="setup_diagnostics_copied">Provisioninggegevens gekopieerd.</string>
     <string name="setup_wizard_action_required">Actie vereist</string>
-    <string name="setup_wizard_action_required_text">Je zou nu een melding van Work Alcove moeten zien. <b>Klik op die melding</b> om het installatieproces te voltooien.
-\n
-\nAls je de melding niet ziet, controleer dan of je toestel niet in de Niet storen modus staat en probeer het meldingencentrum naar beneden te halen.
-\n
-\nOm Work Alcove te resetten en opnieuw te beginnen, kun je de gegevens van Work Alcove wissen in Instellingen.</string>
+    <string name="setup_wizard_action_required_text">Je zou nu een melding van Work Alcove moeten zien. <b>Tik op die melding</b> om het installatieproces te voltooien.\n\nAls je de melding niet ziet, controleer dan of je apparaat niet in de modus Niet storen staat en trek het meldingencentrum omlaag.\n\nOm Work Alcove te resetten en opnieuw te beginnen, kun je de app-gegevens van Work Alcove wissen in Instellingen.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Belangrijk</string>
+    <string name="service_title">Work Alcove-service</string>
+    <string name="service_desc">Work Alcove is nu actief &#8230;</string>
+    <string name="service_auto_freeze_title">Automatisch bevriezen in wachtrij</string>
+    <string name="service_auto_freeze_desc">Geselecteerde apps staan in de wachtrij om te worden bevroren nadat het scherm uitgaat.</string>
     <string name="service_auto_freeze_now">Nu bevriezen</string>
     <string name="app_installing">Installeren…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">Hoofd</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">Werkprofiel</string>
     <string name="list_item_disabled">[Bevroren] %s</string>
     <string name="batch_operation">Batchbewerking</string>
-    <string name="clone_to_work_profile">Kloon naar Work Alcove (Werkprofiel)</string>
-    <string name="clone_to_main_profile">Kloon naar Hoofdprofiel</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Klonen naar werkprofiel</string>
+    <string name="clone_to_main_profile">Klonen naar hoofdprofiel</string>
     <string name="uninstall_app">Verwijderen</string>
     <string name="freeze_app">Bevriezen</string>
+    <string name="freeze_app_action">Bevriezen (verbergen en stoppen)</string>
     <string name="unfreeze_app">Ontdooien</string>
     <string name="launch">Starten</string>
+    <string name="create_unfreeze_shortcut">Snelkoppeling voor ontdooien en/of starten maken</string>
+    <string name="unfreeze_and_launch">Ontdooien en starten</string>
+    <string name="auto_freeze">Automatisch bevriezen</string>
+    <string name="allow_cross_profile_widgets">Widgets toestaan in hoofdprofiel</string>
+    <string name="allow_cross_profile_interaction">Verzoeken van gekoppelde apps toestaan</string>
+    <string name="manage_app_restrictions">App-beperkingen beheren</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Zoeken</string>
+    <string name="freeze_all">Batchbevriezing</string>
+    <string name="create_freeze_all_shortcut">Snelkoppeling voor batchbevriezing maken</string>
+    <string name="freeze_all_shortcut">Bevriezen</string>
+    <string name="install_app_to_profile">APK installeren in werkprofiel</string>
+    <string name="install_app_to_profile_success">Installatie van app voltooid in werkprofiel.</string>
+    <string name="show_all">Alle apps tonen</string>
+    <string name="show_all_warning">Het bewerken van apps die in de lijst verborgen zijn kan crashes en allerlei onverwacht gedrag veroorzaken. Deze functie kan echter nuttig zijn wanneer gebrekkige fabrikant-ROM\'s niet alle benodigde systeem-apps standaard in het werkprofiel inschakelen. Als je doorgaat, is dat op eigen risico.</string>
+    <string name="documents_ui">Documenten-UI openen</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Instellingen</string>
     <string name="settings_interaction">Interactie</string>
-    <string name="settings_block_contacts_searching">Blokkeer contacten zoeken</string>
+    <string name="settings_cross_profile_file_chooser">Bestandsshuttle</string>
+    <string name="settings_cross_profile_file_chooser_desc">Bestanden tussen profielen bekijken en kopiëren in Android Bestanden.</string>
+    <string name="file_shuttle_setup_title">Bestandsshuttle instellen</string>
+    <string name="file_shuttle_setup_help">Verleen beide machtigingen voor Work Alcove en de kopie met het aktetas-icoon. Keer na elke wijziging hier terug.</string>
+    <string name="file_shuttle_setup_files">Toegang tot alle bestanden</string>
+    <string name="file_shuttle_setup_overlay">Weergeven over andere apps</string>
+    <string name="file_shuttle_setup_files_settings">Toegang tot alle bestanden beheren</string>
+    <string name="file_shuttle_setup_overlay_settings">Weergeven over andere apps beheren</string>
+    <string name="file_shuttle_setup_profile_status">Persoonlijk · %1$s\nWerk · %2$s</string>
+    <string name="file_shuttle_setup_granted">Verleend</string>
+    <string name="file_shuttle_setup_needed">Vereist</string>
+    <string name="file_shuttle_setup_unavailable">Niet beschikbaar</string>
+    <string name="file_shuttle_setup_settings_unavailable">Kon deze machtiging niet openen in Android-instellingen.</string>
+    <string name="settings_cross_profile_picker">Bestandskiezer</string>
+    <string name="settings_cross_profile_picker_desc">Laat apps afzonderlijke bestanden openen die je uit het andere profiel kiest.</string>
+    <string name="managed_restrictions_title">Beheerde beperkingen: %1$s</string>
+    <string name="managed_restrictions_none">Deze app publiceert geen bewerkbare beheerde beperkingen.</string>
+    <string name="managed_restrictions_unsupported">Deze beperking gebruikt een genest formaat dat Work Alcove nog niet kan bewerken.</string>
+    <string name="managed_restrictions_saved">Beheerde app-beperkingen opgeslagen.</string>
+    <string name="managed_restrictions_save_failed">Kon deze app-beperkingen niet opslaan.</string>
+    <string name="managed_restrictions_load_failed">Kon de beheerde beperkingen voor deze app niet laden.</string>
+    <string name="managed_restrictions_enabled">Aan</string>
+    <string name="managed_restrictions_disabled">Uit</string>
+    <string name="settings_block_contacts_searching">Zoeken naar contacten blokkeren</string>
+    <string name="settings_block_contacts_searching_desc">Toegang vanuit het hoofdprofiel tot contacten in het werkprofiel weigeren.</string>
+    <string name="settings_payment_stub">Stub voor betaaldienst</string>
+    <string name="settings_payment_stub_desc">Schakel een nep-NFC-betaaldienst in het hoofdprofiel in, zodat de optie \"contactloos betalen\" onder Instellingen - NFC wordt ingeschakeld en je een betaal-app in het werkprofiel kunt kiezen. Dit omzeilt een Android-bug waardoor het onmogelijk is een betaal-app in het werkprofiel te selecteren als er geen beschikbaar is in het hoofdprofiel.</string>
     <string name="settings_services">Diensten</string>
-    <string name="service_auto_freeze_title">Auto-bevriezen in afwachting</string>
-    <string name="settings">Intellingen</string>
-    <string name="settings_block_contacts_searching_desc">Verbied de toegang van het hoofdprofiel tot contacten in het werkprofiel.</string>
+    <string name="settings_auto_freeze_service">Service voor automatisch bevriezen</string>
+    <string name="settings_auto_freeze_service_desc">Bevries nadat het scherm uitgaat apps met Automatisch bevriezen die je hebt geopend vanuit Work Alcove of een snelkoppeling Ontdooien en starten.</string>
+    <string name="settings_auto_freeze_delay">Vertraging automatisch bevriezen</string>
+    <string name="settings_dont_freeze_foreground">Voorgrond-apps overslaan</string>
+    <string name="settings_dont_freeze_foreground_desc">Bevries voorgrond-apps (met zichtbare activiteit) NIET wanneer je het scherm vergrendelt. Dit kan handig zijn voor apps zoals muziekspelers, maar je moet ze achteraf wel handmatig bevriezen via de \"Snelkoppeling voor batchbevriezing\".</string>
+    <string name="settings_about">Over</string>
+    <string name="settings_version">Versie</string>
+    <string name="settings_source_code">Broncode</string>
+    <string name="settings_translate">Vertalen</string>
+    <string name="settings_bug_report">Foutrapport / Probleemtracker</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Instellen van Work Alcove voltooid. Work Alcove wordt nu opnieuw opgestart. Als Work Alcove niet automatisch start, kun je het opnieuw starten vanuit je launcher.</string>
+    <string name="work_profile_not_found">Werkprofiel niet gevonden. Start de app opnieuw om het profiel opnieuw in te richten.</string>
+    <string name="work_mode_disabled">Het lijkt erop dat je de werkmodus hebt uitgeschakeld tijdens het starten van Work Alcove. Als je deze nu weer hebt ingeschakeld, start Work Alcove dan opnieuw.</string>
+    <string name="work_profile_connection_failed">Work Alcove kon geen verbinding maken met het werkprofiel. Als werk-apps zijn gepauzeerd, schakel ze dan in en probeer het opnieuw.</string>
+    <string name="work_profile_connection_retry">Opnieuw proberen</string>
+    <string name="clone_success">App \"%s\" succesvol gekloond</string>
+    <string name="uninstall_success">App \"%s\" succesvol verwijderd</string>
+    <string name="freeze_success">App \"%s\" succesvol bevroren</string>
+    <string name="unfreeze_success">App \"%s\" succesvol ontdooid</string>
+    <string name="clone_fail_system_app">Kan systeem-apps niet klonen naar een profiel waarover Work Alcove geen controle heeft.</string>
+    <string name="uninstall_fail_system_app">Kan systeem-apps niet verwijderen in een profiel waarover Work Alcove geen controle heeft.</string>
+    <string name="app_operation_cancelled">De app-bewerking is geannuleerd of kon niet worden gestart. Probeer het opnieuw.</string>
+    <string name="unsupported_launcher">Kan geen snelkoppelingen toevoegen aan je launcher. Neem contact op met de ontwikkelaar voor meer informatie.</string>
+    <string name="freeze_all_success">Alle apps in de lijst \"Automatisch bevriezen\" zijn succesvol bevroren.</string>
+    <string name="request_usage_stats">Work Alcove heeft hiervoor de machtiging <b>Gebruiksstatistieken</b> nodig. Schakel de machtiging in voor <b>BEIDE</b> Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt. Als je dit niet doet, werkt deze functie niet goed.</string>
+    <string name="launch_app_fail">Kan app %s niet starten omdat deze geen gebruikersinterface heeft.</string>
+    <string name="request_storage_manager">Work Alcove heeft toegang tot <b>Alle bestanden</b> nodig voor Bestandsshuttle. Schakel de machtiging in voor <b>BEIDE</b> (Persoonlijk / Werk) Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt.</string>
+    <string name="request_system_alert">Work Alcove heeft de machtiging <b>Weergeven over andere apps</b> nodig om Bestandsshuttle goed te laten werken. Schakel de machtiging in voor <b>BEIDE</b> (Persoonlijk / Werk) Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt. Deze machtiging wordt gebruikt om Bestandsshuttle-services op de achtergrond te starten.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Het klonen van niet-systeem-apps naar een ander profiel is momenteel niet mogelijk op MIUI. Kloon je systeem-appwinkel (bijv. <b>Play Store</b>) naar het andere profiel en installeer apps vanaf daar.</string>
+    <string name="continue_anyway">Toch doorgaan</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d min</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Status van het werkprofiel, snelle toegang tot Work Alcove en een actie Alles bevriezen.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Profiel controleren…</string>
+    <string name="widget_work_profile_open_button">Openen</string>
+    <string name="widget_work_profile_freeze_button">Bevriezen</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d geselecteerd</item>
+        <item quantity="other">%1$d / %2$d geselecteerd</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Welkom bij Work Alcove</string>
+    <string name="welcome_alcove_intro">Stel een apart Android-werkprofiel in voor je apps en bestanden.</string>
+    <string name="welcome_alcove_setup">Werkprofiel instellen</string>
+    <string name="work_widget_setup_required">Werkprofiel moet worden ingesteld</string>
+    <string name="work_widget_paused">Werkprofiel gepauzeerd</string>
+    <string name="work_widget_app_counts">%1$d actief · %2$d bevroren</string>
+    <string name="work_widget_auto_freeze_count">Actief · %1$d auto-bevriezen</string>
+    <string name="work_widget_active">Werkprofiel actief</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Onderbroken] %s</string>
+    <string name="suspend_app">Onderbreken (pauzeren zonder te verbergen)</string>
+    <string name="unsuspend_app">Onderbreking opheffen</string>
+    <string name="suspend_success">App \"%s\" onderbroken</string>
+    <string name="unsuspend_success">Onderbreking van app \"%s\" opgeheven</string>
+    <string name="open_app_info">App-info</string>
+    <string name="batch_freeze_selected">Geselecteerde bevriezen</string>
+    <string name="batch_unfreeze_selected">Geselecteerde ontdooien</string>
+    <string name="batch_uninstall_selected">Geselecteerde verwijderen</string>
+    <string name="batch_freeze_done">%d app(s) bevroren</string>
+    <string name="batch_unfreeze_done">%d app(s) ontdooid</string>
+    <string name="batch_uninstall_none">Geen verwijderbare gebruikers-apps geselecteerd</string>
+    <string name="menu_filter">Apps filteren</string>
+    <string name="filter_all_apps">Alle apps</string>
+    <string name="filter_frozen">Bevroren</string>
+    <string name="filter_suspended">Onderbroken</string>
+    <string name="filter_query_all_packages">Kan andere apps zien (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Toegang tot alle bestanden (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Gekloond</string>
+    <string name="app_badge_work_only">Alleen werk</string>
+    <string name="app_badge_critical">Kritiek</string>
+    <string name="app_badge_query_all">Alle apps</string>
+    <string name="app_badge_all_files">Alle bestanden</string>
+    <string name="critical_component_warning_title">Kritiek systeemonderdeel</string>
+    <string name="critical_component_warning_message">Dit pakket is essentieel voor Android of voor andere apps binnen het werkprofiel. Bevriezen of onderbreken kan instabiliteit veroorzaken. Toch doorgaan?</string>
+    <string name="critical_component_recovery_title">Uitgeschakelde kritieke onderdelen</string>
+    <string name="critical_component_recovery_message">Kritieke systeemonderdelen zijn bevroren of onderbroken in je werkprofiel: %s. Opnieuw inschakelen om storingen te voorkomen?</string>
+    <string name="critical_component_recovery_action">Opnieuw inschakelen</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Werkprofiel pauzeren / hervatten</string>
+    <string name="quiet_mode_settings_hint">Schakel het werkprofiel in of uit in Android-instellingen (Android beperkt direct schakelen tot de standaard-launcher).</string>
+    <string name="send_files_to_work">Bestanden naar werkprofiel verzenden</string>
+    <string name="send_files_to_work_success">%d bestand(en) gekopieerd naar Werk Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">%1$d van %2$d bestand(en) gekopieerd naar Werk Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Sta \"Onbekende apps installeren\" toe voor Work Alcove in het werkprofiel als de installatie mislukt.</string>
+    <string name="app_watcher_channel_name">App-bewaker</string>
+    <string name="app_watcher_notification_title">%s is actief</string>
+    <string name="app_watcher_notification_desc">Tik om te bevriezen of bewaakte machtigingen in te trekken.</string>
+    <string name="app_watcher_revoke_action">Machtigingen intrekken</string>
+    <string name="app_watcher_permissions_revoked">Bewaakte machtigingen ingetrokken.</string>
+    <string name="profile_watcher_channel_name">Snelle bediening werkprofiel</string>
+    <string name="profile_watcher_notification_desc">Snelle toegang om werk-apps te pauzeren/hervatten of te bevriezen.</string>
+    <string name="profile_watcher_pause_action">Profiel pauzeren</string>
+    <string name="profile_watcher_resume_action">Profiel hervatten</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Vereiste machtigingen</string>
+    <string name="settings_perm_install_unknown">Onbekende apps installeren</string>
+    <string name="settings_perm_notifications">Meldingen</string>
+    <string name="settings_perm_hyperos_start_apps">Andere apps starten (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Tik om achtergrond-startmachtigingen op Xiaomi-apparaten te configureren.</string>
+    <string name="perm_status_allowed">Toegestaan</string>
+    <string name="perm_status_needed">Niet toegestaan · Tik om in te stellen</string>
+    <string name="settings_image_capture_provider">Provider voor beeldvastlegging</string>
+    <string name="settings_image_capture_provider_default">Systeemstandaard</string>
+    <string name="settings_shortcut_prefix">Voorvoegsel voor startsnelkoppeling</string>
+    <string name="settings_shortcut_prefix_none">Geen</string>
+    <string name="settings_shortcut_prefix_hint">bijv. Werk &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Wordt voor vastgemaakte startsnelkoppelingen geplaatst (of alleen wanneer bevroren als Dynamische snelkoppelingslabels is ingeschakeld).</string>
+    <string name="settings_dynamic_shortcut_labels">Dynamische snelkoppelingslabels</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Voeg het voorvoegsel (standaard ❄) toe aan vastgemaakte snelkoppelingslabels wanneer bevroren en verwijder het wanneer ontdooid.</string>
+    <string name="shortcut_label_dialog_title">Naam van snelkoppeling</string>
+    <string name="shortcut_label_dialog_message">Pas het basislabel voor deze startscherm-snelkoppeling aan.</string>
+    <string name="settings_security_privacy">Beveiliging en privacy</string>
+    <string name="settings_permission_supervision">Machtigingstoezicht</string>
+    <string name="settings_permission_supervision_desc">Algemene machtigingen (Telefoon, SMS, Locatie, Opslag) geforceerd weigeren voor werk-apps.</string>
+    <string name="perm_supervision_phone_state">Telefoonstatus en apparaat-ID</string>
+    <string name="perm_supervision_read_sms">SMS lezen</string>
+    <string name="perm_supervision_location">Apparaatlocatie</string>
+    <string name="perm_supervision_storage">Externe opslag</string>
+    <string name="perm_supervision_dialog_title">Weigeren: %s</string>
+    <string name="perm_supervision_no_apps">Geen werk-apps vragen deze machtiging aan.</string>
+    <string name="perm_supervision_load_failed">Kon de werk-apps voor deze machtiging niet laden.</string>
+    <string name="perm_supervision_update_failed">Android heeft het wijzigen van deze machtigingsstatus geweigerd.</string>
+    <string name="perm_supervision_system_prefix">[Systeem]</string>
+    <string name="perm_supervision_granted_suffix">(verleend)</string>
+    <string name="perm_supervision_batch_revoke">Batchgewijs intrekken (gebruikers-apps)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Deze machtiging intrekken en weigeren voor alle niet-systeem-apps in het werkprofiel?</string>
+    <string name="perm_supervision_batch_revoked_count">Ingetrokken voor %d gebruikers-app(s).</string>
+    <string name="settings_adb_secure">ADB-beveiliging (werkprofiel)</string>
+    <string name="settings_adb_secure_desc">ADB-foutopsporingsfuncties binnen het werkprofiel uitschakelen.</string>
+    <string name="settings_block_usb_file_transfer">USB-bestandsoverdracht blokkeren</string>
+    <string name="settings_block_usb_file_transfer_desc">Toegang tot USB-bestandsoverdracht beperken waar ondersteund door Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Niet ondersteund voor standaard BYOD-werkprofielen op deze Android-versie.</string>
+    <string name="settings_security_confirmation">Beveiligingsbevestiging</string>
+    <string name="settings_security_confirmation_desc">Vereis pincode, patroon of biometrische verificatie van het apparaat voordat beveiligingsbeperkingen worden uitgeschakeld.</string>
+    <string name="security_confirmation_prompt">Bevestig je identiteit om deze beveiliging uit te schakelen.</string>
+    <string name="security_confirmation_failed">Verificatie geannuleerd of mislukt.</string>
+    <string name="settings_admin_support_message">Aangepaste info voor \"Actie niet toegestaan\"</string>
+    <string name="settings_admin_support_message_desc">Toon Work Alcove-instructies in de beperkingsdialoogvensters van de IT-beheerder van Android.</string>
+    <string name="settings_admin_support_message_text">Aangepast dialoogbericht</string>
+    <string name="admin_support_message_short_default">Beheerd door Work Alcove op dit apparaat.</string>
+    <string name="admin_support_message_long_default">Deze beperking is geconfigureerd door Work Alcove. Open Work Alcove → Instellingen om het werkprofielbeleid aan te passen.</string>
+    <string name="settings_app_watcher">Meldingen van App-bewaker</string>
+    <string name="settings_app_watcher_desc">Toon een snelle melding wanneer een werk-app wordt ontdooid om deze te bevriezen of bewaakte machtigingen in te trekken.</string>
+    <string name="settings_profile_watcher">Melding van Profielbewaker</string>
+    <string name="settings_profile_watcher_desc">Houd een permanente melding actief voor snel pauzeren/hervatten en batchbevriezing.</string>
+    <string name="settings_profile_lifecycle">Levenscyclus van werkprofiel</string>
+    <string name="settings_export_backup">Instellingen exporteren (JSON)</string>
+    <string name="settings_export_backup_desc">Sla Work Alcove-instellingen en de lijst Automatisch bevriezen op in een JSON-bestand.</string>
+    <string name="settings_import_backup">Instellingen importeren (JSON)</string>
+    <string name="settings_import_backup_desc">Herstel Work Alcove-instellingen en de lijst Automatisch bevriezen uit een JSON-back-up.</string>
+    <string name="settings_export_success">Instellingen geëxporteerd.</string>
+    <string name="settings_export_failed">Kon instellingen niet exporteren.</string>
+    <string name="settings_import_success">Instellingen hersteld.</string>
+    <string name="settings_import_failed">Kon back-upbestand met instellingen niet lezen.</string>
+    <string name="settings_rename_work_profile">Werkprofiel hernoemen</string>
+    <string name="rename_work_profile_success">Naam van werkprofiel bijgewerkt.</string>
+    <string name="settings_repair_work_profile">Werkprofiel repareren</string>
+    <string name="settings_repair_work_profile_desc">Pas profieloverschrijdende beleidsregels en beperkingen opnieuw toe zonder apps of gegevens te verwijderen.</string>
+    <string name="repair_work_profile_success">Beleidsregels van werkprofiel opnieuw toegepast.</string>
+    <string name="repair_work_profile_failed">Kon werkprofiel niet repareren.</string>
+    <string name="settings_destroy_work_profile">Werkprofiel vernietigen</string>
+    <string name="settings_destroy_work_profile_desc">Verwijder het werkprofiel permanent en wis alle apps en gegevens daarin.</string>
+    <string name="destroy_work_profile_warning">Hiermee wordt het volledige werkprofiel en ALLE apps en gegevens daarin permanent verwijderd. Apps en bestanden in het persoonlijke profiel blijven onaangetast.</string>
+    <string name="destroy_work_profile_confirm_title">Weet je het zeker?</string>
+    <string name="destroy_work_profile_confirm_message">Deze actie kan niet ongedaan worden gemaakt. Doorgaan met het vernietigen van het werkprofiel?</string>
+    <string name="destroy_work_profile_action">Vernietigen</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Werk-apps bevriezen en ontdooien</string>
+    <string name="perm_api_freeze_desc">Staat deze app toe apps in je Work Alcove-profiel te bevriezen en te ontdooien.</string>
+    <string name="perm_api_launch_label">Werk-apps starten</string>
+    <string name="perm_api_launch_desc">Staat deze app toe apps in je Work Alcove-profiel te ontdooien en te starten.</string>
+    <string name="perm_api_suspend_label">Werk-apps onderbreken en hervatten</string>
+    <string name="perm_api_suspend_desc">Staat deze app toe apps in je Work Alcove-profiel te pauzeren of te hervatten.</string>
 </resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">迁移工作档案</string>
+    <string name="migration_use_personal">请在您的个人配置文件中打开 Work Alcove，以便将文件保存至此处。</string>
+    <string name="migration_intro">使用此指南从 Shelter、Island、Insular 或其他工作档案管理工具迁移。列出您想要重新安装的工作应用。在移除旧工作档案前，请先使用各应用自带的导出或同步功能。登录状态与私有应用数据需要通过对应应用的备份或同步来恢复。</string>
+    <string name="migration_checklist">待重新安装的应用</string>
+    <string name="migration_export_help">如果文件选择器中能看到旧工作档案的文件，请直接选取。否则，请先使用旧管理工具的文件穿梭或分享功能将文件复制到个人配置文件。Work Alcove 会在个人应用存储中保存并校验一份副本。在恢复文件之前，请勿卸载 Work Alcove。</string>
+    <string name="migration_backup">备份所选文件</string>
+    <string name="migration_copying">正在复制并校验文件…</string>
+    <string name="migration_verified">已校验文件数：%1$d</string>
+    <string name="migration_failed">校验失败：%1$s</string>
+    <string name="migration_no_files">尚未备份任何文件。</string>
+    <string name="migration_saved_files">已保存至本机：\n%1$s</string>
+    <string name="migration_remove_help">如果仍有重要导出文件尚未备份，请暂勿删除旧档案。在 Android 设置中移除旧档案会永久删除其中的本地应用、账号和文件。</string>
+    <string name="migration_settings">打开 Android 设置</string>
+    <string name="migration_restore_help">设置好 Work Alcove 的工作档案后，请重新安装清单中的应用并登录。启用文件穿梭并使用“恢复文件”选择一个工作目录。如需关联 Google 日历，请在工作版日历中重新连接。</string>
+    <string name="migration_restore">恢复文件</string>
+    <string name="migration_scan_apps">扫描现有工作档案应用</string>
+    <string name="migration_scan_no_profile">此设备上未检测到现有的工作档案。</string>
+    <string name="migration_scan_found">在现有工作档案中找到 %1$d 个应用。如需包含已冻结的应用，请先在旧管理工具中将其解冻。</string>
+    <string name="migration_scan_empty">现有工作档案中未找到用户应用。</string>
+    <string name="migration_reclone_apps">重新克隆已扫描的应用</string>
+    <string name="migration_reclone_not_ready">请先设置 Work Alcove 的工作档案，然后再重新克隆应用。</string>
+    <string name="migration_reclone_none_scanned">在移除旧工作档案前先扫描其中的应用，即可使用一键重新克隆。</string>
+    <string name="migration_reclone_dialog_title">重新克隆迁移的应用</string>
+    <string name="migration_reclone_plan_cloneable">可从个人空间克隆：%1$d</string>
+    <string name="migration_reclone_plan_already">已在 Work Alcove 中：%1$d</string>
+    <string name="migration_reclone_plan_manual">需从应用商店或 APK 手动安装（%1$d）：\n%2$s</string>
+    <string name="migration_reclone_start">克隆 %1$d 个应用</string>
+    <string name="migration_reclone_done">已将 %1$d / %2$d 个应用克隆到 Work Alcove。</string>
+    <string name="migration_done">完成</string>
+</resources>

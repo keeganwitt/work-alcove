@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">직장 프로필 마이그레이션</string>
+    <string name="migration_use_personal">개인 프로필에서 Work Alcove를 열어 파일을 저장하세요.</string>
+    <string name="migration_intro">Shelter, Island, Insular 또는 다른 관리 앱에서 전환할 때 이 가이드를 사용하세요. 다시 설치할 직장 앱을 나열하고, 기존 프로필을 제거하기 전에 각 앱의 내보내기 또는 동기화 기능을 먼저 사용하세요. 로그인 상태와 비공개 앱 데이터는 해당 앱의 백업이나 동기화가 필요합니다.</string>
+    <string name="migration_checklist">다시 설치할 앱</string>
+    <string name="migration_export_help">선택기에 기존 직장 프로필의 파일이 표시되면 바로 선택하세요. 표시되지 않으면 먼저 기존 관리 앱의 파일 셔틀이나 공유 기능을 사용해 개인 프로필로 복사하세요. Work Alcove는 개인 앱 저장소에 사본을 저장하고 검증합니다. 파일을 복원할 때까지 Work Alcove를 설치된 상태로 유지하세요.</string>
+    <string name="migration_backup">선택한 파일 백업</string>
+    <string name="migration_copying">파일 복사 및 검증 중…</string>
+    <string name="migration_verified">검증된 파일: %1$d</string>
+    <string name="migration_failed">검증 실패: %1$s</string>
+    <string name="migration_no_files">아직 백업된 파일이 없습니다.</string>
+    <string name="migration_saved_files">이 휴대전화에 저장됨:\n%1$s</string>
+    <string name="migration_remove_help">중요한 내보내기 파일이 누락되었다면 기존 프로필을 유지하세요. Android 설정에서 프로필을 제거하면 로컬 앱, 계정 및 파일이 영구적으로 삭제됩니다.</string>
+    <string name="migration_settings">Android 설정 열기</string>
+    <string name="migration_restore_help">Work Alcove의 직장 프로필을 설정한 후 체크리스트의 앱을 다시 설치하고 로그인하세요. 파일 셔틀을 켜고 \"파일 복원\"을 사용해 직장 폴더를 선택합니다. Google 캘린더는 직장용 캘린더 앱에서 다시 연결하세요.</string>
+    <string name="migration_restore">파일 복원</string>
+    <string name="migration_scan_apps">기존 직장 프로필 앱 스캔</string>
+    <string name="migration_scan_no_profile">이 기기에서 기존 직장 프로필을 찾을 수 없습니다.</string>
+    <string name="migration_scan_found">기존 직장 프로필에서 앱 %1$d개를 찾았습니다. 동결된 앱도 포함하려면 먼저 기존 관리 앱에서 동결을 해제하세요.</string>
+    <string name="migration_scan_empty">기존 직장 프로필에서 사용자 앱을 찾을 수 없습니다.</string>
+    <string name="migration_reclone_apps">스캔한 앱 다시 복제</string>
+    <string name="migration_reclone_not_ready">앱을 다시 복제하기 전에 먼저 Work Alcove의 직장 프로필을 설정하세요.</string>
+    <string name="migration_reclone_none_scanned">원탭 다시 복제를 사용하려면 기존 직장 프로필을 제거하기 전에 앱을 스캔하세요.</string>
+    <string name="migration_reclone_dialog_title">마이그레이션된 앱 다시 복제</string>
+    <string name="migration_reclone_plan_cloneable">개인 프로필에서 복제 가능: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove에 이미 있음: %1$d</string>
+    <string name="migration_reclone_plan_manual">스토어 또는 APK에서 수동 설치 (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">앱 %1$d개 복제</string>
+    <string name="migration_reclone_done">%2$d개 중 %1$d개의 앱을 Work Alcove로 복제했습니다.</string>
+    <string name="migration_done">완료</string>
+</resources>

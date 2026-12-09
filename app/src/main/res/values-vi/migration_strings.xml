@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Di chuyển hồ sơ công việc</string>
+    <string name="migration_use_personal">Mở Work Alcove trong hồ sơ cá nhân của bạn để lưu tệp tại đó.</string>
+    <string name="migration_intro">Sử dụng hướng dẫn này để chuyển từ Shelter, Island, Insular hoặc trình quản lý khác. Liệt kê các ứng dụng công việc bạn muốn cài đặt lại. Dùng tính năng xuất hoặc đồng bộ riêng của từng ứng dụng trước khi xóa hồ sơ cũ. Thông tin đăng nhập và dữ liệu ứng dụng riêng tư cần có bản sao lưu hoặc đồng bộ từ chính ứng dụng đó.</string>
+    <string name="migration_checklist">Ứng dụng cần cài đặt lại</string>
+    <string name="migration_export_help">Chọn tệp từ hồ sơ công việc cũ nếu chúng xuất hiện trong trình chọn. Nếu không, hãy dùng File Shuttle hoặc thao tác Chia sẻ của trình quản lý cũ để sao chép chúng sang hồ sơ cá nhân trước. Work Alcove sẽ lưu và xác minh một bản sao trong bộ nhớ ứng dụng cá nhân của mình. Hãy giữ Work Alcove được cài đặt cho đến khi bạn khôi phục xong tệp.</string>
+    <string name="migration_backup">Sao lưu các tệp đã chọn</string>
+    <string name="migration_copying">Đang sao chép và xác minh tệp…</string>
+    <string name="migration_verified">Tệp đã xác minh: %1$d</string>
+    <string name="migration_failed">Không thể xác minh: %1$s</string>
+    <string name="migration_no_files">Chưa có tệp nào được sao lưu.</string>
+    <string name="migration_saved_files">Đã lưu trên điện thoại này:\n%1$s</string>
+    <string name="migration_remove_help">Hãy giữ lại hồ sơ cũ nếu còn thiếu bản xuất quan trọng nào đó. Việc xóa hồ sơ trong Cài đặt Android sẽ xóa vĩnh viễn các ứng dụng cục bộ, tài khoản và tệp của nó.</string>
+    <string name="migration_settings">Mở Cài đặt Android</string>
+    <string name="migration_restore_help">Sau khi thiết lập hồ sơ công việc của Work Alcove, hãy cài đặt lại các ứng dụng trong danh sách kiểm tra và đăng nhập. Bật File Shuttle và dùng Khôi phục tệp để chọn một thư mục công việc. Kết nối lại Google Lịch từ bản sao công việc của Lịch.</string>
+    <string name="migration_restore">Khôi phục tệp</string>
+    <string name="migration_scan_apps">Quét các ứng dụng hồ sơ công việc hiện có</string>
+    <string name="migration_scan_no_profile">Không tìm thấy hồ sơ công việc hiện có trên thiết bị này.</string>
+    <string name="migration_scan_found">Tìm thấy %1$d ứng dụng trong hồ sơ công việc hiện có. Hãy hủy đóng băng mọi ứng dụng đang bị đóng băng trong trình quản lý cũ trước để đưa chúng vào danh sách.</string>
+    <string name="migration_scan_empty">Không tìm thấy ứng dụng người dùng nào trong hồ sơ công việc hiện có.</string>
+    <string name="migration_reclone_apps">Nhân bản lại các ứng dụng đã quét</string>
+    <string name="migration_reclone_not_ready">Hãy thiết lập hồ sơ công việc của Work Alcove trước khi nhân bản lại ứng dụng.</string>
+    <string name="migration_reclone_none_scanned">Hãy quét các ứng dụng trong hồ sơ công việc cũ trước khi xóa nó để dùng tính năng nhân bản lại một chạm.</string>
+    <string name="migration_reclone_dialog_title">Nhân bản lại ứng dụng đã di chuyển</string>
+    <string name="migration_reclone_plan_cloneable">Sẵn sàng nhân bản từ Cá nhân: %1$d</string>
+    <string name="migration_reclone_plan_already">Đã có trong Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Cài đặt thủ công từ cửa hàng hoặc APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Nhân bản %1$d ứng dụng</string>
+    <string name="migration_reclone_done">Đã nhân bản %1$d trên %2$d ứng dụng vào Work Alcove.</string>
+    <string name="migration_done">Xong</string>
+</resources>

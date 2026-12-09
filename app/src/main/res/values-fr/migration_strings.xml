@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrer un profil professionnel</string>
+    <string name="migration_use_personal">Ouvrez Work Alcove dans votre profil personnel pour y enregistrer les fichiers.</string>
+    <string name="migration_intro">Utilisez ce guide pour passer de Shelter, Island, Insular ou d\'un autre gestionnaire. Listez les applications professionnelles que vous souhaitez réinstaller. Utilisez l\'exportation ou la synchronisation propre à chaque application avant de supprimer l\'ancien profil. Les connexions et données privées d\'application nécessitent une sauvegarde ou synchronisation depuis cette application.</string>
+    <string name="migration_checklist">Applications à réinstaller</string>
+    <string name="migration_export_help">Choisissez les fichiers depuis votre ancien profil professionnel s\'ils apparaissent dans le sélecteur. Sinon, utilisez l\'action Navette de fichiers ou Partager de votre ancien gestionnaire pour les copier d\'abord vers le profil personnel. Work Alcove enregistre et vérifie une copie dans son stockage d\'application personnel. Gardez Work Alcove installé jusqu\'à ce que vous restauriez vos fichiers.</string>
+    <string name="migration_backup">Sauvegarder les fichiers sélectionnés</string>
+    <string name="migration_copying">Copie et vérification des fichiers…</string>
+    <string name="migration_verified">Fichiers vérifiés : %1$d</string>
+    <string name="migration_failed">Impossible de vérifier : %1$s</string>
+    <string name="migration_no_files">Aucun fichier sauvegardé pour l\'instant.</string>
+    <string name="migration_saved_files">Enregistrés sur ce téléphone :\n%1$s</string>
+    <string name="migration_remove_help">Conservez l\'ancien profil s\'il manque une exportation importante. Le supprimer dans les Paramètres Android efface définitivement ses applications locales, comptes et fichiers.</string>
+    <string name="migration_settings">Ouvrir les Paramètres Android</string>
+    <string name="migration_restore_help">Après avoir configuré le profil professionnel de Work Alcove, réinstallez les applications de votre liste et connectez-vous. Activez la Navette de fichiers et utilisez Restaurer les fichiers pour choisir un dossier professionnel. Reconnectez Google Agenda depuis la copie professionnelle d\'Agenda.</string>
+    <string name="migration_restore">Restaurer les fichiers</string>
+    <string name="migration_scan_apps">Analyser les applications du profil pro existant</string>
+    <string name="migration_scan_no_profile">Aucun profil professionnel existant trouvé sur cet appareil.</string>
+    <string name="migration_scan_found">%1$d application(s) trouvée(s) dans le profil professionnel existant. Dégelez d\'abord les applications gelées dans votre ancien gestionnaire pour les inclure.</string>
+    <string name="migration_scan_empty">Aucune application utilisateur trouvée dans le profil professionnel existant.</string>
+    <string name="migration_reclone_apps">Recloner les applications analysées</string>
+    <string name="migration_reclone_not_ready">Configurez d\'abord le profil professionnel de Work Alcove avant de recloner des applications.</string>
+    <string name="migration_reclone_none_scanned">Analysez les applications de votre ancien profil professionnel avant de le supprimer pour utiliser le reclonage en un geste.</string>
+    <string name="migration_reclone_dialog_title">Recloner les applications migrées</string>
+    <string name="migration_reclone_plan_cloneable">Prêtes à être clonées depuis Personnel : %1$d</string>
+    <string name="migration_reclone_plan_already">Déjà dans Work Alcove : %1$d</string>
+    <string name="migration_reclone_plan_manual">Installer manuellement depuis la boutique ou un APK (%1$d) :\n%2$s</string>
+    <string name="migration_reclone_start">Cloner %1$d application(s)</string>
+    <string name="migration_reclone_done">%1$d sur %2$d application(s) clonée(s) dans Work Alcove.</string>
+    <string name="migration_done">Terminé</string>
+</resources>

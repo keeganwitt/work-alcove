@@ -1,108 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="freeze_all_shortcut">قفل</string>
-    <string name="install_app_to_profile_success">نصب اپلیکیشن داخل پروفایل کاری تمام شد.</string>
-    <string name="show_all">نمایش تمام برنامه‌ها</string>
+    <string name="setup_wizard_back">بازگشت</string>
+    <string name="setup_wizard_next">بعدی</string>
+    <string name="first_run_alert_cancel">خدانگهدار</string>
+    <string name="first_run_alert_continue">ادامه</string>
+    <string name="device_admin_desc">سرویس ایزوله‌سازی برنامه</string>
+    <string name="payment_stub_description">سرویس آزمایشی پرداخت (استفاده نکنید)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">به Work Alcove خوش آمدید</string>
+    <string name="setup_wizard_welcome_text">Work Alcove برنامه‌ای است که به شما کمک می‌کند برنامه‌های دیگر را در یک پروفایل ایزوله اجرا کنید. این کار با استفاده از قابلیت <b>پروفایل کاری</b> اندروید انجام می‌شود.\n\nروی \"بعدی\" بزنید تا اطلاعات بیشتری درباره Work Alcove در اختیارتان بگذاریم و شما را در مراحل راه‌اندازی راهنمایی کنیم.\n\nپیشنهاد می‌کنیم تمام صفحات بعدی را با دقت مطالعه کنید.</string>
+    <string name="setup_wizard_permissions">نکته‌ای درباره دسترسی‌ها</string>
+    <string name="setup_wizard_permissions_text">Work Alcove به عنوان <b>مدیر پروفایل</b> برای پروفایل کاری که می‌سازد عمل می‌کند. این جایگاه بدون تأثیر بر پروفایل شخصی شما، کنترل داخل پروفایل کاری را به آن می‌دهد.\n\nقابلیت‌های اختیاری مانند شاتل فایل یا رد کردن برنامه‌های پیش‌زمینه تنها زمانی که آن‌ها را فعال کنید دسترسی‌های اضافه درخواست می‌کنند.</string>
+    <string name="setup_wizard_compatibility">سازگاری</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove بر پایه APIهای داخلی پروفایل کاری اندروید کار می‌کند. بهترین عملکرد آن روی AOSP، Pixel و کاستوم رام‌های استاندارد است؛ رام‌های به شدت دستکاری‌شده سازندگان ممکن است رفتار پروفایل کاری را محدود یا مختل کنند.\n\nبرای حذف نصب Work Alcove در آینده، ابتدا پروفایل کاری را در تنظیمات اندروید (یا تنظیمات ← نابود کردن پروفایل کاری) حذف کنید.</string>
+    <string name="setup_wizard_ready">راه‌اندازی پروفایل کاری</string>
+    <string name="setup_help">راهنمای راه‌اندازی</string>
+    <string name="help_title">راهنما</string>
+    <string name="help_topics">همه موضوعات</string>
+    <string name="help_work_apps_title">همسان‌سازی برنامه‌ها</string>
+    <string name="help_work_apps_text">در زبانه <b>اصلی</b>، روی یک برنامه بزنید و <b>همسان‌سازی در پروفایل کاری</b> را انتخاب کنید. نسخه کاری را از زبانه <b>پروفایل کاری</b> باز کنید یا در لانچر خود به دنبال نشان کیف اداری روی آیکون آن بگردید.\n\nنسخه کاری داده‌ها و حساب کاربری جداگانه‌ای دارد. آن را با حسابی که می‌خواهید در آن پروفایل استفاده کنید تنظیم نمایید.</string>
+    <string name="help_freezing_title">انجماد و تعلیق برنامه‌ها</string>
+    <string name="help_freezing_text"><b>انجماد</b> یک برنامه کاری را پنهان کرده و ضمن حفظ داده‌هایش، فعالیت پس‌زمینه آن را به طور کامل مسدود می‌کند. برای استفاده دوباره، <b>رفع انجماد</b> یا <b>رفع انجماد و اجرا</b> را انتخاب کنید.\n\n<b>تعلیق</b> برنامه کاری را موقتاً متوقف کرده و اعلان‌های آن را بی‌صدا می‌کند در حالی که آیکونش (به صورت خاکستری) نمایان می‌ماند.\n\n<b>انجماد خودکار</b> برنامه‌های علامت‌گذاری‌شده را پس از قفل شدن صفحه، در صورتی که از Work Alcove یا میانبر <b>رفع انجماد و اجرا</b> باز شده باشند، منجمد می‌کند. برای دریافت یک اعلان سریع جهت انجماد برنامه فعال یا لغو دسترسی‌های تحت نظارت آن، <b>نگهبان برنامه</b> را در تنظیمات فعال کنید.</string>
+    <string name="help_files_title">فایل‌ها بین پروفایل‌ها</string>
+    <string name="help_files_text">گزینه <b>ارسال فایل به پروفایل کاری</b> (در منو) فایل‌های شخصی انتخاب‌شده را بدون نیاز به دسترسی‌های ویژه در پوشه کاری <b>Downloads/Work Alcove</b> کپی می‌کند.\n\n<b>انتخابگر فایل</b> (در تنظیمات) به برنامه‌ها اجازه می‌دهد فایل‌های تکی را که از پروفایل دیگر انتخاب می‌کنید باز کنند.\n\n<b>شاتل فایل</b> (در تنظیمات) پس از دادن دسترسی‌های حافظه و نمایش روی برنامه‌های دیگر به هر دو نسخه Work Alcove، به شما امکان می‌دهد فایل‌ها را در هر دو جهت داخل برنامه Files اندروید مرور و کپی کنید.</string>
+    <string name="help_privacy_title">حریم خصوصی و امنیت</string>
+    <string name="help_privacy_text"><b>نظارت بر دسترسی‌ها</b> به شما امکان می‌دهد دسترسی‌های سراسری (تلفن، پیامک، مکان، حافظه) را برای برنامه‌های کاری به اجبار رد کنید یا آن‌ها را به صورت گروهی برای همه برنامه‌های کاربر لغو نمایید.\n\n<b>امن‌سازی ADB</b> و <b>مسدود کردن انتقال فایل USB</b> در صورت پشتیبانی، اشکال‌زدایی و دسترسی USB را محدود می‌کنند و <b>تأیید امنیتی</b> پیش از خاموش کردن حفاظت‌ها، پین یا احراز هویت بیومتریک دستگاه شما را می‌خواهد.\n\nاز <b>فیلتر برنامه‌ها</b> در منو برای دیدن برنامه‌هایی که <b>QUERY_ALL_PACKAGES</b> یا <b>MANAGE_EXTERNAL_STORAGE</b> درخواست می‌کنند یا از Scoped Storage استفاده می‌کنند کمک بگیرید.</string>
+    <string name="help_calendar_title">تقویم‌های شخصی</string>
+    <string name="help_calendar_text">برای دیدن تقویم‌های شخصی در نسخه کاری Google Calendar، تقویم را در هر دو پروفایل نصب کنید. در زبانه <b>پروفایل کاری</b> در Work Alcove، روی Calendar بزنید و <b>اجازه به درخواست‌های برنامه‌های متصل</b> را فعال کنید.\n\nتقویم دارای نشان کیف اداری را باز کرده و به <b>تنظیمات ← تقویم‌های شخصی</b> بروید. گزینه <b>اتصال این برنامه‌ها</b> را انتخاب کرده و مراحل اندروید را دنبال کنید. این گزینه به برنامه تقویم و حساب شما بستگی دارد.</string>
+    <string name="setup_wizard_ready_text">وقتی روی \"بعدی\" بزنید، اندروید از شما می‌خواهد یک پروفایل کاری تنظیم کنید.\n\nاگر اندروید هنگام راه‌اندازی به <b>سرپرست فناوری اطلاعات (IT administrator)</b> اشاره کرد، منظورش Work Alcove است. شما تصمیم می‌گیرید چگونه از پروفایل استفاده کنید و Work Alcove آن را به نیابت از شما مدیریت می‌کند.</string>
+    <string name="setup_wizard_please_wait">لطفاً صبر کنید…</string>
+    <string name="setup_wizard_please_wait_text">در حال تلاش برای آماده‌سازی پروفایل کاری و راه‌اندازی Work Alcove روی دستگاه شما هستیم.</string>
+    <string name="setup_wizard_failed">راه‌اندازی ناموفق بود</string>
+    <string name="setup_wizard_failed_text">امکان راه‌اندازی Work Alcove فراهم نشد.\n\nاگر این دستگاه از قبل یک پروفایل کاری از Work Alcove یا یک برنامه مدیریت دیگر دارد، پیش از تلاش مجدد آن را در تنظیمات حذف کنید. در کاستوم رام‌ها، در صورت نبود متصدی نقش تدارک سیستم یا اجزای مرتبط، راه‌اندازی نیز ممکن است ناموفق باشد. برای جمع‌آوری اطلاعات دستگاه و کنترل‌کننده تدارک، روی «کپی جزئیات» بزنید و هنگام گزارش مشکل، آن را به همراه logcat تدارک (در صورت وجود) ارسال کنید.\n\nبرای خروج روی تأیید بزنید.</string>
+    <string name="setup_copy_diagnostics">کپی جزئیات</string>
+    <string name="setup_diagnostics_copied">جزئیات تدارک کپی شد.</string>
+    <string name="setup_wizard_action_required">نیاز به اقدام</string>
+    <string name="setup_wizard_action_required_text">اکنون باید یک اعلان از Work Alcove ببینید. <b>لطفاً روی آن اعلان بزنید</b> تا فرایند راه‌اندازی کامل شود.\n\nاگر اعلان را نمی‌بینید، مطمئن شوید دستگاه در حالت مزاحم نشوید قرار ندارد و مرکز اعلان‌ها را به پایین بکشید.\n\nبرای بازنشانی Work Alcove و شروع دوباره، می‌توانید داده‌های Work Alcove را در تنظیمات پاک کنید.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">اعلان‌های مهم Work Alcove</string>
+    <string name="service_title">سرویس Work Alcove</string>
+    <string name="service_desc">Work Alcove در حال اجرا است &#8230;</string>
+    <string name="service_auto_freeze_title">انجماد خودکار در انتظار</string>
+    <string name="service_auto_freeze_desc">برنامه‌های انتخاب‌شده در صف هستند تا پس از خاموش شدن صفحه منجمد شوند.</string>
+    <string name="service_auto_freeze_now">هم‌اکنون منجمد کن</string>
+    <string name="app_installing">در حال نصب…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">اصلی</string>
+    <string name="fragment_profile_work">پروفایل کاری</string>
+    <string name="list_item_disabled">[منجمد] %s</string>
+    <string name="batch_operation">عملیات گروهی</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">همسان‌سازی در پروفایل کاری</string>
+    <string name="clone_to_main_profile">همسان‌سازی در پروفایل اصلی</string>
+    <string name="uninstall_app">حذف نصب</string>
+    <string name="freeze_app">انجماد</string>
+    <string name="freeze_app_action">انجماد (پنهان‌سازی و توقف)</string>
+    <string name="unfreeze_app">رفع انجماد</string>
+    <string name="launch">اجرا</string>
+    <string name="create_unfreeze_shortcut">ایجاد میانبر رفع انجماد و/یا اجرا</string>
+    <string name="unfreeze_and_launch">رفع انجماد و اجرا</string>
+    <string name="auto_freeze">انجماد خودکار</string>
+    <string name="allow_cross_profile_widgets">اجازه ابزارک‌ها در پروفایل اصلی</string>
+    <string name="allow_cross_profile_interaction">اجازه به درخواست‌های برنامه‌های متصل</string>
+    <string name="manage_app_restrictions">مدیریت محدودیت‌های برنامه</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">جستجو</string>
+    <string name="freeze_all">انجماد گروهی</string>
+    <string name="create_freeze_all_shortcut">ایجاد میانبر انجماد گروهی</string>
+    <string name="freeze_all_shortcut">انجماد</string>
+    <string name="install_app_to_profile">نصب APK در پروفایل کاری</string>
+    <string name="install_app_to_profile_success">نصب برنامه در پروفایل کاری به پایان رسید.</string>
+    <string name="show_all">نمایش همه برنامه‌ها</string>
+    <string name="show_all_warning">دستکاری برنامه‌هایی که در فهرست پنهان هستند ممکن است باعث از کار افتادن و انواع رفتارهای غیرمنتظره شود. با این حال، زمانی که رام‌های معیوب سازندگان همه برنامه‌های سیستمی لازم را به طور پیش‌فرض در پروفایل کاری فعال نمی‌کنند، این قابلیت می‌تواند مفید باشد. اگر ادامه دهید، مسئولیت آن با خود شماست.</string>
+    <string name="documents_ui">باز کردن رابط کاربری اسناد</string>
+
+    <!-- Settings Options -->
     <string name="settings">تنظیمات</string>
     <string name="settings_interaction">تعامل</string>
     <string name="settings_cross_profile_file_chooser">شاتل فایل</string>
-    <string name="first_run_alert_cancel">خدانگهدار</string>
-    <string name="first_run_alert_continue">ادامه</string>
-    <string name="setup_wizard_welcome_text">شلتر (Work Alcove) یک برنامه است که بتوانید اپلیکیشن های دیگر را در یک محیط ایزوله باز کنید. این عملیات با استفاده از قابلیت <b>Work Profile</b> اندروید امکان‌پذیر شده‌است.
-\n
-\nروی \"بعدی\" کلیک کنید تا ما اطلاعات بیشتری را درباره‌ی استفاده از شلتر در اختیار شما بگذاریم و همچنین در پروسه‌ی تنظیم برنامه شما را راهنمایی کنیم.
-\n
-\nپیشنهاد میکنیم تا همه‌ی صفحات بعدی را با دقت بخوانید.</string>
-    <string name="setup_wizard_permissions_text">به صورت پیش‌فرضف شلتر درخواستی برای دسترسی‌های خاص ندارد. اما با ورود به پروسه‌ی تنظیم برنامه، Work Alcove تلاش خواهد کرد که یک Work Profile را آماده کند، بنابراین، <b>profile manager</b> برای پروفایل مربوطه میشود.
-\n
-\nاین به Work Alcove تعداد زیادی دسترسی را در داخل پروفایل میدهد، چیزی مشابه Device Admin، اما محدود به آن پروفایل. Profile manager بودن برای اکثر قابلیت‌های Work Alcove ضروری است.
-\n
-\nبرخی قابلیت‌های ویژه‌ی Work Alcove ممکن از دسترسی‎‌هایی <b>خارج از</b> آن Work Profile را احتیاج داشته باشند. در صورت نیاز و زمانی که قابلیت‌های ویژه را روشن می‌کنید، Work Alcove برای این دسترسی‌ها به صورت مجزا درخواستی ارسال میکند.</string>
-    <string name="setup_wizard_compatibility_text">شلتر روی نسخه‌های نظیر AOSP اندروید توسعه داده و تست شده است. این شامل AOSP (پروژه‌ی متن باز اندروید)، اندروید گوگل (روی پیکسل ها)، و <b>اکثر کاستوم رام‌های بر پایه‌ی AOSP و متن‌ باز</b> مانند LineageOS می‌باشد. اگر دستگاه شما روی یکی از نسخه‌های ذکر شده از اندروید اجرا می‌شود، تبریک میگیم! احتمالا Work Alcove روی دستگاه به درستی کار خواهد کرد.
-\n
-\nبعضی تولیدکنندگان دستگاه‌ها شخصی‌سازی های شدیدی روی پایه‌ی اندروید انجام می‌دهند که نتیجه‌ی آن وجود ناسازگاری‌ها و عملکرد غیرعادی می‌شود. بعضی کاستوم رام ها هم می‌توانند تغییرات سازگاری‌شکنی اعمال کرده باشند، اما به طور کلی این‌ها نسبت به تغییرات اعمال شده توسط تولیدکنندگان نادرتر هستند.
-\n
-\nشلتر صرفا یک سازه روی قابلیت Work Profile است که سیستم ارائه می‌دهد. <b>اگر قابلیت ارائه‌شده خراب یا غیر استاندارد باشد، Work Alcove نمی‌تواند به تنهایی مشکل را حل کند</b>. اگر از یک نسخه‌ای از اندروید که توسط تولیدکننده دستکاری شده است استفاده میکنید که قابلیت Work Profiles را از کار انداخته است، <b>به شما اخطار داده شد</b>. البته می‌توانید به هر حال به استفاده ادامه دهید، اما ضمانتی نیست که Work Alcove در این شرایط به‌طور عادی عمل کند.</string>
-    <string name="setup_wizard_failed_text">متاسفانه باید بگوییم که امکان راه‌اندازی Work Alcove برا شما نیست.
-\n
-\nاگر دستگاه شما توسط یک نسخه‎‌ی قبل یا برنامه‌ای دیگر از قبل یک Work Profile داشته است، باید آن را در بخش تنظیمات -&gt; حساب حذف کنید.
-\n
-\nدر غیر این صورت، اگر شما شخصا راه‌اندازی را قطع نکردید مشکل احتمال زیاد به خاطر یک سیستم با تغییرات شدید یا یک ناسازگاری بین Work Alcove و دیگر مدیریت‌کنندگان Work Profile است. متاسفانه کاری از دست ما بر نمی‌آید.
-\n
-\nبرای خروج روی \"بعدی\" کلیک کنید.</string>
-    <string name="setup_wizard_action_required_text">شما الآن باید یک پیغام (نوتیفیکیشن) از Work Alcove ببینید. <b>لطفا روی آن پیغام کلیک کرده</b> تا فرایند راه‌اندازی پایان یابد.
-\n
-\nاگر این پیغام را نمی‌بینید، مطمئن شوید که دستگاه شما روی حالت Do Not Disturb نبوده و سعی کنید بخش پیغام‌ها را به پایین بکشید.
-\n
-\nجهت بازگردانی Work Alcove و شروع از اول می‌توانید داده‌های برنامه را در تتظیمات پاک کنید.</string>
-    <string name="service_auto_freeze_desc">Work Alcove برنامه‌های باز شده از \"شکستن قفل و باز کردن\" را در دستور قفل صفحه‌ی بعدی به طور خودکار قفل می‌کند.</string>
-    <string name="create_freeze_all_shortcut">ساخت میانبر قفل گروهی</string>
-    <string name="install_app_to_profile">نصب APK داخل شلتر</string>
-    <string name="show_all_warning">دستکاری برنامه‌هایی که داخل لیست نمایش داده نشده‌اند می‌تواند باعث خروج از برنامه و انواع دیگر مشکلات شود. البته این قابلیت می‌تواند در زمان وجود رام دستکاری شده توسط سازنده مفید شود اگر همه‌ی برنامه‌های سیستمی فعال نشده‌اند. اگر ادامه دهید، مسئولیت آن با خود شماست.</string>
-    <string name="documents_ui">باز کردن بخش مستندات</string>
-    <string name="settings_cross_profile_file_chooser_desc">اگر فعال شود تنها از طریق Documents UI (فایل‌ها و مستندات دارای نام داخل لانچر) یا برنامه‌های دارای قابلیت Documents UI (به مدت موقت به فایل هایی که انتخاب میکنید دسترسی میگیرند) می‌توانید از طریق Work Alcove، فایل های پروفایل اصلی را ببنید / انتخاب کنید و یا کپی کنید، در عین اینکه ساختار ایزوله را حفظ می‌کنیم.</string>
-    <string name="settings_dont_freeze_foreground_desc">در زمان قفل شدن صفحه، برنامه‌های پس‌زمینه‌ی قابل مشاهده را قفل نکن. این قابلیت برای برنامه‌های پخش موسیقی می‌تواند مفید باشد، اما ممکن است لازم باشد به طور دستی از \"میانبر قفل جمعی\" آنها را قفل کنید.</string>
-    <string name="work_mode_disabled">به نظر میاد شما Work Mode را هنگام راه‌ندازی شلتر غیرفعال کرده‌اید. اگر آن را فعال کرده‌اید، لطفا شلتر را دوباره باز کنید.</string>
-    <string name="clone_fail_system_app">امکان کپی برنامه‌های سیستمی به یک پروفایل که شلتر کنترلی بر آن ندارد نیست.</string>
-    <string name="request_usage_stats">برای اینکار، شلتر نیازمند دسترسی <b>Usage Stats</b> است. لطفا پس از کلیک کردن روی \"Ok\" داخل دیالوگ، این دسترسی را برای <b>هر دوی</b> اپ‌های شلتر فعال کنید. اگر اینکار انجام نگیرد این قابلیت به درستی کار نخواهد نکرد.</string>
-    <string name="request_storage_manager">شلتر برای شاتل فایل نیازمند دسترسی به <b>All Files</b> دارد. لطفا این دسترسی را برای <b>هر دوی</b> برنامه‌های شلتر که با زدن روی \"Ok\" داخل دیالوگ نمایش داده می‌شود فعال کنید.</string>
-    <string name="device_admin_desc">سرویس ایزوله‌سازی برنامه</string>
-    <string name="setup_wizard_welcome">به شلتر (Work Alcove) خوش آمدید</string>
-    <string name="setup_wizard_permissions">صحبتی درباره‌ی دسترسی ها</string>
-    <string name="setup_wizard_compatibility">سازگاری</string>
-    <string name="setup_wizard_ready">آماده‌اید؟</string>
-    <string name="setup_wizard_ready_text">اکنون آماده‌ی راه‌اندازی Work Alcove برای شما هستیم. اگر دستگاه شما دارای اندروید 7 یا کمتر است، مطمئن شوید که حالت Do Not Disturb روشن <b>نیست</b>، زیرا در ادامه لازم است <b>روی یک پیغام (نوتیفیکشن) کلیک کنید</b> تا مراحل راه‌اندازی تکمیل شوند.
-\n
-\nهروقت آماده بودید، روی \"بعدی\" کلیک کنید تا پروسه‎‌ی آماده‌سازی را شروع کنیم.</string>
-    <string name="setup_wizard_please_wait">لطفا صبر کنید…</string>
-    <string name="setup_wizard_please_wait_text">در حال تلاش برای راه اندازی Work Profile و Work Alcove روی دستگاه شما هستیم.</string>
-    <string name="setup_wizard_failed">راه‌اندازی به مشکل خورد</string>
-    <string name="setup_wizard_action_required">اقدامی نیاز است</string>
-    <string name="notifications_important">پیام مهم Work Alcove</string>
-    <string name="service_title">سرویس Work Alcove</string>
-    <string name="service_desc">Work Alcove در حال اجرا است …</string>
-    <string name="service_auto_freeze_title">منتظر قفل خودکار هستیم</string>
-    <string name="service_auto_freeze_now">قفل کن</string>
-    <string name="app_installing">در حال نصب…</string>
-    <string name="fragment_profile_main">اصلی</string>
-    <string name="fragment_profile_work">شلتر</string>
-    <string name="list_item_disabled">%s قفل شده</string>
-    <string name="batch_operation">عملیات جمعی</string>
-    <string name="clone_to_work_profile">کپی به شلتر (Work Profile)</string>
-    <string name="clone_to_main_profile">کپی به پروفایل اصلی</string>
-    <string name="uninstall_app">حذف نصب</string>
-    <string name="freeze_app">قفل</string>
-    <string name="unfreeze_app">رفع قفل</string>
-    <string name="launch">راه اندازی</string>
-    <string name="unfreeze_and_launch">رفع قفل و اجرا</string>
-    <string name="auto_freeze">قفل خودکار</string>
-    <string name="allow_cross_profile_widgets">آزاد کردن ویجت‌ها در پروفایل اصلی</string>
-    <string name="search">جستجو</string>
-    <string name="freeze_all">قفل جمعی</string>
-    <string name="create_unfreeze_shortcut">ساخت میانبر رفع قفل و یا اجرا کردن</string>
-    <string name="settings_block_contacts_searching">بستن جستجوی مخاطبین</string>
-    <string name="settings_block_contacts_searching_desc">گرفتن دسترسی مخاطبین از پروفایل اصلی داخل پروفایل کاری.</string>
+    <string name="settings_cross_profile_file_chooser_desc">مرور و کپی کردن فایل‌ها بین پروفایل‌ها در برنامه Files اندروید.</string>
+    <string name="file_shuttle_setup_title">راه‌اندازی شاتل فایل</string>
+    <string name="file_shuttle_setup_help">هر دو دسترسی را به Work Alcove و نسخه دارای نشان کیف اداری آن بدهید. پس از هر تغییر به اینجا برگردید.</string>
+    <string name="file_shuttle_setup_files">دسترسی به همه فایل‌ها</string>
+    <string name="file_shuttle_setup_overlay">نمایش روی برنامه‌های دیگر</string>
+    <string name="file_shuttle_setup_files_settings">مدیریت دسترسی به همه فایل‌ها</string>
+    <string name="file_shuttle_setup_overlay_settings">مدیریت نمایش روی برنامه‌های دیگر</string>
+    <string name="file_shuttle_setup_profile_status">شخصی · %1$s\nکاری · %2$s</string>
+    <string name="file_shuttle_setup_granted">داده شده</string>
+    <string name="file_shuttle_setup_needed">نیاز است</string>
+    <string name="file_shuttle_setup_unavailable">در دسترس نیست</string>
+    <string name="file_shuttle_setup_settings_unavailable">باز کردن این دسترسی در تنظیمات اندروید ممکن نشد.</string>
+    <string name="settings_cross_profile_picker">انتخابگر فایل</string>
+    <string name="settings_cross_profile_picker_desc">به برنامه‌ها اجازه دهید فایل‌های تکی را که از پروفایل دیگر انتخاب می‌کنید باز کنند.</string>
+    <string name="managed_restrictions_title">محدودیت‌های مدیریت‌شده: %1$s</string>
+    <string name="managed_restrictions_none">این برنامه محدودیت‌های مدیریت‌شده قابل ویرایشی منتشر نمی‌کند.</string>
+    <string name="managed_restrictions_unsupported">این محدودیت از قالب تودرتویی استفاده می‌کند که Work Alcove هنوز نمی‌تواند ویرایش کند.</string>
+    <string name="managed_restrictions_saved">محدودیت‌های مدیریت‌شده برنامه ذخیره شد.</string>
+    <string name="managed_restrictions_save_failed">ذخیره این محدودیت‌های برنامه ممکن نشد.</string>
+    <string name="managed_restrictions_load_failed">بارگیری محدودیت‌های مدیریت‌شده برای این برنامه ممکن نشد.</string>
+    <string name="managed_restrictions_enabled">روشن</string>
+    <string name="managed_restrictions_disabled">خاموش</string>
+    <string name="settings_block_contacts_searching">مسدود کردن جستجوی مخاطبین</string>
+    <string name="settings_block_contacts_searching_desc">رد دسترسی از پروفایل اصلی به مخاطبین داخل پروفایل کاری.</string>
+    <string name="settings_payment_stub">سرویس آزمایشی پرداخت</string>
+    <string name="settings_payment_stub_desc">یک سرویس پرداخت NFC ساختگی در پروفایل اصلی فعال می‌کند تا گزینه \"پرداخت بدون تماس\" در تنظیمات - NFC فعال شود و بتوانید یک برنامه پرداخت در پروفایل کاری انتخاب کنید. این کار یک باگ اندروید را دور می‌زند که در صورت نبود برنامه پرداخت در پروفایل اصلی، انتخاب آن را در پروفایل کاری ناممکن می‌کند.</string>
     <string name="settings_services">سرویس‌ها</string>
-    <string name="settings_auto_freeze_service">سرویس قفل خودکار</string>
-    <string name="settings_auto_freeze_service_desc">در زمان قفل بودن صفحه، به طور خودکار برنامه‌های باز شده از \"میانبر رفع قفل و باز کردن\" را قفل کن.</string>
-    <string name="settings_auto_freeze_delay">تاخیر قفل خودکار</string>
-    <string name="settings_dont_freeze_foreground">رد کردن برنامه‌های ‎پیش‌زمینه</string>
+    <string name="settings_auto_freeze_service">سرویس انجماد خودکار</string>
+    <string name="settings_auto_freeze_service_desc">پس از خاموش شدن صفحه، برنامه‌های علامت‌گذاری‌شده برای انجماد خودکار را که از Work Alcove یا میانبر رفع انجماد و اجرا باز کرده‌اید منجمد کن.</string>
+    <string name="settings_auto_freeze_delay">تأخیر انجماد خودکار</string>
+    <string name="settings_dont_freeze_foreground">رد کردن برنامه‌های پیش‌زمینه</string>
+    <string name="settings_dont_freeze_foreground_desc">هنگام قفل کردن صفحه، برنامه‌های پیش‌زمینه (دارای فعالیت نمایان) را منجمد نکن. این گزینه برای برنامه‌هایی مانند پخش‌کننده‌های موسیقی مفید است، اما پس از آن باید آن‌ها را به صورت دستی از طریق \"میانبر انجماد گروهی\" منجمد کنید.</string>
     <string name="settings_about">درباره</string>
     <string name="settings_version">نسخه</string>
-    <string name="settings_source_code">سورس کد</string>
+    <string name="settings_source_code">کد منبع</string>
     <string name="settings_translate">ترجمه</string>
-    <string name="settings_bug_report">گزارش مشکلات / ردیاب مشکلات</string>
-    <string name="provision_finished">راه‌اندازی شلتر انجام شد. اکنون شلتر را ریستارت میکنیم. اگر برنامه به طور خودکار باز نشد، دوباره آن را باز کنید.</string>
-    <string name="work_profile_not_found">پروفایل کاری یافت نشد. لطفا برنامه را ریستارت کنید تا پروفایل دوباره آماده شود.</string>
-    <string name="uninstall_success">برنامه %s با موفقیت حذف شده است</string>
-    <string name="freeze_success">برنامه %s با موفقیت قفل شده است</string>
-    <string name="clone_success">برنامه %s با موفقیت کپی شده است</string>
-    <string name="unfreeze_success">برنامه %s با موفقیت رفع قفل شده است</string>
-    <string name="uninstall_fail_system_app">امکان حذف برنامه‌های سیستمی داخل یک پروفایل که شلتر کنترلی بر آن ندارد نیست.</string>
-    <string name="unsupported_launcher">امکان اضافه کردن میانبر به لانچر شما نیست. لطفا با توسعه‌دهنده تماس بگیرید.</string>
-    <string name="freeze_all_success">همه‌ی برنامه‌های داخل \"قفل خودکار\" با موفقیت قفل شدند.</string>
-    <string name="launch_app_fail">امکان باز کردن برنامه‌ی %s نیست زیرا رابط کاربری ندارد.</string>
-    <string name="request_system_alert">شلتر نیازمند <b>نمایش روی دیگر برنامه‌ها</b> است تا شاتل فایل به درستی عمل کند. لطفا پس از زدن روی \"Ok\" در دیالوگ نمایش داده شده این دسترسی را برای <b>هر دوی</b> برنامه‌های شلتر فعال کنید. این دسترسی امکان راه‌اندازی سرویس‌های شاتل فایل در پس زمینه را میدهد.</string>
-    <string name="miui_cannot_clone">کپی کردن برنامه‌های سیستمی به پروفایل دیگر در حال حاضر در MIUI امکان‌پذیر نیست. لطفا اپلیکیشن فروشگاه برنامه‌های سیستم خود (مانند <b>Play Store</b>) را به یک پروفایل دیگر کپی کنید سپس برنامه‌ها را از آنجا نصب کنید.</string>
-    <string name="continue_anyway">ادامه دادن</string>
+    <string name="settings_bug_report">گزارش اشکال / ردیاب مسائل</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">راه‌اندازی Work Alcove کامل شد. اکنون Work Alcove دوباره راه‌اندازی می‌شود. اگر Work Alcove به طور خودکار شروع نشد، می‌توانید دوباره آن را از لانچر خود باز کنید.</string>
+    <string name="work_profile_not_found">پروفایل کاری یافت نشد. لطفاً برنامه را دوباره راه‌اندازی کنید تا پروفایل مجدداً تدارک دیده شود.</string>
+    <string name="work_mode_disabled">به نظر می‌رسد هنگام شروع Work Alcove حالت کاری را غیرفعال کرده‌اید. اگر اکنون آن را فعال کرده‌اید، لطفاً Work Alcove را دوباره اجرا کنید.</string>
+    <string name="work_profile_connection_failed">Work Alcove نتوانست به پروفایل کاری متصل شود. اگر برنامه‌های کاری متوقف شده‌اند، آن‌ها را روشن کرده و دوباره تلاش کنید.</string>
+    <string name="work_profile_connection_retry">تلاش مجدد</string>
+    <string name="clone_success">برنامه \"%s\" با موفقیت همسان‌سازی شد</string>
+    <string name="uninstall_success">برنامه \"%s\" با موفقیت حذف نصب شد</string>
+    <string name="freeze_success">برنامه \"%s\" با موفقیت منجمد شد</string>
+    <string name="unfreeze_success">برنامه \"%s\" با موفقیت رفع انجماد شد</string>
+    <string name="clone_fail_system_app">امکان همسان‌سازی برنامه‌های سیستمی به پروفایلی که Work Alcove بر آن کنترلی ندارد وجود ندارد.</string>
+    <string name="uninstall_fail_system_app">امکان حذف نصب برنامه‌های سیستمی در پروفایلی که Work Alcove بر آن کنترلی ندارد وجود ندارد.</string>
+    <string name="app_operation_cancelled">عملیات برنامه لغو شد یا نتوانست شروع شود. لطفاً دوباره تلاش کنید.</string>
+    <string name="unsupported_launcher">امکان افزودن میانبر به لانچر شما وجود ندارد. لطفاً برای اطلاعات بیشتر با توسعه‌دهنده تماس بگیرید.</string>
+    <string name="freeze_all_success">همه برنامه‌های فهرست \"انجماد خودکار\" با موفقیت منجمد شدند.</string>
+    <string name="request_usage_stats">Work Alcove برای انجام این کار به دسترسی <b>آمار استفاده</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove نمایش‌داده‌شده در کادر گفتگو فعال کنید. در غیر این صورت این قابلیت به درستی کار نخواهد کرد.</string>
+    <string name="launch_app_fail">اجرای برنامه %s ممکن نیست زیرا رابط گرافیکی ندارد.</string>
+    <string name="request_storage_manager">Work Alcove برای شاتل فایل به دسترسی <b>همه فایل‌ها</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove (شخصی / کاری) نمایش‌داده‌شده در کادر گفتگو فعال کنید.</string>
+    <string name="request_system_alert">Work Alcove برای عملکرد صحیح شاتل فایل به دسترسی <b>نمایش روی برنامه‌های دیگر</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove (شخصی / کاری) نمایش‌داده‌شده در کادر گفتگو فعال کنید. این دسترسی برای اجرای سرویس‌های شاتل فایل در پس‌زمینه استفاده می‌شود.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">همسان‌سازی برنامه‌های غیرسیستمی به پروفایل دیگر در حال حاضر در MIUI ممکن نیست. لطفاً فروشگاه برنامه سیستم خود (مانند <b>فروشگاه Play</b>) را به پروفایل دیگر همسان‌سازی کرده و سپس برنامه‌ها را از آنجا نصب کنید.</string>
+    <string name="continue_anyway">ادامه به هر حال</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d دقیقه</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">وضعیت پروفایل کاری، دسترسی سریع به Work Alcove و اقدام انجماد همه.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">در حال بررسی پروفایل…</string>
+    <string name="widget_work_profile_open_button">باز کردن</string>
+    <string name="widget_work_profile_freeze_button">انجماد</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d انتخاب شد</item>
+        <item quantity="other">%1$d / %2$d انتخاب شد</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">به Work Alcove خوش آمدید</string>
+    <string name="welcome_alcove_intro">یک پروفایل کاری جداگانه در اندروید برای برنامه‌ها و فایل‌های خود راه‌اندازی کنید.</string>
+    <string name="welcome_alcove_setup">راه‌اندازی پروفایل کاری</string>
+    <string name="work_widget_setup_required">نیازمند راه‌اندازی پروفایل کاری</string>
+    <string name="work_widget_paused">پروفایل کاری متوقف شده است</string>
+    <string name="work_widget_app_counts">%1$d فعال · %2$d منجمد</string>
+    <string name="work_widget_auto_freeze_count">فعال · %1$d انجماد خودکار</string>
+    <string name="work_widget_active">پروفایل کاری فعال است</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[معلق] %s</string>
+    <string name="suspend_app">تعلیق (توقف موقت بدون پنهان‌سازی)</string>
+    <string name="unsuspend_app">رفع تعلیق</string>
+    <string name="suspend_success">برنامه \"%s\" معلق شد</string>
+    <string name="unsuspend_success">برنامه \"%s\" از تعلیق خارج شد</string>
+    <string name="open_app_info">اطلاعات برنامه</string>
+    <string name="batch_freeze_selected">انجماد انتخاب‌شده‌ها</string>
+    <string name="batch_unfreeze_selected">رفع انجماد انتخاب‌شده‌ها</string>
+    <string name="batch_uninstall_selected">حذف نصب انتخاب‌شده‌ها</string>
+    <string name="batch_freeze_done">%d برنامه منجمد شد</string>
+    <string name="batch_unfreeze_done">%d برنامه رفع انجماد شد</string>
+    <string name="batch_uninstall_none">هیچ برنامه کاربر قابل حذفی انتخاب نشده است</string>
+    <string name="menu_filter">فیلتر برنامه‌ها</string>
+    <string name="filter_all_apps">همه برنامه‌ها</string>
+    <string name="filter_frozen">منجمد</string>
+    <string name="filter_suspended">معلق</string>
+    <string name="filter_query_all_packages">مشاهده سایر برنامه‌ها (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">دسترسی به همه فایل‌ها (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">حافظه محدودشده (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">همسان‌سازی‌شده</string>
+    <string name="app_badge_work_only">فقط کاری</string>
+    <string name="app_badge_critical">حیاتی</string>
+    <string name="app_badge_query_all">همه برنامه‌ها</string>
+    <string name="app_badge_all_files">همه فایل‌ها</string>
+    <string name="critical_component_warning_title">جزء حیاتی سیستم</string>
+    <string name="critical_component_warning_message">این بسته برای اندروید یا سایر برنامه‌های داخل پروفایل کاری حیاتی است. انجماد یا تعلیق آن می‌تواند باعث ناپایداری شود. به هر حال ادامه می‌دهید؟</string>
+    <string name="critical_component_recovery_title">اجزای حیاتی غیرفعال‌شده</string>
+    <string name="critical_component_recovery_message">اجزای حیاتی سیستم در پروفایل کاری شما منجمد یا معلق هستند: %s. برای جلوگیری از اختلال دوباره فعال شوند؟</string>
+    <string name="critical_component_recovery_action">فعال‌سازی مجدد</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">توقف موقت / ادامه پروفایل کاری</string>
+    <string name="quiet_mode_settings_hint">کلید پروفایل کاری را در تنظیمات اندروید تغییر دهید (اندروید تغییر مستقیم را به لانچر پیش‌فرض محدود کرده است).</string>
+    <string name="send_files_to_work">ارسال فایل به پروفایل کاری</string>
+    <string name="send_files_to_work_success">%d فایل در Work Downloads/Work Alcove کپی شد.</string>
+    <string name="send_files_to_work_partial">%1$d از %2$d فایل در Work Downloads/Work Alcove کپی شد.</string>
+    <string name="install_unknown_apps_required">اگر نصب ناموفق بود، گزینه \"نصب برنامه‌های ناشناس\" را برای Work Alcove در پروفایل کاری مجاز کنید.</string>
+    <string name="app_watcher_channel_name">نگهبان برنامه</string>
+    <string name="app_watcher_notification_title">%s فعال است</string>
+    <string name="app_watcher_notification_desc">برای انجماد یا لغو دسترسی‌های تحت نظارت ضربه بزنید.</string>
+    <string name="app_watcher_revoke_action">لغو دسترسی‌ها</string>
+    <string name="app_watcher_permissions_revoked">دسترسی‌های تحت نظارت لغو شد.</string>
+    <string name="profile_watcher_channel_name">کنترل‌های سریع پروفایل کاری</string>
+    <string name="profile_watcher_notification_desc">دسترسی سریع برای توقف موقت/ادامه یا انجماد برنامه‌های کاری.</string>
+    <string name="profile_watcher_pause_action">توقف پروفایل</string>
+    <string name="profile_watcher_resume_action">ادامه پروفایل</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">دسترسی‌های ضروری</string>
+    <string name="settings_perm_install_unknown">نصب برنامه‌های ناشناس</string>
+    <string name="settings_perm_notifications">اعلان‌ها</string>
+    <string name="settings_perm_hyperos_start_apps">اجرای برنامه‌های دیگر (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">برای پیکربندی دسترسی‌های اجرای پس‌زمینه در دستگاه‌های شیائومی ضربه بزنید.</string>
+    <string name="perm_status_allowed">مجاز</string>
+    <string name="perm_status_needed">غیرمجاز · برای تنظیم ضربه بزنید</string>
+    <string name="settings_image_capture_provider">ارائه‌دهنده ثبت تصویر</string>
+    <string name="settings_image_capture_provider_default">پیش‌فرض سیستم</string>
+    <string name="settings_shortcut_prefix">پیشوند میانبر اجرا</string>
+    <string name="settings_shortcut_prefix_none">هیچ‌کدام</string>
+    <string name="settings_shortcut_prefix_hint">مثلاً کاری &#160;</string>
+    <string name="settings_shortcut_prefix_desc">به ابتدای میانبرهای اجرای سنجاق‌شده اضافه می‌شود (یا هنگام فعال بودن برچسب‌های پویا، فقط در حالت انجماد).</string>
+    <string name="settings_dynamic_shortcut_labels">برچسب‌های پویای میانبر</string>
+    <string name="settings_dynamic_shortcut_labels_desc">پیشوند (پیش‌فرض ❄) را هنگام انجماد به برچسب میانبرهای سنجاق‌شده اضافه می‌کند و پس از رفع انجماد برمی‌دارد.</string>
+    <string name="shortcut_label_dialog_title">نام میانبر</string>
+    <string name="shortcut_label_dialog_message">برچسب پایه این میانبر صفحه اصلی را سفارشی کنید.</string>
+    <string name="settings_security_privacy">امنیت و حریم خصوصی</string>
+    <string name="settings_permission_supervision">نظارت بر دسترسی‌ها</string>
+    <string name="settings_permission_supervision_desc">رد اجباری دسترسی‌های سراسری (تلفن، پیامک، مکان، حافظه) برای برنامه‌های کاری.</string>
+    <string name="perm_supervision_phone_state">وضعیت تلفن و شناسه دستگاه</string>
+    <string name="perm_supervision_read_sms">خواندن پیامک</string>
+    <string name="perm_supervision_location">مکان دستگاه</string>
+    <string name="perm_supervision_storage">حافظه خارجی</string>
+    <string name="perm_supervision_dialog_title">رد کردن: %s</string>
+    <string name="perm_supervision_no_apps">هیچ برنامه کاری این دسترسی را درخواست نمی‌کند.</string>
+    <string name="perm_supervision_load_failed">بارگیری برنامه‌های کاری برای این دسترسی ممکن نشد.</string>
+    <string name="perm_supervision_update_failed">اندروید تغییر وضعیت این دسترسی را رد کرد.</string>
+    <string name="perm_supervision_system_prefix">[سیستم]</string>
+    <string name="perm_supervision_granted_suffix">(داده شده)</string>
+    <string name="perm_supervision_batch_revoke">لغو گروهی (برنامه‌های کاربر)</string>
+    <string name="perm_supervision_batch_revoke_confirm">این دسترسی برای تمام برنامه‌های غیرسیستمی در پروفایل کاری لغو و رد شود؟</string>
+    <string name="perm_supervision_batch_revoked_count">برای %d برنامه کاربر لغو شد.</string>
+    <string name="settings_adb_secure">امن‌سازی ADB (پروفایل کاری)</string>
+    <string name="settings_adb_secure_desc">غیرمجاز کردن قابلیت‌های اشکال‌زدایی ADB در داخل پروفایل کاری.</string>
+    <string name="settings_block_usb_file_transfer">مسدود کردن انتقال فایل USB</string>
+    <string name="settings_block_usb_file_transfer_desc">محدود کردن دسترسی انتقال فایل USB در مواردی که توسط اندروید پشتیبانی شود.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">برای پروفایل‌های کاری استاندارد BYOD در این نسخه از اندروید پشتیبانی نمی‌شود.</string>
+    <string name="settings_security_confirmation">تأیید امنیتی</string>
+    <string name="settings_security_confirmation_desc">درخواست پین، الگو یا احراز هویت بیومتریک دستگاه پیش از غیرفعال کردن محدودیت‌های امنیتی.</string>
+    <string name="security_confirmation_prompt">برای غیرفعال کردن این حفاظت، هویت خود را تأیید کنید.</string>
+    <string name="security_confirmation_failed">احراز هویت لغو شد یا ناموفق بود.</string>
+    <string name="settings_admin_support_message">متن سفارشی \"اقدام مجاز نیست\"</string>
+    <string name="settings_admin_support_message_desc">نمایش راهنمای Work Alcove در کادرهای گفتگوی محدودیت سرپرست فناوری اطلاعات اندروید.</string>
+    <string name="settings_admin_support_message_text">پیام سفارشی گفتگو</string>
+    <string name="admin_support_message_short_default">توسط Work Alcove روی این دستگاه مدیریت می‌شود.</string>
+    <string name="admin_support_message_long_default">این محدودیت توسط Work Alcove پیکربندی شده است. برای تنظیم سیاست‌های پروفایل کاری به Work Alcove ← تنظیمات بروید.</string>
+    <string name="settings_app_watcher">اعلان‌های نگهبان برنامه</string>
+    <string name="settings_app_watcher_desc">هنگام رفع انجماد یک برنامه کاری، اعلان سریعی برای انجماد یا لغو دسترسی‌های تحت نظارت آن نمایش بده.</string>
+    <string name="settings_profile_watcher">اعلان نگهبان پروفایل</string>
+    <string name="settings_profile_watcher_desc">نگه‌داشتن یک اعلان دائمی برای کنترل سریع توقف موقت/ادامه و انجماد گروهی.</string>
+    <string name="settings_profile_lifecycle">چرخه حیات پروفایل کاری</string>
+    <string name="settings_export_backup">خروجی گرفتن از تنظیمات (JSON)</string>
+    <string name="settings_export_backup_desc">ذخیره تنظیمات Work Alcove و فهرست انجماد خودکار در یک فایل JSON.</string>
+    <string name="settings_import_backup">وارد کردن تنظیمات (JSON)</string>
+    <string name="settings_import_backup_desc">بازیابی تنظیمات Work Alcove و فهرست انجماد خودکار از یک فایل پشتیبان JSON.</string>
+    <string name="settings_export_success">تنظیمات صادر شد.</string>
+    <string name="settings_export_failed">صدور تنظیمات ممکن نشد.</string>
+    <string name="settings_import_success">تنظیمات بازیابی شد.</string>
+    <string name="settings_import_failed">خواندن فایل پشتیبان تنظیمات ممکن نشد.</string>
+    <string name="settings_rename_work_profile">تغییر نام پروفایل کاری</string>
+    <string name="rename_work_profile_success">نام پروفایل کاری به‌روزرسانی شد.</string>
+    <string name="settings_repair_work_profile">تعمیر پروفایل کاری</string>
+    <string name="settings_repair_work_profile_desc">اعمال مجدد سیاست‌ها و محدودیت‌های بین‌پروفایلی بدون حذف هیچ برنامه یا داده‌ای.</string>
+    <string name="repair_work_profile_success">سیاست‌های پروفایل کاری دوباره اعمال شد.</string>
+    <string name="repair_work_profile_failed">تعمیر پروفایل کاری ممکن نشد.</string>
+    <string name="settings_destroy_work_profile">نابود کردن پروفایل کاری</string>
+    <string name="settings_destroy_work_profile_desc">حذف دائمی پروفایل کاری و پاک کردن تمام برنامه‌ها و داده‌های داخل آن.</string>
+    <string name="destroy_work_profile_warning">این کار کل پروفایل کاری و تمام برنامه‌ها و داده‌های داخل آن را برای همیشه حذف می‌کند. برنامه‌ها و فایل‌های پروفایل شخصی تحت تأثیر قرار نمی‌گیرند.</string>
+    <string name="destroy_work_profile_confirm_title">آیا مطمئن هستید؟</string>
+    <string name="destroy_work_profile_confirm_message">این عمل قابل بازگشت نیست. نابود کردن پروفایل کاری ادامه یابد؟</string>
+    <string name="destroy_work_profile_action">نابود کردن</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">انجماد و رفع انجماد برنامه‌های کاری</string>
+    <string name="perm_api_freeze_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را منجمد و رفع انجماد کند.</string>
+    <string name="perm_api_launch_label">اجرای برنامه‌های کاری</string>
+    <string name="perm_api_launch_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را رفع انجماد و اجرا کند.</string>
+    <string name="perm_api_suspend_label">تعلیق و رفع تعلیق برنامه‌های کاری</string>
+    <string name="perm_api_suspend_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را موقتاً متوقف یا ادامه دهد.</string>
 </resources>

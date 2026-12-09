@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrar un perfil de trabajo</string>
+    <string name="migration_use_personal">Abre Work Alcove en tu perfil personal para guardar archivos allí.</string>
+    <string name="migration_intro">Usa esta guía para cambiar desde Shelter, Island, Insular u otro administrador. Haz una lista de las aplicaciones de trabajo que quieres reinstalar. Usa la propia exportación o sincronización de cada aplicación antes de eliminar el perfil anterior. Los inicios de sesión y los datos privados de cada aplicación requieren una copia de seguridad o sincronización desde esa aplicación.</string>
+    <string name="migration_checklist">Aplicaciones para reinstalar</string>
+    <string name="migration_export_help">Elige archivos de tu perfil de trabajo anterior si aparecen en el selector. De lo contrario, usa la acción Pasarela de archivos o Compartir de tu administrador anterior para copiarlos primero al perfil personal. Work Alcove guarda y verifica una copia en su almacenamiento personal de aplicación. Mantén Work Alcove instalado hasta que restaures tus archivos.</string>
+    <string name="migration_backup">Hacer copia de seguridad de archivos seleccionados</string>
+    <string name="migration_copying">Copiando y verificando archivos…</string>
+    <string name="migration_verified">Archivos verificados: %1$d</string>
+    <string name="migration_failed">No se pudo verificar: %1$s</string>
+    <string name="migration_no_files">Aún no hay archivos respaldados.</string>
+    <string name="migration_saved_files">Guardados en este teléfono:\n%1$s</string>
+    <string name="migration_remove_help">Conserva el perfil anterior si falta alguna exportación importante. Eliminarlo en los Ajustes de Android borra permanentemente sus aplicaciones locales, cuentas y archivos.</string>
+    <string name="migration_settings">Abrir Ajustes de Android</string>
+    <string name="migration_restore_help">Después de configurar el perfil de trabajo de Work Alcove, reinstala las aplicaciones de tu lista e inicia sesión. Activa Pasarela de archivos y usa Restaurar archivos para elegir una carpeta de trabajo. Vuelve a conectar Google Calendar desde la copia de trabajo de Calendar.</string>
+    <string name="migration_restore">Restaurar archivos</string>
+    <string name="migration_scan_apps">Escanear aplicaciones del perfil de trabajo existente</string>
+    <string name="migration_scan_no_profile">No se encontró ningún perfil de trabajo existente en este dispositivo.</string>
+    <string name="migration_scan_found">Se encontraron %1$d aplicación(es) en el perfil de trabajo existente. Descongela primero cualquier aplicación congelada en tu administrador anterior para incluirlas.</string>
+    <string name="migration_scan_empty">No se encontraron aplicaciones de usuario en el perfil de trabajo existente.</string>
+    <string name="migration_reclone_apps">Volver a clonar aplicaciones escaneadas</string>
+    <string name="migration_reclone_not_ready">Configura primero el perfil de trabajo de Work Alcove antes de volver a clonar aplicaciones.</string>
+    <string name="migration_reclone_none_scanned">Escanea las aplicaciones de tu perfil de trabajo anterior antes de eliminarlo para usar la reclonación en un toque.</string>
+    <string name="migration_reclone_dialog_title">Volver a clonar aplicaciones migradas</string>
+    <string name="migration_reclone_plan_cloneable">Listas para clonar desde Personal: %1$d</string>
+    <string name="migration_reclone_plan_already">Ya están en Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Instalar manualmente desde la tienda o APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Clonar %1$d aplicación(es)</string>
+    <string name="migration_reclone_done">Se clonaron %1$d de %2$d aplicación(es) en Work Alcove.</string>
+    <string name="migration_done">Listo</string>
+</resources>

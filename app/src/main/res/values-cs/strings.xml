@@ -1,113 +1,305 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="first_run_alert_cancel">Nashle</string>
+    <string name="setup_wizard_back">Zpět</string>
+    <string name="setup_wizard_next">Další</string>
+    <string name="first_run_alert_cancel">Zavřít</string>
     <string name="first_run_alert_continue">Pokračovat</string>
     <string name="device_admin_desc">Služba izolace aplikací</string>
+    <string name="payment_stub_description">Zástupná platební služba (NEPOUŽÍVAT)</string>
+
+    <!-- Setup Wizard -->
     <string name="setup_wizard_welcome">Vítejte v Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove je aplikace, která vám pomůže spouštět jiné aplikace v izolovaném profilu. Využívá k tomu funkci <b>Pracovní profil</b> v systému Android.\n\nKlepněte na \"Další\" a my vám poskytneme další informace o Work Alcove a provedeme vás procesem nastavení.\n\nDoporučujeme si pečlivě přečíst všechny následující stránky.</string>
     <string name="setup_wizard_permissions">Pár slov o oprávněních</string>
-    <string name="setup_wizard_welcome_text">Work Alcove je aplikace, která pomáhá spouštět aplikace v izolovaném profilu. Dělá to za použití <b>Pracovního profilu</b>, který je součástí Androidu.
-\n
-\n
-\nKlikni na \"Další\" a my ti poskytneme další informace o Work Alcove a provedeme tě procesem jeho nastavení.
-\n
-\nDoporučujeme, aby jsi si následující stránky pečlivě přečetl.</string>
-    <string name="setup_wizard_failed_text">Je nám líto, že pro Vás nemůžeme Work Alcove nastavit.
-\n
-\nPakliže máte již nastavený Pracovní profil, buď z předchozí instalace Work Alcove, nebo jiné aplikace, budete jej muset odstranit v Nastavení -&gt; Účty předtím, než bude Work Alcove moci pokračovat.
-\n
-\nJinak, pokud jste nezrušili nastavení ručně, pak důvodem chyby je obvykle těžce upravený systém nebo rozpor mezi Work Alcove a jinými správci Pracovního profilu. Bohužel, zde není nic, co s tím můžeme udělat.
-\n
-\nKlikněte na \"Další\" pro ukončení.</string>
-    <string name="setup_wizard_permissions_text">Ve výchozím stavu se Vás Work Alcove neptá na žádná individuální oprávnění. Nicméně, pokud budete pokračovat procesem nastavení, Work Alcove se pokusí nastavit Pracovní profil a proto se stane jeho <b>správcem</b>.
-\n
-\nTímto bude Work Alcove udělen rozsáhlý seznam oprávnění v rámci tohoto profilu srovnatelný s profilem správce zařízení, i když omezený na tento profil. Bytí správcem profilu je nutné k většině funkcí Work Alcove.
-\n
-\nNěkteré pokročilé funcke Work Alcove můžou vyžadovat více oprávnění <b>mimo</b> Pracovní profil. Když budou potřeba, Work Alcove se na tato oprávnění zeptá samostatně, jakmile povolíte odpovídající funkce.</string>
+    <string name="setup_wizard_permissions_text">Work Alcove se stane <b>správcem profilu</b> pro pracovní profil, který vytvoří. Tím získá kontrolu uvnitř pracovního profilu, aniž by ovlivnil váš osobní profil.\n\nVolitelné funkce, jako je Výměna souborů nebo Přeskočit aplikace na popředí, vyžadují další oprávnění až ve chvíli, kdy je zapnete.</string>
     <string name="setup_wizard_compatibility">Kompatibilita</string>
-    <string name="fragment_profile_work">Work Alcove</string>
-    <string name="setup_wizard_ready">Připraven?</string>
-    <string name="setup_wizard_ready_text">Nyní jsme připraveni pro Vás nastavit Work Alcove. Nejdříve se prosím ujistěte, že Vaše zařízení <b>není</b> v režimu Nerušit, protože budete muset později <b>kliknout na oznámení</b> k dokonční nastavení.
-\n
-\nPokud jste připraveni, klikněte na \"Další\" pro zahájení procesu nastavení.</string>
-    <string name="unfreeze_and_launch">Rozmrazit a spustit</string>
-    <string name="auto_freeze">Automatické zamrznutí</string>
-    <string name="allow_cross_profile_widgets">Povolit widgety v hlavním profilu</string>
-    <string name="setup_wizard_action_required">Je vyžadována akce</string>
-    <string name="notifications_important">Důležité pro Work Alcove</string>
-    <string name="allow_cross_profile_interaction">Povolit interakci napříč profily</string>
-    <string name="create_freeze_all_shortcut">Vytvořit zkratku Dávkové zmrazení</string>
-    <string name="settings_interaction">Interakce</string>
-    <string name="settings_services">Služby</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove je vyvíjen a testován na AOSP Android zařízeních. To zahrnuje AOSP (Android Open Source Project), Google Android (na Pixelech), a <b>mnoho na AOSP založených open-source operačních systémech (ROM)</b> jako je LineageOS. Pokud Váš telefon běží na jednom z těchto Android derivátů zmíněných výše, pak gratuluji! Work Alcove bude na Vašem zařízení fungovat správně.
-\n
-\nNěkteří výrobci zařízení přichází s velice invazivními úpravami základního kódu Androidu, vedoucí k problémům, nekompatibilitě a neočekávanému chování. Některé vlastní ROM mohou také zavádět kompatibilitu narušující úpravy, ale většinou jsou to vzácnější případy ve srovnání s nekompatibilitami vytvořenými výrobci telefonů.
-\n
-\nWork Alcove je pouze rozhraní pro Pracovní profil, jenž je funkcí poskytovanou operačním systémem. Pokud je tato funkce poskytovaná systémem rozbitá nebo nestandardní, <b>Work Alcove nebude moci vyřešit takový problém sám</b>. Pokud nyní používáte výrobcem upravenou verzi Androidu, o které se ví, že v ní nefungují Pracovní profily, <b>byli jste upozorněni</b>. Pokud i tak budete pokračovat, neexistuje garance, že Work Alcove se bude za těchto okolností chovat správně.</string>
-    <string name="show_all_warning">Manipulace se skrytými aplikacemi může způsobit pády a všechny druhy neočekávaného chování. Nicméně, tato funkce může být užitečná, pokud výrobcem upravená ROM nenabízí všechny systémové aplikace v pracovním profilu ve výchozím stavu. Pokračujete sami na sebe.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Pokud je povoleno, budete moci prohlížet / zobrazovat / vybírat / kopírovat mezi Work Alcove a hlavním profilem a naopak, POUZE skrze rozhraní Dokumentů (nazýváno Soubory nebo dokumenty ve vašem spouštěči) nebo aplikace s podporou rozhraní Dokumentů (získají pouze dočasný přístup k souborům v rozhraní Dokumentů), stále při zachování izolace souborového systému.</string>
-    <string name="settings_bug_report">Hlášení chyb / Sledování problémů</string>
-    <string name="batch_operation">Hromadná akce</string>
-    <string name="clone_to_main_profile">Naklonovat do hlavního profilu</string>
-    <string name="clone_to_work_profile">Naklonovat do Work Alcove (Pracovního profilu)</string>
-    <string name="freeze_app">Zmrazit</string>
-    <string name="payment_stub_description">Údaj o platební službě (NEPOUŽÍVAT)</string>
-    <string name="setup_wizard_please_wait">Prosím čekejte…</string>
-    <string name="setup_wizard_please_wait_text">Snažíme se zapnout Pracovní profil a nastavit Work Alcove.</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove spoléhá na vestavěná rozhraní API pro pracovní profil v Androidu. Nejlépe funguje na AOSP, Pixelu a standardních vlastních ROM; silně upravené ROM od výrobců mohou chování pracovního profilu omezit nebo narušit.\n\nChcete-li Work Alcove později odinstalovat, nejprve odeberte pracovní profil v Nastavení Androidu (nebo v Nastavení → Zničit pracovní profil).</string>
+    <string name="setup_wizard_ready">Nastavit pracovní profil</string>
+    <string name="setup_help">Nápověda k nastavení</string>
+    <string name="help_title">Nápověda</string>
+    <string name="help_topics">Všechna témata</string>
+    <string name="help_work_apps_title">Klonování aplikací</string>
+    <string name="help_work_apps_text">Na kartě <b>Hlavní</b> klepněte na aplikaci a vyberte <b>Naklonovat do pracovního profilu</b>. Pracovní kopii otevřete z karty <b>Pracovní profil</b> nebo podle ikony kufříku ve spouštěči.\n\nPracovní kopie má vlastní data aplikací i přihlášení. Nastavte ji s účtem, který chcete v tomto profilu používat.</string>
+    <string name="help_freezing_title">Zmrazení a pozastavení aplikací</string>
+    <string name="help_freezing_text"><b>Zmrazit</b> skryje pracovní aplikaci a zcela zablokuje její aktivitu na pozadí při zachování dat. Chcete-li ji znovu použít, vyberte <b>Rozmrazit</b> nebo <b>Rozmrazit a spustit</b>.\n\n<b>Pozastavit</b> pozastaví pracovní aplikaci a ztiší oznámení, přičemž její ikona zůstane viditelná (zašedlá).\n\n<b>Automatické zmrazení</b> zmrazí označené aplikace po uzamčení obrazovky, pokud byly otevřeny z Work Alcove nebo ze zástupce <b>Rozmrazit a spustit</b>. Zapněte v Nastavení funkci <b>Sledování aplikací</b> pro rychlé oznámení umožňující zmrazit aktivní aplikaci nebo odebrat její sledovaná oprávnění.</string>
+    <string name="help_files_title">Soubory mezi profily</string>
+    <string name="help_files_text"><b>Odeslat soubory do pracovního profilu</b> (v nabídce) zkopíruje vybrané osobní soubory do pracovní složky <b>Downloads/Work Alcove</b> bez nutnosti zvláštních oprávnění.\n\n<b>Výběr souborů</b> (v Nastavení) umožní aplikacím otevírat jednotlivé soubory, které vyberete z druhého profilu.\n\n<b>Výměna souborů</b> (v Nastavení) umožňuje procházet a kopírovat soubory oběma směry v aplikaci Soubory Androidu poté, co udělíte oprávnění k úložišti a překrytí oběma kopiím Work Alcove.</string>
+    <string name="help_privacy_title">Soukromí a zabezpečení</string>
+    <string name="help_privacy_text"><b>Dohled nad oprávněními</b> umožňuje vynuceně odepřít globální oprávnění (Telefon, SMS, Poloha, Úložiště) pracovním aplikacím nebo je hromadně odebrat všem uživatelským aplikacím.\n\n<b>Zabezpečení ADB</b> a <b>Blokovat přenos souborů přes USB</b> omezují ladění a přístup přes USB tam, kde jsou podporovány, a <b>Bezpečnostní ověření</b> vyžaduje PIN nebo biometrii zařízení před vypnutím ochran.\n\nPomocí <b>Filtrovat aplikace</b> v nabídce zobrazíte, které aplikace požadují <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> nebo používají Scoped Storage.</string>
+    <string name="help_calendar_title">Osobní kalendáře</string>
+    <string name="help_calendar_text">Chcete-li v pracovní kopii Kalendáře Google vidět osobní kalendáře, nainstalujte Kalendář do obou profilů. Na kartě <b>Pracovní profil</b> v Work Alcove klepněte na Kalendář a povolte <b>Povolit požadavky propojených aplikací</b>.\n\nOtevřete Kalendář s ikonou kufříku a přejděte do <b>Nastavení → Osobní kalendáře</b>. Vyberte <b>Propojit tyto aplikace</b> a postupujte podle pokynů Androidu. Tato možnost závisí na aplikaci Kalendář a vašem účtu.</string>
+    <string name="setup_wizard_ready_text">Po klepnutí na \"Další\" vás Android vyzve k nastavení pracovního profilu.\n\nPokud Android během nastavení zmíní <b>správce IT</b>, myslí tím Work Alcove. Vy rozhodujete, jak profil používat, a Work Alcove jej spravuje vaším jménem.</string>
+    <string name="setup_wizard_please_wait">Čekejte prosím…</string>
+    <string name="setup_wizard_please_wait_text">Pokoušíme se inicializovat pracovní profil a nastavit Work Alcove ve vašem zařízení.</string>
     <string name="setup_wizard_failed">Nastavení selhalo</string>
-    <string name="install_app_to_profile">Nainstalovat APK do Work Alcove</string>
-    <string name="setup_wizard_action_required_text">Nyní byste měli dostat oznámení od Work Alcove. <b>Klikněte na něj</b> k dokončení procesu nastavení.
-\n
-\nPokud žádné oznámení nevidíte, ujistěte se, že na Vašem zařízení není zapnutý režim Nerušit a zkuste stáhnou centrum oznámení.
-\n
-\nPokud chcete resetovat Work Alcove a začít od začátku, můžete odstranit data Work Alcove v Nastavení.</string>
-    <string name="service_desc">Work Alcove právě běží …</string>
+    <string name="setup_wizard_failed_text">Work Alcove se nepodařilo nastavit.\n\nPokud již toto zařízení má pracovní profil z Work Alcove nebo jiné správcovské aplikace, nejprve jej odeberte v Nastavení a zkuste to znovu. Na vlastních ROM může nastavení selhat také tehdy, když chybí držitel systémové role pro provisioning nebo související součásti nastavení. Klepnutím na Kopírovat podrobnosti shromáždíte informace o zařízení a obsluze provisioningu. Při hlášení problému je přiložte spolu s logcatem provisioningu, pokud je k dispozici.\n\nKlepnutím na OK ukončete.</string>
+    <string name="setup_copy_diagnostics">Kopírovat podrobnosti</string>
+    <string name="setup_diagnostics_copied">Podrobnosti provisioningu zkopírovány.</string>
+    <string name="setup_wizard_action_required">Vyžadována akce</string>
+    <string name="setup_wizard_action_required_text">Nyní byste měli vidět oznámení od Work Alcove. <b>Klepněte na toto oznámení</b> pro dokončení procesu nastavení.\n\nPokud oznámení nevidíte, ujistěte se, že zařízení není v režimu Nerušit, a zkuste stáhnout panel oznámení.\n\nChcete-li Work Alcove resetovat a začít znovu, můžete vymazat data aplikace Work Alcove v Nastavení.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Důležité pro Work Alcove</string>
     <string name="service_title">Služba Work Alcove</string>
-    <string name="service_auto_freeze_title">Automatické zmrazení je pozdrženo</string>
-    <string name="service_auto_freeze_desc">Work Alcove automaticky zamrazí aplikace spuštěné z \"Rozmrazit &amp; Spustit\" při dalším zamčení obrazovky.</string>
-    <string name="service_auto_freeze_now">Ihned zmrazit</string>
+    <string name="service_desc">Work Alcove právě běží &#8230;</string>
+    <string name="service_auto_freeze_title">Čeká se na automatické zmrazení</string>
+    <string name="service_auto_freeze_desc">Vybrané aplikace jsou ve frontě ke zmrazení po vypnutí obrazovky.</string>
+    <string name="service_auto_freeze_now">Zmrazit nyní</string>
     <string name="app_installing">Instaluji…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">Hlavní</string>
+    <string name="fragment_profile_work">Pracovní profil</string>
+    <string name="list_item_disabled">[Zamraženo] %s</string>
+    <string name="batch_operation">Hromadná operace</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Naklonovat do pracovního profilu</string>
+    <string name="clone_to_main_profile">Naklonovat do hlavního profilu</string>
     <string name="uninstall_app">Odinstalovat</string>
+    <string name="freeze_app">Zmrazit</string>
+    <string name="freeze_app_action">Zmrazit (skrýt a zastavit)</string>
     <string name="unfreeze_app">Rozmrazit</string>
     <string name="launch">Spustit</string>
-    <string name="create_unfreeze_shortcut">Vytvořit zkratku Rozmrazit a/nebo spustit</string>
+    <string name="create_unfreeze_shortcut">Vytvořit zástupce Rozmrazit a/nebo spustit</string>
+    <string name="unfreeze_and_launch">Rozmrazit a spustit</string>
+    <string name="auto_freeze">Automatické zmrazení</string>
+    <string name="allow_cross_profile_widgets">Povolit widgety v hlavním profilu</string>
+    <string name="allow_cross_profile_interaction">Povolit požadavky propojených aplikací</string>
+    <string name="manage_app_restrictions">Spravovat omezení aplikace</string>
+
+    <!-- Action Bar Options Menu -->
     <string name="search">Hledat</string>
-    <string name="freeze_all">Dávkové zmrazení</string>
-    <string name="list_item_disabled">[Zamraženo] %s</string>
+    <string name="freeze_all">Hromadné zmrazení</string>
+    <string name="create_freeze_all_shortcut">Vytvořit zástupce hromadného zmrazení</string>
     <string name="freeze_all_shortcut">Zmrazit</string>
+    <string name="install_app_to_profile">Nainstalovat APK do pracovního profilu</string>
     <string name="install_app_to_profile_success">Instalace aplikace v pracovním profilu dokončena.</string>
     <string name="show_all">Zobrazit všechny aplikace</string>
+    <string name="show_all_warning">Manipulace s aplikacemi skrytými ze seznamu může způsobit pády a nejrůznější neočekávané chování. Tato funkce však může být užitečná, pokud vadné ROM upravené výrobci ve výchozím nastavení nepovolí všechny potřebné systémové aplikace v pracovním profilu. Pokud budete pokračovat, činíte tak na vlastní riziko.</string>
     <string name="documents_ui">Otevřít rozhraní Dokumentů</string>
-    <string name="settings_block_contacts_searching_desc">Zamítnout přístup z hlavního profilu ke kontaktům uvnitř pracovního profilu.</string>
-    <string name="settings_payment_stub">Účtenka platební služby</string>
+
+    <!-- Settings Options -->
     <string name="settings">Nastavení</string>
-    <string name="settings_payment_stub_desc">Povolte v hlavním profilu falešnou platební službu NFC, aby byla v části Nastavení - NFC povolena. Tato možnost vám umožní vybrat platební aplikaci v pracovním profilu. Tím se obejde chyba systému Android, která znemožňuje výběr platební aplikace uvnitř pracovního profilu, pokud v hlavním profilu není žádná dostupná.</string>
-    <string name="settings_auto_freeze_service">Služba automatického zmrazení</string>
-    <string name="settings_auto_freeze_delay">Prodleva automatického zamrznutí</string>
-    <string name="settings_translate">Překlad</string>
-    <string name="provision_finished">Nastavení Work Alcove je kompletní. Nyní se Work Alcove restartuje. Pokud se nespustí automaticky, budete jej muset znova spustit z Vašeho spouštěče.</string>
-    <string name="work_mode_disabled">Vypadá to, že jste vypnuli Pracovní režim během zapínání Work Alcove. Pokud jste ho nyní povolili, prosím restartujte Work Alcove.</string>
-    <string name="clone_success">Aplikace \"%s\" úspěšně naklonována</string>
-    <string name="settings_auto_freeze_service_desc">Pokud je obrazovka uzamčena, automaticky zamrazit aplikace spuštěné ze zkratky \"Rozmrazit a Spustit\".</string>
+    <string name="settings_interaction">Interakce</string>
     <string name="settings_cross_profile_file_chooser">Výměna souborů</string>
-    <string name="uninstall_success">Aplikace \"%s\" úspěšně odinstalována</string>
-    <string name="uninstall_fail_system_app">Nelze odinstalovat systémové aplikace v profilu, který Work Alcove nemá pod kontrolou.</string>
-    <string name="unsupported_launcher">Není možné přidat zkratku na Váš spuštěč. Prosím kontaktuje vývojáře pro další informace.</string>
-    <string name="freeze_all_success">Všechny aplikace na seznamu \"Automatického zamrznutí\" byly úspěšně zamrazeny.</string>
-    <string name="settings_block_contacts_searching">Zamezit hledání kontaktů</string>
-    <string name="launch_app_fail">Není možné spustit aplikaci %s, protože nemá GUI.</string>
-    <string name="request_system_alert">Work Alcove potřebuje oprávnění <b>Zobrazit přes ostatní aplikace</b> pro správnou funkčnost Výměny souborů. Prosím, povolte jej pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu poté, co stisknete \"Ok\". Toto oprávnění je využito pro spuštění služeb Výměny souborů na pozadí.</string>
+    <string name="settings_cross_profile_file_chooser_desc">Procházejte a kopírujte soubory mezi profily v aplikaci Soubory Androidu.</string>
+    <string name="file_shuttle_setup_title">Nastavit Výměnu souborů</string>
+    <string name="file_shuttle_setup_help">Udělte obě oprávnění pro Work Alcove i jeho kopii s ikonou kufříku. Po každé změně se vraťte sem.</string>
+    <string name="file_shuttle_setup_files">Přístup ke všem souborům</string>
+    <string name="file_shuttle_setup_overlay">Zobrazit přes ostatní aplikace</string>
+    <string name="file_shuttle_setup_files_settings">Spravovat přístup ke všem souborům</string>
+    <string name="file_shuttle_setup_overlay_settings">Spravovat zobrazení přes ostatní aplikace</string>
+    <string name="file_shuttle_setup_profile_status">Osobní · %1$s\nPracovní · %2$s</string>
+    <string name="file_shuttle_setup_granted">Uděleno</string>
+    <string name="file_shuttle_setup_needed">Vyžadováno</string>
+    <string name="file_shuttle_setup_unavailable">Nedostupné</string>
+    <string name="file_shuttle_setup_settings_unavailable">Toto oprávnění se nepodařilo otevřít v Nastavení Androidu.</string>
+    <string name="settings_cross_profile_picker">Výběr souborů</string>
+    <string name="settings_cross_profile_picker_desc">Umožní aplikacím otevírat jednotlivé soubory, které vyberete z druhého profilu.</string>
+    <string name="managed_restrictions_title">Spravovaná omezení: %1$s</string>
+    <string name="managed_restrictions_none">Tato aplikace nezveřejňuje upravitelná spravovaná omezení.</string>
+    <string name="managed_restrictions_unsupported">Toto omezení používá vnořený formát, který Work Alcove zatím neumí upravovat.</string>
+    <string name="managed_restrictions_saved">Spravovaná omezení aplikace uložena.</string>
+    <string name="managed_restrictions_save_failed">Tato omezení aplikace se nepodařilo uložit.</string>
+    <string name="managed_restrictions_load_failed">Spravovaná omezení pro tuto aplikaci se nepodařilo načíst.</string>
+    <string name="managed_restrictions_enabled">Zapnuto</string>
+    <string name="managed_restrictions_disabled">Vypnuto</string>
+    <string name="settings_block_contacts_searching">Blokovat vyhledávání kontaktů</string>
+    <string name="settings_block_contacts_searching_desc">Odepřít přístup z hlavního profilu ke kontaktům uvnitř pracovního profilu.</string>
+    <string name="settings_payment_stub">Zástupná platební služba</string>
+    <string name="settings_payment_stub_desc">Povolí v hlavním profilu falešnou platební službu NFC, aby se v Nastavení – NFC zpřístupnila možnost \"bezkontaktní platby\" a umožnila vám vybrat platební aplikaci v pracovním profilu. Tím se obejde chyba systému Android, která znemožňuje výběr platební aplikace v pracovním profilu, pokud není žádná dostupná v hlavním profilu.</string>
+    <string name="settings_services">Služby</string>
+    <string name="settings_auto_freeze_service">Služba automatického zmrazení</string>
+    <string name="settings_auto_freeze_service_desc">Po vypnutí obrazovky zmrazí aplikace označené pro automatické zmrazení, které jste otevřeli z Work Alcove nebo ze zástupce Rozmrazit a spustit.</string>
+    <string name="settings_auto_freeze_delay">Prodleva automatického zmrazení</string>
     <string name="settings_dont_freeze_foreground">Přeskočit aplikace na popředí</string>
-    <string name="settings_dont_freeze_foreground_desc">NEZAMRAZIT aplikace na popředí (s viditelnou aktivitou) když zamknete obrazovku. Toto může být užitečné pro aplikace jako jsou přehrávače hudby, ale budete je muset poté zamrazit prostřednictvím zkratky \"Hromadné zamrznutí\".</string>
+    <string name="settings_dont_freeze_foreground_desc">NEZMRAZOVAT aplikace na popředí (s viditelnou aktivitou), když zamknete obrazovku. To může být užitečné pro aplikace, jako jsou hudební přehrávače, ale poté je budete muset zmrazit ručně pomocí \"Zástupce hromadného zmrazení\".</string>
     <string name="settings_about">O aplikaci</string>
     <string name="settings_version">Verze</string>
     <string name="settings_source_code">Zdrojový kód</string>
-    <string name="continue_anyway">Přesto pokračovat</string>
+    <string name="settings_translate">Přeložit</string>
+    <string name="settings_bug_report">Hlášení chyb / Sledování problémů</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Nastavení Work Alcove je dokončeno. Work Alcove se nyní restartuje. Pokud se nespustí automaticky, můžete jej spustit znovu ze svého spouštěče.</string>
     <string name="work_profile_not_found">Pracovní profil nenalezen. Restartujte prosím aplikaci pro opětovné nastavení profilu.</string>
+    <string name="work_mode_disabled">Vypadá to, že jste při spouštění Work Alcove vypnuli pracovní režim. Pokud jste jej již zapnuli, spusťte Work Alcove znovu.</string>
+    <string name="work_profile_connection_failed">Work Alcove se nemohl připojit k pracovnímu profilu. Pokud jsou pracovní aplikace pozastaveny, zapněte je a zkuste to znovu.</string>
+    <string name="work_profile_connection_retry">Zkusit znovu</string>
+    <string name="clone_success">Aplikace \"%s\" úspěšně naklonována</string>
+    <string name="uninstall_success">Aplikace \"%s\" úspěšně odinstalována</string>
+    <string name="freeze_success">Aplikace \"%s\" úspěšně zmrazena</string>
     <string name="unfreeze_success">Aplikace \"%s\" úspěšně rozmrazena</string>
-    <string name="freeze_success">Aplikace \"%s\" úspěšně zamrazena</string>
-    <string name="clone_fail_system_app">Není možné naklonovat systémovou aplikaci, protože Work Alcove nad ní nemá kontrolu.</string>
-    <string name="request_usage_stats">Work Alcove potřebuje oprávnění <b>Statistiky využití</b> pro provedení této akce. Prosím povolte oprávnění pro <b>OBĚ DVĚ</b> aplikace Work Alcove zobrazené v dialogu poté, co stisnete \"Ok\". Pokud tak neučiníte, tato funkce nebude fungovat správně.</string>
-    <string name="request_storage_manager">Work Alcove potřebuje přístup ke <b>všem souborům</b> pro funkci Výměny souborů. Prosím, udělte oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu poté, co stisknete \"Ok\".</string>
-    <string name="miui_cannot_clone">Klonování nesystémových aplikací do jiného profilu není v tuto chvíli v MIUI k dispozici. Prosím, naklonujte systémový obchod s aplikacemi (např. <b>Obchod Play</b>) do druhého profilu a aplikace instalujte z něj.</string>
+    <string name="clone_fail_system_app">Nelze naklonovat systémové aplikace do profilu, nad kterým nemá Work Alcove kontrolu.</string>
+    <string name="uninstall_fail_system_app">Nelze odinstalovat systémové aplikace v profilu, nad kterým nemá Work Alcove kontrolu.</string>
+    <string name="app_operation_cancelled">Operace aplikace byla zrušena nebo ji nebylo možné spustit. Zkuste to prosím znovu.</string>
+    <string name="unsupported_launcher">Nelze přidat zástupce do vašeho spouštěče. Pro více informací prosím kontaktujte vývojáře.</string>
+    <string name="freeze_all_success">Všechny aplikace v seznamu \"Automatické zmrazení\" byly úspěšně zmrazeny.</string>
+    <string name="request_usage_stats">Work Alcove k tomu potřebuje oprávnění <b>Statistiky využití</b>. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\". Pokud tak neučiníte, nebude tato funkce fungovat správně.</string>
+    <string name="launch_app_fail">Nelze spustit aplikaci %s, protože nemá grafické rozhraní.</string>
+    <string name="request_storage_manager">Work Alcove potřebuje pro Výměnu souborů přístup ke <b>všem souborům</b>. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\".</string>
+    <string name="request_system_alert">Work Alcove potřebuje oprávnění <b>Zobrazit přes ostatní aplikace</b>, aby Výměna souborů fungovala správně. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\". Toto oprávnění se používá ke spouštění služeb Výměny souborů na pozadí.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Klonování nesystémových aplikací do jiného profilu není v MIUI momentálně možné. Naklonujte prosím systémový obchod s aplikacemi (např. <b>Obchod Play</b>) do druhého profilu a instalujte aplikace odtud.</string>
+    <string name="continue_anyway">Přesto pokračovat</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d min</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Stav pracovního profilu, rychlý přístup k Work Alcove a akce Zmrazit vše.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Kontrola profilu…</string>
+    <string name="widget_work_profile_open_button">Otevřít</string>
+    <string name="widget_work_profile_freeze_button">Zmrazit</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d vybráno</item>
+        <item quantity="few">%1$d / %2$d vybráno</item>
+        <item quantity="many">%1$d / %2$d vybráno</item>
+        <item quantity="other">%1$d / %2$d vybráno</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Vítejte v Work Alcove</string>
+    <string name="welcome_alcove_intro">Nastavte si samostatný pracovní profil Androidu pro své aplikace a soubory.</string>
+    <string name="welcome_alcove_setup">Nastavit pracovní profil</string>
+    <string name="work_widget_setup_required">Je vyžadováno nastavení pracovního profilu</string>
+    <string name="work_widget_paused">Pracovní profil pozastaven</string>
+    <string name="work_widget_app_counts">%1$d aktivních · %2$d zmrazených</string>
+    <string name="work_widget_auto_freeze_count">Aktivní · %1$d automaticky zmrazeno</string>
+    <string name="work_widget_active">Pracovní profil aktivní</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Pozastaveno] %s</string>
+    <string name="suspend_app">Pozastavit (pozastavit bez skrytí)</string>
+    <string name="unsuspend_app">Zrušit pozastavení</string>
+    <string name="suspend_success">Aplikace \"%s\" pozastavena</string>
+    <string name="unsuspend_success">Pozastavení aplikace \"%s\" zrušeno</string>
+    <string name="open_app_info">Informace o aplikaci</string>
+    <string name="batch_freeze_selected">Zmrazit vybrané</string>
+    <string name="batch_unfreeze_selected">Rozmrazit vybrané</string>
+    <string name="batch_uninstall_selected">Odinstalovat vybrané</string>
+    <string name="batch_freeze_done">Zmrazeno aplikací: %d</string>
+    <string name="batch_unfreeze_done">Rozmrazeno aplikací: %d</string>
+    <string name="batch_uninstall_none">Nejsou vybrány žádné odstranitelné uživatelské aplikace</string>
+    <string name="menu_filter">Filtrovat aplikace</string>
+    <string name="filter_all_apps">Všechny aplikace</string>
+    <string name="filter_frozen">Zmrazené</string>
+    <string name="filter_suspended">Pozastavené</string>
+    <string name="filter_query_all_packages">Vidí ostatní aplikace (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Přístup ke všem souborům (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Naklonováno</string>
+    <string name="app_badge_work_only">Pouze pracovní</string>
+    <string name="app_badge_critical">Kritická</string>
+    <string name="app_badge_query_all">Všechny aplikace</string>
+    <string name="app_badge_all_files">Všechny soubory</string>
+    <string name="critical_component_warning_title">Kritická součást systému</string>
+    <string name="critical_component_warning_message">Tento balíček je kritický pro Android nebo pro jiné aplikace v pracovním profilu. Jeho zmrazení nebo pozastavení může způsobit nestabilitu. Přesto pokračovat?</string>
+    <string name="critical_component_recovery_title">Zakázané kritické součásti</string>
+    <string name="critical_component_recovery_message">Kritické součásti systému jsou v pracovním profilu zmrazené nebo pozastavené: %s. Znovu je povolit, aby nedošlo k poruchám?</string>
+    <string name="critical_component_recovery_action">Znovu povolit</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Pozastavit / obnovit pracovní profil</string>
+    <string name="quiet_mode_settings_hint">Přepněte přepínač pracovního profilu v Nastavení Androidu (Android omezuje přímé přepínání pouze na výchozí spouštěč).</string>
+    <string name="send_files_to_work">Odeslat soubory do pracovního profilu</string>
+    <string name="send_files_to_work_success">Zkopírováno souborů (%d) do pracovní složky Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">Zkopírováno %1$d z %2$d souborů do pracovní složky Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Pokud instalace selže, povolte pro Work Alcove v pracovním profilu možnost \"Instalovat neznámé aplikace\".</string>
+    <string name="app_watcher_channel_name">Sledování aplikací</string>
+    <string name="app_watcher_notification_title">%s je aktivní</string>
+    <string name="app_watcher_notification_desc">Klepnutím zmrazíte nebo odeberete sledovaná oprávnění.</string>
+    <string name="app_watcher_revoke_action">Odebrat oprávnění</string>
+    <string name="app_watcher_permissions_revoked">Sledovaná oprávnění odebrána.</string>
+    <string name="profile_watcher_channel_name">Rychlé ovládání pracovního profilu</string>
+    <string name="profile_watcher_notification_desc">Rychlý přístup k pozastavení/obnovení nebo zmrazení pracovních aplikací.</string>
+    <string name="profile_watcher_pause_action">Pozastavit profil</string>
+    <string name="profile_watcher_resume_action">Obnovit profil</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Nezbytná oprávnění</string>
+    <string name="settings_perm_install_unknown">Instalovat neznámé aplikace</string>
+    <string name="settings_perm_notifications">Oznámení</string>
+    <string name="settings_perm_hyperos_start_apps">Spouštět jiné aplikace (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Klepnutím nastavíte oprávnění ke spouštění na pozadí na zařízeních Xiaomi.</string>
+    <string name="perm_status_allowed">Povoleno</string>
+    <string name="perm_status_needed">Nepovoleno · Klepnutím nastavíte</string>
+    <string name="settings_image_capture_provider">Poskytovatel snímání obrazu</string>
+    <string name="settings_image_capture_provider_default">Výchozí nastavení systému</string>
+    <string name="settings_shortcut_prefix">Předpona zástupce spuštění</string>
+    <string name="settings_shortcut_prefix_none">Žádná</string>
+    <string name="settings_shortcut_prefix_hint">např. Práce &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Přidá se před připnuté zástupce spuštění (nebo pouze když jsou zmrazení, pokud je zapnuta možnost Dynamické popisky zástupců).</string>
+    <string name="settings_dynamic_shortcut_labels">Dynamické popisky zástupců</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Přidá předponu (výchozí ❄) k popiskům připnutých zástupců, když jsou zmrazení, a odebere ji po rozmrazení.</string>
+    <string name="shortcut_label_dialog_title">Název zástupce</string>
+    <string name="shortcut_label_dialog_message">Upravte základní popisek tohoto zástupce na domovské obrazovce.</string>
+    <string name="settings_security_privacy">Zabezpečení a soukromí</string>
+    <string name="settings_permission_supervision">Dohled nad oprávněními</string>
+    <string name="settings_permission_supervision_desc">Vynuceně odepřít globální oprávnění (Telefon, SMS, Poloha, Úložiště) pracovním aplikacím.</string>
+    <string name="perm_supervision_phone_state">Stav telefonu a identita zařízení</string>
+    <string name="perm_supervision_read_sms">Čtení SMS</string>
+    <string name="perm_supervision_location">Poloha zařízení</string>
+    <string name="perm_supervision_storage">Externí úložiště</string>
+    <string name="perm_supervision_dialog_title">Odepřít: %s</string>
+    <string name="perm_supervision_no_apps">Toto oprávnění nepožadují žádné pracovní aplikace.</string>
+    <string name="perm_supervision_load_failed">Nepodařilo se načíst pracovní aplikace pro toto oprávnění.</string>
+    <string name="perm_supervision_update_failed">Android odmítl změnu stavu tohoto oprávnění.</string>
+    <string name="perm_supervision_system_prefix">[Systém]</string>
+    <string name="perm_supervision_granted_suffix">(uděleno)</string>
+    <string name="perm_supervision_batch_revoke">Hromadně odebrat (uživatelské aplikace)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Odebrat a odepřít toto oprávnění pro všechny nesystémové aplikace v pracovním profilu?</string>
+    <string name="perm_supervision_batch_revoked_count">Odebráno pro %d uživatelských aplikací.</string>
+    <string name="settings_adb_secure">Zabezpečení ADB (pracovní profil)</string>
+    <string name="settings_adb_secure_desc">Zakázat funkce ladění ADB uvnitř pracovního profilu.</string>
+    <string name="settings_block_usb_file_transfer">Blokovat přenos souborů přes USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Omezit přístup k přenosu souborů přes USB tam, kde to Android podporuje.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Není podporováno pro standardní pracovní profily BYOD v této verzi Androidu.</string>
+    <string name="settings_security_confirmation">Bezpečnostní ověření</string>
+    <string name="settings_security_confirmation_desc">Před vypnutím bezpečnostních omezení vyžadovat PIN, gesto nebo biometrické ověření zařízení.</string>
+    <string name="security_confirmation_prompt">Potvrďte svou totožnost, chcete-li tuto ochranu vypnout.</string>
+    <string name="security_confirmation_failed">Ověření bylo zrušeno nebo selhalo.</string>
+    <string name="settings_admin_support_message">Vlastní zpráva \"Akce není povolena\"</string>
+    <string name="settings_admin_support_message_desc">Zobrazovat pokyny Work Alcove v dialozích omezení správce IT systému Android.</string>
+    <string name="settings_admin_support_message_text">Vlastní text dialogu</string>
+    <string name="admin_support_message_short_default">Spravováno aplikací Work Alcove v tomto zařízení.</string>
+    <string name="admin_support_message_long_default">Toto omezení je nastaveno aplikací Work Alcove. Otevřete Work Alcove → Nastavení pro úpravu zásad pracovního profilu.</string>
+    <string name="settings_app_watcher">Oznámení Sledování aplikací</string>
+    <string name="settings_app_watcher_desc">Po rozmrazení pracovní aplikace zobrazit rychlé oznámení pro její zmrazení nebo odebrání sledovaných oprávnění.</string>
+    <string name="settings_profile_watcher">Oznámení Sledování profilu</string>
+    <string name="settings_profile_watcher_desc">Ponechat trvalé oznámení pro rychlé pozastavení/obnovení a hromadné zmrazení.</string>
+    <string name="settings_profile_lifecycle">Životní cyklus pracovního profilu</string>
+    <string name="settings_export_backup">Exportovat nastavení (JSON)</string>
+    <string name="settings_export_backup_desc">Uložit nastavení Work Alcove a seznam Automatického zmrazení do souboru JSON.</string>
+    <string name="settings_import_backup">Importovat nastavení (JSON)</string>
+    <string name="settings_import_backup_desc">Obnovit nastavení Work Alcove a seznam Automatického zmrazení ze zálohy JSON.</string>
+    <string name="settings_export_success">Nastavení exportováno.</string>
+    <string name="settings_export_failed">Nastavení se nepodařilo exportovat.</string>
+    <string name="settings_import_success">Nastavení obnoveno.</string>
+    <string name="settings_import_failed">Soubor se zálohou nastavení se nepodařilo přečíst.</string>
+    <string name="settings_rename_work_profile">Přejmenovat pracovní profil</string>
+    <string name="rename_work_profile_success">Název pracovního profilu aktualizován.</string>
+    <string name="settings_repair_work_profile">Opravit pracovní profil</string>
+    <string name="settings_repair_work_profile_desc">Znovu použít zásady mezi profily a omezení bez odebrání aplikací nebo dat.</string>
+    <string name="repair_work_profile_success">Zásady pracovního profilu znovu použity.</string>
+    <string name="repair_work_profile_failed">Pracovní profil se nepodařilo opravit.</string>
+    <string name="settings_destroy_work_profile">Zničit pracovní profil</string>
+    <string name="settings_destroy_work_profile_desc">Trvale odebrat pracovní profil a vymazat všechny aplikace a data v něm obsažená.</string>
+    <string name="destroy_work_profile_warning">Tímto trvale smažete celý pracovní profil a VŠECHNY aplikace a data v něm. Aplikace a soubory v osobním profilu zůstanou nedotčeny.</string>
+    <string name="destroy_work_profile_confirm_title">Jste si jisti?</string>
+    <string name="destroy_work_profile_confirm_message">Tuto akci nelze vrátit zpět. Pokračovat ve zničení pracovního profilu?</string>
+    <string name="destroy_work_profile_action">Zničit</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Zmrazit a rozmrazit pracovní aplikace</string>
+    <string name="perm_api_freeze_desc">Umožňuje této aplikaci zmrazovat a rozmrazovat aplikace ve vašem profilu Work Alcove.</string>
+    <string name="perm_api_launch_label">Spouštět pracovní aplikace</string>
+    <string name="perm_api_launch_desc">Umožňuje této aplikaci rozmrazovat a spouštět aplikace ve vašem profilu Work Alcove.</string>
+    <string name="perm_api_suspend_label">Pozastavit a obnovit pracovní aplikace</string>
+    <string name="perm_api_suspend_desc">Umožňuje této aplikaci pozastavovat nebo obnovovat aplikace ve vašem profilu Work Alcove.</string>
 </resources>

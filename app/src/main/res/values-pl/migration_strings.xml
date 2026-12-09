@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migracja profilu służbowego</string>
+    <string name="migration_use_personal">Otwórz Work Alcove w swoim profilu osobistym, aby zapisać tam pliki.</string>
+    <string name="migration_intro">Skorzystaj z tego przewodnika, aby przejść z aplikacji Shelter, Island, Insular lub innego menedżera. Zapisz na liście aplikacje służbowe, które chcesz zainstalować ponownie. Użyj funkcji eksportu lub synchronizacji każdej aplikacji przed usunięciem starego profilu. Logowania i prywatne dane aplikacji wymagają kopii zapasowej lub synchronizacji z poziomu samej aplikacji.</string>
+    <string name="migration_checklist">Aplikacje do ponownej instalacji</string>
+    <string name="migration_export_help">Wybierz pliki ze starego profilu służbowego, jeśli pojawiają się w selektorze. W przeciwnym razie użyj najpierw funkcji Mostka plików lub Udostępnij w starym menedżerze, aby skopiować je do profilu osobistego. Work Alcove zapisze i zweryfikuje kopię w swojej pamięci w profilu osobistym. Nie odinstalowuj Work Alcove, dopóki nie przywrócisz swoich plików.</string>
+    <string name="migration_backup">Utwórz kopię wybranych plików</string>
+    <string name="migration_copying">Kopiowanie i weryfikowanie plików…</string>
+    <string name="migration_verified">Zweryfikowane pliki: %1$d</string>
+    <string name="migration_failed">Nie udało się zweryfikować: %1$s</string>
+    <string name="migration_no_files">Nie utworzono jeszcze kopii żadnych plików.</string>
+    <string name="migration_saved_files">Zapisano na tym telefonie:\n%1$s</string>
+    <string name="migration_remove_help">Zachowaj stary profil, jeśli brakuje ważnego eksportu. Usunięcie go w Ustawieniach Androida trwale kasuje jego lokalne aplikacje, konta i pliki.</string>
+    <string name="migration_settings">Otwórz Ustawienia Androida</string>
+    <string name="migration_restore_help">Po skonfigurowaniu profilu służbowego Work Alcove zainstaluj ponownie aplikacje z listy i zaloguj się. Włącz Mostek plików i użyj opcji Przywróć pliki, aby wybrać folder służbowy. Połącz ponownie Kalendarz Google ze służbowej kopii Kalendarza.</string>
+    <string name="migration_restore">Przywróć pliki</string>
+    <string name="migration_scan_apps">Skanuj aplikacje istniejącego profilu służbowego</string>
+    <string name="migration_scan_no_profile">Nie znaleziono istniejącego profilu służbowego na tym urządzeniu.</string>
+    <string name="migration_scan_found">Znaleziono aplikacji w istniejącym profilu służbowym: %1$d. Odmróź wcześniej zamrożone aplikacje w starym menedżerze, aby je uwzględnić.</string>
+    <string name="migration_scan_empty">Nie znaleziono aplikacji użytkownika w istniejącym profilu służbowym.</string>
+    <string name="migration_reclone_apps">Sklonuj ponownie zeskanowane aplikacje</string>
+    <string name="migration_reclone_not_ready">Najpierw skonfiguruj profil służbowy Work Alcove przed ponownym klonowaniem aplikacji.</string>
+    <string name="migration_reclone_none_scanned">Zeskanuj aplikacje ze starego profilu służbowego przed jego usunięciem, aby użyć ponownego klonowania jednym dotknięciem.</string>
+    <string name="migration_reclone_dialog_title">Sklonuj ponownie zmigrowane aplikacje</string>
+    <string name="migration_reclone_plan_cloneable">Gotowe do sklonowania z profilu osobistego: %1$d</string>
+    <string name="migration_reclone_plan_already">Już w Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Zainstaluj ręcznie ze sklepu lub z pliku APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Sklonuj %1$d aplikacje(-i)</string>
+    <string name="migration_reclone_done">Sklonowano %1$d z %2$d aplikacji do Work Alcove.</string>
+    <string name="migration_done">Gotowe</string>
+</resources>

@@ -1,112 +1,303 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="setup_wizard_back">Zurück</string>
+    <string name="setup_wizard_next">Weiter</string>
     <string name="first_run_alert_cancel">Beenden</string>
     <string name="first_run_alert_continue">Fortsetzen</string>
-    <string name="device_admin_desc">App-Isolations-Dienst</string>
-    <string name="notifications_important">Work Alcove - Achtung</string>
+    <string name="device_admin_desc">App-Isolationsdienst</string>
+    <string name="payment_stub_description">Zahlungsdienst-Platzhalter (NICHT VERWENDEN)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">Willkommen bei Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove ist eine App, mit der Sie andere Apps in einem isolierten Profil ausführen können. Dafür nutzt sie die <b>Arbeitsprofil</b>-Funktion von Android.\n\nTippen Sie auf \"Weiter\", um weitere Informationen zu Work Alcove zu erhalten und durch die Einrichtung geführt zu werden.\n\nWir empfehlen Ihnen, alle folgenden Seiten sorgfältig zu lesen.</string>
+    <string name="setup_wizard_permissions">Ein Wort zu Berechtigungen</string>
+    <string name="setup_wizard_permissions_text">Work Alcove wird zum <b>Profilverwalter</b> für das erstellte Arbeitsprofil. Dadurch erhält es Kontrolle innerhalb des Arbeitsprofils, ohne Ihr persönliches Profil zu beeinträchtigen.\n\nOptionale Funktionen wie Datei-Shuttle oder Vordergrund-Apps überspringen fordern zusätzliche Berechtigungen erst an, wenn Sie sie aktivieren.</string>
+    <string name="setup_wizard_compatibility">Kompatibilität</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove nutzt die integrierten Arbeitsprofil-APIs von Android. Es funktioniert am besten auf AOSP, Pixel und Standard-Custom-ROMs; stark modifizierte Hersteller-ROMs können das Verhalten von Arbeitsprofilen einschränken oder stören.\n\nUm Work Alcove später zu deinstallieren, entfernen Sie zuerst das Arbeitsprofil in den Android-Einstellungen (oder unter Einstellungen → Arbeitsprofil zerstören).</string>
+    <string name="setup_wizard_ready">Arbeitsprofil einrichten</string>
+    <string name="setup_help">Einrichtungshilfe</string>
+    <string name="help_title">Hilfe</string>
+    <string name="help_topics">Alle Themen</string>
+    <string name="help_work_apps_title">Apps klonen</string>
+    <string name="help_work_apps_text">Tippen Sie auf dem Tab <b>Haupt</b> auf eine App und wählen Sie <b>In Arbeitsprofil klonen</b>. Öffnen Sie die Arbeitskopie über den Tab <b>Arbeitsprofil</b> oder achten Sie in Ihrem Launcher auf das Aktentaschen-Symbol.\n\nDie Arbeitskopie hat eigene App-Daten und eine eigene Anmeldung. Richten Sie sie mit dem Konto ein, das Sie in diesem Profil verwenden möchten.</string>
+    <string name="help_freezing_title">Apps einfrieren &amp; aussetzen</string>
+    <string name="help_freezing_text"><b>Einfrieren</b> blendet eine Arbeits-App aus und blockiert deren Hintergrundaktivität vollständig, während ihre Daten erhalten bleiben. Wählen Sie <b>Auftauen</b> oder <b>Auftauen und starten</b>, um sie wieder zu verwenden.\n\n<b>Aussetzen</b> pausiert eine Arbeits-App und schaltet Benachrichtigungen stumm, während ihr Symbol (ausgegraut) sichtbar bleibt.\n\n<b>Auto-Einfrieren</b> friert markierte Apps nach dem Sperren des Bildschirms ein, wenn sie über Work Alcove oder eine Verknüpfung für <b>Auftauen und starten</b> geöffnet wurden. Aktivieren Sie <b>App-Wächter</b> in den Einstellungen für eine schnelle Benachrichtigung zum Einfrieren einer aktiven App oder zum Entziehen überwachter Berechtigungen.</string>
+    <string name="help_files_title">Dateien zwischen Profilen</string>
+    <string name="help_files_text"><b>Dateien an Arbeitsprofil senden</b> (im Menü) kopiert ausgewählte persönliche Dateien nach Arbeitsprofil <b>Downloads/Work Alcove</b>, ohne dass besondere Berechtigungen erforderlich sind.\n\n<b>Dateiauswahl</b> (in den Einstellungen) ermöglicht Apps das Öffnen einzelner Dateien, die Sie aus dem anderen Profil auswählen.\n\n<b>Datei-Shuttle</b> (in den Einstellungen) ermöglicht das Durchsuchen und Kopieren von Dateien in beide Richtungen in Android-Dateien, nachdem Sie beiden Kopien von Work Alcove Speicher- und Overlay-Berechtigungen erteilt haben.</string>
+    <string name="help_privacy_title">Datenschutz &amp; Sicherheit</string>
+    <string name="help_privacy_text"><b>Berechtigungsüberwachung</b> ermöglicht es Ihnen, globale Berechtigungen (Telefon, SMS, Standort, Speicher) für Arbeits-Apps zwangsweise zu verweigern oder sie für alle Benutzer-Apps per Stapelverarbeitung zu entziehen.\n\n<b>ADB Secure</b> und <b>USB-Dateiübertragung blockieren</b> schränken Debugging und USB-Zugriff ein, sofern unterstützt, und <b>Sicherheitsbestätigung</b> erfordert Ihre Geräte-PIN oder Biometrie, bevor Schutzmaßnahmen deaktiviert werden.\n\nVerwenden Sie <b>Apps filtern</b> im Menü, um zu sehen, welche Apps <b>QUERY_ALL_PACKAGES</b> oder <b>MANAGE_EXTERNAL_STORAGE</b> anfordern oder Scoped Storage verwenden.</string>
+    <string name="help_calendar_title">Persönliche Kalender</string>
+    <string name="help_calendar_text">Um persönliche Kalender in der Arbeitskopie von Google Kalender zu sehen, installieren Sie Kalender in beiden Profilen. Tippen Sie in Work Alcove auf dem Tab <b>Arbeitsprofil</b> auf Kalender und aktivieren Sie <b>Anfragen verbundener Apps zulassen</b>.\n\nÖffnen Sie den Kalender mit dem Aktentaschen-Symbol und gehen Sie zu <b>Einstellungen → Persönliche Kalender</b>. Wählen Sie <b>Diese Apps verbinden</b> und folgen Sie den Android-Anweisungen. Die Option hängt von Ihrer Kalender-App und Ihrem Konto ab.</string>
+    <string name="setup_wizard_ready_text">Wenn Sie auf „Weiter“ tippen, fordert Android Sie auf, ein Arbeitsprofil einzurichten.\n\nWenn Android während der Einrichtung einen <b>IT-Administrator</b> erwähnt, ist damit Work Alcove gemeint. Sie entscheiden, wie das Profil genutzt wird, und Work Alcove verwaltet es in Ihrem Auftrag.</string>
+    <string name="setup_wizard_please_wait">Bitte warten…</string>
+    <string name="setup_wizard_please_wait_text">Wir versuchen, das Arbeitsprofil zu initialisieren und Work Alcove auf Ihrem Gerät einzurichten.</string>
+    <string name="setup_wizard_failed">Einrichtung fehlgeschlagen</string>
+    <string name="setup_wizard_failed_text">Wir konnten Work Alcove nicht einrichten.\n\nWenn auf diesem Gerät bereits ein Arbeitsprofil von Work Alcove oder einer anderen Verwaltungs-App vorhanden ist, entfernen Sie es in den Einstellungen, bevor Sie es erneut versuchen. Auf Custom ROMs kann die Einrichtung auch fehlschlagen, wenn der System-Provisioning-Rolleninhaber oder zugehörige Einrichtungskomponenten fehlen. Tippen Sie auf \"Details kopieren\", um Geräte- und Provisioning-Handler-Informationen zu erfassen. Fügen Sie diese – und falls verfügbar ein Provisioning-Logcat – bei einer Problem-Meldung bei.\n\nTippen Sie auf OK, um zu beenden.</string>
+    <string name="setup_copy_diagnostics">Details kopieren</string>
+    <string name="setup_diagnostics_copied">Provisioning-Details kopiert.</string>
+    <string name="setup_wizard_action_required">Aktion erforderlich</string>
+    <string name="setup_wizard_action_required_text">Sie sollten jetzt eine Benachrichtigung von Work Alcove sehen. <b>Bitte tippen Sie auf diese Benachrichtigung</b>, um die Einrichtung abzuschließen.\n\nWenn Sie die Benachrichtigung nicht sehen, stellen Sie sicher, dass Ihr Gerät nicht im Modus \"Bitte nicht stören\" ist, und ziehen Sie die Benachrichtigungsleiste herunter.\n\nUm Work Alcove zurückzusetzen und neu zu starten, können Sie die App-Daten von Work Alcove in den Einstellungen löschen.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove Wichtig</string>
     <string name="service_title">Work Alcove-Dienst</string>
-    <string name="service_desc">Work Alcove läuft jetzt …</string>
-    <string name="service_auto_freeze_title">Auto-Frost ausstehend</string>
-    <string name="service_auto_freeze_desc">Bei der nächsten Bildschirmsperre wird Work Alcove die Apps automatisch einfrosten, die durch \"Auftauen &amp; Starten\" gestartet wurden.</string>
-    <string name="service_auto_freeze_now">Froste jetzt ein</string>
+    <string name="service_desc">Work Alcove wird jetzt ausgeführt &#8230;</string>
+    <string name="service_auto_freeze_title">Auto-Einfrieren ausstehend</string>
+    <string name="service_auto_freeze_desc">Ausgewählte Apps sind zum Einfrieren nach dem Ausschalten des Bildschirms vorgemerkt.</string>
+    <string name="service_auto_freeze_now">Jetzt einfrieren</string>
     <string name="app_installing">Wird installiert…</string>
-    <string name="fragment_profile_main">Persönlich</string>
-    <string name="fragment_profile_work">Work Alcove</string>
-    <string name="list_item_disabled">[Eingefrostet] %s</string>
-    <string name="batch_operation">Stapelverabeitung</string>
-    <string name="clone_to_work_profile">Klone zu Work Alcove (Arbeits-Profil)</string>
-    <string name="clone_to_main_profile">Klone zum persönlichen Profil</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Haupt</string>
+    <string name="fragment_profile_work">Arbeitsprofil</string>
+    <string name="list_item_disabled">[Eingefroren] %s</string>
+    <string name="batch_operation">Stapelverarbeitung</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">In Arbeitsprofil klonen</string>
+    <string name="clone_to_main_profile">In Hauptprofil klonen</string>
     <string name="uninstall_app">Deinstallieren</string>
-    <string name="freeze_app">Einfrosten</string>
+    <string name="freeze_app">Einfrieren</string>
+    <string name="freeze_app_action">Einfrieren (ausblenden und stoppen)</string>
     <string name="unfreeze_app">Auftauen</string>
     <string name="launch">Starten</string>
-    <string name="create_unfreeze_shortcut">Erzeuge eine Verknüpfung für Auftauen und/oder Starten</string>
+    <string name="create_unfreeze_shortcut">Verknüpfung für Auftauen und/oder Starten erstellen</string>
     <string name="unfreeze_and_launch">Auftauen und starten</string>
-    <string name="auto_freeze">Auto-Frost</string>
-    <string name="allow_cross_profile_widgets">Erlaube Widgets im persönlichen Profil</string>
-    <string name="search">Suche</string>
-    <string name="freeze_all">Alle einfrosten</string>
-    <string name="create_freeze_all_shortcut">Verknüpfung zum Einfrosten aller Apps erzeugen</string>
-    <string name="freeze_all_shortcut">Alle Apps Einfrosten</string>
-    <string name="install_app_to_profile">Ein APK in Work Alcove installieren</string>
-    <string name="install_app_to_profile_success">Die Installation der App im Arbeits-Profil wurde abgeschlossen.</string>
-    <string name="show_all">Zeige alle Apps</string>
-    <string name="show_all_warning">Die Nutzung von Apps, die in der Liste ausgeblendet sind, kann zu Abstürzen und allem möglichen unerwartetem Verhalten führen. Dieses Feature kann aber nützlich sein, wenn vom Hersteller fehlerhaft angepasste ROMs nicht alle notwendigen System-Apps für das Arbeits-Profil zur Verfügung stellen. Wenn sie fortfahren, handeln Sie auf eigenes Risiko.</string>
+    <string name="auto_freeze">Auto-Einfrieren</string>
+    <string name="allow_cross_profile_widgets">Widgets im Hauptprofil zulassen</string>
+    <string name="allow_cross_profile_interaction">Anfragen verbundener Apps zulassen</string>
+    <string name="manage_app_restrictions">App-Einschränkungen verwalten</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Suchen</string>
+    <string name="freeze_all">Stapel-Einfrieren</string>
+    <string name="create_freeze_all_shortcut">Verknüpfung für Stapel-Einfrieren erstellen</string>
+    <string name="freeze_all_shortcut">Einfrieren</string>
+    <string name="install_app_to_profile">APK im Arbeitsprofil installieren</string>
+    <string name="install_app_to_profile_success">App-Installation im Arbeitsprofil abgeschlossen.</string>
+    <string name="show_all">Alle Apps anzeigen</string>
+    <string name="show_all_warning">Das Manipulieren von Apps, die in der Liste ausgeblendet sind, kann zu Abstürzen und allerlei unerwartetem Verhalten führen. Diese Funktion kann jedoch nützlich sein, wenn fehlerhafte Hersteller-ROMs nicht alle erforderlichen System-Apps im Arbeitsprofil standardmäßig aktivieren. Wenn Sie fortfahren, geschieht dies auf eigene Gefahr.</string>
+    <string name="documents_ui">Dokumenten-UI öffnen</string>
+
+    <!-- Settings Options -->
     <string name="settings">Einstellungen</string>
     <string name="settings_interaction">Interaktion</string>
     <string name="settings_cross_profile_file_chooser">Datei-Shuttle</string>
-    <string name="settings_cross_profile_file_chooser_desc">Datei-Shuttle ermöglicht den Zugriff auf Dateien des persönlichen Profils vom Arbeitsprofil und umgekehrt. Sie können Dateien durchsuchen, ansehen, auswählen und kopieren. Dazu können der systemeigene Dateimanager oder auch Apps mit Dateizugriff benutzt werden. Diese Apps erhalten lediglich temporären Zugriff auf die ausgewählten Dateien, die eigentliche Dateisystem-Isolation bleibt bestehen.</string>
-    <string name="settings_services">Dienste</string>
-    <string name="settings_auto_freeze_service">Auto-Frost Dienst</string>
-    <string name="settings_auto_freeze_service_desc">Bei Bildschirmsperre automatisch Apps einfrosten, die über die Verknüpfung für \"Auftauen &amp; Starten\" gestartet wurden.</string>
-    <string name="settings_auto_freeze_delay">Auto-Frost Verzögerung</string>
-    <string name="settings_dont_freeze_foreground">Apps, die im Vordergrund laufen nicht einfrosten</string>
-    <string name="settings_dont_freeze_foreground_desc">Apps, die im Vordergrund mit sichtbarer Aktivität laufen, NICHT bei Bildschirmsperre einfrosten. Dies kann für Apps wie Music-Player nützlich sein. Nachträglich können diese über die Verknüpfung \"Batch Freeze Shortcut\" manuell eingefrostet werden.</string>
-    <string name="settings_about">Über das Programm</string>
-    <string name="settings_version">Version</string>
-    <string name="settings_source_code">Quelltext</string>
-    <string name="settings_bug_report">Fehler melden / Probleme lösen</string>
-    <string name="provision_finished">Die Einrichtung von Work Alcove ist abgeschlossen. Das Programm wird jetzt neu gestartet. Sollte Work Alcove nicht automatisch starten, rufen Sie das Programm erneut manuell über das Work Alcove-Symbol auf.</string>
-    <string name="work_profile_not_found">Das Arbeits-Profil wurde nicht gefunden. Bitte starten Sie die App nochmals, um das Profil erneut bereitzustellen.</string>
-    <string name="work_mode_disabled">Anscheinend haben Sie das Arbeits-Profil vor dem Starten von Work Alcove abgeschaltet. Sofern Sie es jetzt eingeschaltet haben, starten Sie Work Alcove erneut.</string>
-    <string name="clone_success">Die Anwendung \"%s\" wurde erfolgreich geklont</string>
-    <string name="uninstall_success">Die Anwendung \"%s\" wurde erfolgreich deinstalliert</string>
-    <string name="freeze_success">Die Anwendung \"%s\" wurde erfolgreich eingefrostet</string>
-    <string name="unfreeze_success">Die Anwendung \"%s\" wurde erfolgreich aufgetaut</string>
-    <string name="clone_fail_system_app">Das Klonen von System-Apps in ein Profil, auf das Work Alcove keinen Zugriff hat ist fehlgeschlagen.</string>
-    <string name="uninstall_fail_system_app">Die Deinstallation von System-Apps in einem Profil, auf das Work Alcove keinen Zugriff hat, ist fehlgeschlagen.</string>
-    <string name="unsupported_launcher">Das Hinzufügen einer Verknüpfung zu Ihrem Startprogramm ist fehlgeschlagen. Bitte kontaktieren sie den Entwickler, um weitere Informationen zu erhalten.</string>
-    <string name="freeze_all_success">Alle Anwendungen aus der \"Auto-Frost\" Liste wurden erfolgreich eingefrostet.</string>
-    <string name="request_usage_stats">Work Alcove benötigt Zugriffsrechte auf <b>Nutzungs-Statistiken</b>. Bitte erteilen Sie die nötigen Zugriffsrechte für <b>BEIDE</b> Work Alcove Apps, die nach Klick auf \"OK\" im folgenden Dialog angezeigt werden. Bei Nichterteilung der Zugriffsrechte kann diese Programmfunktion nicht korrekt ausgeführt werden.</string>
-    <string name="launch_app_fail">Die Anwendung %s konnte nicht gestartet werden, das sie keine grafische Benutzeroberfläche hat.</string>
-    <string name="request_storage_manager">Work Alcove benötigt Zugriff auf <b>Alle Dateien</b> um Datei-Shuttle anbieten zu können. Bitte erteilen Sie die notwendigen Zugriffsrechte für <b>BEIDE</b> (persönliches Profil / Arbeitsprofil) Work Alcove-Apps, die nach dem Klick auf \"OK\" in der nachfolgenden Meldung angezeigt werden.</string>
-    <string name="request_system_alert">Damit der Datei-Shuttle korrekt funktioniert, muss Work Alcove über anderen Anwendungen eingeblendet werden können. Bitte erteilen Sie die notwendigen Zugriffsrechte für <b>BEIDE</b> (persönliches Profil / Arbeitsprofil) Work Alcove-Apps, die nach dem Klick auf \"OK\" in der nachfolgenden Meldung angezeigt werden. Diese Berechtigung wird genutzt, um die Datei-Shuttle-Dienste im Hintergrund zu starten.</string>
-    <string name="miui_cannot_clone">Das Klonen von Nicht-System-Apps in das Arbeits-Profil ist derzeit unter MIUI nicht möglich. Bitte klonen sie den App-Store Ihres Systems (z.B. <b>Play Store</b>) in ihr Arbeits-Profil und installieren sie ihre benötigten Anwendungen von dort aus.</string>
-    <string name="continue_anyway">Trotzdem fortsetzen</string>
-    <string name="settings_translate">Übersetzung</string>
-    <string name="documents_ui">Datei-Manager-Oberfläche</string>
-    <string name="settings_block_contacts_searching">Blockiere Suche nach Kontakten</string>
-    <string name="settings_block_contacts_searching_desc">Zugriff vom persönlichen Profil zu den Kontakten im Arbeitsprofil blockieren.</string>
-    <string name="setup_wizard_ready">Bereit?</string>
-    <string name="setup_wizard_please_wait">Bitte warten…</string>
-    <string name="setup_wizard_please_wait_text">Wir versuchen, das Arbeitsprofil zu initialisieren und Work Alcove auf deinem Gerät einzurichten.</string>
-    <string name="setup_wizard_failed">Einrichtung fehlgeschlagen</string>
-    <string name="setup_wizard_action_required">Handeln erforderlich</string>
-    <string name="setup_wizard_action_required_text">Du solltest nun eine Benachrichtigung von Work Alcove sehen. <b>Bitte tippe auf diese Benachrichtigung</b>, um den Einrichtungsprozess abzuschließen.
-\n
-\nWenn du die Benachrichtigung nicht siehst stelle sicher, dass dein Gerät nicht im \"Nicht stören\"-Modus ist und versuche, das Benachrichtigungspanel herunterzuziehen.
-\n
-\nUm Work Alcove zurückzusetzen und von vorne zu beginnen kannst du die Daten von Work Alcove in den Einstellungen löschen.</string>
-    <string name="setup_wizard_compatibility_text">Work Alcove wurde auf AOSP-ähnlichen Android-Derivaten entwickelt und getestet. Diese schließen AOSP (Android Open Source Project), Google Android (auf Pixels) sowie <b>die meisten auf AOSP basierenden open-source-Custom-ROMs</b> wie beispielsweise LineageOS ein. Wenn auf deinem Telefon eines der oben genannten Android-Derivate läuft, dann Glückwunsch! Work Alcove wird wahrscheinlich korrekt auf deinem Gerät funktionieren.
-\n
-\nEinige Geräteanbieter fügen dem Android-Basiscode sehr tiefgehende Anpassungen hinzu, welche in Konflikten, Inkompatibilität und unerwartetem Verhalten enden können. Einige Custom-ROMs fügen ebenfalls kompatibilitätshindernde Änderungen hinzu, wobei diese seltener vorzufinden sind als anbieterverursachte Inkompatibilitäten.
-\n
-\nWork Alcove ist lediglich eine Schnittstelle zur Arbeitsprofil-Funktion die das System bereitstellt. Wenn diese Systemfunktion kaputt oder nicht standardisiert ist, <b>kann Work Alcove dieses Problem nicht auf magische Weise selbstständig beheben.</b> Wenn du momentan eine durch den Anbieter modifizierte Androidversion nutzt, die für das Kaputtmachen der Arbeitsprofilfunktion bekannt ist: <b>Du wurdest gewarnt</b>. Du kannst trotzdem fortfahren, aber es gibt keine Garantie, dass Work Alcove unter diesen Umständen korrekt funktioniert.</string>
-    <string name="setup_wizard_ready_text">Wir sind nun bereit, Work Alcove für dich einzurichten. Falls dein Gerät mit Android 7 oder älter läuft, stelle bitte zuerst sicher, dass sich dein Gerät <b>nicht</b> im \"Nicht stören\"-Modus befindet. Du wirst später <b>eine Benachrichtigung antippen</b> müssen, um den Einrichtungsprozess abzuschließen.
-\n
-\nWenn du bereit bist, tippe auf \"Weiter\", um den Einrichtungsprozess zu starten.</string>
-    <string name="setup_wizard_failed_text">Es tut uns leid dir mitzuteilen, dass es uns nicht gelungen ist, Work Alcove für dich einzurichten.
-\n
-\nWenn dein Gerät bereits ein Arbeitsprofil hatte, entweder von einer früheren Installation von Work Alcove oder von einer anderen Anwendung, musst du dieses Profil unter Einstellungen -&gt; Konto entfernen, bevor Work Alcove fortgesetzt werden kann.
-\n
-\nAndernfalls, wenn du die Einrichtung nicht selbstständig abgebrochen hast, ist der Grund für das Fehlschlagen höchstwahrscheinlich ein stark modifiziertes System oder ein Konflikt zwischen Work Alcove und anderen Arbeitsprofilverwaltern. Leider gibt es nicht viel, das wir diesbezüglich unternehmen können.
-\n
-\nTippe auf \"Weiter\" zum Beenden.</string>
-    <string name="setup_wizard_welcome">Willkommen bei Work Alcove</string>
-    <string name="setup_wizard_welcome_text">Work Alcove ist eine Anwendung, mit der du andere Anwendungen in einem isolierten Profil ausführen kannst. Dazu nutzt es die <b>Arbeitsprofil</b>-Funktion von Android.
-\n
-\nKlicke auf \"Weiter\", und wir werden dich mit weiteren Informationen über Work Alcove versorgen und dich durch den Einrichtungsprozess führen.
-\n
-\nWir empfehlen dir, alle folgenden Seiten sorgfältig durchzulesen.</string>
-    <string name="setup_wizard_permissions_text">Standardmäßig wird Work Alcove nicht nach einzelnen Berechtigungen fragen. Allerdings wird Work Alcove, nachdem du den Einrichtungsprozess beginnst, versuchen ein Arbeitsprofil einzurichten und wird infolgedessen <b>Profilverwalter</b> dieses Profils.
-\n
-\nDies gibt Work Alcove eine umfangreiche Liste an Berechtigungen innerhalb des Profils, vergleichbar mit denen eines Geräteadministrators, allerdings beschränkt auf das Profil. Profilverwalter zu sein ist für die meisten Funktionen von Work Alcove zwingend nötig.
-\n
-\nEinige erweiterte Funktionen von Work Alcove benötigen eventuell mehr Berechtigungen <b>außerhalb</b> des Arbeitsprofils. Work Alcove wird beim Aktivieren der entsprechenden Funktionen separat nach diesen Berechtigungen fragen, sofern nötig.</string>
-    <string name="setup_wizard_compatibility">Kompatibilität</string>
-    <string name="setup_wizard_permissions">Ein Wort zu den Berechtigungen</string>
-    <string name="allow_cross_profile_interaction">Profilübergreifende Interaktion erlauben</string>
-    <string name="payment_stub_description">Zahlungsdienst Platzhalter (NICHT VERWENDEN)</string>
+    <string name="settings_cross_profile_file_chooser_desc">Dateien zwischen Profilen in Android-Dateien durchsuchen und kopieren.</string>
+    <string name="file_shuttle_setup_title">Datei-Shuttle einrichten</string>
+    <string name="file_shuttle_setup_help">Erteilen Sie beide Berechtigungen für Work Alcove und seine Kopie mit dem Aktentaschen-Symbol. Kehren Sie nach jeder Änderung hierher zurück.</string>
+    <string name="file_shuttle_setup_files">Zugriff auf alle Dateien</string>
+    <string name="file_shuttle_setup_overlay">Über anderen Apps anzeigen</string>
+    <string name="file_shuttle_setup_files_settings">Zugriff auf alle Dateien verwalten</string>
+    <string name="file_shuttle_setup_overlay_settings">Anzeige über anderen Apps verwalten</string>
+    <string name="file_shuttle_setup_profile_status">Persönlich · %1$s\nArbeit · %2$s</string>
+    <string name="file_shuttle_setup_granted">Erteilt</string>
+    <string name="file_shuttle_setup_needed">Erforderlich</string>
+    <string name="file_shuttle_setup_unavailable">Nicht verfügbar</string>
+    <string name="file_shuttle_setup_settings_unavailable">Diese Berechtigung konnte in den Android-Einstellungen nicht geöffnet werden.</string>
+    <string name="settings_cross_profile_picker">Dateiauswahl</string>
+    <string name="settings_cross_profile_picker_desc">Apps das Öffnen einzelner Dateien erlauben, die Sie aus dem anderen Profil auswählen.</string>
+    <string name="managed_restrictions_title">Verwaltete Einschränkungen: %1$s</string>
+    <string name="managed_restrictions_none">Diese App veröffentlicht keine bearbeitbaren verwalteten Einschränkungen.</string>
+    <string name="managed_restrictions_unsupported">Diese Einschränkung verwendet ein verschachteltes Format, das Work Alcove noch nicht bearbeiten kann.</string>
+    <string name="managed_restrictions_saved">Verwaltete App-Einschränkungen gespeichert.</string>
+    <string name="managed_restrictions_save_failed">Diese App-Einschränkungen konnten nicht gespeichert werden.</string>
+    <string name="managed_restrictions_load_failed">Verwaltete Einschränkungen für diese App konnten nicht geladen werden.</string>
+    <string name="managed_restrictions_enabled">Ein</string>
+    <string name="managed_restrictions_disabled">Aus</string>
+    <string name="settings_block_contacts_searching">Kontaktsuche blockieren</string>
+    <string name="settings_block_contacts_searching_desc">Zugriff vom Hauptprofil auf Kontakte im Arbeitsprofil verweigern.</string>
     <string name="settings_payment_stub">Zahlungsdienst-Platzhalter</string>
-    <string name="settings_payment_stub_desc">Richten Sie einen unechten NFC Zahlungsdienst im Hauptprofil ein, so dass die kontaktlosen Zahlungsoptionen unter Einstellungen - NFC aktiviert werden. So kann ein Zahlungsanbieter im Arbeitsprofil eingerichtet und gewählt werden. Damit wird ein Fehler in Android umgangen, der es unmöglich macht, im Arbeitsprofil einen Zahlungsanbieter auszuwählen, wenn kein Zahlungsdienst im Hauptprofil verfügbar ist.</string>
+    <string name="settings_payment_stub_desc">Aktiviert einen Dummy-NFC-Zahlungsdienst im Hauptprofil, sodass die Option \"Kontaktloses Bezahlen\" unter Einstellungen – NFC verfügbar wird und Sie eine Zahlungs-App im Arbeitsprofil auswählen können. Dies umgeht einen Android-Fehler, der die Auswahl einer Zahlungs-App im Arbeitsprofil verhindert, wenn im Hauptprofil keine verfügbar ist.</string>
+    <string name="settings_services">Dienste</string>
+    <string name="settings_auto_freeze_service">Auto-Einfrieren-Dienst</string>
+    <string name="settings_auto_freeze_service_desc">Friert nach dem Ausschalten des Bildschirms als Auto-Einfrieren markierte Apps ein, die über Work Alcove oder eine Verknüpfung für Auftauen und starten geöffnet wurden.</string>
+    <string name="settings_auto_freeze_delay">Verzögerung für Auto-Einfrieren</string>
+    <string name="settings_dont_freeze_foreground">Vordergrund-Apps überspringen</string>
+    <string name="settings_dont_freeze_foreground_desc">Vordergrund-Apps (mit sichtbarer Aktivität) beim Sperren des Bildschirms NICHT einfrieren. Nützlich für Apps wie Musikplayer, allerdings müssen Sie diese danach manuell über die \"Stapel-Einfrieren-Verknüpfung\" einfrieren.</string>
+    <string name="settings_about">Über</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_source_code">Quellcode</string>
+    <string name="settings_translate">Übersetzen</string>
+    <string name="settings_bug_report">Fehlerbericht / Issue Tracker</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove-Einrichtung abgeschlossen. Work Alcove wird jetzt neu gestartet. Falls Work Alcove nicht automatisch startet, können Sie es erneut über Ihren Launcher öffnen.</string>
+    <string name="work_profile_not_found">Arbeitsprofil nicht gefunden. Bitte starten Sie die App neu, um das Profil erneut einzurichten.</string>
+    <string name="work_mode_disabled">Anscheinend haben Sie den Arbeitsmodus deaktiviert, während Work Alcove gestartet wurde. Wenn Sie ihn jetzt wieder aktiviert haben, starten Sie Work Alcove bitte erneut.</string>
+    <string name="work_profile_connection_failed">Work Alcove konnte keine Verbindung zum Arbeitsprofil herstellen. Falls Arbeits-Apps pausiert sind, aktivieren Sie diese und versuchen Sie es erneut.</string>
+    <string name="work_profile_connection_retry">Wiederholen</string>
+    <string name="clone_success">App \"%s\" erfolgreich geklont</string>
+    <string name="uninstall_success">App \"%s\" erfolgreich deinstalliert</string>
+    <string name="freeze_success">App \"%s\" erfolgreich eingefroren</string>
+    <string name="unfreeze_success">App \"%s\" erfolgreich aufgetaut</string>
+    <string name="clone_fail_system_app">System-Apps können nicht in ein Profil geklont werden, über das Work Alcove keine Kontrolle hat.</string>
+    <string name="uninstall_fail_system_app">System-Apps können in einem Profil, über das Work Alcove keine Kontrolle hat, nicht deinstalliert werden.</string>
+    <string name="app_operation_cancelled">Der App-Vorgang wurde abgebrochen oder konnte nicht gestartet werden. Bitte versuchen Sie es erneut.</string>
+    <string name="unsupported_launcher">Verknüpfungen können Ihrem Launcher nicht hinzugefügt werden. Bitte kontaktieren Sie den Entwickler für weitere Informationen.</string>
+    <string name="freeze_all_success">Alle Apps in der Liste \"Auto-Einfrieren\" wurden erfolgreich eingefroren.</string>
+    <string name="request_usage_stats">Work Alcove benötigt hierfür die Berechtigung <b>Nutzungsdaten</b>. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden. Andernfalls funktioniert diese Funktion nicht richtig.</string>
+    <string name="launch_app_fail">App %s kann nicht gestartet werden, da sie keine grafische Oberfläche hat.</string>
+    <string name="request_storage_manager">Work Alcove benötigt für Datei-Shuttle Zugriff auf <b>Alle Dateien</b>. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> (Persönlich / Arbeit) Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden.</string>
+    <string name="request_system_alert">Work Alcove benötigt die Berechtigung <b>Über anderen Apps einblenden</b>, damit Datei-Shuttle ordnungsgemäß funktioniert. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> (Persönlich / Arbeit) Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden. Diese Berechtigung wird benötigt, um Datei-Shuttle-Dienste im Hintergrund zu starten.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Das Klonen von Nicht-System-Apps in ein anderes Profil ist unter MIUI derzeit nicht möglich. Bitte klonen Sie den App-Store Ihres Systems (z. B. <b>Play Store</b>) in das andere Profil und installieren Sie Apps von dort.</string>
+    <string name="continue_anyway">Trotzdem fortfahren</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d Min.</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Arbeitsprofilstatus, schneller Zugriff auf Work Alcove und eine Alle-einfrieren-Aktion.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Profil wird geprüft…</string>
+    <string name="widget_work_profile_open_button">Öffnen</string>
+    <string name="widget_work_profile_freeze_button">Einfrieren</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">%1$d / %2$d ausgewählt</item>
+        <item quantity="other">%1$d / %2$d ausgewählt</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Willkommen bei Work Alcove</string>
+    <string name="welcome_alcove_intro">Richten Sie ein separates Android-Arbeitsprofil für Ihre Apps und Dateien ein.</string>
+    <string name="welcome_alcove_setup">Arbeitsprofil einrichten</string>
+    <string name="work_widget_setup_required">Einrichtung des Arbeitsprofils erforderlich</string>
+    <string name="work_widget_paused">Arbeitsprofil pausiert</string>
+    <string name="work_widget_app_counts">%1$d aktiv · %2$d eingefroren</string>
+    <string name="work_widget_auto_freeze_count">Aktiv · %1$d Auto-Einfrieren</string>
+    <string name="work_widget_active">Arbeitsprofil aktiv</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Ausgesetzt] %s</string>
+    <string name="suspend_app">Aussetzen (pausieren ohne auszublenden)</string>
+    <string name="unsuspend_app">Aussetzung aufheben</string>
+    <string name="suspend_success">App \"%s\" ausgesetzt</string>
+    <string name="unsuspend_success">Aussetzung für App \"%s\" aufgehoben</string>
+    <string name="open_app_info">App-Info</string>
+    <string name="batch_freeze_selected">Ausgewählte einfrieren</string>
+    <string name="batch_unfreeze_selected">Ausgewählte auftauen</string>
+    <string name="batch_uninstall_selected">Ausgewählte deinstallieren</string>
+    <string name="batch_freeze_done">%d App(s) eingefroren</string>
+    <string name="batch_unfreeze_done">%d App(s) aufgetaut</string>
+    <string name="batch_uninstall_none">Keine entfernbaren Benutzer-Apps ausgewählt</string>
+    <string name="menu_filter">Apps filtern</string>
+    <string name="filter_all_apps">Alle Apps</string>
+    <string name="filter_frozen">Eingefroren</string>
+    <string name="filter_suspended">Ausgesetzt</string>
+    <string name="filter_query_all_packages">Kann andere Apps sehen (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Zugriff auf alle Dateien (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Geklont</string>
+    <string name="app_badge_work_only">Nur Arbeit</string>
+    <string name="app_badge_critical">Kritisch</string>
+    <string name="app_badge_query_all">Alle Apps</string>
+    <string name="app_badge_all_files">Alle Dateien</string>
+    <string name="critical_component_warning_title">Kritische Systemkomponente</string>
+    <string name="critical_component_warning_message">Dieses Paket ist für Android oder andere Apps im Arbeitsprofil kritisch. Das Einfrieren oder Aussetzen kann zu Instabilität führen. Trotzdem fortfahren?</string>
+    <string name="critical_component_recovery_title">Deaktivierte kritische Komponenten</string>
+    <string name="critical_component_recovery_message">Kritische Systemkomponenten sind in Ihrem Arbeitsprofil eingefroren oder ausgesetzt: %s. Erneut aktivieren, um Fehlfunktionen zu vermeiden?</string>
+    <string name="critical_component_recovery_action">Erneut aktivieren</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Arbeitsprofil pausieren / fortsetzen</string>
+    <string name="quiet_mode_settings_hint">Schalten Sie das Arbeitsprofil in den Android-Einstellungen um (Android beschränkt direktes Umschalten auf den Standard-Launcher).</string>
+    <string name="send_files_to_work">Dateien an Arbeitsprofil senden</string>
+    <string name="send_files_to_work_success">%d Datei(en) nach Arbeitsprofil Downloads/Work Alcove kopiert.</string>
+    <string name="send_files_to_work_partial">%1$d von %2$d Datei(en) nach Arbeitsprofil Downloads/Work Alcove kopiert.</string>
+    <string name="install_unknown_apps_required">Erlauben Sie \"Unbekannte Apps installieren\" für Work Alcove im Arbeitsprofil, falls die Installation fehlschlägt.</string>
+    <string name="app_watcher_channel_name">App-Wächter</string>
+    <string name="app_watcher_notification_title">%s ist aktiv</string>
+    <string name="app_watcher_notification_desc">Tippen zum Einfrieren oder Entziehen überwachter Berechtigungen.</string>
+    <string name="app_watcher_revoke_action">Berecht. entziehen</string>
+    <string name="app_watcher_permissions_revoked">Überwachte Berechtigungen entzogen.</string>
+    <string name="profile_watcher_channel_name">Arbeitsprofil-Schnellsteuerung</string>
+    <string name="profile_watcher_notification_desc">Schnellzugriff zum Pausieren/Fortsetzen oder Einfrieren von Arbeits-Apps.</string>
+    <string name="profile_watcher_pause_action">Profil pausieren</string>
+    <string name="profile_watcher_resume_action">Profil fortsetzen</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Erforderliche Berechtigungen</string>
+    <string name="settings_perm_install_unknown">Unbekannte Apps installieren</string>
+    <string name="settings_perm_notifications">Benachrichtigungen</string>
+    <string name="settings_perm_hyperos_start_apps">Andere Apps starten (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Tippen, um Hintergrundstart-Berechtigungen auf Xiaomi-Geräten zu konfigurieren.</string>
+    <string name="perm_status_allowed">Erlaubt</string>
+    <string name="perm_status_needed">Nicht erlaubt · Zum Konfigurieren tippen</string>
+    <string name="settings_image_capture_provider">Anbieter für Bildaufnahme</string>
+    <string name="settings_image_capture_provider_default">Systemstandard</string>
+    <string name="settings_shortcut_prefix">Präfix für Startverknüpfung</string>
+    <string name="settings_shortcut_prefix_none">Keines</string>
+    <string name="settings_shortcut_prefix_hint">z. B. Arbeit &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Wird angepinnten Startverknüpfungen vorangestellt (oder nur im eingefrorenen Zustand, wenn Dynamische Verknüpfungsnamen aktiviert ist).</string>
+    <string name="settings_dynamic_shortcut_labels">Dynamische Verknüpfungsnamen</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Fügt angepinnten Verknüpfungsnamen im eingefrorenen Zustand das Präfix (Standard ❄) hinzu und entfernt es beim Auftauen.</string>
+    <string name="shortcut_label_dialog_title">Verknüpfungsname</string>
+    <string name="shortcut_label_dialog_message">Passen Sie den Basisnamen für diese Startbildschirm-Verknüpfung an.</string>
+    <string name="settings_security_privacy">Sicherheit &amp; Datenschutz</string>
+    <string name="settings_permission_supervision">Berechtigungsüberwachung</string>
+    <string name="settings_permission_supervision_desc">Globale Berechtigungen (Telefon, SMS, Standort, Speicher) für Arbeits-Apps zwangsweise verweigern.</string>
+    <string name="perm_supervision_phone_state">Telefonstatus &amp; Geräteidentität</string>
+    <string name="perm_supervision_read_sms">SMS lesen</string>
+    <string name="perm_supervision_location">Gerätestandort</string>
+    <string name="perm_supervision_storage">Externer Speicher</string>
+    <string name="perm_supervision_dialog_title">Verweigern: %s</string>
+    <string name="perm_supervision_no_apps">Keine Arbeits-Apps fordern diese Berechtigung an.</string>
+    <string name="perm_supervision_load_failed">Arbeits-Apps für diese Berechtigung konnten nicht geladen werden.</string>
+    <string name="perm_supervision_update_failed">Android hat das Ändern dieses Berechtigungsstatus abgelehnt.</string>
+    <string name="perm_supervision_system_prefix">[System]</string>
+    <string name="perm_supervision_granted_suffix">(erteilt)</string>
+    <string name="perm_supervision_batch_revoke">Stapel-Entzug (Benutzer-Apps)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Diese Berechtigung für alle Nicht-System-Apps im Arbeitsprofil entziehen und verweigern?</string>
+    <string name="perm_supervision_batch_revoked_count">Für %d Benutzer-App(s) entzogen.</string>
+    <string name="settings_adb_secure">ADB Secure (Arbeitsprofil)</string>
+    <string name="settings_adb_secure_desc">ADB-Debugging-Funktionen innerhalb des Arbeitsprofils untersagen.</string>
+    <string name="settings_block_usb_file_transfer">USB-Dateiübertragung blockieren</string>
+    <string name="settings_block_usb_file_transfer_desc">Zugriff auf USB-Dateiübertragung einschränken, sofern von Android unterstützt.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Für Standard-BYOD-Arbeitsprofile auf dieser Android-Version nicht unterstützt.</string>
+    <string name="settings_security_confirmation">Sicherheitsbestätigung</string>
+    <string name="settings_security_confirmation_desc">Geräte-PIN, Muster oder biometrische Authentifizierung verlangen, bevor Sicherheitseinschränkungen deaktiviert werden.</string>
+    <string name="security_confirmation_prompt">Bestätigen Sie Ihre Identität, um diesen Schutz zu deaktivieren.</string>
+    <string name="security_confirmation_failed">Authentifizierung abgebrochen oder fehlgeschlagen.</string>
+    <string name="settings_admin_support_message">Eigene Info für \"Aktion nicht zulässig\"</string>
+    <string name="settings_admin_support_message_desc">Hinweise von Work Alcove in Android-Dialogen zu IT-Admin-Einschränkungen anzeigen.</string>
+    <string name="settings_admin_support_message_text">Eigener Dialogtext</string>
+    <string name="admin_support_message_short_default">Auf diesem Gerät von Work Alcove verwaltet.</string>
+    <string name="admin_support_message_long_default">Diese Einschränkung wurde von Work Alcove konfiguriert. Öffnen Sie Work Alcove → Einstellungen, um Arbeitsprofil-Richtlinien anzupassen.</string>
+    <string name="settings_app_watcher">App-Wächter-Benachrichtigungen</string>
+    <string name="settings_app_watcher_desc">Zeigt eine schnelle Benachrichtigung an, wenn eine Arbeits-App aufgetaut wird, um sie einzufrieren oder überwachte Berechtigungen zu entziehen.</string>
+    <string name="settings_profile_watcher">Profil-Wächter-Benachrichtigung</string>
+    <string name="settings_profile_watcher_desc">Behält eine dauerhafte Benachrichtigung für schnelles Pausieren/Fortsetzen und Stapel-Einfrieren bei.</string>
+    <string name="settings_profile_lifecycle">Lebenszyklus des Arbeitsprofils</string>
+    <string name="settings_export_backup">Einstellungen exportieren (JSON)</string>
+    <string name="settings_export_backup_desc">Work Alcove-Einstellungen und die Auto-Einfrieren-Liste in eine JSON-Datei speichern.</string>
+    <string name="settings_import_backup">Einstellungen importieren (JSON)</string>
+    <string name="settings_import_backup_desc">Work Alcove-Einstellungen und die Auto-Einfrieren-Liste aus einer JSON-Sicherung wiederherstellen.</string>
+    <string name="settings_export_success">Einstellungen exportiert.</string>
+    <string name="settings_export_failed">Einstellungen konnten nicht exportiert werden.</string>
+    <string name="settings_import_success">Einstellungen wiederhergestellt.</string>
+    <string name="settings_import_failed">Einstellungs-Sicherungsdatei konnte nicht gelesen werden.</string>
+    <string name="settings_rename_work_profile">Arbeitsprofil umbenennen</string>
+    <string name="rename_work_profile_success">Name des Arbeitsprofils aktualisiert.</string>
+    <string name="settings_repair_work_profile">Arbeitsprofil reparieren</string>
+    <string name="settings_repair_work_profile_desc">Profilübergreifende Richtlinien und Einschränkungen erneut anwenden, ohne Apps oder Daten zu entfernen.</string>
+    <string name="repair_work_profile_success">Arbeitsprofil-Richtlinien erneut angewendet.</string>
+    <string name="repair_work_profile_failed">Arbeitsprofil konnte nicht repariert werden.</string>
+    <string name="settings_destroy_work_profile">Arbeitsprofil zerstören</string>
+    <string name="settings_destroy_work_profile_desc">Das Arbeitsprofil dauerhaft entfernen und alle darin enthaltenen Apps und Daten löschen.</string>
+    <string name="destroy_work_profile_warning">Dadurch werden das gesamte Arbeitsprofil sowie ALLE darin enthaltenen Apps und Daten dauerhaft gelöscht. Apps und Dateien im persönlichen Profil sind nicht betroffen.</string>
+    <string name="destroy_work_profile_confirm_title">Sind Sie sicher?</string>
+    <string name="destroy_work_profile_confirm_message">Diese Aktion kann nicht rückgängig gemacht werden. Mit dem Zerstören des Arbeitsprofils fortfahren?</string>
+    <string name="destroy_work_profile_action">Zerstören</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Arbeits-Apps einfrieren und auftauen</string>
+    <string name="perm_api_freeze_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil einzufrieren und aufzutauen.</string>
+    <string name="perm_api_launch_label">Arbeits-Apps starten</string>
+    <string name="perm_api_launch_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil aufzutauen und zu starten.</string>
+    <string name="perm_api_suspend_label">Arbeits-Apps aussetzen und wieder aktivieren</string>
+    <string name="perm_api_suspend_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil zu pausieren oder fortzusetzen.</string>
 </resources>

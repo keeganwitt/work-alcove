@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Жұмыс профилін көшіру</string>
+    <string name="migration_use_personal">Файлдарды сонда сақтау үшін Work Alcove қолданбасын жеке профиліңізде ашыңыз.</string>
+    <string name="migration_intro">Shelter, Island, Insular немесе басқа басқарушыдан ауысу үшін осы нұсқаулықты пайдаланыңыз. Қайта орнатқыңыз келетін жұмыс қолданбаларын тізімдеңіз. Ескі профильді жоймас бұрын әр қолданбаның өз экспорттау немесе синхрондау мүмкіндігін пайдаланыңыз. Кіру тіркелгілері мен жеке қолданба деректері сол қолданбадан сақтық көшірме жасауды немесе синхрондауды талап етеді.</string>
+    <string name="migration_checklist">Қайта орнатылатын қолданбалар</string>
+    <string name="migration_export_help">Таңдағышта көрінсе, ескі жұмыс профиліңізден файлдарды таңдаңыз. Әйтпесе, алдымен оларды жеке профильге көшіру үшін ескі басқарушыңыздың File Shuttle немесе Бөлісу әрекетін пайдаланыңыз. Work Alcove жеке қолданба жадында көшірмені сақтап, тексереді. Файлдарыңызды қалпына келтіргенше Work Alcove орнатылған күйінде қалдырыңыз.</string>
+    <string name="migration_backup">Таңдалған файлдардың сақтық көшірмесін жасау</string>
+    <string name="migration_copying">Файлдар көшірілуде және тексерілуде…</string>
+    <string name="migration_verified">Тексерілген файлдар: %1$d</string>
+    <string name="migration_failed">Тексеру мүмкін болмады: %1$s</string>
+    <string name="migration_no_files">Әзірге сақтық көшірмесі жасалған файлдар жоқ.</string>
+    <string name="migration_saved_files">Осы телефонда сақталған:\n%1$s</string>
+    <string name="migration_remove_help">Маңызды экспорт жетіспесе, ескі профильді сақтаңыз. Оны Android Баптауларынан жою жергілікті қолданбаларды, тіркелгілерді және файлдарды біржола өшіреді.</string>
+    <string name="migration_settings">Android Баптауларын ашу</string>
+    <string name="migration_restore_help">Work Alcove жұмыс профилін баптағаннан кейін тізіміңіздегі қолданбаларды қайта орнатып, кіріңіз. File Shuttle мүмкіндігін қосып, жұмыс қалтасын таңдау үшін Файлдарды қалпына келтіру пәрменін пайдаланыңыз. Google Calendar қолданбасын Күнтізбенің жұмыс көшірмесінен қайта байланыстырыңыз.</string>
+    <string name="migration_restore">Файлдарды қалпына келтіру</string>
+    <string name="migration_scan_apps">Қолданыстағы жұмыс профилі қолданбаларын сканерлеу</string>
+    <string name="migration_scan_no_profile">Бұл құрылғыда қолданыстағы жұмыс профилі табылмады.</string>
+    <string name="migration_scan_found">Қолданыстағы жұмыс профилінде %1$d қолданба табылды. Оларды қосу үшін алдымен ескі басқарушыңыздағы мұздатылған қолданбаларды ерітіңіз.</string>
+    <string name="migration_scan_empty">Қолданыстағы жұмыс профилінде пайдаланушы қолданбалары табылмады.</string>
+    <string name="migration_reclone_apps">Сканерленген қолданбаларды қайта клондау</string>
+    <string name="migration_reclone_not_ready">Қолданбаларды қайта клондамас бұрын алдымен Work Alcove жұмыс профилін баптаңыз.</string>
+    <string name="migration_reclone_none_scanned">Бір түртумен қайта клондауды пайдалану үшін ескі жұмыс профилін жоймас бұрын оның қолданбаларын сканерлеңіз.</string>
+    <string name="migration_reclone_dialog_title">Көшірілген қолданбаларды қайта клондау</string>
+    <string name="migration_reclone_plan_cloneable">Жеке профильден клондауға дайын: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove ішінде бұрыннан бар: %1$d</string>
+    <string name="migration_reclone_plan_manual">Дүкеннен немесе APK-дан қолмен орнатыңыз (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d қолданбаны клондау</string>
+    <string name="migration_reclone_done">%2$d қолданбаның %1$d қолданбасы Work Alcove ішіне клондалды.</string>
+    <string name="migration_done">Дайын</string>
+</resources>

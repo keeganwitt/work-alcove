@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_wizard_back">上一步</string>
+    <string name="setup_wizard_next">下一步</string>
+    <string name="first_run_alert_cancel">離開</string>
+    <string name="first_run_alert_continue">繼續</string>
+    <string name="device_admin_desc">應用程式隔離服務</string>
+    <string name="payment_stub_description">模擬付款服務（請勿使用）</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">歡迎使用 Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove 是一款協助您在隔離的設定檔中執行其他應用程式的工具，它透過 Android 的<b>工作設定檔</b>功能來實現。\n\n點選\"下一步\"後，我們會為您提供更多關於 Work Alcove 的資訊，並引導您完成設定。\n\n建議您仔細閱讀接下來的每一頁內容。</string>
+    <string name="setup_wizard_permissions">權限說明</string>
+    <string name="setup_wizard_permissions_text">Work Alcove 會成為其所建立工作設定檔的<b>設定檔管理員</b>。這讓它能在工作設定檔內進行管理控制，同時不會影響您的個人設定檔。\n\n檔案穿梭或略過前景應用程式等選用功能，僅在您開啟時才會要求額外權限。</string>
+    <string name="setup_wizard_compatibility">相容性</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove 仰賴 Android 內建的工作設定檔 API。它在 AOSP、Pixel 與標準第三方 ROM 上運作最佳；經過深度客製化的廠商 ROM 可能會限制或破壞工作設定檔的行為。\n\n日後若要解除安裝 Work Alcove，請先在 Android 設定中移除工作設定檔（或前往 設定 → 銷毀工作設定檔）。</string>
+    <string name="setup_wizard_ready">設定工作設定檔</string>
+    <string name="setup_help">設定說明</string>
+    <string name="help_title">說明</string>
+    <string name="help_topics">所有主題</string>
+    <string name="help_work_apps_title">複製應用程式</string>
+    <string name="help_work_apps_text">在<b>主設定檔</b>分頁中點選應用程式，並選擇<b>複製到工作設定檔</b>。您可從<b>工作設定檔</b>分頁開啟工作版應用程式，或在啟動器中尋找帶有公事包標記的圖示。\n\n工作版應用程式擁有獨立的資料與登入狀態，請使用您想在該設定檔中使用的帳號進行設定。</string>
+    <string name="help_freezing_title">凍結與暫停應用程式</string>
+    <string name="help_freezing_text"><b>凍結</b>會隱藏工作應用程式並完全阻斷其背景活動，同時保留應用程式資料。若要再次使用，請選擇<b>解除凍結</b>或<b>解除凍結並啟動</b>。\n\n<b>暫停</b>會暫停工作應用程式並將其通知靜音，同時保留圖示顯示（呈灰階）。\n\n<b>自動凍結</b>會在您從 Work Alcove 或<b>解除凍結並啟動</b>捷徑開啟已標記的應用程式後，於螢幕鎖定時自動凍結它們。在設定中啟用<b>應用程式監看器</b>，即可透過快速通知凍結使用中的應用程式或撤銷其受監管的權限。</string>
+    <string name="help_files_title">在設定檔之間傳輸檔案</string>
+    <string name="help_files_text"><b>傳送檔案至工作設定檔</b>（位於選單中）可將選取的個人檔案複製到工作設定檔的 <b>Downloads/Work Alcove</b>，無須特殊權限。\n\n<b>檔案選擇器</b>（位於設定中）可讓應用程式開啟您從另一個設定檔中選取的單一檔案。\n\n<b>檔案穿梭</b>（位於設定中）在為個人與工作兩個 Work Alcove 複本都授予儲存空間與上層顯示權限後，可讓您在 Android「檔案」應用程式中雙向瀏覽與複製檔案。</string>
+    <string name="help_privacy_title">隱私與安全性</string>
+    <string name="help_privacy_text"><b>權限監管</b>可讓您為工作應用程式強制拒絕全域權限（電話、簡訊、位置、儲存空間），或為所有使用者應用程式批次撤銷這些權限。\n\n<b>ADB 安全模式</b>與<b>封鎖 USB 檔案傳輸</b>可在裝置支援時限制偵錯與 USB 存取；<b>安全確認</b>則要求在關閉防護前驗證裝置 PIN 碼或生物辨識。\n\n使用選單中的<b>篩選應用程式</b>可檢視哪些應用程式要求 <b>QUERY_ALL_PACKAGES</b>、<b>MANAGE_EXTERNAL_STORAGE</b>，或使用分區儲存空間。</string>
+    <string name="help_calendar_title">個人日曆</string>
+    <string name="help_calendar_text">若要在工作版 Google 日曆中檢視個人日曆，請在兩個設定檔中都安裝「日曆」。在 Work Alcove 的<b>工作設定檔</b>分頁中點選「日曆」並啟用<b>允許已連結的應用程式要求</b>。\n\n開啟帶有公事包標記的「日曆」，前往<b>設定 → 個人日曆</b>，選擇<b>連結這些應用程式</b>並依 Android 提示操作。此選項視您的日曆應用程式與帳號而定。</string>
+    <string name="setup_wizard_ready_text">點選「下一步」後，Android 會要求您設定工作設定檔。\n\n若 Android 在設定期間提到 <b>IT 管理員</b>，指的就是 Work Alcove。工作設定檔的用途由您決定，Work Alcove 僅代表您管理它。</string>
+    <string name="setup_wizard_please_wait">請稍候…</string>
+    <string name="setup_wizard_please_wait_text">正在嘗試初始化工作設定檔並在您的裝置上設定 Work Alcove。</string>
+    <string name="setup_wizard_failed">設定失敗</string>
+    <string name="setup_wizard_failed_text">無法設定 Work Alcove。\n\n如果此裝置已有由 Work Alcove 或其他管理應用程式建立的工作設定檔，請先在「設定」中將其移除後再試。在第三方 ROM 上，若缺少系統佈建角色持有者或相關設定元件，也可能導致設定失敗。點選「複製詳細資料」可收集裝置與佈建處理程式資訊；回報問題時請一併附上此資訊以及佈建過程的 logcat（如有）。\n\n點選「確定」結束。</string>
+    <string name="setup_copy_diagnostics">複製詳細資料</string>
+    <string name="setup_diagnostics_copied">已複製佈建詳細資料。</string>
+    <string name="setup_wizard_action_required">需要操作</string>
+    <string name="setup_wizard_action_required_text">您現在應該會看到來自 Work Alcove 的通知。<b>請點選該通知</b>以完成設定流程。\n\n若未看到通知，請確認裝置未處於「零打擾」模式，並嘗試下拉通知面板。\n\n若要重設 Work Alcove 並重新開始，可在「設定」中清除 Work Alcove 的資料。</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove 重要通知</string>
+    <string name="service_title">Work Alcove 服務</string>
+    <string name="service_desc">Work Alcove 正在執行…</string>
+    <string name="service_auto_freeze_title">等待自動凍結</string>
+    <string name="service_auto_freeze_desc">已選取的應用程式已排入佇列，將於螢幕關閉後自動凍結。</string>
+    <string name="service_auto_freeze_now">立即凍結</string>
+    <string name="app_installing">正在安裝…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">主設定檔</string>
+    <string name="fragment_profile_work">工作設定檔</string>
+    <string name="list_item_disabled">[已凍結] %s</string>
+    <string name="batch_operation">批次操作</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">複製到工作設定檔</string>
+    <string name="clone_to_main_profile">複製到主設定檔</string>
+    <string name="uninstall_app">解除安裝</string>
+    <string name="freeze_app">凍結</string>
+    <string name="freeze_app_action">凍結（隱藏並停止）</string>
+    <string name="unfreeze_app">解除凍結</string>
+    <string name="launch">啟動</string>
+    <string name="create_unfreeze_shortcut">建立解除凍結／啟動捷徑</string>
+    <string name="unfreeze_and_launch">解除凍結並啟動</string>
+    <string name="auto_freeze">自動凍結</string>
+    <string name="allow_cross_profile_widgets">允許在主設定檔使用小工具</string>
+    <string name="allow_cross_profile_interaction">允許已連結的應用程式要求</string>
+    <string name="manage_app_restrictions">管理應用程式受控限制</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">搜尋</string>
+    <string name="freeze_all">批次凍結</string>
+    <string name="create_freeze_all_shortcut">建立批次凍結捷徑</string>
+    <string name="freeze_all_shortcut">凍結</string>
+    <string name="install_app_to_profile">在工作設定檔中安裝 APK</string>
+    <string name="install_app_to_profile_success">已在工作設定檔中完成應用程式安裝。</string>
+    <string name="show_all">顯示所有應用程式</string>
+    <string name="show_all_warning">操作清單中預設隱藏的應用程式可能會導致當機及各種非預期行為。不過，當有問題的廠商客製化 ROM 預設未在工作設定檔中啟用所有必要的系統應用程式時，此功能會很有幫助。若您繼續操作，後果請自行承擔。</string>
+    <string name="documents_ui">開啟檔案管理員</string>
+
+    <!-- Settings Options -->
+    <string name="settings">設定</string>
+    <string name="settings_interaction">互動</string>
+    <string name="settings_cross_profile_file_chooser">檔案穿梭</string>
+    <string name="settings_cross_profile_file_chooser_desc">在 Android「檔案」應用程式中跨設定檔瀏覽與複製檔案。</string>
+    <string name="file_shuttle_setup_title">設定檔案穿梭</string>
+    <string name="file_shuttle_setup_help">請為 Work Alcove 及其帶有公事包標記的複本授予兩項權限。每次變更後請返回此處。</string>
+    <string name="file_shuttle_setup_files">所有檔案存取權限</string>
+    <string name="file_shuttle_setup_overlay">顯示在其他應用程式上層</string>
+    <string name="file_shuttle_setup_files_settings">管理所有檔案存取權限</string>
+    <string name="file_shuttle_setup_overlay_settings">管理顯示在其他應用程式上層權限</string>
+    <string name="file_shuttle_setup_profile_status">個人 · %1$s\n工作 · %2$s</string>
+    <string name="file_shuttle_setup_granted">已授予</string>
+    <string name="file_shuttle_setup_needed">需要授予</string>
+    <string name="file_shuttle_setup_unavailable">無法使用</string>
+    <string name="file_shuttle_setup_settings_unavailable">無法在 Android 設定中開啟此權限。</string>
+    <string name="settings_cross_profile_picker">檔案選擇器</string>
+    <string name="settings_cross_profile_picker_desc">讓應用程式開啟您從另一個設定檔中選取的單一檔案。</string>
+    <string name="managed_restrictions_title">受控限制：%1$s</string>
+    <string name="managed_restrictions_none">此應用程式未公開可編輯的受控限制。</string>
+    <string name="managed_restrictions_unsupported">此限制使用 Work Alcove 尚未支援編輯的巢狀格式。</string>
+    <string name="managed_restrictions_saved">已儲存應用程式受控限制。</string>
+    <string name="managed_restrictions_save_failed">無法儲存這些應用程式限制。</string>
+    <string name="managed_restrictions_load_failed">無法載入此應用程式的受控限制。</string>
+    <string name="managed_restrictions_enabled">開啟</string>
+    <string name="managed_restrictions_disabled">關閉</string>
+    <string name="settings_block_contacts_searching">封鎖搜尋聯絡人</string>
+    <string name="settings_block_contacts_searching_desc">拒絕從主設定檔存取工作設定檔內的聯絡人。</string>
+    <string name="settings_payment_stub">模擬付款服務</string>
+    <string name="settings_payment_stub_desc">在主設定檔中啟用一個假的 NFC 付款服務，使「設定 - NFC」下的「感應式付款」選項得以啟用，讓您能夠選擇工作設定檔內的付款應用程式。此舉可繞過主設定檔中沒有付款應用程式時無法選擇工作設定檔付款應用程式的 Android 系統錯誤。</string>
+    <string name="settings_services">服務</string>
+    <string name="settings_auto_freeze_service">自動凍結服務</string>
+    <string name="settings_auto_freeze_service_desc">螢幕關閉後，自動凍結從 Work Alcove 或「解除凍結並啟動」捷徑開啟且已標記為自動凍結的應用程式。</string>
+    <string name="settings_auto_freeze_delay">自動凍結延遲</string>
+    <string name="settings_dont_freeze_foreground">略過前景應用程式</string>
+    <string name="settings_dont_freeze_foreground_desc">鎖定螢幕時不要凍結前景應用程式（具有可見畫面的應用程式）。這對音樂播放器等應用程式很有用，但之後您必須透過\"批次凍結捷徑\"手動凍結它們。</string>
+    <string name="settings_about">關於</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_source_code">原始碼</string>
+    <string name="settings_translate">翻譯</string>
+    <string name="settings_bug_report">錯誤回報 / 問題追蹤</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Work Alcove 設定完成，正在重新啟動 Work Alcove。如果沒有自動啟動，請從啟動器手動開啟。</string>
+    <string name="work_profile_not_found">找不到工作設定檔。請重新啟動應用程式以重新佈建設定檔。</string>
+    <string name="work_mode_disabled">您在啟動 Work Alcove 期間似乎關閉了工作模式。若您現在已重新開啟，請再次啟動 Work Alcove。</string>
+    <string name="work_profile_connection_failed">Work Alcove 無法連線至工作設定檔。如果工作應用程式已暫停，請先開啟後再試一次。</string>
+    <string name="work_profile_connection_retry">重試</string>
+    <string name="clone_success">已成功複製應用程式\"%s\"</string>
+    <string name="uninstall_success">已成功解除安裝應用程式\"%s\"</string>
+    <string name="freeze_success">已成功凍結應用程式\"%s\"</string>
+    <string name="unfreeze_success">已成功解除凍結應用程式\"%s\"</string>
+    <string name="clone_fail_system_app">無法將系統應用程式複製到 Work Alcove 無權控制的設定檔。</string>
+    <string name="uninstall_fail_system_app">無法在 Work Alcove 無權控制的設定檔中解除安裝系統應用程式。</string>
+    <string name="app_operation_cancelled">應用程式操作已取消或無法啟動，請重試。</string>
+    <string name="unsupported_launcher">無法將捷徑新增至您的啟動器，請聯絡開發者以取得更多資訊。</string>
+    <string name="freeze_all_success">\"自動凍結\"清單中的所有應用程式均已成功凍結。</string>
+    <string name="request_usage_stats">Work Alcove 需要<b>使用量資料存取權</b>才能執行此操作。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b> Work Alcove 應用程式都開啟此權限，否則此功能將無法正常運作。</string>
+    <string name="launch_app_fail">無法啟動應用程式 %s，因為它沒有圖形介面。</string>
+    <string name="request_storage_manager">檔案穿梭需要<b>所有檔案存取權限</b>。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b>（個人 / 工作）Work Alcove 應用程式都開啟此權限。</string>
+    <string name="request_system_alert">檔案穿梭需要<b>顯示在其他應用程式上層</b>權限才能正常運作。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b>（個人 / 工作）Work Alcove 應用程式都開啟此權限。此權限用於在背景啟動檔案穿梭服務。</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">目前無法在 MIUI 上將非系統應用程式複製到其他設定檔。請先將系統應用程式商店（例如 <b>Play 商店</b>）複製到另一個設定檔，再從該處安裝應用程式。</string>
+    <string name="continue_anyway">仍要繼續</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d 分鐘</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">工作設定檔狀態、快速存取 Work Alcove 以及一鍵全部凍結。</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">正在檢查設定檔…</string>
+    <string name="widget_work_profile_open_button">開啟</string>
+    <string name="widget_work_profile_freeze_button">凍結</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="other">已選取 %1$d / %2$d 項</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">歡迎使用 Work Alcove</string>
+    <string name="welcome_alcove_intro">為您的應用程式與檔案設定獨立的 Android 工作設定檔。</string>
+    <string name="welcome_alcove_setup">設定工作設定檔</string>
+    <string name="work_widget_setup_required">需要設定工作設定檔</string>
+    <string name="work_widget_paused">工作設定檔已暫停</string>
+    <string name="work_widget_app_counts">%1$d 個使用中 · %2$d 個已凍結</string>
+    <string name="work_widget_auto_freeze_count">使用中 · %1$d 個自動凍結</string>
+    <string name="work_widget_active">工作設定檔使用中</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[已暫停] %s</string>
+    <string name="suspend_app">暫停（暫時停用但不隱藏）</string>
+    <string name="unsuspend_app">取消暫停</string>
+    <string name="suspend_success">應用程式\"%s\"已暫停</string>
+    <string name="unsuspend_success">應用程式\"%s\"已取消暫停</string>
+    <string name="open_app_info">應用程式資訊</string>
+    <string name="batch_freeze_selected">凍結已選取項目</string>
+    <string name="batch_unfreeze_selected">解除凍結已選取項目</string>
+    <string name="batch_uninstall_selected">解除安裝已選取項目</string>
+    <string name="batch_freeze_done">已凍結 %d 個應用程式</string>
+    <string name="batch_unfreeze_done">已解除凍結 %d 個應用程式</string>
+    <string name="batch_uninstall_none">未選取可移除的使用者應用程式</string>
+    <string name="menu_filter">篩選應用程式</string>
+    <string name="filter_all_apps">所有應用程式</string>
+    <string name="filter_frozen">已凍結</string>
+    <string name="filter_suspended">已暫停</string>
+    <string name="filter_query_all_packages">可檢視其他應用程式 (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">所有檔案存取權限 (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">分區儲存空間 (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">已複製</string>
+    <string name="app_badge_work_only">僅限工作</string>
+    <string name="app_badge_critical">關鍵元件</string>
+    <string name="app_badge_query_all">所有應用程式</string>
+    <string name="app_badge_all_files">所有檔案</string>
+    <string name="critical_component_warning_title">關鍵系統元件</string>
+    <string name="critical_component_warning_message">此套件對工作設定檔內的 Android 系統或其他應用程式至關重要。凍結或暫停它可能會造成系統不穩定。仍要繼續嗎？</string>
+    <string name="critical_component_recovery_title">已停用的關鍵元件</string>
+    <string name="critical_component_recovery_message">工作設定檔中有關鍵系統元件遭到凍結或暫停：%s。要重新啟用它們以防止異常嗎？</string>
+    <string name="critical_component_recovery_action">重新啟用</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">暫停 / 恢復工作設定檔</string>
+    <string name="quiet_mode_settings_hint">請在 Android 設定中切換工作設定檔開關（Android 僅限預設啟動器直接切換）。</string>
+    <string name="send_files_to_work">傳送檔案至工作設定檔</string>
+    <string name="send_files_to_work_success">已將 %d 個檔案複製到工作設定檔的 Downloads/Work Alcove。</string>
+    <string name="send_files_to_work_partial">已將 %1$d / %2$d 個檔案複製到工作設定檔的 Downloads/Work Alcove。</string>
+    <string name="install_unknown_apps_required">若安裝失敗，請在工作設定檔中為 Work Alcove 允許\"安裝未知的應用程式\"。</string>
+    <string name="app_watcher_channel_name">應用程式監看器</string>
+    <string name="app_watcher_notification_title">%s 正在使用中</string>
+    <string name="app_watcher_notification_desc">點選以凍結或撤銷受監管的權限。</string>
+    <string name="app_watcher_revoke_action">撤銷權限</string>
+    <string name="app_watcher_permissions_revoked">已撤銷受監管的權限。</string>
+    <string name="profile_watcher_channel_name">工作設定檔快速控制</string>
+    <string name="profile_watcher_notification_desc">快速暫停/恢復設定檔或凍結工作應用程式。</string>
+    <string name="profile_watcher_pause_action">暫停設定檔</string>
+    <string name="profile_watcher_resume_action">恢復設定檔</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">必要權限</string>
+    <string name="settings_perm_install_unknown">安裝未知的應用程式</string>
+    <string name="settings_perm_notifications">通知</string>
+    <string name="settings_perm_hyperos_start_apps">啟動其他應用程式（HyperOS / MIUI）</string>
+    <string name="settings_perm_hyperos_start_apps_desc">點選以在小米裝置上設定背景啟動權限。</string>
+    <string name="perm_status_allowed">已允許</string>
+    <string name="perm_status_needed">未允許 · 點選以設定</string>
+    <string name="settings_image_capture_provider">拍照應用程式提供者</string>
+    <string name="settings_image_capture_provider_default">系統預設</string>
+    <string name="settings_shortcut_prefix">啟動捷徑前綴</string>
+    <string name="settings_shortcut_prefix_none">無</string>
+    <string name="settings_shortcut_prefix_hint">例如：工作 &#160;</string>
+    <string name="settings_shortcut_prefix_desc">加在固定啟動捷徑名稱前方（若啟用「動態捷徑標籤」，則僅於凍結時顯示）。</string>
+    <string name="settings_dynamic_shortcut_labels">動態捷徑標籤</string>
+    <string name="settings_dynamic_shortcut_labels_desc">在應用程式凍結時為固定捷徑標籤加上前綴（預設為 ❄），解除凍結時移除。</string>
+    <string name="shortcut_label_dialog_title">捷徑名稱</string>
+    <string name="shortcut_label_dialog_message">自訂此主畫面捷徑的基礎名稱。</string>
+    <string name="settings_security_privacy">安全性與隱私權</string>
+    <string name="settings_permission_supervision">權限監管</string>
+    <string name="settings_permission_supervision_desc">為工作應用程式強制拒絕全域權限（電話、簡訊、位置、儲存空間）。</string>
+    <string name="perm_supervision_phone_state">電話狀態與裝置識別碼</string>
+    <string name="perm_supervision_read_sms">讀取簡訊</string>
+    <string name="perm_supervision_location">裝置位置</string>
+    <string name="perm_supervision_storage">外部儲存空間</string>
+    <string name="perm_supervision_dialog_title">拒絕：%s</string>
+    <string name="perm_supervision_no_apps">沒有工作應用程式要求此權限。</string>
+    <string name="perm_supervision_load_failed">無法載入要求此權限的工作應用程式。</string>
+    <string name="perm_supervision_update_failed">Android 拒絕變更此權限狀態。</string>
+    <string name="perm_supervision_system_prefix">[系統]</string>
+    <string name="perm_supervision_granted_suffix">（已授予）</string>
+    <string name="perm_supervision_batch_revoke">批次撤銷（使用者應用程式）</string>
+    <string name="perm_supervision_batch_revoke_confirm">是否要為工作設定檔中的所有非系統應用程式撤銷並拒絕此權限？</string>
+    <string name="perm_supervision_batch_revoked_count">已為 %d 個使用者應用程式撤銷。</string>
+    <string name="settings_adb_secure">ADB 安全模式（工作設定檔）</string>
+    <string name="settings_adb_secure_desc">禁止在工作設定檔內使用 ADB 偵錯功能。</string>
+    <string name="settings_block_usb_file_transfer">封鎖 USB 檔案傳輸</string>
+    <string name="settings_block_usb_file_transfer_desc">在 Android 支援的情況下限制 USB 檔案傳輸存取。</string>
+    <string name="settings_block_usb_file_transfer_unsupported">此 Android 版本上的標準 BYOD 工作設定檔不支援此項目。</string>
+    <string name="settings_security_confirmation">安全確認</string>
+    <string name="settings_security_confirmation_desc">在關閉安全性限制前要求驗證裝置 PIN 碼、圖形或生物辨識。</string>
+    <string name="security_confirmation_prompt">請確認您的身分以停用此防護。</string>
+    <string name="security_confirmation_failed">驗證已取消或失敗。</string>
+    <string name="settings_admin_support_message">自訂\"不允許進行這項操作\"資訊</string>
+    <string name="settings_admin_support_message_desc">在 Android 的 IT 管理員限制對話方塊中顯示 Work Alcove 指引。</string>
+    <string name="settings_admin_support_message_text">自訂對話方塊訊息</string>
+    <string name="admin_support_message_short_default">由本裝置上的 Work Alcove 管理。</string>
+    <string name="admin_support_message_long_default">此限制由 Work Alcove 設定。請開啟 Work Alcove → 設定 以調整工作設定檔原則。</string>
+    <string name="settings_app_watcher">應用程式監看器通知</string>
+    <string name="settings_app_watcher_desc">當工作應用程式解除凍結時顯示快速通知，以便凍結或撤銷受監管的權限。</string>
+    <string name="settings_profile_watcher">設定檔監看器通知</string>
+    <string name="settings_profile_watcher_desc">保留常駐通知，以快速暫停/恢復設定檔及批次凍結。</string>
+    <string name="settings_profile_lifecycle">工作設定檔生命週期</string>
+    <string name="settings_export_backup">匯出設定（JSON）</string>
+    <string name="settings_export_backup_desc">將 Work Alcove 設定與自動凍結清單儲存為 JSON 檔案。</string>
+    <string name="settings_import_backup">匯入設定（JSON）</string>
+    <string name="settings_import_backup_desc">從 JSON 備份還原 Work Alcove 設定與自動凍結清單。</string>
+    <string name="settings_export_success">已匯出設定。</string>
+    <string name="settings_export_failed">無法匯出設定。</string>
+    <string name="settings_import_success">已還原設定。</string>
+    <string name="settings_import_failed">無法讀取設定備份檔案。</string>
+    <string name="settings_rename_work_profile">重新命名工作設定檔</string>
+    <string name="rename_work_profile_success">已更新工作設定檔名稱。</string>
+    <string name="settings_repair_work_profile">修復工作設定檔</string>
+    <string name="settings_repair_work_profile_desc">在不移除任何應用程式或資料的情況下，重新套用跨設定檔原則與限制。</string>
+    <string name="repair_work_profile_success">已重新套用工作設定檔原則。</string>
+    <string name="repair_work_profile_failed">無法修復工作設定檔。</string>
+    <string name="settings_destroy_work_profile">銷毀工作設定檔</string>
+    <string name="settings_destroy_work_profile_desc">永久移除工作設定檔，並清除其中的所有應用程式與資料。</string>
+    <string name="destroy_work_profile_warning">這將永久刪除整個工作設定檔以及其中的「所有」應用程式與資料。個人設定檔的應用程式與檔案不受影響。</string>
+    <string name="destroy_work_profile_confirm_title">您確定嗎？</string>
+    <string name="destroy_work_profile_confirm_message">此操作無法復原。確定要銷毀工作設定檔嗎？</string>
+    <string name="destroy_work_profile_action">銷毀</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">凍結與解除凍結工作應用程式</string>
+    <string name="perm_api_freeze_desc">允許此應用程式凍結與解除凍結您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="perm_api_launch_label">啟動工作應用程式</string>
+    <string name="perm_api_launch_desc">允許此應用程式解除凍結並啟動您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="perm_api_suspend_label">暫停與取消暫停工作應用程式</string>
+    <string name="perm_api_suspend_desc">允許此應用程式暫停或恢復您 Work Alcove 設定檔內的應用程式。</string>
+</resources>

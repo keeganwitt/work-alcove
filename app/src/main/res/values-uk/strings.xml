@@ -1,15 +1,305 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_admin_desc">Сервіс ізоляції додатку</string>
-    <string name="first_run_alert_cancel">Закрити</string>
+    <string name="setup_wizard_back">Назад</string>
+    <string name="setup_wizard_next">Далі</string>
+    <string name="first_run_alert_cancel">Вийти</string>
     <string name="first_run_alert_continue">Продовжити</string>
+    <string name="device_admin_desc">Сервіс ізоляції додатків</string>
+    <string name="payment_stub_description">Заглушка платіжного сервісу (НЕ ВИКОРИСТОВУВАТИ)</string>
+
+    <!-- Setup Wizard -->
     <string name="setup_wizard_welcome">Ласкаво просимо до Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove — це додаток, який допомагає запускати інші додатки в ізольованому профілі. Для цього він використовує функцію Android <b>Робочий профіль</b>.\n\nНатисніть \"Далі\", щоб отримати більше інформації про Work Alcove і пройти процес налаштування.\n\nРадимо уважно прочитати всі наступні сторінки.</string>
     <string name="setup_wizard_permissions">Декілька слів про дозволи</string>
-    <string name="setup_wizard_welcome_text">Work Alcove - це програма, яка допоможе вам запускати інші програми в ізольованому профілі. Вона використовує функцію <b>Робочий профіль</b> в Android.
-\n
-\nНатисніть \"Далі\", і ми надамо вам більше інформації про Work Alcove і проведемо вас через процес налаштування.
-\n
-\nМи рекомендуємо вам уважно прочитати всі наступні сторінки.</string>
-    <string name="setup_wizard_please_wait_text">Ми намагаємося ініціалізувати Work Profile та налаштувати Work Alcove на вашому пристрої.</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="setup_wizard_permissions_text">Work Alcove стає <b>менеджером профілю</b> для створеного ним робочого профілю. Це надає йому контроль усередині робочого профілю без впливу на ваш особистий профіль.\n\nДодаткові функції, як-от Перенесення файлів або Пропуск активних додатків, запитують додаткові дозволи лише тоді, коли ви їх вмикаєте.</string>
+    <string name="setup_wizard_compatibility">Сумісність</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove покладається на вбудовані API робочого профілю Android. Він найкраще працює на AOSP, Pixel і стандартних кастомних прошивках; сильно змінені прошивки виробників можуть обмежувати або порушувати роботу робочого профілю.\n\nЩоб видалити Work Alcove пізніше, спочатку видаліть робочий профіль у Налаштуваннях Android (або в Налаштування → Знищити робочий профіль).</string>
+    <string name="setup_wizard_ready">Налаштувати робочий профіль</string>
+    <string name="setup_help">Довідка з налаштування</string>
+    <string name="help_title">Довідка</string>
+    <string name="help_topics">Усі теми</string>
+    <string name="help_work_apps_title">Клонування додатків</string>
+    <string name="help_work_apps_text">На вкладці <b>Основний</b> торкніться додатка й виберіть <b>Клонувати в робочий профіль</b>. Відкрийте робочу копію з вкладки <b>Робочий профіль</b> або знайдіть її значок із портфелем у лаунчері.\n\nРобоча копія має власні дані й обліковий запис. Налаштуйте її з тим обліковим записом, який хочете використовувати в цьому профілі.</string>
+    <string name="help_freezing_title">Заморожування та призупинення додатків</string>
+    <string name="help_freezing_text"><b>Заморозити</b> — приховує робочий додаток і повністю блокує його фонову активність, зберігаючи дані. Виберіть <b>Розморозити</b> або <b>Розморозити й запустити</b>, щоб скористатися ним знову.\n\n<b>Призупинити</b> — ставить робочий додаток на паузу та вимикає сповіщення, залишаючи його значок видимим (сірим).\n\n<b>Автозаморожування</b> заморожує позначені додатки після блокування екрана, якщо їх відкрили з Work Alcove або ярликом <b>Розморозити й запустити</b>. Увімкніть <b>Контроль додатків</b> у Налаштуваннях, щоб отримувати швидке сповіщення для заморожування активного додатка або відкликання його контрольованих дозволів.</string>
+    <string name="help_files_title">Файли між профілями</string>
+    <string name="help_files_text"><b>Надіслати файли в робочий профіль</b> (у меню) копіює вибрані особисті файли до робочої теки <b>Завантаження/Work Alcove</b> без спеціальних дозволів.\n\n<b>Вибір файлів</b> (у Налаштуваннях) дає змогу додаткам відкривати окремі файли, які ви вибираєте з іншого профілю.\n\n<b>Перенесення файлів</b> (у Налаштуваннях) дозволяє переглядати й копіювати файли в обох напрямках у додатку \"Файли\" Android після надання дозволів на доступ до сховища та відображення поверх інших додатків обом копіям Work Alcove.</string>
+    <string name="help_privacy_title">Приватність і безпека</string>
+    <string name="help_privacy_text"><b>Контроль дозволів</b> дозволяє примусово забороняти глобальні дозволи (Телефон, SMS, Розташування, Пам\'ять) для робочих додатків або масово відкликати їх для всіх користувацьких додатків.\n\n<b>ADB Secure</b> та <b>Блокувати передачу файлів через USB</b> обмежують налагодження й доступ через USB там, де це підтримується, а <b>Підтвердження безпеки</b> вимагає PIN-код або біометрію пристрою перед вимкненням захисту.\n\nВикористовуйте <b>Фільтр додатків</b> у меню, щоб побачити, які додатки запитують <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> або використовують ізольоване сховище (Scoped Storage).</string>
+    <string name="help_calendar_title">Особисті календарі</string>
+    <string name="help_calendar_text">Щоб бачити особисті календарі в робочій копії Google Календаря, установіть Календар в обидва профілі. На вкладці <b>Робочий профіль</b> у Work Alcove торкніться Календаря й увімкніть <b>Дозволити запити пов\'язаних додатків</b>.\n\nВідкрийте Календар зі значком портфеля та перейдіть до <b>Налаштування → Особисті календарі</b>. Виберіть <b>Зв\'язати ці додатки</b> й дотримуйтесь підказок Android. Наявність опції залежить від додатка Календаря та облікового запису.</string>
+    <string name="setup_wizard_ready_text">Коли ви натиснете \"Далі\", Android попросить вас налаштувати робочий профіль.\n\nЯкщо під час налаштування Android згадає <b>ІТ-адміністратора</b>, це означає Work Alcove. Ви самі вирішуєте, як використовувати профіль, а Work Alcove керує ним від вашого імені.</string>
+    <string name="setup_wizard_please_wait">Зачекайте…</string>
+    <string name="setup_wizard_please_wait_text">Ми намагаємося ініціалізувати робочий профіль та налаштувати Work Alcove на вашому пристрої.</string>
+    <string name="setup_wizard_failed">Помилка налаштування</string>
+    <string name="setup_wizard_failed_text">Не вдалося налаштувати Work Alcove.\n\nЯкщо на цьому пристрої вже є робочий профіль від Work Alcove або іншого додатка керування, видаліть його в Налаштуваннях перед повторною спробою. На кастомних прошивках налаштування також може завершитися помилкою, якщо відсутній системний компонент підготовки профілю (provisioning). Торкніться \"Копіювати деталі\", щоб зібрати дані про пристрій і обробник налаштування. Додайте їх і, за наявності, logcat налаштування під час повідомлення про проблему.\n\nТоркніться OK для виходу.</string>
+    <string name="setup_copy_diagnostics">Копіювати деталі</string>
+    <string name="setup_diagnostics_copied">Деталі налаштування скопійовано.</string>
+    <string name="setup_wizard_action_required">Потрібна дія</string>
+    <string name="setup_wizard_action_required_text">Тепер ви маєте бачити сповіщення від Work Alcove. <b>Натисніть на це сповіщення</b>, щоб завершити процес налаштування.\n\nЯкщо ви не бачите сповіщення, переконайтеся, що на пристрої вимкнено режим \"Не турбувати\", та спробуйте відкрити шторку сповіщень.\n\nЩоб скинути Work Alcove і почати спочатку, ви можете очистити дані Work Alcove в Налаштуваннях.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">Work Alcove: важливе</string>
+    <string name="service_title">Служба Work Alcove</string>
+    <string name="service_desc">Work Alcove зараз працює &#8230;</string>
+    <string name="service_auto_freeze_title">Очікування автозаморожування</string>
+    <string name="service_auto_freeze_desc">Вибрані додатки буде заморожено після вимкнення екрана.</string>
+    <string name="service_auto_freeze_now">Заморозити зараз</string>
+    <string name="app_installing">Встановлення…</string>
+
+    <!-- Main UI -->
+    <string name="fragment_profile_main">Основний</string>
+    <string name="fragment_profile_work">Робочий профіль</string>
+    <string name="list_item_disabled">[Заморожено] %s</string>
+    <string name="batch_operation">Групова операція</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">Клонувати в робочий профіль</string>
+    <string name="clone_to_main_profile">Клонувати в основний профіль</string>
+    <string name="uninstall_app">Видалити</string>
+    <string name="freeze_app">Заморозити</string>
+    <string name="freeze_app_action">Заморозити (приховати й зупинити)</string>
+    <string name="unfreeze_app">Розморозити</string>
+    <string name="launch">Запустити</string>
+    <string name="create_unfreeze_shortcut">Створити ярлик розморожування та/або запуску</string>
+    <string name="unfreeze_and_launch">Розморозити й запустити</string>
+    <string name="auto_freeze">Автозаморожування</string>
+    <string name="allow_cross_profile_widgets">Дозволити віджети в основному профілі</string>
+    <string name="allow_cross_profile_interaction">Дозволити запити пов\'язаних додатків</string>
+    <string name="manage_app_restrictions">Керувати обмеженнями додатка</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">Пошук</string>
+    <string name="freeze_all">Групове заморожування</string>
+    <string name="create_freeze_all_shortcut">Створити ярлик групового заморожування</string>
+    <string name="freeze_all_shortcut">Заморозити</string>
+    <string name="install_app_to_profile">Встановити APK у робочий профіль</string>
+    <string name="install_app_to_profile_success">Встановлення додатка в робочому профілі завершено.</string>
+    <string name="show_all">Показати всі додатки</string>
+    <string name="show_all_warning">Маніпуляції з додатками, прихованими в цьому списку, можуть призвести до збоїв і різноманітної непередбачуваної поведінки. Однак ця функція може бути корисною, коли некоректно змінені виробником прошивки не вмикають усі потрібні системні додатки в робочому профілі за замовчуванням. Якщо продовжуєте, то на власний ризик.</string>
+    <string name="documents_ui">Відкрити Документи (Documents UI)</string>
+
+    <!-- Settings Options -->
+    <string name="settings">Налаштування</string>
+    <string name="settings_interaction">Взаємодія</string>
+    <string name="settings_cross_profile_file_chooser">Перенесення файлів</string>
+    <string name="settings_cross_profile_file_chooser_desc">Переглядайте та копіюйте файли між профілями у додатку \"Файли\" Android.</string>
+    <string name="file_shuttle_setup_title">Налаштувати Перенесення файлів</string>
+    <string name="file_shuttle_setup_help">Надайте обидва дозволи для Work Alcove та його копії зі значком портфеля. Повертайтеся сюди після кожної зміни.</string>
+    <string name="file_shuttle_setup_files">Доступ до всіх файлів</string>
+    <string name="file_shuttle_setup_overlay">Показ поверх інших додатків</string>
+    <string name="file_shuttle_setup_files_settings">Керувати доступом до всіх файлів</string>
+    <string name="file_shuttle_setup_overlay_settings">Керувати показом поверх інших додатків</string>
+    <string name="file_shuttle_setup_profile_status">Особистий · %1$s\nРобочий · %2$s</string>
+    <string name="file_shuttle_setup_granted">Надано</string>
+    <string name="file_shuttle_setup_needed">Потрібно</string>
+    <string name="file_shuttle_setup_unavailable">Недоступно</string>
+    <string name="file_shuttle_setup_settings_unavailable">Не вдалося відкрити цей дозвіл у Налаштуваннях Android.</string>
+    <string name="settings_cross_profile_picker">Вибір файлів</string>
+    <string name="settings_cross_profile_picker_desc">Дозволити додаткам відкривати окремі файли, вибрані вами з іншого профілю.</string>
+    <string name="managed_restrictions_title">Керовані обмеження: %1$s</string>
+    <string name="managed_restrictions_none">Цей додаток не надає керованих обмежень для редагування.</string>
+    <string name="managed_restrictions_unsupported">Це обмеження використовує вкладений формат, який Work Alcove ще не може редагувати.</string>
+    <string name="managed_restrictions_saved">Керовані обмеження додатка збережено.</string>
+    <string name="managed_restrictions_save_failed">Не вдалося зберегти ці обмеження додатка.</string>
+    <string name="managed_restrictions_load_failed">Не вдалося завантажити керовані обмеження для цього додатка.</string>
+    <string name="managed_restrictions_enabled">Увімк.</string>
+    <string name="managed_restrictions_disabled">Вимк.</string>
+    <string name="settings_block_contacts_searching">Блокувати пошук контактів</string>
+    <string name="settings_block_contacts_searching_desc">Заборонити доступ з основного профілю до контактів усередині робочого профілю.</string>
+    <string name="settings_payment_stub">Заглушка платіжного сервісу</string>
+    <string name="settings_payment_stub_desc">Увімкнути фіктивний платіжний сервіс NFC в основному профілі, щоб у Налаштуваннях — NFC стала активною опція \"безконтактна оплата\" і ви могли вибрати платіжний додаток у робочому профілі. Це обходить помилку Android, через яку неможливо вибрати платіжний додаток у робочому профілі, якщо в основному профілі немає жодного.</string>
+    <string name="settings_services">Служби</string>
+    <string name="settings_auto_freeze_service">Служба автозаморожування</string>
+    <string name="settings_auto_freeze_service_desc">Після вимкнення екрана заморожувати додатки з позначкою \"Автозаморожування\", відкриті з Work Alcove або через ярлик \"Розморозити й запустити\".</string>
+    <string name="settings_auto_freeze_delay">Затримка автозаморожування</string>
+    <string name="settings_dont_freeze_foreground">Пропускати активні додатки</string>
+    <string name="settings_dont_freeze_foreground_desc">НЕ заморожувати додатки на передньому плані (з видимою активністю) під час блокування екрана. Це може бути корисно, наприклад, для музичних плеєрів, але потім їх доведеться заморозити вручну через \"Ярлик групового заморожування\".</string>
+    <string name="settings_about">Про додаток</string>
+    <string name="settings_version">Версія</string>
+    <string name="settings_source_code">Вихідний код</string>
+    <string name="settings_translate">Перекласти</string>
+    <string name="settings_bug_report">Повідомити про помилку / Відстеження проблем</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">Налаштування Work Alcove завершено. Перезапуск Work Alcove. Якщо Work Alcove не запуститься автоматично, відкрийте його знову з лаунчера.</string>
+    <string name="work_profile_not_found">Робочий профіль не знайдено. Перезапустіть додаток, щоб повторно налаштувати профіль.</string>
+    <string name="work_mode_disabled">Схоже, ви вимкнули робочий режим під час запуску Work Alcove. Якщо зараз ви його ввімкнули, запустіть Work Alcove знову.</string>
+    <string name="work_profile_connection_failed">Work Alcove не зміг підключитися до робочого профілю. Якщо робочі додатки призупинені, увімкніть їх і спробуйте ще раз.</string>
+    <string name="work_profile_connection_retry">Повторити</string>
+    <string name="clone_success">Додаток \"%s\" успішно клоновано</string>
+    <string name="uninstall_success">Додаток \"%s\" успішно видалено</string>
+    <string name="freeze_success">Додаток \"%s\" успішно заморожено</string>
+    <string name="unfreeze_success">Додаток \"%s\" успішно розморожено</string>
+    <string name="clone_fail_system_app">Неможливо клонувати системні додатки в профіль, який Work Alcove не контролює.</string>
+    <string name="uninstall_fail_system_app">Неможливо видалити системні додатки в профілі, який Work Alcove не контролює.</string>
+    <string name="app_operation_cancelled">Операцію з додатком скасовано або не вдалося запустити. Спробуйте ще раз.</string>
+    <string name="unsupported_launcher">Не вдалося додати ярлики до вашого лаунчера. Зверніться до розробника для отримання додаткової інформації.</string>
+    <string name="freeze_all_success">Усі додатки зі списку \"Автозаморожування\" успішно заморожено.</string>
+    <string name="request_usage_stats">Для цього Work Alcove потрібен дозвіл <b>Статистика використання</b>. Надайте цей дозвіл <b>ОБОМ</b> додаткам Work Alcove, показаним у діалозі після натискання \"OK\". Інакше ця функція не працюватиме належним чином.</string>
+    <string name="launch_app_fail">Неможливо запустити додаток %s, оскільки він не має графічного інтерфейсу.</string>
+    <string name="request_storage_manager">Work Alcove потрібен доступ до <b>Усіх файлів</b> для Перенесення файлів. Надайте цей дозвіл <b>ОБОМ</b> (Особистому / Робочому) додаткам Work Alcove, показаним у діалозі після натискання \"OK\".</string>
+    <string name="request_system_alert">Work Alcove потрібен дозвіл <b>Показ поверх інших додатків</b> для належної роботи Перенесення файлів. Надайте цей дозвіл <b>ОБОМ</b> (Особистому / Робочому) додаткам Work Alcove, показаним у діалозі після натискання \"OK\". Цей дозвіл використовується для запуску служб Перенесення файлів у фоні.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">Клонування несистемних додатків до іншого профілю наразі неможливе на MIUI. Клонуйте системний магазин додатків (наприклад, <b>Play Маркет</b>) до іншого профілю та встановлюйте додатки звідти.</string>
+    <string name="continue_anyway">Усе одно продовжити</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d хв</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Стан робочого профілю, швидкий доступ до Work Alcove та дія \"Заморозити все\".</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Перевірка профілю…</string>
+    <string name="widget_work_profile_open_button">Відкрити</string>
+    <string name="widget_work_profile_freeze_button">Заморозити</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="one">Вибрано %1$d / %2$d</item>
+        <item quantity="few">Вибрано %1$d / %2$d</item>
+        <item quantity="many">Вибрано %1$d / %2$d</item>
+        <item quantity="other">Вибрано %1$d / %2$d</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">Ласкаво просимо до Work Alcove</string>
+    <string name="welcome_alcove_intro">Налаштуйте окремий робочий профіль Android для ваших додатків і файлів.</string>
+    <string name="welcome_alcove_setup">Налаштувати робочий профіль</string>
+    <string name="work_widget_setup_required">Потрібно налаштувати робочий профіль</string>
+    <string name="work_widget_paused">Робочий профіль призупинено</string>
+    <string name="work_widget_app_counts">%1$d активних · %2$d заморожених</string>
+    <string name="work_widget_auto_freeze_count">Активний · %1$d автозаморожування</string>
+    <string name="work_widget_active">Робочий профіль активний</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[Призупинено] %s</string>
+    <string name="suspend_app">Призупинити (пауза без приховування)</string>
+    <string name="unsuspend_app">Відновити</string>
+    <string name="suspend_success">Додаток \"%s\" призупинено</string>
+    <string name="unsuspend_success">Додаток \"%s\" відновлено</string>
+    <string name="open_app_info">Про додаток</string>
+    <string name="batch_freeze_selected">Заморозити вибрані</string>
+    <string name="batch_unfreeze_selected">Розморозити вибрані</string>
+    <string name="batch_uninstall_selected">Видалити вибрані</string>
+    <string name="batch_freeze_done">Заморожено додатків: %d</string>
+    <string name="batch_unfreeze_done">Розморожено додатків: %d</string>
+    <string name="batch_uninstall_none">Не вибрано користувацьких додатків, які можна видалити</string>
+    <string name="menu_filter">Фільтр додатків</string>
+    <string name="filter_all_apps">Усі додатки</string>
+    <string name="filter_frozen">Заморожені</string>
+    <string name="filter_suspended">Призупинені</string>
+    <string name="filter_query_all_packages">Бачить інші додатки (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">Доступ до всіх файлів (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">Ізольоване сховище (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">Клоновано</string>
+    <string name="app_badge_work_only">Лише робочий</string>
+    <string name="app_badge_critical">Критичний</string>
+    <string name="app_badge_query_all">Усі додатки</string>
+    <string name="app_badge_all_files">Усі файли</string>
+    <string name="critical_component_warning_title">Критичний системний компонент</string>
+    <string name="critical_component_warning_message">Цей пакет критично важливий для Android або інших додатків у робочому профілі. Заморожування або призупинення може спричинити нестабільність. Усе одно продовжити?</string>
+    <string name="critical_component_recovery_title">Вимкнені критичні компоненти</string>
+    <string name="critical_component_recovery_message">Критичні системні компоненти у вашому робочому профілі заморожені або призупинені: %s. Увімкнути їх знову, щоб уникнути збоїв?</string>
+    <string name="critical_component_recovery_action">Увімкнути знову</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">Призупинити / відновити робочий профіль</string>
+    <string name="quiet_mode_settings_hint">Перемкніть перемикач робочого профілю в Налаштуваннях Android (Android обмежує пряме перемикання лише стандартним лаунчером).</string>
+    <string name="send_files_to_work">Надіслати файли в робочий профіль</string>
+    <string name="send_files_to_work_success">Скопійовано файлів: %d до робочої теки Завантаження/Work Alcove.</string>
+    <string name="send_files_to_work_partial">Скопійовано %1$d з %2$d файлів до робочої теки Завантаження/Work Alcove.</string>
+    <string name="install_unknown_apps_required">Дозвольте \"Встановлення невідомих додатків\" для Work Alcove у робочому профілі, якщо встановлення не вдається.</string>
+    <string name="app_watcher_channel_name">Контроль додатків</string>
+    <string name="app_watcher_notification_title">%s активний</string>
+    <string name="app_watcher_notification_desc">Торкніться, щоб заморозити або відкликати контрольовані дозволи.</string>
+    <string name="app_watcher_revoke_action">Відкликати дозволи</string>
+    <string name="app_watcher_permissions_revoked">Контрольовані дозволи відкликано.</string>
+    <string name="profile_watcher_channel_name">Швидке керування робочим профілем</string>
+    <string name="profile_watcher_notification_desc">Швидкий доступ до призупинення/відновлення або заморожування робочих додатків.</string>
+    <string name="profile_watcher_pause_action">Пауза профілю</string>
+    <string name="profile_watcher_resume_action">Відновити профіль</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">Необхідні дозволи</string>
+    <string name="settings_perm_install_unknown">Встановлення невідомих додатків</string>
+    <string name="settings_perm_notifications">Сповіщення</string>
+    <string name="settings_perm_hyperos_start_apps">Запуск інших додатків (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">Торкніться, щоб налаштувати дозволи фонового запуску на пристроях Xiaomi.</string>
+    <string name="perm_status_allowed">Дозволено</string>
+    <string name="perm_status_needed">Не дозволено · Торкніться для налаштування</string>
+    <string name="settings_image_capture_provider">Додаток для зйомки фото</string>
+    <string name="settings_image_capture_provider_default">Системний за замовчуванням</string>
+    <string name="settings_shortcut_prefix">Префікс ярлика запуску</string>
+    <string name="settings_shortcut_prefix_none">Немає</string>
+    <string name="settings_shortcut_prefix_hint">напр. Робота &#160;</string>
+    <string name="settings_shortcut_prefix_desc">Додається перед назвою закріплених ярликів запуску (або лише коли заморожено, якщо ввімкнено динамічні підписи ярликів).</string>
+    <string name="settings_dynamic_shortcut_labels">Динамічні підписи ярликів</string>
+    <string name="settings_dynamic_shortcut_labels_desc">Додавати префікс (за замовчуванням ❄) до підписів закріплених ярликів, поки заморожено, і прибирати його після розморожування.</string>
+    <string name="shortcut_label_dialog_title">Назва ярлика</string>
+    <string name="shortcut_label_dialog_message">Налаштуйте базову назву для цього ярлика на головному екрані.</string>
+    <string name="settings_security_privacy">Безпека та приватність</string>
+    <string name="settings_permission_supervision">Контроль дозволів</string>
+    <string name="settings_permission_supervision_desc">Примусово забороняти глобальні дозволи (Телефон, SMS, Розташування, Пам\'ять) для робочих додатків.</string>
+    <string name="perm_supervision_phone_state">Стан телефону та ідентифікатор пристрою</string>
+    <string name="perm_supervision_read_sms">Читання SMS</string>
+    <string name="perm_supervision_location">Розташування пристрою</string>
+    <string name="perm_supervision_storage">Зовнішнє сховище</string>
+    <string name="perm_supervision_dialog_title">Заборонити: %s</string>
+    <string name="perm_supervision_no_apps">Жоден робочий додаток не запитує цей дозвіл.</string>
+    <string name="perm_supervision_load_failed">Не вдалося завантажити робочі додатки для цього дозволу.</string>
+    <string name="perm_supervision_update_failed">Android відхилив зміну стану цього дозволу.</string>
+    <string name="perm_supervision_system_prefix">[Системний]</string>
+    <string name="perm_supervision_granted_suffix">(надано)</string>
+    <string name="perm_supervision_batch_revoke">Масове відкликання (користув. додатки)</string>
+    <string name="perm_supervision_batch_revoke_confirm">Відкликати та заборонити цей дозвіл для всіх несистемних додатків у робочому профілі?</string>
+    <string name="perm_supervision_batch_revoked_count">Відкликано для користувацьких додатків: %d.</string>
+    <string name="settings_adb_secure">ADB Secure (робочий профіль)</string>
+    <string name="settings_adb_secure_desc">Заборонити функції налагодження ADB усередині робочого профілю.</string>
+    <string name="settings_block_usb_file_transfer">Блокувати передачу файлів через USB</string>
+    <string name="settings_block_usb_file_transfer_desc">Обмежити доступ до передачі файлів через USB там, де це підтримує Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">Не підтримується для стандартних робочих профілів BYOD у цій версії Android.</string>
+    <string name="settings_security_confirmation">Підтвердження безпеки</string>
+    <string name="settings_security_confirmation_desc">Вимагати PIN-код, графічний ключ або біометрію пристрою перед вимкненням обмежень безпеки.</string>
+    <string name="security_confirmation_prompt">Підтвердьте свою особу, щоб вимкнути цей захист.</string>
+    <string name="security_confirmation_failed">Автентифікацію скасовано або не пройдено.</string>
+    <string name="settings_admin_support_message">Власний текст \"Дія заборонена\"</string>
+    <string name="settings_admin_support_message_desc">Показувати підказку Work Alcove у системних вікнах Android про обмеження ІТ-адміністратора.</string>
+    <string name="settings_admin_support_message_text">Власне повідомлення діалогу</string>
+    <string name="admin_support_message_short_default">Керується Work Alcove на цьому пристрої.</string>
+    <string name="admin_support_message_long_default">Це обмеження налаштовано в Work Alcove. Відкрийте Work Alcove → Налаштування, щоб змінити політики робочого профілю.</string>
+    <string name="settings_app_watcher">Сповіщення Контролю додатків</string>
+    <string name="settings_app_watcher_desc">Показувати швидке сповіщення після розморожування робочого додатка, щоб заморозити його або відкликати контрольовані дозволи.</string>
+    <string name="settings_profile_watcher">Сповіщення Контролю профілю</string>
+    <string name="settings_profile_watcher_desc">Тримати постійне сповіщення для швидкого призупинення/відновлення та групового заморожування.</string>
+    <string name="settings_profile_lifecycle">Життєвий цикл робочого профілю</string>
+    <string name="settings_export_backup">Експортувати налаштування (JSON)</string>
+    <string name="settings_export_backup_desc">Зберегти налаштування Work Alcove і список автозаморожування у файл JSON.</string>
+    <string name="settings_import_backup">Імпортувати налаштування (JSON)</string>
+    <string name="settings_import_backup_desc">Відновити налаштування Work Alcove і список автозаморожування з резервної копії JSON.</string>
+    <string name="settings_export_success">Налаштування експортовано.</string>
+    <string name="settings_export_failed">Не вдалося експортувати налаштування.</string>
+    <string name="settings_import_success">Налаштування відновлено.</string>
+    <string name="settings_import_failed">Не вдалося прочитати файл резервної копії налаштувань.</string>
+    <string name="settings_rename_work_profile">Перейменувати робочий профіль</string>
+    <string name="rename_work_profile_success">Назву робочого профілю оновлено.</string>
+    <string name="settings_repair_work_profile">Відновити робочий профіль</string>
+    <string name="settings_repair_work_profile_desc">Повторно застосувати міжпрофільні політики й обмеження без видалення додатків або даних.</string>
+    <string name="repair_work_profile_success">Політики робочого профілю застосовано повторно.</string>
+    <string name="repair_work_profile_failed">Не вдалося відновити робочий профіль.</string>
+    <string name="settings_destroy_work_profile">Знищити робочий профіль</string>
+    <string name="settings_destroy_work_profile_desc">Назавжди видалити робочий профіль і стерти всі додатки та дані в ньому.</string>
+    <string name="destroy_work_profile_warning">Це назавжди видалить увесь робочий профіль і ВСІ додатки та дані в ньому. Додатки й файли в особистому профілі залишаться незмінними.</string>
+    <string name="destroy_work_profile_confirm_title">Ви впевнені?</string>
+    <string name="destroy_work_profile_confirm_message">Цю дію не можна скасувати. Продовжити знищення робочого профілю?</string>
+    <string name="destroy_work_profile_action">Знищити</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">Заморожування й розморожування робочих додатків</string>
+    <string name="perm_api_freeze_desc">Дозволяє цьому додатку заморожувати й розморожувати додатки всередині вашого профілю Work Alcove.</string>
+    <string name="perm_api_launch_label">Запуск робочих додатків</string>
+    <string name="perm_api_launch_desc">Дозволяє цьому додатку розморожувати й запускати додатки всередині вашого профілю Work Alcove.</string>
+    <string name="perm_api_suspend_label">Призупинення й відновлення робочих додатків</string>
+    <string name="perm_api_suspend_desc">Дозволяє цьому додатку призупиняти або відновлювати додатки всередині вашого профілю Work Alcove.</string>
 </resources>

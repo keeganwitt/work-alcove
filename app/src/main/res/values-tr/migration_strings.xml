@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">İş profilini taşı</string>
+    <string name="migration_use_personal">Dosyaları oraya kaydetmek için Work Alcove\'ı kişisel profilinizde açın.</string>
+    <string name="migration_intro">Shelter, Island, Insular veya başka bir yöneticiden geçiş yapmak için bu rehberi kullanın. Yeniden yüklemek istediğiniz iş uygulamalarını listeleyin. Eski profili kaldırmadan önce her uygulamanın kendi dışa aktarma veya eşitleme özelliğini kullanın. Oturum açmalar ve özel uygulama verileri o uygulamadan bir yedekleme veya eşitleme gerektirir.</string>
+    <string name="migration_checklist">Yeniden yüklenecek uygulamalar</string>
+    <string name="migration_export_help">Seçicide görünüyorsa eski iş profilinizden dosyaları seçin. Aksi takdirde, önce kişisel profile kopyalamak için eski yöneticinizin Dosya Köprüsü veya Paylaş eylemini kullanın. Work Alcove kişisel uygulama depolama alanında bir kopyayı kaydeder ve doğrular. Dosyalarınızı geri yükleyene kadar Work Alcove\'ı yüklü tutun.</string>
+    <string name="migration_backup">Seçilen dosyaları yedekle</string>
+    <string name="migration_copying">Dosyalar kopyalanıyor ve doğrulanıyor…</string>
+    <string name="migration_verified">Doğrulanan dosya sayısı: %1$d</string>
+    <string name="migration_failed">Doğrulanamadı: %1$s</string>
+    <string name="migration_no_files">Henüz yedeklenmiş dosya yok.</string>
+    <string name="migration_saved_files">Bu telefonda kaydedilenler:\n%1$s</string>
+    <string name="migration_remove_help">Önemli bir dışa aktarım eksikse eski profili koruyun. Android Ayarları\'ndan kaldırmak yerel uygulamalarını, hesaplarını ve dosyalarını kalıcı olarak siler.</string>
+    <string name="migration_settings">Android Ayarları\'nı Aç</string>
+    <string name="migration_restore_help">Work Alcove\'ın iş profilini kurduktan sonra kontrol listenizdeki uygulamaları yeniden yükleyin ve oturum açın. Dosya Köprüsü\'nü etkinleştirin ve bir iş klasörü seçmek için Dosyaları geri yükle\'yi kullanın. Google Takvim\'i Takvim\'in iş kopyasından yeniden bağlayın.</string>
+    <string name="migration_restore">Dosyaları geri yükle</string>
+    <string name="migration_scan_apps">Mevcut iş profili uygulamalarını tara</string>
+    <string name="migration_scan_no_profile">Bu cihazda mevcut bir iş profili bulunamadı.</string>
+    <string name="migration_scan_found">Mevcut iş profilinde %1$d uygulama bulundu. Bunları dahil etmek için önce eski yöneticinizdeki dondurulmuş uygulamaları aktifleştirin.</string>
+    <string name="migration_scan_empty">Mevcut iş profilinde kullanıcı uygulaması bulunamadı.</string>
+    <string name="migration_reclone_apps">Taranan uygulamaları yeniden klonla</string>
+    <string name="migration_reclone_not_ready">Uygulamaları yeniden klonlamadan önce Work Alcove\'ın iş profilini kurun.</string>
+    <string name="migration_reclone_none_scanned">Tek dokunuşla yeniden klonlamayı kullanmak için eski iş profilinizi kaldırmadan önce uygulamalarını tarayın.</string>
+    <string name="migration_reclone_dialog_title">Taşınan uygulamaları yeniden klonla</string>
+    <string name="migration_reclone_plan_cloneable">Kişisel profilden klonlanmaya hazır: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove\'da zaten var: %1$d</string>
+    <string name="migration_reclone_plan_manual">Mağazadan veya APK\'dan elle yükleyin (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d uygulamayı klonla</string>
+    <string name="migration_reclone_done">%2$d uygulamadan %1$d tanesi Work Alcove\'a klonlandı.</string>
+    <string name="migration_done">Bitti</string>
+</resources>

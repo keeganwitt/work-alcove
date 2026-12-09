@@ -1,77 +1,307 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="setup_wizard_back">رجوع</string>
+    <string name="setup_wizard_next">التالي</string>
     <string name="first_run_alert_cancel">وداعًا</string>
-    <string name="first_run_alert_continue">إكمال</string>
+    <string name="first_run_alert_continue">متابعة</string>
     <string name="device_admin_desc">خدمة عزل التطبيقات</string>
-    <string name="service_title">خدمة العزل</string>
-    <string name="service_desc">العازل يعمل الآن …</string>
+    <string name="payment_stub_description">خدمة دفع وهمية (لا تستخدمها)</string>
+
+    <!-- Setup Wizard -->
+    <string name="setup_wizard_welcome">مرحبًا بك في Work Alcove</string>
+    <string name="setup_wizard_welcome_text">Work Alcove هو تطبيق يساعدك على تشغيل التطبيقات الأخرى في ملف شخصي معزول. يقوم بذلك باستخدام ميزة <b>ملف العمل</b> في Android.\n\nاضغط على \"التالي\"، وسنزودك بمزيد من المعلومات حول Work Alcove، ونرشدك خلال عملية الإعداد.\n\nننصحك بقراءة جميع الصفحات التالية بعناية.</string>
+    <string name="setup_wizard_permissions">كلمة حول الأذونات</string>
+    <string name="setup_wizard_permissions_text">يصبح Work Alcove <b>مدير الملف الشخصي</b> لملف العمل الذي ينشئه. يمنحه ذلك تحكمًا داخل ملف العمل دون التأثير على ملفك الشخصي.\n\nالميزات الاختيارية مثل مكوك الملفات أو تخطي التطبيقات المفتوحة لا تطلب أذونات إضافية إلا عند تفعيلها.</string>
+    <string name="setup_wizard_compatibility">التوافق</string>
+    <string name="setup_wizard_compatibility_text">يعتمد Work Alcove على واجهات برمجة تطبيقات ملف العمل المدمجة في Android. يعمل بأفضل شكل على AOSP وPixel ورومات التعديل القياسية؛ قد تقيّد رومات الشركات المعدّلة بشدة سلوك ملف العمل أو تعطّله.\n\nلإلغاء تثبيت Work Alcove لاحقًا، أزل ملف العمل من إعدادات Android (أو الإعدادات ← إتلاف ملف العمل) أولًا.</string>
+    <string name="setup_wizard_ready">إعداد ملف العمل</string>
+    <string name="setup_help">مساعدة الإعداد</string>
+    <string name="help_title">مساعدة</string>
+    <string name="help_topics">جميع المواضيع</string>
+    <string name="help_work_apps_title">استنساخ التطبيقات</string>
+    <string name="help_work_apps_text">في علامة تبويب <b>الرئيسية</b>، اضغط على تطبيق واختر <b>نسخ إلى ملف العمل</b>. افتح نسخة العمل من علامة تبويب <b>ملف العمل</b> أو ابحث عن شارة الحقيبة في مشغّل التطبيقات.\n\nتمتلك نسخة العمل بيانات تطبيق وتسجيل دخول خاصين بها. أعدّها بالحساب الذي تريد استخدامه في ذلك الملف.</string>
+    <string name="help_freezing_title">تجميد التطبيقات وتعليقها</string>
+    <string name="help_freezing_text">يخفي <b>التجميد</b> تطبيق العمل ويمنع نشاطه في الخلفية تمامًا مع الاحتفاظ ببياناته. اختر <b>إلغاء التجميد</b> أو <b>إلغاء التجميد والتشغيل</b> لاستخدامه مرة أخرى.\n\nيوقف <b>التعليق</b> تطبيق العمل مؤقتًا ويكتم إشعاراته مع إبقاء أيقونته مرئية (بلون باهت).\n\nيقوم <b>التجميد التلقائي</b> بتجميد التطبيقات المحددة بعد قفل الشاشة عند فتحها من Work Alcove أو من اختصار <b>إلغاء التجميد والتشغيل</b>. فعّل <b>مراقب التطبيقات</b> في الإعدادات للحصول على إشعار سريع لتجميد تطبيق نشط أو سحب أذوناته الخاضعة للإشراف.</string>
+    <string name="help_files_title">الملفات بين الملفين الشخصيين</string>
+    <string name="help_files_text">ينسخ خيار <b>إرسال ملفات إلى ملف العمل</b> (في القائمة) الملفات الشخصية المحددة إلى مجلد العمل <b>Downloads/Work Alcove</b> دون الحاجة إلى أذونات خاصة.\n\nيتيح <b>منتقي الملفات</b> (في الإعدادات) للتطبيقات فتح ملفات فردية تختارها من الملف الشخصي الآخر.\n\nيتيح <b>مكوك الملفات</b> (في الإعدادات) تصفح الملفات ونسخها في أي من الاتجاهين داخل تطبيق «الملفات» في Android بعد منح أذونات التخزين والعرض فوق التطبيقات لنسختي Work Alcove.</string>
+    <string name="help_privacy_title">الخصوصية والأمان</string>
+    <string name="help_privacy_text">يتيح لك <b>الإشراف على الأذونات</b> فرض رفض الأذونات العامة (الهاتف، الرسائل النصية، الموقع، التخزين) لتطبيقات العمل أو سحبها دفعة واحدة لجميع تطبيقات المستخدم.\n\nيقيّد كل من <b>تأمين ADB</b> و<b>حظر نقل الملفات عبر USB</b> تصحيح الأخطاء والوصول عبر USB حيثما كان مدعومًا، ويتطلب <b>التأكيد الأمني</b> رمز PIN الخاص بجهازك أو المصادقة الحيوية قبل إيقاف وسائل الحماية.\n\nاستخدم <b>تصفية التطبيقات</b> في القائمة لمعرفة التطبيقات التي تطلب <b>QUERY_ALL_PACKAGES</b> أو <b>MANAGE_EXTERNAL_STORAGE</b> أو تستخدم التخزين المحدود النطاق.</string>
+    <string name="help_calendar_title">التقويمات الشخصية</string>
+    <string name="help_calendar_text">لرؤية التقويمات الشخصية في نسخة العمل من تقويم Google، ثبّت «التقويم» في كلا الملفين. في علامة تبويب <b>ملف العمل</b> داخل Work Alcove، اضغط على «التقويم» وفعّل <b>السماح بطلبات التطبيقات المتصلة</b>.\n\nافتح تطبيق «التقويم» الذي يحمل شارة الحقيبة وانتقل إلى <b>الإعدادات ← التقويمات الشخصية</b>. اختر <b>ربط هذه التطبيقات</b> واتبع تعليمات Android. يعتمد هذا الخيار على تطبيق التقويم وحسابك.</string>
+    <string name="setup_wizard_ready_text">عندما تضغط على \"التالي\"، سيطلب منك Android إعداد ملف عمل.\n\nإذا ذكر Android <b>مسؤول تقنية المعلومات</b> أثناء الإعداد، فالمقصود هو Work Alcove. أنت تقرر كيفية استخدام الملف، ويتولى Work Alcove إدارته نيابةً عنك.</string>
+    <string name="setup_wizard_please_wait">يرجى الانتظار…</string>
+    <string name="setup_wizard_please_wait_text">نحاول تهيئة ملف العمل وإعداد Work Alcove على جهازك.</string>
+    <string name="setup_wizard_failed">فشل الإعداد</string>
+    <string name="setup_wizard_failed_text">تعذر علينا إعداد Work Alcove.\n\nإذا كان هذا الجهاز يحتوي بالفعل على ملف عمل من Work Alcove أو من تطبيق إدارة آخر، فأزله من الإعدادات قبل المحاولة مرة أخرى. في الرومات المخصصة، قد يفشل الإعداد أيضًا عند فقدان التطبيق المسؤول عن تهيئة النظام أو مكونات الإعداد ذات الصلة. اضغط على «نسخ التفاصيل» لجمع معلومات الجهاز ومعالج التهيئة. أرفقها، مع سجل logcat للتهيئة إن توفر، عند الإبلاغ عن المشكلة.\n\nاضغط على موافق للخروج.</string>
+    <string name="setup_copy_diagnostics">نسخ التفاصيل</string>
+    <string name="setup_diagnostics_copied">تم نسخ تفاصيل التهيئة.</string>
+    <string name="setup_wizard_action_required">إجراء مطلوب</string>
+    <string name="setup_wizard_action_required_text">يُفترض أن ترى الآن إشعارًا من Work Alcove. <b>يرجى الضغط على ذلك الإشعار</b> لإتمام عملية الإعداد.\n\nإذا لم يظهر الإشعار، فتأكد من أن جهازك ليس في وضع «عدم الإزعاج» وحاول سحب مركز الإشعارات للأسفل.\n\nلإعادة تعيين Work Alcove والبدء من جديد، يمكنك مسح بيانات Work Alcove من الإعدادات.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_important">إشعارات Work Alcove المهمة</string>
+    <string name="service_title">خدمة Work Alcove</string>
+    <string name="service_desc">Work Alcove قيد التشغيل الآن &#8230;</string>
+    <string name="service_auto_freeze_title">التجميد التلقائي قيد الانتظار</string>
+    <string name="service_auto_freeze_desc">التطبيقات المحددة في قائمة الانتظار ليتم تجميدها بعد إيقاف تشغيل الشاشة.</string>
+    <string name="service_auto_freeze_now">تجميد الآن</string>
+    <string name="app_installing">جارٍ التثبيت…</string>
+
+    <!-- Main UI -->
     <string name="fragment_profile_main">الرئيسية</string>
-    <string name="fragment_profile_work">العازل</string>
-    <string name="list_item_disabled">[مجمد] %s</string>
-    <string name="clone_to_work_profile">نسخ إلى العازل (ملف العمل)</string>
-    <string name="clone_to_main_profile">نسخ للملف الرئيسي</string>
+    <string name="fragment_profile_work">ملف العمل</string>
+    <string name="list_item_disabled">[مجمّد] %s</string>
+    <string name="batch_operation">عملية جماعية</string>
+
+    <!-- App Context Menu -->
+    <string name="clone_to_work_profile">نسخ إلى ملف العمل</string>
+    <string name="clone_to_main_profile">نسخ إلى الملف الرئيسي</string>
     <string name="uninstall_app">إلغاء التثبيت</string>
     <string name="freeze_app">تجميد</string>
+    <string name="freeze_app_action">تجميد (إخفاء وإيقاف)</string>
     <string name="unfreeze_app">إلغاء التجميد</string>
-    <string name="launch">بدأ</string>
-    <string name="create_unfreeze_shortcut">إنشاء اختصار لإلغاء التجميد والبدء</string>
-    <string name="unfreeze_and_launch">إلغاء التجميد والبدء</string>
+    <string name="launch">تشغيل</string>
+    <string name="create_unfreeze_shortcut">إنشاء اختصار إلغاء التجميد و/أو التشغيل</string>
+    <string name="unfreeze_and_launch">إلغاء التجميد والتشغيل</string>
     <string name="auto_freeze">تجميد تلقائي</string>
-    <string name="freeze_all">تجميد الكل</string>
-    <string name="create_freeze_all_shortcut">إنشاء اختصار لتجميد دفعة</string>
+    <string name="allow_cross_profile_widgets">السماح بالأدوات في الملف الرئيسي</string>
+    <string name="allow_cross_profile_interaction">السماح بطلبات التطبيقات المتصلة</string>
+    <string name="manage_app_restrictions">إدارة قيود التطبيق</string>
+
+    <!-- Action Bar Options Menu -->
+    <string name="search">بحث</string>
+    <string name="freeze_all">تجميد جماعي</string>
+    <string name="create_freeze_all_shortcut">إنشاء اختصار التجميد الجماعي</string>
     <string name="freeze_all_shortcut">تجميد</string>
+    <string name="install_app_to_profile">تثبيت APK في ملف العمل</string>
+    <string name="install_app_to_profile_success">اكتمل تثبيت التطبيق في ملف العمل.</string>
+    <string name="show_all">إظهار جميع التطبيقات</string>
+    <string name="show_all_warning">قد يؤدي العبث بالتطبيقات المخفية من القائمة إلى حدوث أعطال وجميع أنواع السلوك غير المتوقع. ومع ذلك، قد تكون هذه الميزة مفيدة عندما لا تفعّل رومات الشركات المعيبة جميع تطبيقات النظام الضرورية في ملف العمل افتراضيًا. إذا واصلت، فأنت تتحمل المسؤولية وحدك.</string>
+    <string name="documents_ui">فتح واجهة المستندات</string>
+
+    <!-- Settings Options -->
     <string name="settings">الإعدادات</string>
+    <string name="settings_interaction">التفاعل</string>
+    <string name="settings_cross_profile_file_chooser">مكوك الملفات</string>
+    <string name="settings_cross_profile_file_chooser_desc">تصفح الملفات ونسخها بين الملفين الشخصيين في تطبيق «الملفات» في Android.</string>
+    <string name="file_shuttle_setup_title">إعداد مكوك الملفات</string>
+    <string name="file_shuttle_setup_help">امنح كلا الإذنين لتطبيق Work Alcove ونسخته ذات شارة الحقيبة. ارجع إلى هنا بعد كل تغيير.</string>
+    <string name="file_shuttle_setup_files">الوصول إلى جميع الملفات</string>
+    <string name="file_shuttle_setup_overlay">العرض فوق التطبيقات الأخرى</string>
+    <string name="file_shuttle_setup_files_settings">إدارة الوصول إلى جميع الملفات</string>
+    <string name="file_shuttle_setup_overlay_settings">إدارة العرض فوق التطبيقات الأخرى</string>
+    <string name="file_shuttle_setup_profile_status">الشخصي · %1$s\nالعمل · %2$s</string>
+    <string name="file_shuttle_setup_granted">ممنوح</string>
+    <string name="file_shuttle_setup_needed">مطلوب</string>
+    <string name="file_shuttle_setup_unavailable">غير متاح</string>
+    <string name="file_shuttle_setup_settings_unavailable">تعذر فتح هذا الإذن في إعدادات Android.</string>
+    <string name="settings_cross_profile_picker">منتقي الملفات</string>
+    <string name="settings_cross_profile_picker_desc">السماح للتطبيقات بفتح ملفات فردية تختارها من الملف الشخصي الآخر.</string>
+    <string name="managed_restrictions_title">القيود المُدارة: %1$s</string>
+    <string name="managed_restrictions_none">لا ينشر هذا التطبيق قيودًا مُدارة قابلة للتعديل.</string>
+    <string name="managed_restrictions_unsupported">يستخدم هذا القيد تنسيقًا متداخلًا لا يستطيع Work Alcove تعديله بعد.</string>
+    <string name="managed_restrictions_saved">تم حفظ قيود التطبيق المُدارة.</string>
+    <string name="managed_restrictions_save_failed">تعذر حفظ قيود هذا التطبيق.</string>
+    <string name="managed_restrictions_load_failed">تعذر تحميل القيود المُدارة لهذا التطبيق.</string>
+    <string name="managed_restrictions_enabled">مفعّل</string>
+    <string name="managed_restrictions_disabled">معطّل</string>
+    <string name="settings_block_contacts_searching">حظر البحث عن جهات الاتصال</string>
+    <string name="settings_block_contacts_searching_desc">منع الوصول من الملف الرئيسي إلى جهات الاتصال داخل ملف العمل.</string>
+    <string name="settings_payment_stub">خدمة الدفع الوهمية</string>
+    <string name="settings_payment_stub_desc">فعّل خدمة دفع NFC وهمية في الملف الرئيسي، ليصبح خيار \"الدفع بدون تلامس\" ضمن الإعدادات - NFC مفعّلًا مما يتيح لك اختيار تطبيق دفع داخل ملف العمل. يعالج هذا خللًا في Android يمنع اختيار تطبيق دفع داخل ملف العمل إذا لم يتوفر أي تطبيق دفع في الملف الرئيسي.</string>
+    <string name="settings_services">الخدمات</string>
+    <string name="settings_auto_freeze_service">خدمة التجميد التلقائي</string>
+    <string name="settings_auto_freeze_service_desc">بعد إيقاف تشغيل الشاشة، جمّد التطبيقات المحددة للتجميد التلقائي التي فتحتها من Work Alcove أو من اختصار إلغاء التجميد والتشغيل.</string>
+    <string name="settings_auto_freeze_delay">تأخير التجميد التلقائي</string>
+    <string name="settings_dont_freeze_foreground">تخطي التطبيقات المفتوحة</string>
+    <string name="settings_dont_freeze_foreground_desc">عدم تجميد التطبيقات المفتوحة (ذات النشاط المرئي) عند قفل الشاشة. قد يكون هذا مفيدًا لتطبيقات مثل مشغلات الموسيقى، ولكنك ستحتاج إلى تجميدها يدويًا عبر \"اختصار التجميد الجماعي\" بعد ذلك.</string>
     <string name="settings_about">حول</string>
-    <string name="settings_version">النسخة</string>
-    <string name="settings_source_code">كود المصدر</string>
-    <string name="settings_bug_report">الإبلاغ عن الأخطاء / تتبع المشاكل</string>
-    <string name="provision_finished">اكتمل إعداد العازل. جاري إعادة تشغيل العازل الآن. إذا لم يبدأ العازل تلقائيًا، يمكنك بدءه مرة أخرى من مشغّلك.</string>
-    <string name="work_profile_not_found">لم يتم العثور على ملف العمل. يرجى إعادة تشغيل التطبيق لإعادة توفير الملف الشخصي.</string>
-    <string name="work_mode_disabled">يبدو أنك قمت بتعطيل وضع العمل أثناء تشغيل العازل. إذا قمت بتفعيله الآن، يرجى بدء العازل مرة أخرى.</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="settings_source_code">الشيفرة المصدرية</string>
+    <string name="settings_translate">الترجمة</string>
+    <string name="settings_bug_report">الإبلاغ عن خطأ / متتبع المشاكل</string>
+
+    <!-- Toast Long Texts -->
+    <string name="provision_finished">اكتمل إعداد Work Alcove. جارٍ إعادة تشغيل Work Alcove الآن. إذا لم يبدأ Work Alcove تلقائيًا، يمكنك تشغيله مرة أخرى من مشغّل التطبيقات.</string>
+    <string name="work_profile_not_found">لم يتم العثور على ملف العمل. يرجى إعادة تشغيل التطبيق لإعادة تهيئة الملف.</string>
+    <string name="work_mode_disabled">يبدو أنك عطّلت وضع العمل أثناء بدء تشغيل Work Alcove. إذا فعّلته الآن، يرجى تشغيل Work Alcove مرة أخرى.</string>
+    <string name="work_profile_connection_failed">تعذر على Work Alcove الاتصال بملف العمل. إذا كانت تطبيقات العمل متوقفة مؤقتًا، ففعّلها وحاول مرة أخرى.</string>
+    <string name="work_profile_connection_retry">إعادة المحاولة</string>
     <string name="clone_success">تم نسخ التطبيق \"%s\" بنجاح</string>
     <string name="uninstall_success">تم إلغاء تثبيت التطبيق \"%s\" بنجاح</string>
     <string name="freeze_success">تم تجميد التطبيق \"%s\" بنجاح</string>
     <string name="unfreeze_success">تم إلغاء تجميد التطبيق \"%s\" بنجاح</string>
-    <string name="clone_fail_system_app">لا يمكن استنساخ تطبيقات النظام إلى ملف تعريف لا يتحكم فيه العازل.</string>
-    <string name="uninstall_fail_system_app">لا يمكن إلغاء تثبيت تطبيقات النظام في ملف تعريف لا يتحكم فيه العازل.</string>
-    <string name="unsupported_launcher">لم يمكن إضافة اختصارات إلى مشغّلك. يرجى الاتصال بالمطور للمزيد من المعلومات.</string>
+    <string name="clone_fail_system_app">لا يمكن استنساخ تطبيقات النظام إلى ملف شخصي لا يتحكم فيه Work Alcove.</string>
+    <string name="uninstall_fail_system_app">لا يمكن إلغاء تثبيت تطبيقات النظام في ملف شخصي لا يتحكم فيه Work Alcove.</string>
+    <string name="app_operation_cancelled">تم إلغاء عملية التطبيق أو تعذر بدؤها. يرجى المحاولة مرة أخرى.</string>
+    <string name="unsupported_launcher">لا يمكن إضافة اختصارات إلى مشغّل التطبيقات الخاص بك. يرجى التواصل مع المطور لمزيد من المعلومات.</string>
     <string name="freeze_all_success">تم تجميد جميع التطبيقات في قائمة \"التجميد التلقائي\" بنجاح.</string>
-    <string name="miui_cannot_clone">استنساخ تطبيقات غير تابعة للنظام إلى ملف شخصي آخر غير مدعوم حاليًّا على MIUI. الرجاء استنساخ متجر تطبيقات النظام (مثل <b>متجر جوجل بلاي</b>) في الملف الشخصي الآخر ثم تثبيت التطبيقات من هناك.</string>
-    <string name="service_auto_freeze_title">التجميد التلقائي معلق</string>
-    <string name="service_auto_freeze_desc">سيقوم العازل بتجميد التطبيقات التي تم إطلاقها من \"إلغاء التجميد و الإطلاق\" في حدث قفل الشاشة التالي تلقائيًا.</string>
-    <string name="batch_operation">عملية على دفعة</string>
-    <string name="install_app_to_profile">تثبيت APK في العازل</string>
-    <string name="install_app_to_profile_success">انتهى تثبيت التطبيق في ملف العمل.</string>
-    <string name="settings_interaction">التفاعل</string>
-    <string name="settings_cross_profile_file_chooser">مكوك الملفات</string>
-    <string name="settings_cross_profile_file_chooser_desc">عند التمكين، ستتمكن من تصفح / عرض / اختيار / نسخ الملفات من العازل إلى الملف الرئيسي والعكس، عن طريق المستندات (المسماة الملفات أو المستندات الموجودة على منصة الإطلاق) أو التطبيقات التي تحتوي على دعم واجهة مستخدم المستندات (لا تحصل إلا على الوصول المؤقت إلى الملفات التي تختارها في واجهة مستخدم المستندات)، في حين لا تزال تمتلك عزل نظام الملفات.</string>
-    <string name="settings_services">خدمات</string>
-    <string name="settings_auto_freeze_service">خدمة التجميد التلقائي</string>
-    <string name="settings_auto_freeze_service_desc">عندما يتم قفل الشاشة، قم تلقائيًا بتجميد التطبيقات التي بدأت من اختصار \"إلغاء التجميد والبدأ\".</string>
-    <string name="settings_dont_freeze_foreground">تخطي التطبيقات المفتوحة</string>
-    <string name="settings_dont_freeze_foreground_desc">لا تقم بتجميد التطبيقات المفتوحة (مع نشاط مرئي) عند قفل الشاشة. يمكن أن يكون هذا مفيدًا للتطبيقات مثل مشغل الموسيقى، ولكن ستحتاج إلى تجميدها يدويًا من خلال \"اختصار تجميد دفعة\" بعد ذلك.</string>
-    <string name="continue_anyway">إكمال على أي حال</string>
-    <string name="request_usage_stats">يحتاج العازل إلى <b>إذن إحصائيات الاستخدام</b> للقيام بذلك. الرجاء تمكين الإذن <b>لكلي التطبيقين</b> بعد الضغط على موافق. سيؤدي عدم القيام بذلك إلى عدم عمل هذه الميزة بشكل صحيح.</string>
-    <string name="allow_cross_profile_widgets">السماح للأدوات في الملف الرئيسي</string>
-    <string name="show_all">إظهار كل التطبيقات</string>
-    <string name="show_all_warning">قد يتسبب التلاعب بالتطبيقات المخفية من القائمة في حدوث أعطال وكل أنواع السلوك غير المتوقع. على الرغم من ذلك، يمكن أن تكون هذه الميزة مفيدة عندما لا يقوم ROM المخصص بتمكين جميع تطبيقات النظام الضرورية في ملف العمل بشكل افتراضي. إذا تابعت، فهذا على مسؤليتك الخاصة.</string>
-    <string name="settings_auto_freeze_delay">تأخير التجميد التلقائي</string>
-    <string name="setup_wizard_failed">فشل التثبيت</string>
-    <string name="app_installing">تثبيت…</string>
-    <string name="setup_wizard_ready">مستعد؟</string>
-    <string name="setup_wizard_compatibility">توافق</string>
-    <string name="service_auto_freeze_now">تجميد الآن</string>
-    <string name="setup_wizard_please_wait">من فضلك انتظر…</string>
-    <string name="documents_ui">فتح واجهة المستندات</string>
-    <string name="setup_wizard_welcome">مرحبًا بك في Work Alcove</string>
-    <string name="search">بحث</string>
-    <string name="settings_translate">ترجمة</string>
-    <string name="settings_block_contacts_searching">منع البحث عن جهات الاتصال</string>
-    <string name="setup_wizard_please_wait_text">نحاول تهيئة الملف الشخصي للعمل وإعداد العازل على جهازك.</string>
-    <string name="launch_app_fail">لا يمكن تشغيل التطبيق %s لأنه لا واجهة مستخدم له.</string>
-    <string name="setup_wizard_welcome_text">Work Alcove هو تطبيق يساعدك على تشغيل التطبيقات الأخرى في ملف تعريف منفصل. يقوم بذلك عن طريق الاستفادة من ميزة <b>الملف الشخصي للعمل</b> في Android.
-\n
-\nانقر \"التالي\"، وسنوفر لك المزيد من المعلومات حول العازل، وسترشدك خلال عملية الإعداد.
-\n
-\nنقترح عليك قراءة جميع الصفحات التالية بعناية.</string>
+    <string name="request_usage_stats">يحتاج Work Alcove إلى إذن <b>إحصائيات الاستخدام</b> للقيام بذلك. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove الظاهرين في مربع الحوار بعد الضغط على \"موافق\". سيؤدي عدم القيام بذلك إلى عدم عمل هذه الميزة بشكل صحيح.</string>
+    <string name="launch_app_fail">لا يمكن تشغيل التطبيق %s لأنه لا يملك واجهة رسومية.</string>
+    <string name="request_storage_manager">يحتاج Work Alcove إلى إذن الوصول إلى <b>جميع الملفات</b> من أجل مكوك الملفات. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove (الشخصي / العمل) الظاهرين في مربع الحوار بعد الضغط على \"موافق\".</string>
+    <string name="request_system_alert">يحتاج Work Alcove إلى إذن <b>العرض فوق التطبيقات الأخرى</b> لكي يعمل مكوك الملفات بشكل صحيح. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove (الشخصي / العمل) الظاهرين في مربع الحوار بعد الضغط على \"موافق\". يُستخدم هذا الإذن لبدء خدمات مكوك الملفات في الخلفية.</string>
+
+    <!-- MIUI -->
+    <string name="miui_cannot_clone">استنساخ التطبيقات غير التابعة للنظام إلى ملف شخصي آخر غير ممكن حاليًا على MIUI. يرجى استنساخ متجر تطبيقات النظام لديك (مثل <b>متجر Play</b>) إلى الملف الشخصي الآخر ثم تثبيت التطبيقات من هناك.</string>
+    <string name="continue_anyway">المتابعة على أي حال</string>
+
+    <!-- Formats -->
+    <string name="format_minutes">%d د</string>
+
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">حالة ملف العمل، ووصول سريع إلى Work Alcove، وإجراء تجميد الكل.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">جارٍ فحص الملف…</string>
+    <string name="widget_work_profile_open_button">فتح</string>
+    <string name="widget_work_profile_freeze_button">تجميد</string>
+
+    <plurals name="icon_group_config_selected_count">
+        <item quantity="zero">تم تحديد %1$d / %2$d</item>
+        <item quantity="one">تم تحديد %1$d / %2$d</item>
+        <item quantity="two">تم تحديد %1$d / %2$d</item>
+        <item quantity="few">تم تحديد %1$d / %2$d</item>
+        <item quantity="many">تم تحديد %1$d / %2$d</item>
+        <item quantity="other">تم تحديد %1$d / %2$d</item>
+    </plurals>
+
+    <!-- Welcome & Modular Experience Mode -->
+    <string name="welcome_alcove_title">مرحبًا بك في Work Alcove</string>
+    <string name="welcome_alcove_intro">أنشئ ملف عمل منفصلًا في Android لتطبيقاتك وملفاتك.</string>
+    <string name="welcome_alcove_setup">إعداد ملف العمل</string>
+    <string name="work_widget_setup_required">يتطلب إعداد ملف العمل</string>
+    <string name="work_widget_paused">ملف العمل متوقف مؤقتًا</string>
+    <string name="work_widget_app_counts">%1$d نشط · %2$d مجمّد</string>
+    <string name="work_widget_auto_freeze_count">نشط · %1$d تجميد تلقائي</string>
+    <string name="work_widget_active">ملف العمل نشط</string>
+
+    <!-- App management, filtering, suspension & critical components -->
+    <string name="list_item_suspended">[معلّق] %s</string>
+    <string name="suspend_app">تعليق (إيقاف مؤقت دون إخفاء)</string>
+    <string name="unsuspend_app">إلغاء التعليق</string>
+    <string name="suspend_success">تم تعليق التطبيق \"%s\"</string>
+    <string name="unsuspend_success">تم إلغاء تعليق التطبيق \"%s\"</string>
+    <string name="open_app_info">معلومات التطبيق</string>
+    <string name="batch_freeze_selected">تجميد المحدد</string>
+    <string name="batch_unfreeze_selected">إلغاء تجميد المحدد</string>
+    <string name="batch_uninstall_selected">إلغاء تثبيت المحدد</string>
+    <string name="batch_freeze_done">تم تجميد %d تطبيق(ات)</string>
+    <string name="batch_unfreeze_done">تم إلغاء تجميد %d تطبيق(ات)</string>
+    <string name="batch_uninstall_none">لم يتم تحديد تطبيقات مستخدم قابلة للإزالة</string>
+    <string name="menu_filter">تصفية التطبيقات</string>
+    <string name="filter_all_apps">جميع التطبيقات</string>
+    <string name="filter_frozen">مجمّدة</string>
+    <string name="filter_suspended">معلّقة</string>
+    <string name="filter_query_all_packages">يرى التطبيقات الأخرى (QUERY_ALL_PACKAGES)</string>
+    <string name="filter_manage_external_storage">الوصول إلى جميع الملفات (MANAGE_EXTERNAL_STORAGE)</string>
+    <string name="filter_scoped_storage">التخزين المحدود النطاق (Android 11+)</string>
+    <string name="app_badge_api">API %d</string>
+    <string name="app_badge_cloned">مستنسخ</string>
+    <string name="app_badge_work_only">للعمل فقط</string>
+    <string name="app_badge_critical">حرج</string>
+    <string name="app_badge_query_all">كل التطبيقات</string>
+    <string name="app_badge_all_files">كل الملفات</string>
+    <string name="critical_component_warning_title">مكوّن نظام حرج</string>
+    <string name="critical_component_warning_message">هذه الحزمة حرجة لنظام Android أو للتطبيقات الأخرى داخل ملف العمل. قد يؤدي تجميدها أو تعليقها إلى عدم استقرار النظام. هل تريد المتابعة على أي حال؟</string>
+    <string name="critical_component_recovery_title">مكوّنات حرجة معطّلة</string>
+    <string name="critical_component_recovery_message">توجد مكوّنات نظام حرجة مجمّدة أو معلّقة في ملف العمل لديك: %s. هل تريد إعادة تفعيلها لتجنب الأعطال؟</string>
+    <string name="critical_component_recovery_action">إعادة التفعيل</string>
+
+    <!-- Profile lifecycle, Quiet Mode & Watchers -->
+    <string name="menu_quiet_mode">إيقاف مؤقت / استئناف ملف العمل</string>
+    <string name="quiet_mode_settings_hint">بدّل مفتاح ملف العمل في إعدادات Android (يقيّد Android التبديل المباشر بالمشغّل الافتراضي).</string>
+    <string name="send_files_to_work">إرسال ملفات إلى ملف العمل</string>
+    <string name="send_files_to_work_success">تم نسخ %d ملف(ات) إلى Work Downloads/Work Alcove.</string>
+    <string name="send_files_to_work_partial">تم نسخ %1$d من أصل %2$d ملف(ات) إلى Work Downloads/Work Alcove.</string>
+    <string name="install_unknown_apps_required">اسمح بخيار \"تثبيت التطبيقات غير المعروفة\" لتطبيق Work Alcove في ملف العمل إذا فشل التثبيت.</string>
+    <string name="app_watcher_channel_name">مراقب التطبيقات</string>
+    <string name="app_watcher_notification_title">%s نشط</string>
+    <string name="app_watcher_notification_desc">اضغط للتجميد أو لسحب الأذونات الخاضعة للإشراف.</string>
+    <string name="app_watcher_revoke_action">سحب الأذونات</string>
+    <string name="app_watcher_permissions_revoked">تم سحب الأذونات الخاضعة للإشراف.</string>
+    <string name="profile_watcher_channel_name">عناصر التحكم السريع لملف العمل</string>
+    <string name="profile_watcher_notification_desc">وصول سريع لإيقاف ملف العمل مؤقتًا أو استئنافه أو تجميد تطبيقاته.</string>
+    <string name="profile_watcher_pause_action">إيقاف الملف مؤقتًا</string>
+    <string name="profile_watcher_resume_action">استئناف الملف</string>
+
+    <!-- Necessary permissions & Security/Privacy settings -->
+    <string name="settings_necessary_permissions">الأذونات الضرورية</string>
+    <string name="settings_perm_install_unknown">تثبيت التطبيقات غير المعروفة</string>
+    <string name="settings_perm_notifications">الإشعارات</string>
+    <string name="settings_perm_hyperos_start_apps">بدء التطبيقات الأخرى (HyperOS / MIUI)</string>
+    <string name="settings_perm_hyperos_start_apps_desc">اضغط لضبط أذونات البدء في الخلفية على أجهزة Xiaomi.</string>
+    <string name="perm_status_allowed">مسموح</string>
+    <string name="perm_status_needed">غير مسموح · اضغط للضبط</string>
+    <string name="settings_image_capture_provider">مزوّد التقاط الصور</string>
+    <string name="settings_image_capture_provider_default">افتراضي النظام</string>
+    <string name="settings_shortcut_prefix">بادئة اختصار التشغيل</string>
+    <string name="settings_shortcut_prefix_none">بلا</string>
+    <string name="settings_shortcut_prefix_hint">مثل: عمل &#160;</string>
+    <string name="settings_shortcut_prefix_desc">تُضاف قبل تسمية اختصارات التشغيل المثبتة (أو أثناء التجميد فقط عند تفعيل التسميات الديناميكية للاختصارات).</string>
+    <string name="settings_dynamic_shortcut_labels">تسميات الاختصارات الديناميكية</string>
+    <string name="settings_dynamic_shortcut_labels_desc">إضافة البادئة (افتراضيًا ❄) إلى تسميات الاختصارات المثبتة أثناء التجميد وإزالتها عند إلغاء التجميد.</string>
+    <string name="shortcut_label_dialog_title">اسم الاختصار</string>
+    <string name="shortcut_label_dialog_message">خصّص التسمية الأساسية لاختصار الشاشة الرئيسية هذا.</string>
+    <string name="settings_security_privacy">الأمان والخصوصية</string>
+    <string name="settings_permission_supervision">الإشراف على الأذونات</string>
+    <string name="settings_permission_supervision_desc">فرض رفض الأذونات العامة (الهاتف، الرسائل النصية، الموقع، التخزين) لتطبيقات العمل.</string>
+    <string name="perm_supervision_phone_state">حالة الهاتف وهوية الجهاز</string>
+    <string name="perm_supervision_read_sms">قراءة الرسائل النصية</string>
+    <string name="perm_supervision_location">موقع الجهاز</string>
+    <string name="perm_supervision_storage">التخزين الخارجي</string>
+    <string name="perm_supervision_dialog_title">رفض: %s</string>
+    <string name="perm_supervision_no_apps">لا توجد تطبيقات عمل تطلب هذا الإذن.</string>
+    <string name="perm_supervision_load_failed">تعذر تحميل تطبيقات العمل لهذا الإذن.</string>
+    <string name="perm_supervision_update_failed">رفض Android تغيير حالة هذا الإذن.</string>
+    <string name="perm_supervision_system_prefix">[النظام]</string>
+    <string name="perm_supervision_granted_suffix">(ممنوح)</string>
+    <string name="perm_supervision_batch_revoke">سحب جماعي (تطبيقات المستخدم)</string>
+    <string name="perm_supervision_batch_revoke_confirm">هل تريد سحب هذا الإذن ورفضه لجميع التطبيقات غير التابعة للنظام في ملف العمل؟</string>
+    <string name="perm_supervision_batch_revoked_count">تم السحب من %d تطبيق(ات) للمستخدم.</string>
+    <string name="settings_adb_secure">تأمين ADB (ملف العمل)</string>
+    <string name="settings_adb_secure_desc">منع ميزات تصحيح أخطاء ADB داخل ملف العمل.</string>
+    <string name="settings_block_usb_file_transfer">حظر نقل الملفات عبر USB</string>
+    <string name="settings_block_usb_file_transfer_desc">تقييد الوصول إلى نقل الملفات عبر USB حيثما يدعمه Android.</string>
+    <string name="settings_block_usb_file_transfer_unsupported">غير مدعوم لملفات العمل القياسية BYOD على إصدار Android هذا.</string>
+    <string name="settings_security_confirmation">التأكيد الأمني</string>
+    <string name="settings_security_confirmation_desc">طلب رمز PIN أو النمط أو المصادقة الحيوية للجهاز قبل تعطيل القيود الأمنية.</string>
+    <string name="security_confirmation_prompt">أكّد هويتك لتعطيل هذه الحماية.</string>
+    <string name="security_confirmation_failed">تم إلغاء المصادقة أو فشلت.</string>
+    <string name="settings_admin_support_message">رسالة مخصصة لـ \"الإجراء غير مسموح به\"</string>
+    <string name="settings_admin_support_message_desc">عرض إرشادات Work Alcove في مربعات حوار قيود مسؤول تقنية المعلومات في Android.</string>
+    <string name="settings_admin_support_message_text">رسالة الحوار المخصصة</string>
+    <string name="admin_support_message_short_default">تتم إدارته بواسطة Work Alcove على هذا الجهاز.</string>
+    <string name="admin_support_message_long_default">تم ضبط هذا القيد بواسطة Work Alcove. افتح Work Alcove ← الإعدادات لتعديل سياسات ملف العمل.</string>
+    <string name="settings_app_watcher">إشعارات مراقب التطبيقات</string>
+    <string name="settings_app_watcher_desc">عرض إشعار سريع عند إلغاء تجميد تطبيق عمل لتجميده أو سحب أذوناته الخاضعة للإشراف.</string>
+    <string name="settings_profile_watcher">إشعار مراقب الملف</string>
+    <string name="settings_profile_watcher_desc">الاحتفاظ بإشعار دائم للتحكم السريع في الإيقاف المؤقت/الاستئناف والتجميد الجماعي.</string>
+    <string name="settings_profile_lifecycle">دورة حياة ملف العمل</string>
+    <string name="settings_export_backup">تصدير الإعدادات (JSON)</string>
+    <string name="settings_export_backup_desc">حفظ إعدادات Work Alcove وقائمة التجميد التلقائي في ملف JSON.</string>
+    <string name="settings_import_backup">استيراد الإعدادات (JSON)</string>
+    <string name="settings_import_backup_desc">استعادة إعدادات Work Alcove وقائمة التجميد التلقائي من نسخة JSON احتياطية.</string>
+    <string name="settings_export_success">تم تصدير الإعدادات.</string>
+    <string name="settings_export_failed">تعذر تصدير الإعدادات.</string>
+    <string name="settings_import_success">تمت استعادة الإعدادات.</string>
+    <string name="settings_import_failed">تعذر قراءة ملف النسخ الاحتياطي للإعدادات.</string>
+    <string name="settings_rename_work_profile">إعادة تسمية ملف العمل</string>
+    <string name="rename_work_profile_success">تم تحديث اسم ملف العمل.</string>
+    <string name="settings_repair_work_profile">إصلاح ملف العمل</string>
+    <string name="settings_repair_work_profile_desc">إعادة تطبيق السياسات والقيود بين الملفين دون إزالة أي تطبيقات أو بيانات.</string>
+    <string name="repair_work_profile_success">تمت إعادة تطبيق سياسات ملف العمل.</string>
+    <string name="repair_work_profile_failed">تعذر إصلاح ملف العمل.</string>
+    <string name="settings_destroy_work_profile">إتلاف ملف العمل</string>
+    <string name="settings_destroy_work_profile_desc">إزالة ملف العمل نهائيًا ومسح جميع التطبيقات والبيانات بداخله.</string>
+    <string name="destroy_work_profile_warning">سيؤدي هذا إلى حذف ملف العمل بالكامل نهائيًا وجميع التطبيقات والبيانات بداخله. لن تتأثر تطبيقات وملفات الملف الشخصي.</string>
+    <string name="destroy_work_profile_confirm_title">هل أنت متأكد؟</string>
+    <string name="destroy_work_profile_confirm_message">لا يمكن التراجع عن هذا الإجراء. هل تريد المتابعة في إتلاف ملف العمل؟</string>
+    <string name="destroy_work_profile_action">إتلاف</string>
+
+    <!-- Open Third-Party DPC API permissions -->
+    <string name="perm_api_freeze_label">تجميد وإلغاء تجميد تطبيقات العمل</string>
+    <string name="perm_api_freeze_desc">يسمح لهذا التطبيق بتجميد التطبيقات وإلغاء تجميدها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="perm_api_launch_label">تشغيل تطبيقات العمل</string>
+    <string name="perm_api_launch_desc">يسمح لهذا التطبيق بإلغاء تجميد التطبيقات وتشغيلها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="perm_api_suspend_label">تعليق وإلغاء تعليق تطبيقات العمل</string>
+    <string name="perm_api_suspend_desc">يسمح لهذا التطبيق بإيقاف التطبيقات مؤقتًا أو استئنافها داخل ملف Work Alcove الخاص بك.</string>
 </resources>

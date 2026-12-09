@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">ওয়ার্ক প্রোফাইল স্থানান্তর করুন</string>
+    <string name="migration_use_personal">সেখানে ফাইল সংরক্ষণ করতে আপনার ব্যক্তিগত প্রোফাইলে Work Alcove খুলুন।</string>
+    <string name="migration_intro">Shelter, Island, Insular বা অন্য কোনো ম্যানেজার থেকে স্যুইচ করতে এই নির্দেশিকাটি ব্যবহার করুন। পুনরায় ইনস্টল করতে চান এমন ওয়ার্ক অ্যাপগুলোর তালিকা তৈরি করুন। পুরোনো প্রোফাইলটি সরানোর আগে প্রতিটি অ্যাপের নিজস্ব রপ্তানি বা সিঙ্ক ব্যবহার করুন। সাইন-ইন এবং ব্যক্তিগত অ্যাপ ডেটার জন্য সেই অ্যাপ থেকে ব্যাকআপ বা সিঙ্ক প্রয়োজন।</string>
+    <string name="migration_checklist">পুনরায় ইনস্টল করার অ্যাপসমূহ</string>
+    <string name="migration_export_help">পিকারে দেখা গেলে আপনার পুরোনো ওয়ার্ক প্রোফাইল থেকে ফাইল নির্বাচন করুন। অন্যথায়, প্রথমে সেগুলো ব্যক্তিগত প্রোফাইলে কপি করতে আপনার পুরোনো ম্যানেজারের File Shuttle বা শেয়ার সুবিধা ব্যবহার করুন। Work Alcove তার ব্যক্তিগত অ্যাপ স্টোরেজে একটি কপি সংরক্ষণ ও যাচাই করে। ফাইল পুনরুদ্ধার না করা পর্যন্ত Work Alcove ইনস্টল রাখুন।</string>
+    <string name="migration_backup">নির্বাচিত ফাইল ব্যাকআপ করুন</string>
+    <string name="migration_copying">ফাইল কপি এবং যাচাই করা হচ্ছে…</string>
+    <string name="migration_verified">যাচাইকৃত ফাইল: %1$d</string>
+    <string name="migration_failed">যাচাই করা যায়নি: %1$s</string>
+    <string name="migration_no_files">এখনও কোনো ফাইল ব্যাকআপ করা হয়নি।</string>
+    <string name="migration_saved_files">এই ফোনে সংরক্ষিত:\n%1$s</string>
+    <string name="migration_remove_help">কোনো গুরুত্বপূর্ণ রপ্তানি বাদ পড়লে পুরোনো প্রোফাইলটি রেখে দিন। Android সেটিংস থেকে এটি সরিয়ে ফেললে এর স্থানীয় অ্যাপ, অ্যাকাউন্ট এবং ফাইল স্থায়ীভাবে মুছে যায়।</string>
+    <string name="migration_settings">Android সেটিংস খুলুন</string>
+    <string name="migration_restore_help">Work Alcove-এর ওয়ার্ক প্রোফাইল সেট আপ করার পর, আপনার তালিকার অ্যাপগুলো পুনরায় ইনস্টল করে সাইন ইন করুন। File Shuttle চালু করুন এবং একটি ওয়ার্ক ফোল্ডার বেছে নিতে ফাইল পুনরুদ্ধার করুন ব্যবহার করুন। Calendar-এর ওয়ার্ক কপি থেকে Google Calendar পুনরায় সংযুক্ত করুন।</string>
+    <string name="migration_restore">ফাইল পুনরুদ্ধার করুন</string>
+    <string name="migration_scan_apps">বিদ্যমান ওয়ার্ক প্রোফাইল অ্যাপ স্ক্যান করুন</string>
+    <string name="migration_scan_no_profile">এই ডিভাইসে কোনো বিদ্যমান ওয়ার্ক প্রোফাইল পাওয়া যায়নি।</string>
+    <string name="migration_scan_found">বিদ্যমান ওয়ার্ক প্রোফাইলে %1$dটি অ্যাপ পাওয়া গেছে। ফ্রিজ করা কোনো অ্যাপ অন্তর্ভুক্ত করতে প্রথমে আপনার পুরোনো ম্যানেজারে সেগুলো আনফ্রিজ করুন।</string>
+    <string name="migration_scan_empty">বিদ্যমান ওয়ার্ক প্রোফাইলে কোনো ইউজার অ্যাপ পাওয়া যায়নি।</string>
+    <string name="migration_reclone_apps">স্ক্যান করা অ্যাপ পুনরায় ক্লোন করুন</string>
+    <string name="migration_reclone_not_ready">অ্যাপ পুনরায় ক্লোন করার আগে প্রথমে Work Alcove-এর ওয়ার্ক প্রোফাইল সেট আপ করুন।</string>
+    <string name="migration_reclone_none_scanned">এক-ট্যাপে পুনরায় ক্লোন ব্যবহার করতে পুরোনো ওয়ার্ক প্রোফাইলটি সরানোর আগে এর অ্যাপগুলো স্ক্যান করুন।</string>
+    <string name="migration_reclone_dialog_title">স্থানান্তরিত অ্যাপ পুনরায় ক্লোন করুন</string>
+    <string name="migration_reclone_plan_cloneable">ব্যক্তিগত থেকে ক্লোন করার জন্য প্রস্তুত: %1$d</string>
+    <string name="migration_reclone_plan_already">Work Alcove-এ আগে থেকেই আছে: %1$d</string>
+    <string name="migration_reclone_plan_manual">স্টোর বা APK থেকে ম্যানুয়ালি ইনস্টল করুন (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$dটি অ্যাপ ক্লোন করুন</string>
+    <string name="migration_reclone_done">Work Alcove-এ %2$dটির মধ্যে %1$dটি অ্যাপ ক্লোন করা হয়েছে।</string>
+    <string name="migration_done">সম্পন্ন</string>
+</resources>
