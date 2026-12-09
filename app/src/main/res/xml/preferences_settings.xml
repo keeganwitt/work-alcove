@@ -38,6 +38,14 @@
             android:title="@string/settings_block_contacts_searching"
             android:summary="@string/settings_block_contacts_searching_desc" />
 
+        <androidx.preference.Preference
+            android:key="settings_connected_apps"
+            android:title="@string/settings_connected_apps" />
+
+        <androidx.preference.Preference
+            android:key="settings_cross_profile_widgets"
+            android:title="@string/settings_cross_profile_widgets" />
+
         <androidx.preference.CheckBoxPreference
             android:key="settings_payment_stub"
             android:title="@string/settings_payment_stub"

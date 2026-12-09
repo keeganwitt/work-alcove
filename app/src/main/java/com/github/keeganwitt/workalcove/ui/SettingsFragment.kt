@@ -32,8 +32,10 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.SettingsBackup
 import com.github.keeganwitt.workalcove.core.SettingsSnapshot
+import com.github.keeganwitt.workalcove.services.IGetAppsCallback
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.services.ProfileWatcherNotification
+import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
@@ -71,6 +73,8 @@ class SettingsFragment :
     private var mPrefCrossProfileFileChooser: CheckBoxPreference? = null
     private var mPrefCrossProfilePicker: CheckBoxPreference? = null
     private var mPrefBlockContactsSearching: CheckBoxPreference? = null
+    private var mPrefConnectedApps: Preference? = null
+    private var mPrefCrossProfileWidgets: Preference? = null
     private var mPrefAutoFreezeService: CheckBoxPreference? = null
     private var mPrefSkipForeground: CheckBoxPreference? = null
     private var mPrefPaymentStub: CheckBoxPreference? = null
@@ -153,6 +157,24 @@ class SettingsFragment :
         mPrefBlockContactsSearching = findPreference(SETTINGS_BLOCK_CONTACTS_SEARCHING)
         mPrefBlockContactsSearching!!.setChecked(mManager.blockContactsSearchingEnabled)
         mPrefBlockContactsSearching!!.setOnPreferenceChangeListener(this)
+
+        mPrefConnectedApps = findPreference(SETTINGS_CONNECTED_APPS)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
+            mPrefConnectedApps?.isVisible = false
+        } else {
+            updateConnectedAppsSummary()
+            mPrefConnectedApps?.setOnPreferenceClickListener {
+                showConnectedAppsDialog()
+                true
+            }
+        }
+
+        mPrefCrossProfileWidgets = findPreference(SETTINGS_CROSS_PROFILE_WIDGETS)
+        updateCrossProfileWidgetsSummary()
+        mPrefCrossProfileWidgets?.setOnPreferenceClickListener {
+            showCrossProfileWidgetsDialog()
+            true
+        }
 
         mPrefPaymentStub = findPreference(SETTINGS_PAYMENT_STUB)
         mPrefPaymentStub!!.setChecked(mManager.paymentStubEnabled)
@@ -389,6 +411,144 @@ class SettingsFragment :
             } else {
                 current
             }
+    }
+
+    private fun updateConnectedAppsSummary() {
+        val pref = mPrefConnectedApps ?: return
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return
+        val allowed =
+            runCatching { mServiceWork?.getCrossProfilePackages().orEmpty().filterNotNull() }
+                .getOrDefault(emptyList())
+        if (allowed.isEmpty()) {
+            pref.summary = getString(R.string.settings_connected_apps_none)
+            return
+        }
+        val labels = formatPackageLabels(allowed)
+        pref.summary = labels.joinToString(", ")
+    }
+
+    private fun updateCrossProfileWidgetsSummary() {
+        val pref = mPrefCrossProfileWidgets ?: return
+        val allowed =
+            runCatching { mServiceWork?.getCrossProfileWidgetProviders().orEmpty().filterNotNull() }
+                .getOrDefault(emptyList())
+        pref.summary =
+            if (allowed.isEmpty()) {
+                getString(R.string.settings_cross_profile_widgets_none)
+            } else {
+                formatPackageLabels(allowed).joinToString(", ")
+            }
+    }
+
+    private fun formatPackageLabels(packages: List<String>): List<String> {
+        val pm = requireContext().packageManager
+        return packages
+            .map { pkg ->
+                runCatching { pm.getApplicationLabel(pm.getApplicationInfo(pkg, 0)).toString() }
+                    .getOrDefault(pkg)
+            }.sortedBy { it.lowercase() }
+    }
+
+    private fun showCrossProfileWidgetsDialog() {
+        val workService = mServiceWork ?: return
+        val initialAllowed =
+            runCatching { workService.getCrossProfileWidgetProviders().orEmpty().filterNotNull().toSet() }
+                .getOrDefault(emptySet())
+        val currentAllowed = initialAllowed.toMutableSet()
+        runCatching {
+            workService.getApps(
+                object : IGetAppsCallback.Stub() {
+                    override fun callback(entries: MutableList<ApplicationInfoWrapper>?) {
+                        val selfPkg = context?.packageName
+                        val apps =
+                            entries
+                                .orEmpty()
+                                .filter { !it.isHidden && it.packageName != selfPkg }
+                                .distinctBy { it.packageName }
+                                .sortedBy { (it.label ?: it.packageName).lowercase() }
+                        activity?.runOnUiThread {
+                            if (!isAdded) return@runOnUiThread
+                            if (apps.isEmpty()) {
+                                Toast
+                                    .makeText(
+                                        requireContext(),
+                                        R.string.settings_connected_apps_empty,
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                return@runOnUiThread
+                            }
+                            val labels = apps.map { (it.label ?: it.packageName) as CharSequence }.toTypedArray()
+                            val checked = BooleanArray(apps.size) { idx -> apps[idx].packageName in currentAllowed }
+                            MaterialAlertDialogBuilder(requireContext())
+                                .setTitle(R.string.settings_cross_profile_widgets)
+                                .setMultiChoiceItems(labels, checked) { _, which, isChecked ->
+                                    val pkg = apps[which].packageName
+                                    if (isChecked) currentAllowed.add(pkg) else currentAllowed.remove(pkg)
+                                }.setPositiveButton(android.R.string.ok) { _, _ ->
+                                    for (pkg in currentAllowed - initialAllowed) {
+                                        runCatching { workService.setCrossProfileWidgetProviderEnabled(pkg, true) }
+                                    }
+                                    for (pkg in initialAllowed - currentAllowed) {
+                                        runCatching { workService.setCrossProfileWidgetProviderEnabled(pkg, false) }
+                                    }
+                                    updateCrossProfileWidgetsSummary()
+                                }.setNegativeButton(android.R.string.cancel, null)
+                                .show()
+                        }
+                    }
+                },
+                false,
+            )
+        }
+    }
+
+    private fun showConnectedAppsDialog() {
+        val workService = mServiceWork ?: return
+        val currentAllowed =
+            runCatching { workService.getCrossProfilePackages().orEmpty().filterNotNull().toMutableSet() }
+                .getOrDefault(mutableSetOf())
+        runCatching {
+            workService.getApps(
+                object : IGetAppsCallback.Stub() {
+                    override fun callback(entries: MutableList<ApplicationInfoWrapper>?) {
+                        val selfPkg = context?.packageName
+                        val apps =
+                            entries
+                                .orEmpty()
+                                .filter { !it.isHidden && it.packageName != selfPkg }
+                                .distinctBy { it.packageName }
+                                .sortedBy { (it.label ?: it.packageName).lowercase() }
+                        activity?.runOnUiThread {
+                            if (!isAdded) return@runOnUiThread
+                            if (apps.isEmpty()) {
+                                Toast
+                                    .makeText(
+                                        requireContext(),
+                                        R.string.settings_connected_apps_empty,
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                return@runOnUiThread
+                            }
+                            val labels = apps.map { (it.label ?: it.packageName) as CharSequence }.toTypedArray()
+                            val checked = BooleanArray(apps.size) { idx -> apps[idx].packageName in currentAllowed }
+                            MaterialAlertDialogBuilder(requireContext())
+                                .setTitle(R.string.settings_connected_apps)
+                                .setMultiChoiceItems(labels, checked) { _, which, isChecked ->
+                                    val pkg = apps[which].packageName
+                                    if (isChecked) currentAllowed.add(pkg) else currentAllowed.remove(pkg)
+                                }.setPositiveButton(android.R.string.ok) { _, _ ->
+                                    runCatching {
+                                        workService.setCrossProfilePackages(ArrayList<String?>(currentAllowed))
+                                    }
+                                    updateConnectedAppsSummary()
+                                }.setNegativeButton(android.R.string.cancel, null)
+                                .show()
+                        }
+                    }
+                },
+                false,
+            )
+        }
     }
 
     private fun updateShortcutPrefixSummary() {
@@ -797,6 +957,8 @@ class SettingsFragment :
         private const val SETTINGS_CROSS_PROFILE_FILE_CHOOSER = "settings_cross_profile_file_chooser"
         private const val SETTINGS_CROSS_PROFILE_PICKER = "settings_cross_profile_picker"
         private const val SETTINGS_BLOCK_CONTACTS_SEARCHING = "settings_block_contacts_searching"
+        private const val SETTINGS_CONNECTED_APPS = "settings_connected_apps"
+        private const val SETTINGS_CROSS_PROFILE_WIDGETS = "settings_cross_profile_widgets"
         private const val SETTINGS_AUTO_FREEZE_SERVICE = "settings_auto_freeze_service"
         private const val SETTINGS_AUTO_FREEZE_DELAY = "settings_auto_freeze_delay"
         private const val SETTINGS_SKIP_FOREGROUND = "settings_dont_freeze_foreground"

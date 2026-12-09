@@ -28,7 +28,7 @@
     <string name="help_privacy_title">Privacy &amp; security</string>
     <string name="help_privacy_text"><b>Permission supervision</b> lets you force-deny global permissions (Phone, SMS, Location, Storage) for work apps or batch-revoke them for all user apps.\n\n<b>ADB Secure</b> and <b>Block USB file transfer</b> restrict debugging and USB access where supported, and <b>Security confirmation</b> requires your device PIN or biometrics before turning protections off.\n\nUse <b>Filter apps</b> in the menu to see which apps request <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, or use Scoped Storage.</string>
     <string name="help_calendar_title">Personal calendars</string>
-    <string name="help_calendar_text">To see personal calendars in the work copy of Google Calendar, install Calendar in both profiles. In Work Alcove’s <b>Work profile</b> tab, tap Calendar and enable <b>Allow Connected App Requests</b>.\n\nOpen the briefcase-badged Calendar and go to <b>Settings → Personal calendars</b>. Choose <b>Connect these apps</b> and follow Android’s prompts. The option depends on your Calendar app and account.</string>
+    <string name="help_calendar_text">To see personal calendars in the work copy of Google Calendar, install Calendar in both profiles. Open Work Alcove → <b>Settings → Connected work &amp; personal apps</b> (or tap Calendar in the <b>Work profile</b> tab and enable <b>Allow Connected App Requests</b>) and check Calendar.\n\nThen open the briefcase-badged Calendar and go to <b>Settings → Personal calendars</b>. Choose <b>Connect these apps</b> and follow Android’s prompts. The option depends on your Calendar app and account.</string>
     <string name="setup_wizard_existing_profile">Existing work profile found</string>
     <string name="setup_wizard_existing_profile_text">This device already has a work profile managed by another app. Android only allows one work profile at a time.\n\nUse the Migration assistant to scan your work apps and back up files first, then open Android Settings to remove the existing work profile. Return here once it’s removed to continue setup.</string>
     <string name="setup_wizard_open_settings">Open Settings</string>
@@ -111,6 +111,11 @@
     <string name="managed_restrictions_disabled">Off</string>
     <string name="settings_block_contacts_searching">Block Contacts Searching</string>
     <string name="settings_block_contacts_searching_desc">Deny access from main profile to contacts inside work profile.</string>
+    <string name="settings_connected_apps">Connected work &amp; personal apps</string>
+    <string name="settings_connected_apps_none">None allowed (e.g. allow Calendar to show personal calendars)</string>
+    <string name="settings_connected_apps_empty">No apps available in work profile.</string>
+    <string name="settings_cross_profile_widgets">Cross-profile widgets</string>
+    <string name="settings_cross_profile_widgets_none">None allowed (show work app widgets on your home screen)</string>
     <string name="settings_payment_stub">Payment Service Stub</string>
     <string name="settings_payment_stub_desc">Enable a fake NFC payment service in the main profile, so that the "contactless payments" option under Settings - NFC becomes enabled to allow you to choose a payment app inside the work profile. This works around an Android bug that makes it impossible to select a payment app inside the work profile if none is available in the main profile.</string>
     <string name="settings_services">Services</string>
