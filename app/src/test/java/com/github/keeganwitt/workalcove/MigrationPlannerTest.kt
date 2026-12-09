@@ -12,6 +12,7 @@ class MigrationPlannerTest {
             listOf(
                 ScannedWorkApp("net.typeblog.shelter", "Shelter"),
                 ScannedWorkApp("com.oasisfeng.island", "Island"),
+                ScannedWorkApp("dev.workalcove.android", "Work Alcove"),
                 ScannedWorkApp("com.example.cloned", "Slack"),
                 ScannedWorkApp("com.example.cloned", "Slack Duplicate"),
                 ScannedWorkApp("com.example.already", "Calendar"),
@@ -51,14 +52,14 @@ class MigrationPlannerTest {
     fun serializeAndDeserialize_roundTripsCleanly() {
         val apps =
             listOf(
-                ScannedWorkApp("com.example.b", "Beta"),
-                ScannedWorkApp("com.example.a", "Alpha\tApp"),
+                ScannedWorkApp("com.example.b", "Beta", isSystem = true),
+                ScannedWorkApp("com.example.a", "Alpha\tApp", isSystem = false),
             )
         val restored = MigrationPlanner.deserialize(MigrationPlanner.serialize(apps))
         assertEquals(
             listOf(
-                ScannedWorkApp("com.example.a", "Alpha App"),
-                ScannedWorkApp("com.example.b", "Beta"),
+                ScannedWorkApp("com.example.a", "Alpha App", isSystem = false),
+                ScannedWorkApp("com.example.b", "Beta", isSystem = true),
             ),
             restored,
         )

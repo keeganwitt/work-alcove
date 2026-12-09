@@ -3,6 +3,7 @@ package com.github.keeganwitt.workalcove.core
 data class ScannedWorkApp(
     val packageName: String,
     val label: String,
+    val isSystem: Boolean = false,
 )
 
 data class ReclonePlan(
@@ -15,6 +16,7 @@ object MigrationPlanner {
     private val KNOWN_WORK_PROFILE_MANAGERS: Set<String> =
         setOf(
             "com.github.keeganwitt.workalcove",
+            "dev.workalcove.android",
             "net.typeblog.shelter",
             "com.arcturus.haven",
             "io.github.kennethchoinfosec.haven",
@@ -77,7 +79,8 @@ object MigrationPlanner {
     fun serialize(apps: List<ScannedWorkApp>): String =
         filterMigratableApps(apps).joinToString("\n") { app ->
             val safeLabel = app.label.replace('\t', ' ').replace('\n', ' ').trim()
-            "${app.packageName}\t$safeLabel"
+            val systemFlag = if (app.isSystem) "1" else "0"
+            "${app.packageName}\t$safeLabel\t$systemFlag"
         }
 
     fun deserialize(raw: String?): List<ScannedWorkApp> {
@@ -85,11 +88,12 @@ object MigrationPlanner {
         return raw
             .lines()
             .mapNotNull { line ->
-                val idx = line.indexOf('\t')
-                if (idx <= 0) return@mapNotNull null
-                val pkg = line.substring(0, idx).trim()
-                val label = line.substring(idx + 1).trim().ifEmpty { pkg }
-                if (pkg.isEmpty()) null else ScannedWorkApp(pkg, label)
+                val parts = line.split('\t')
+                if (parts.size < 2) return@mapNotNull null
+                val pkg = parts[0].trim()
+                val label = parts[1].trim().ifEmpty { pkg }
+                val isSystem = parts.getOrNull(2)?.trim() == "1"
+                if (pkg.isEmpty()) null else ScannedWorkApp(pkg, label, isSystem)
             }.let { filterMigratableApps(it) }
     }
 }

@@ -414,10 +414,12 @@ object Utility {
         val currentUser = Process.myUserHandle()
         return runCatching {
             launcherApps.profiles.firstOrNull { profile ->
-                profile != currentUser && (
-                    Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM ||
-                        launcherApps.getLauncherUserInfo(profile)?.userType == UserManager.USER_TYPE_PROFILE_MANAGED
-                )
+                if (profile == currentUser) return@firstOrNull false
+                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) return@firstOrNull true
+                // getLauncherUserInfo returns null unless the caller holds ROLE_HOME; without ACCESS_HIDDEN_PROFILES,
+                // launcherApps.profiles already omits Private Space.
+                val userType = launcherApps.getLauncherUserInfo(profile)?.userType
+                userType == null || userType == UserManager.USER_TYPE_PROFILE_MANAGED
             }
         }.getOrNull()
     }

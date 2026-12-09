@@ -2,6 +2,7 @@ package com.github.keeganwitt.workalcove.ui
 
 import android.app.Application
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.content.pm.LauncherApps
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -10,6 +11,7 @@ import android.os.Bundle
 import android.os.RemoteException
 import android.os.UserManager
 import android.view.View
+import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -19,14 +21,14 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.edit
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.google.android.material.button.MaterialButton
+import com.google.android.material.checkbox.MaterialCheckBox
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.textfield.TextInputEditText
+import com.google.android.material.snackbar.Snackbar
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.MigrationFiles
 import com.github.keeganwitt.workalcove.core.MigrationPlanner
@@ -43,7 +45,8 @@ import kotlinx.coroutines.withContext
 
 class MigrationActivity : AppCompatActivity() {
     private lateinit var model: MigrationViewModel
-    private lateinit var checklistInput: TextInputEditText
+    private lateinit var scannedHint: TextView
+    private lateinit var scannedList: LinearLayout
     private lateinit var recloneButton: MaterialButton
     private var mServiceWork: IWorkProfileService? = null
 
@@ -84,14 +87,8 @@ class MigrationActivity : AppCompatActivity() {
         }
 
         model = ViewModelProvider(this)[MigrationViewModel::class.java]
-        val preferences = getSharedPreferences(PREFS_MIGRATION, MODE_PRIVATE)
-        checklistInput =
-            findViewById<TextInputEditText>(R.id.migration_checklist).apply {
-                setText(preferences.getString(KEY_CHECKLIST, ""))
-                doAfterTextChanged { text ->
-                    preferences.edit { putString(KEY_CHECKLIST, text.toString()) }
-                }
-            }
+        scannedHint = findViewById(R.id.migration_scanned_hint)
+        scannedList = findViewById(R.id.migration_scanned_list)
 
         val scanApps = findViewById<MaterialButton>(R.id.migration_scan_apps)
         val backup = findViewById<MaterialButton>(R.id.migration_backup)
@@ -107,7 +104,7 @@ class MigrationActivity : AppCompatActivity() {
         settings.setOnClickListener { Utility.openWorkProfileSettings(this) }
         findViewById<MaterialButton>(R.id.migration_done).setOnClickListener { finish() }
 
-        updateRecloneButtonState()
+        renderScannedApps()
 
         model.state.observe(this) { state ->
             scanApps.isEnabled = !state.busy
@@ -145,31 +142,83 @@ class MigrationActivity : AppCompatActivity() {
         val workUser = Utility.getManagedProfileUserHandle(this)
         val launcherApps = getSystemService(LauncherApps::class.java)
         if (workUser == null || launcherApps == null) {
-            Toast.makeText(this, R.string.migration_scan_no_profile, Toast.LENGTH_LONG).show()
+            showFeedback(getString(R.string.migration_scan_no_profile))
             return
         }
+        val systemMask = ApplicationInfo.FLAG_SYSTEM or ApplicationInfo.FLAG_UPDATED_SYSTEM_APP
         val scanned =
             runCatching {
-                launcherApps.getActivityList(null, workUser).map { info ->
-                    ScannedWorkApp(
-                        packageName = info.applicationInfo.packageName,
-                        label = info.label.toString(),
-                    )
-                }
+                launcherApps.getActivityList(null, workUser)
+                    .map { info ->
+                        ScannedWorkApp(
+                            packageName = info.applicationInfo.packageName,
+                            label = info.label.toString(),
+                            isSystem = (info.applicationInfo.flags and systemMask) != 0,
+                        )
+                    }
             }.getOrDefault(emptyList())
                 .let { MigrationPlanner.filterMigratableApps(it) }
 
+        val preferences = getSharedPreferences(PREFS_MIGRATION, MODE_PRIVATE)
         if (scanned.isEmpty()) {
-            Toast.makeText(this, R.string.migration_scan_empty, Toast.LENGTH_LONG).show()
+            preferences.edit {
+                remove(KEY_SCANNED_APPS)
+                remove(KEY_EXCLUDED_APPS)
+            }
+            renderScannedApps()
+            showFeedback(getString(R.string.migration_scan_empty))
             return
         }
 
-        val preferences = getSharedPreferences(PREFS_MIGRATION, MODE_PRIVATE)
-        preferences.edit { putString(KEY_SCANNED_APPS, MigrationPlanner.serialize(scanned)) }
-        val merged = MigrationPlanner.mergeIntoChecklist(checklistInput.text?.toString().orEmpty(), scanned)
-        checklistInput.setText(merged)
+        val defaultExcluded = scanned.filter { it.isSystem }.map { it.packageName }.toSet()
+        preferences.edit {
+            putString(KEY_SCANNED_APPS, MigrationPlanner.serialize(scanned))
+            putStringSet(KEY_EXCLUDED_APPS, defaultExcluded)
+        }
+        renderScannedApps()
+        showFeedback(getString(R.string.migration_scan_found, scanned.size))
+    }
+
+    private fun renderScannedApps() {
+        val scanned = loadScannedApps()
+        val excluded = loadExcludedPackages()
+        scannedList.removeAllViews()
+        val hasApps = scanned.isNotEmpty()
+        scannedHint.visibility = if (hasApps) View.VISIBLE else View.GONE
+        scannedList.visibility = if (hasApps) View.VISIBLE else View.GONE
+        val userApps = scanned.filterNot { it.isSystem }
+        val systemApps = scanned.filter { it.isSystem }
+
+        fun addAppCheckbox(app: ScannedWorkApp) {
+            val checkbox =
+                MaterialCheckBox(this).apply {
+                    text = app.label
+                    isChecked = app.packageName !in excluded
+                    setOnCheckedChangeListener { _, isChecked ->
+                        setPackageExcluded(app.packageName, !isChecked)
+                        updateRecloneButtonState()
+                    }
+                }
+            scannedList.addView(checkbox)
+        }
+
+        userApps.forEach(::addAppCheckbox)
+        if (systemApps.isNotEmpty()) {
+            val label =
+                TextView(this).apply {
+                    setText(R.string.migration_scanned_system_label)
+                    setTextAppearance(com.google.android.material.R.style.TextAppearance_Material3_LabelMedium)
+                    val topMargin = if (userApps.isNotEmpty()) (12 * resources.displayMetrics.density).toInt() else (4 * resources.displayMetrics.density).toInt()
+                    setPadding(0, topMargin, 0, (4 * resources.displayMetrics.density).toInt())
+                }
+            scannedList.addView(label)
+            systemApps.forEach(::addAppCheckbox)
+        }
         updateRecloneButtonState()
-        Toast.makeText(this, getString(R.string.migration_scan_found, scanned.size), Toast.LENGTH_LONG).show()
+    }
+
+    private fun showFeedback(message: String) {
+        Snackbar.make(findViewById(R.id.migration_root), message, Snackbar.LENGTH_LONG).show()
     }
 
     private fun loadScannedApps(): List<ScannedWorkApp> {
@@ -177,18 +226,38 @@ class MigrationActivity : AppCompatActivity() {
         return MigrationPlanner.deserialize(preferences.getString(KEY_SCANNED_APPS, null))
     }
 
+    private fun loadExcludedPackages(): Set<String> {
+        val preferences = getSharedPreferences(PREFS_MIGRATION, MODE_PRIVATE)
+        return preferences.getStringSet(KEY_EXCLUDED_APPS, emptySet()).orEmpty()
+    }
+
+    private fun setPackageExcluded(
+        packageName: String,
+        excluded: Boolean,
+    ) {
+        val preferences = getSharedPreferences(PREFS_MIGRATION, MODE_PRIVATE)
+        val updated = HashSet(loadExcludedPackages())
+        if (excluded) updated.add(packageName) else updated.remove(packageName)
+        preferences.edit { putStringSet(KEY_EXCLUDED_APPS, updated) }
+    }
+
+    private fun loadSelectedScannedApps(): List<ScannedWorkApp> {
+        val excluded = loadExcludedPackages()
+        return loadScannedApps().filterNot { it.packageName in excluded }
+    }
+
     private fun updateRecloneButtonState() {
-        recloneButton.isEnabled = loadScannedApps().isNotEmpty()
+        recloneButton.isEnabled = loadSelectedScannedApps().isNotEmpty()
     }
 
     private fun startRecloneFlow() {
-        val scanned = loadScannedApps()
+        val scanned = loadSelectedScannedApps()
         if (scanned.isEmpty()) {
-            Toast.makeText(this, R.string.migration_reclone_none_scanned, Toast.LENGTH_LONG).show()
+            showFeedback(getString(R.string.migration_reclone_none_scanned))
             return
         }
         if (!Utility.isWorkProfileAvailable(this)) {
-            Toast.makeText(this, R.string.migration_reclone_not_ready, Toast.LENGTH_LONG).show()
+            showFeedback(getString(R.string.migration_reclone_not_ready))
             return
         }
         if (mServiceWork != null) {
@@ -224,7 +293,7 @@ class MigrationActivity : AppCompatActivity() {
                 },
             )
         }
-        buildAndShowReclonePlan(loadScannedApps())
+        buildAndShowReclonePlan(loadSelectedScannedApps())
     }
 
     private fun buildAndShowReclonePlan(scanned: List<ScannedWorkApp>) {
@@ -297,7 +366,7 @@ class MigrationActivity : AppCompatActivity() {
         succeeded: Int,
     ) {
         if (index >= apps.size) {
-            Toast.makeText(this, getString(R.string.migration_reclone_done, succeeded, apps.size), Toast.LENGTH_LONG).show()
+            showFeedback(getString(R.string.migration_reclone_done, succeeded, apps.size))
             return
         }
         val workService = mServiceWork ?: return
@@ -320,8 +389,8 @@ class MigrationActivity : AppCompatActivity() {
 
     companion object {
         private const val PREFS_MIGRATION = "migration"
-        private const val KEY_CHECKLIST = "checklist"
         private const val KEY_SCANNED_APPS = "scanned_apps"
+        private const val KEY_EXCLUDED_APPS = "excluded_apps"
     }
 }
 

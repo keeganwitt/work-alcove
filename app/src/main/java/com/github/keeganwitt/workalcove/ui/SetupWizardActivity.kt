@@ -422,8 +422,14 @@ class SetupWizardActivity : AppCompatActivity() {
             savedInstanceState: Bundle?,
         ) {
             super.onViewCreated(view, savedInstanceState)
-            showMigration(view)
-            mNextButton!!.setText(R.string.setup_wizard_open_settings)
+            view.findViewById<MaterialButton>(R.id.setup_wizard_migration).apply {
+                visibility = View.VISIBLE
+                setText(R.string.setup_wizard_open_settings)
+                setOnClickListener {
+                    Utility.openWorkProfileSettings(requireContext())
+                }
+            }
+            mNextButton!!.setText(R.string.migration_title)
         }
 
         override fun onResume() {
@@ -440,7 +446,7 @@ class SetupWizardActivity : AppCompatActivity() {
         }
 
         override fun onNavigateNext() {
-            Utility.openWorkProfileSettings(requireContext())
+            startActivity(Intent(requireContext(), MigrationActivity::class.java))
         }
     }
 
