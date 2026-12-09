@@ -26,7 +26,7 @@
     <string name="settings_cross_profile_file_chooser_desc">打開以後，您將可以且僅可以從系統的 Documents UI (啓動器上的名稱爲 文件 或 下載) 或支持 Documents UI 的 APP 中 瀏覽 / 查看 / 選擇 / 複製 Work Alcove 內的文件到主用戶，反之亦然。這不會影響對文件系統的隔離。即使是支持 Documents UI 的 App 也只能臨時獲取您選擇的文件的訪問權限。</string>
     <string name="settings_dont_freeze_foreground_desc">在您鎖屏的時候，不要凍結前臺應用 (鎖屏時仍有可見窗口的應用)。這主要用於音樂播放器等 App，但您將需要在使用完成後手動使用 \"批量凍結\" 快捷方式凍結它們。</string>
     <string name="work_mode_disabled">工作模式 (Work Mode) 已被您關閉，請開啓後再啓動 Work Alcove。</string>
-    <string name="request_usage_stats">Work Alcove 需要 <b>使用情況數據</b> 來做這件事。請在按 \"確定\" 後出現的窗口中，對 <b>兩個</b> Haven都打開此權限。如果沒有全部打開，該功能將無法正確運作。</string>
+    <string name="request_usage_stats">Work Alcove 需要 <b>使用情況數據</b> 來做這件事。請在按 \"確定\" 後出現的窗口中，對 <b>兩個</b> Work Alcove都打開此權限。如果沒有全部打開，該功能將無法正確運作。</string>
     <string name="request_storage_manager">File Shuttle 需要訪問 <b>全部文件</b> 的權限。請在接下來的對話框中對 <b>兩個 Work Alcove</b> (工作用戶內 / 外) 都啓用該權限。</string>
     <string name="request_system_alert">File Shuttle 需要 <b>懸浮窗</b> 權限才能在 Work Alcove 不在運行時正常啓動。請在接下來的對話框中對 <b>兩個 Work Alcove</b> (工作用戶內 / 外) 都打開該權限。</string>
     <string name="batch_operation">批量操作</string>
@@ -73,16 +73,16 @@
 \n點擊 \"下一步\"，我們將向你提供更多關於 Work Alcove 的信息，並帶領你完成設置。
 \n
 \n我們建議你仔細閱讀以下所有的頁面。</string>
-    <string name="setup_wizard_permissions_text">默認情況下，Haven不會要求任何個人權限。然而，一旦你繼續進行設置過程，Haven將嘗試設置一個工作檔案，併成爲此檔案的<b>檔案管理員</b>。
+    <string name="setup_wizard_permissions_text">默認情況下，Work Alcove不會要求任何個人權限。然而，一旦你繼續進行設置過程，Work Alcove將嘗試設置一個工作檔案，併成爲此檔案的<b>檔案管理員</b>。
 \n
-\n這將授予Haven在配置文件內的大量權限，與設備管理員的權限相當，儘管只限於配置文件內。爲了實現Haven的大部分功能成爲檔案管理員是必要的。
+\n這將授予Work Alcove在配置文件內的大量權限，與設備管理員的權限相當，儘管只限於配置文件內。爲了實現Work Alcove的大部分功能成爲檔案管理員是必要的。
 \n
-\nWork Alcove 的一些高級功能可能需要更多權限<b>外部</b>工作資料。當需要時，Haven將在你啓用相應的功能時單獨要求這些權限。</string>
-    <string name="setup_wizard_compatibility_text">Haven是在類似AOSP的安卓衍生品上開發和測試的。這包括AOSP（安卓開源項目），谷歌安卓（在Pixels上），以及<b>大多數基於AOSP的開源定製ROM</b>，如LineageOS。如果你的手機正在運行上面列出的安卓衍生品之一，那麼恭喜你！Haven可能會正常工作。
+\nWork Alcove 的一些高級功能可能需要更多權限<b>外部</b>工作資料。當需要時，Work Alcove將在你啓用相應的功能時單獨要求這些權限。</string>
+    <string name="setup_wizard_compatibility_text">Work Alcove是在類似AOSP的安卓衍生品上開發和測試的。這包括AOSP（安卓開源項目），谷歌安卓（在Pixels上），以及<b>大多數基於AOSP的開源定製ROM</b>，如LineageOS。如果你的手機正在運行上面列出的安卓衍生品之一，那麼恭喜你！Work Alcove可能會正常工作。
 \n
-\nHaven可能會在你的設備上正確工作。 一些設備供應商在安卓代碼庫中引入了非常具有侵略性的定製，導致衝突、不兼容和意外行爲。一些定製的ROM也會引入破壞兼容性的變化，但一般來說，與手機供應商引入的不兼容問題相比，這些情況更少發生。
+\nWork Alcove可能會在你的設備上正確工作。 一些設備供應商在安卓代碼庫中引入了非常具有侵略性的定製，導致衝突、不兼容和意外行爲。一些定製的ROM也會引入破壞兼容性的變化，但一般來說，與手機供應商引入的不兼容問題相比，這些情況更少發生。
 \n
-\nSheler只是一個進入系統所提供的工作檔案功能的接口。如果系統提供的功能是壞的或不標準的，<b>Haven不可能自己神奇地解決這個問題</b>。如果你目前使用的是供應商修改過的Android版本，而該版本已知會破壞工作檔案，<b>你已經被警告了</b>。你可以繼續進行，但不能保證Haven在這些情況下的行爲是正常的。</string>
+\nSheler只是一個進入系統所提供的工作檔案功能的接口。如果系統提供的功能是壞的或不標準的，<b>Work Alcove不可能自己神奇地解決這個問題</b>。如果你目前使用的是供應商修改過的Android版本，而該版本已知會破壞工作檔案，<b>你已經被警告了</b>。你可以繼續進行，但不能保證Work Alcove在這些情況下的行爲是正常的。</string>
     <string name="setup_wizard_action_required_text">您現在應該會看到來自 Work Alcove 的通知。 <b> 請點擊該通知 </b> 完成設置過程。
 \n
 \n如果您沒有看到通知，請確保您的設備未處於“請勿打擾”模式並嘗試下拉通知中心。
@@ -97,9 +97,9 @@
     <string name="setup_wizard_ready_text">我們現在已準備好爲您設置 Work Alcove。如果您的設備運行的是 Android 7 或更低版本，請首先確保您的設備是 <b> 不是 </b> 請勿打擾模式，因爲您需要 <b> 點擊通知 </b> 稍後完成設置過程。
 \n
 \n準備好後，單擊“下一步”開始設置過程。</string>
-    <string name="setup_wizard_failed_text">我們很遺憾地通知您，我們無法爲您設置Haven。
+    <string name="setup_wizard_failed_text">我們很遺憾地通知您，我們無法爲您設置Work Alcove。
 \n
-\n如果您的設備已經有工作配置文件，無論是之前安裝的Haven所創建或者其他應用程序創建，您都必須在設置 -&gt; 帳戶中刪除該配置文件，然後 Work Alcove 才能繼續。
+\n如果您的設備已經有工作配置文件，無論是之前安裝的Work Alcove所創建或者其他應用程序創建，您都必須在設置 -&gt; 帳戶中刪除該配置文件，然後 Work Alcove 才能繼續。
 \n
 \n如果您沒有手動取消設置，那麼失敗的最常見原因是系統被大量修改，或者 Work Alcove 與其他工作配置文件管理器之間存在衝突。 不幸的是，我們對此無能爲力。
 \n

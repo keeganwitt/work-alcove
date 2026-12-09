@@ -2,9 +2,6 @@
 <androidx.preference.PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <androidx.preference.Preference
-        android:key="settings_experience_mode"
-        android:title="@string/settings_experience_mode_pref_title" />
 
     <androidx.preference.PreferenceCategory
         android:title="@string/settings_interaction">
@@ -64,20 +61,8 @@
             android:title="@string/settings_source_code"
             android:summary="@string/settings_source_code_url" />
 
-        <androidx.preference.Preference
-            android:key="settings_translate"
-            android:title="@string/settings_translate"
-            android:summary="@string/settings_translate_url" />
 
-        <androidx.preference.Preference
-            android:key="settings_bug_report"
-            android:title="@string/settings_bug_report"
-            android:summary="@string/settings_bug_report_url" />
 
-        <androidx.preference.Preference
-            android:key="settings_patreon"
-            android:title="@string/settings_patreon"
-            android:summary="@string/settings_patreon_url" />
 
     </androidx.preference.PreferenceCategory>
 

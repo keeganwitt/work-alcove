@@ -25,13 +25,13 @@
             android:minHeight="?attr/actionBarSize"
             android:background="@color/md_theme_surface"
             android:theme="@style/ToolbarTheme"
-            app:titleTextAppearance="@style/TextAppearance.Haven.TitleLarge"
+            app:titleTextAppearance="@style/TextAppearance.WorkAlcove.TitleLarge"
             app:layout_scrollFlags="scroll|enterAlways"
             app:popupTheme="@style/ThemeOverlay.Material3Expressive.Light" />
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/main_search_layout"
-            style="@style/Widget.Haven.SearchField"
+            style="@style/Widget.WorkAlcove.SearchField"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -71,9 +71,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/colorNavigationBar"
-        style="@style/Widget.Haven.BottomNavigation"
+        style="@style/Widget.WorkAlcove.BottomNavigation"
         app:menu="@menu/bottom_navigation_menu"
-        app:itemActiveIndicatorStyle="@style/Widget.Haven.BottomNavigation.ActiveIndicator"
+        app:itemActiveIndicatorStyle="@style/Widget.WorkAlcove.BottomNavigation.ActiveIndicator"
         app:itemIconTint="@drawable/bottom_navigation_color_selector"
         app:itemTextColor="@drawable/bottom_navigation_color_selector"
         app:layout_constraintBottom_toBottomOf="parent"

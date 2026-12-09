@@ -63,7 +63,7 @@
     <string name="uninstall_fail_system_app">无法在 Work Alcove 无权管理的用户中卸载系统应用。</string>
     <string name="unsupported_launcher">无法在您的启动器上添加快捷方式，请联系开发者。</string>
     <string name="freeze_all_success">所有在 \"自动冻结\" 列表中的应用都已经冻结成功。</string>
-    <string name="request_usage_stats">Work Alcove 需要 <b>使用情况数据</b> 来做这件事。请在按 \"确定\" 后出现的窗口中，对 <b>两个</b> Haven都打开此权限。如果没有全部打开，该功能将无法正确运作。</string>
+    <string name="request_usage_stats">Work Alcove 需要 <b>使用情况数据</b> 来做这件事。请在按 \"确定\" 后出现的窗口中，对 <b>两个</b> Work Alcove都打开此权限。如果没有全部打开，该功能将无法正确运作。</string>
     <string name="launch_app_fail">无法启动没有用户界面的应用 %s。</string>
     <!-- MIUI -->
     <string name="miui_cannot_clone">目前无法在 MIUI 上克隆非系统应用。请先克隆您的系统应用商店 (如 <b>Play Store</b>) 然后从克隆的应用商店中安装应用。</string>
@@ -85,23 +85,23 @@
 \n准备好后，单击“下一步”开始设置过程。</string>
     <string name="setup_wizard_compatibility">兼容性</string>
     <string name="setup_wizard_ready">准备好？</string>
-    <string name="setup_wizard_permissions_text">默认情况下，Haven不会要求任何个人权限。然而，一旦你继续进行设置过程，Haven将尝试设置一个工作档案，并成为此档案的<b>档案管理员</b>。
+    <string name="setup_wizard_permissions_text">默认情况下，Work Alcove不会要求任何个人权限。然而，一旦你继续进行设置过程，Work Alcove将尝试设置一个工作档案，并成为此档案的<b>档案管理员</b>。
 \n
-\n这将授予Haven在配置文件内的大量权限，与设备管理员的权限相当，尽管只限于配置文件内。为了实现Haven的大部分功能成为档案管理员是必要的。
+\n这将授予Work Alcove在配置文件内的大量权限，与设备管理员的权限相当，尽管只限于配置文件内。为了实现Work Alcove的大部分功能成为档案管理员是必要的。
 \n
-\nWork Alcove 的一些高级功能可能需要更多权限<b>外部</b>工作资料。当需要时，Haven将在你启用相应的功能时单独要求这些权限。</string>
-    <string name="setup_wizard_failed_text">我们很遗憾地通知您，我们无法为您设置Haven。
+\nWork Alcove 的一些高级功能可能需要更多权限<b>外部</b>工作资料。当需要时，Work Alcove将在你启用相应的功能时单独要求这些权限。</string>
+    <string name="setup_wizard_failed_text">我们很遗憾地通知您，我们无法为您设置Work Alcove。
 \n
-\n如果您的设备已经有工作配置文件，无论是之前安装的Haven所创建或者其他应用程序创建，您都必须在设置 -&gt; 帐户中删除该配置文件，然后 Work Alcove 才能继续。
+\n如果您的设备已经有工作配置文件，无论是之前安装的Work Alcove所创建或者其他应用程序创建，您都必须在设置 -&gt; 帐户中删除该配置文件，然后 Work Alcove 才能继续。
 \n
 \n如果您没有手动取消设置，那么失败的最常见原因是系统被大量修改，或者 Work Alcove 与其他工作配置文件管理器之间存在冲突。 不幸的是，我们对此无能为力。
 \n
 \n单击下一步退出。</string>
-    <string name="setup_wizard_compatibility_text">Haven是在类似AOSP的安卓衍生品上开发和测试的。这包括AOSP（安卓开源项目），谷歌安卓（在Pixels上），以及<b>大多数基于AOSP的开源定制ROM</b>，如LineageOS。如果你的手机正在运行上面列出的安卓衍生品之一，那么恭喜你！Haven可能会正常工作。
+    <string name="setup_wizard_compatibility_text">Work Alcove是在类似AOSP的安卓衍生品上开发和测试的。这包括AOSP（安卓开源项目），谷歌安卓（在Pixels上），以及<b>大多数基于AOSP的开源定制ROM</b>，如LineageOS。如果你的手机正在运行上面列出的安卓衍生品之一，那么恭喜你！Work Alcove可能会正常工作。
 \n
-\nHaven可能会在你的设备上正确工作。 一些设备供应商在安卓代码库中引入了非常具有侵略性的定制，导致冲突、不兼容和意外行为。一些定制的ROM也会引入破坏兼容性的变化，但一般来说，与手机供应商引入的不兼容问题相比，这些情况更少发生。
+\nWork Alcove可能会在你的设备上正确工作。 一些设备供应商在安卓代码库中引入了非常具有侵略性的定制，导致冲突、不兼容和意外行为。一些定制的ROM也会引入破坏兼容性的变化，但一般来说，与手机供应商引入的不兼容问题相比，这些情况更少发生。
 \n
-\nSheler只是一个进入系统所提供的工作档案功能的接口。如果系统提供的功能是坏的或不标准的，<b>Haven不可能自己神奇地解决这个问题</b>。如果你目前使用的是供应商修改过的Android版本，而该版本已知会破坏工作档案，<b>你已经被警告了</b>。你可以继续进行，但不能保证Haven在这些情况下的行为是正常的。</string>
+\nSheler只是一个进入系统所提供的工作档案功能的接口。如果系统提供的功能是坏的或不标准的，<b>Work Alcove不可能自己神奇地解决这个问题</b>。如果你目前使用的是供应商修改过的Android版本，而该版本已知会破坏工作档案，<b>你已经被警告了</b>。你可以继续进行，但不能保证Work Alcove在这些情况下的行为是正常的。</string>
     <string name="setup_wizard_welcome_text">Work Alcove 是一个帮助你在独立的配置文件中运行其他 App 的应用程序。它基于 Android 的<b>工作档案</b>功能实现。
 \n
 \n点击 \"下一步\"，我们将向你提供更多关于 Work Alcove 的信息，并带领你完成设置。

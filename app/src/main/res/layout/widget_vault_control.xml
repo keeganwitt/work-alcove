@@ -16,7 +16,7 @@
         android:layout_width="28dp"
         android:layout_height="28dp"
         android:contentDescription="@null"
-        android:src="@drawable/ic_vault_shield" />
+        android:src="@mipmap/ic_work_alcove" />
 
     <LinearLayout
         android:layout_width="0dp"

@@ -26,9 +26,10 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v6
       - name: Configure Pages
+        id: pages
         uses: actions/configure-pages@v5
       - name: Generate sitemap and robots.txt
-        run: python3 .github/scripts/generate_sitemap.py --site-dir website --base-url https://kenneth-cho-infosec.github.io/Haven/
+        run: python3 .github/scripts/generate_sitemap.py --site-dir website --base-url ${{ steps.pages.outputs.base_url }}
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:

@@ -15,8 +15,19 @@
     <string name="setup_wizard_permissions_text">By default, Work Alcove will not ask for any individual permissions. However, once you proceed with the setup process, Work Alcove will try to set up a Work Profile and hence become the <b>profile manager</b> of said profile.\n\nThis will grant Work Alcove an extensive list of permissions inside the profile, comparable to that of a Device Admin, albeit confined to the profile. Being the profile manager is necessary for most of Work Alcove\'s functionality.\n\nSome advanced features of Work Alcove may require more permissions <b>outside</b> the Work Profile. When needed, Work Alcove will ask for those permissions separately when you enable the corresponding features.</string>
     <string name="setup_wizard_compatibility">Compatibility</string>
     <string name="setup_wizard_compatibility_text">Work Alcove is developed and tested on AOSP-like Android derivatives. This includes AOSP (Android Open Source Project), Google Android (on Pixels), and <b>most AOSP-based open-source custom ROMs</b> such as LineageOS. If your phone is running one of the Android derivatives listed above, then congratulations! Work Alcove is probably going to work correctly on your device.\n\nSome device vendors introduce very invasive customizations into the Android code base, resulting in conflicts, incompatibility and unexpected behavior. Some custom ROMs can also introduce compatibility-breaking changes, but generally these are rarer occurrences compared to phone vendor-introduced incompatibilities.\n\nWork Alcove is merely an interface into the Work Profile feature provided by the system. If the feature provided by the system is broken or non-standard, <b>Work Alcove could not magically resolve the issue on its own</b>. If you are currently using a vendor-modified Android version that is known to break Work Profiles, <b>you have been warned</b>. You may proceed anyway, but there is no guarantee that Work Alcove would behave correctly under these circumstances.</string>
-    <string name="setup_wizard_ready">Ready?</string>
-    <string name="setup_wizard_ready_text">We are now ready to set up Work Alcove for you. If your device is running Android 7 or lower, please first ensure that your device is <b>not</b> in Do Not Disturb mode, because you will need to <b>click on a notification</b> later to finalize the setup process.\n\nWhen you are ready, click on \"Next\" to begin the setup process.</string>
+    <string name="setup_wizard_ready">Set up work profile</string>
+    <string name="setup_help">Setup help</string>
+    <string name="help_title">Help</string>
+    <string name="help_topics">All topics</string>
+    <string name="help_work_apps_title">Cloning apps</string>
+    <string name="help_work_apps_text">On the <b>Main</b> tab, tap an app and choose <b>Clone to work profile</b>. Open the work copy from the <b>Work profile</b> tab or look for its briefcase badge in your launcher.\n\nThe work copy has its own app data and sign-in. Set it up with the account you want to use in that profile.</string>
+    <string name="help_freezing_title">Freezing apps</string>
+    <string name="help_freezing_text"><b>Freeze</b> hides a work app and stops it from running while keeping its data. Open its menu on the <b>Work profile</b> tab and choose <b>Unfreeze</b> or <b>Unfreeze and Launch</b> to use it again.\n\n<b>Auto Freeze</b> marks an app for automatic freezing. Enable <b>Auto Freeze Service</b> in Work Alcove settings, mark the app from its menu, and open it from Work Alcove or an <b>Unfreeze and Launch</b> shortcut. When the screen turns off, Work Alcove waits for your configured delay before freezing the app. Turning the screen back on during that delay cancels that freeze attempt.\n\n<b>Batch Freeze</b> immediately freezes the work apps marked <b>Auto Freeze</b>.</string>
+    <string name="help_files_title">Files between profiles</string>
+    <string name="help_files_text"><b>File Shuttle</b> lets you browse files from the other profile in Android Files and copy them between profiles. Turn it on in Work Alcove settings and follow the permission checklist for both copies of Work Alcove.\n\n<b>File picker</b> lets an app open an individual file you select from the other profile. Turn it on in Work Alcove settings, then choose the other profile when an app opens Android’s file picker.</string>
+    <string name="help_calendar_title">Personal calendars</string>
+    <string name="help_calendar_text">To see personal calendars in the work copy of Google Calendar, install Calendar in both profiles. In Work Alcove’s <b>Work profile</b> tab, tap Calendar and enable <b>Allow Connected App Requests</b>.\n\nOpen the briefcase-badged Calendar and go to <b>Settings → Personal calendars</b>. Choose <b>Connect these apps</b> and follow Android’s prompts. The option depends on your Calendar app and account.</string>
+    <string name="setup_wizard_ready_text">When you tap “Next,” Android will ask you to set up a work profile.\n\nIf Android mentions an <b>IT administrator</b> during setup, it means Work Alcove. You decide how to use the profile, and Work Alcove manages it on your behalf.</string>
     <string name="setup_wizard_please_wait">Please wait…</string>
     <string name="setup_wizard_please_wait_text">We are trying to initialize Work Profile and set up Work Alcove on your device.</string>
     <string name="setup_wizard_failed">Setup failed</string>
@@ -31,21 +42,22 @@
     <string name="service_title">Work Alcove Service</string>
     <string name="service_desc">Work Alcove is now running &#8230;</string>
     <string name="service_auto_freeze_title">Auto-freeze pending</string>
-    <string name="service_auto_freeze_desc">Work Alcove will auto-freeze apps launched from \"Unfreeze &amp; Launch\" on the next screen lock event.</string>
+    <string name="service_auto_freeze_desc">Selected apps are queued to freeze after the screen turns off.</string>
     <string name="service_auto_freeze_now">Freeze Now</string>
     <string name="app_installing">Installing…</string>
 
     <!-- Main UI -->
     <string name="fragment_profile_main">Main</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">Work profile</string>
     <string name="list_item_disabled">[Frozen] %s</string>
     <string name="batch_operation">Batch operation</string>
 
     <!-- App Context Menu -->
-    <string name="clone_to_work_profile">Clone to Work Alcove (Work Profile)</string>
+    <string name="clone_to_work_profile">Clone to work profile</string>
     <string name="clone_to_main_profile">Clone to Main Profile</string>
     <string name="uninstall_app">Uninstall</string>
     <string name="freeze_app">Freeze</string>
+    <string name="freeze_app_action">Freeze (hide and stop)</string>
     <string name="unfreeze_app">Unfreeze</string>
     <string name="launch">Launch</string>
     <string name="create_unfreeze_shortcut">Create Unfreeze and/or Launch Shortcut</string>
@@ -60,7 +72,7 @@
     <string name="freeze_all">Batch Freeze</string>
     <string name="create_freeze_all_shortcut">Create Batch Freeze Shortcut</string>
     <string name="freeze_all_shortcut">Freeze</string>
-    <string name="install_app_to_profile">Install APK into Work Alcove</string>
+    <string name="install_app_to_profile">Install APK in work profile</string>
     <string name="install_app_to_profile_success">Application installation finished in work profile.</string>
     <string name="show_all">Show All Apps</string>
     <string name="show_all_warning">Manipulating apps that are hidden from the list could cause crashes and all sorts of unexpected behavior. However, this feature can be useful when faulty vendor-customized ROMs does not enable all necessary system apps in work profile by default. If you continue, you are on your own.</string>
@@ -70,9 +82,20 @@
     <string name="settings">Settings</string>
     <string name="settings_interaction">Interaction</string>
     <string name="settings_cross_profile_file_chooser">File Shuttle</string>
-    <string name="settings_cross_profile_file_chooser_desc">When enabled, you\'ll be able to browse / view / pick / copy files in Work Alcove from main profile and vice-versa, ONLY through Documents UI (named Files or Documents on your launcher) or apps with Documents UI support (they only gain temporary access to files you choose in Documents UI), while still pertaining the filesystem isolation.</string>
-    <string name="settings_cross_profile_picker">Allow file picking between profiles</string>
-    <string name="settings_cross_profile_picker_desc">Lets apps request files from the other profile through Android\'s system pickers. Access is limited to files you choose and is off by default.</string>
+    <string name="settings_cross_profile_file_chooser_desc">Browse and copy files between profiles in Android Files.</string>
+    <string name="file_shuttle_setup_title">Set up File Shuttle</string>
+    <string name="file_shuttle_setup_help">Grant both permissions for Work Alcove and its briefcase-badged copy. Return here after each change.</string>
+    <string name="file_shuttle_setup_files">All files access</string>
+    <string name="file_shuttle_setup_overlay">Display over other apps</string>
+    <string name="file_shuttle_setup_files_settings">Manage all files access</string>
+    <string name="file_shuttle_setup_overlay_settings">Manage display over other apps</string>
+    <string name="file_shuttle_setup_profile_status">Personal · %1$s\nWork · %2$s</string>
+    <string name="file_shuttle_setup_granted">Granted</string>
+    <string name="file_shuttle_setup_needed">Needed</string>
+    <string name="file_shuttle_setup_unavailable">Unavailable</string>
+    <string name="file_shuttle_setup_settings_unavailable">Couldn’t open this permission in Android Settings.</string>
+    <string name="settings_cross_profile_picker">File picker</string>
+    <string name="settings_cross_profile_picker_desc">Let apps open individual files you choose from the other profile.</string>
     <string name="managed_restrictions_title">Managed restrictions: %1$s</string>
     <string name="managed_restrictions_none">This app does not publish editable managed restrictions.</string>
     <string name="managed_restrictions_unsupported">This restriction uses a nested format that Work Alcove cannot edit yet.</string>
@@ -87,18 +110,18 @@
     <string name="settings_payment_stub_desc">Enable a fake NFC payment service in the main profile, so that the "contactless payments" option under Settings - NFC becomes enabled to allow you to choose a payment app inside the work profile. This works around an Android bug that makes it impossible to select a payment app inside the work profile if none is available in the main profile.</string>
     <string name="settings_services">Services</string>
     <string name="settings_auto_freeze_service">Auto Freeze Service</string>
-    <string name="settings_auto_freeze_service_desc">When the screen is locked, automatically freeze apps launched from \"Unfreeze &amp; Launch Shortcut\".</string>
+    <string name="settings_auto_freeze_service_desc">After the screen turns off, freeze apps marked Auto Freeze that you opened from Work Alcove or an Unfreeze and Launch shortcut.</string>
     <string name="settings_auto_freeze_delay">Auto Freeze Delay</string>
     <string name="settings_dont_freeze_foreground">Skip Foreground Apps</string>
     <string name="settings_dont_freeze_foreground_desc">Do NOT freeze foreground apps (with visible activity) when you lock your screen. This can be useful for apps like music players, but you\'ll need to manually freeze them through \"Batch Freeze Shortcut\" afterwards.</string>
     <string name="settings_about">About</string>
     <string name="settings_version">Version</string>
-    <string name="settings_source_code">Source Code</string>
-    <string name="settings_source_code_url" translatable="false">https://github.com/Kenneth-Cho-InfoSec/Haven</string>
+    <string name="settings_source_code">Source code</string>
+    <string name="settings_source_code_url" translatable="false">https://github.com/keeganwitt/work-alcove</string>
     <string name="settings_translate">Translate</string>
-    <string name="settings_translate_url" translatable="false">https://github.com/Kenneth-Cho-InfoSec/Haven</string>
+    <string name="settings_translate_url" translatable="false">https://github.com/keeganwitt/work-alcove</string>
     <string name="settings_bug_report">Bug Report / Issue Tracker</string>
-    <string name="settings_bug_report_url" translatable="false">https://github.com/Kenneth-Cho-InfoSec/Haven/issues</string>
+    <string name="settings_bug_report_url" translatable="false">https://github.com/keeganwitt/work-alcove/issues</string>
     <string name="settings_patreon" translatable="false">Patreon</string>
     <string name="settings_patreon_url" translatable="false">https://www.patreon.com/PeterCxy</string>
 
@@ -106,6 +129,8 @@
     <string name="provision_finished">Work Alcove setup complete. Now restarting Work Alcove. If Work Alcove didn\'t start automatically, you may launch it again from your launcher.</string>
     <string name="work_profile_not_found">Work profile not found. Please restart the app to re-provision the profile.</string>
     <string name="work_mode_disabled">It looks like you have disabled Work Mode while starting Work Alcove. If you have enabled it now, please start Work Alcove again.</string>
+    <string name="work_profile_connection_failed">Work Alcove couldn’t connect to the work profile. If work apps are paused, turn them on and try again.</string>
+    <string name="work_profile_connection_retry">Retry</string>
     <string name="clone_success">Application \"%s\" cloned successfully</string>
     <string name="uninstall_success">Application \"%s\" uninstalled successfully</string>
     <string name="freeze_success">Application \"%s\" frozen successfully</string>
@@ -128,119 +153,40 @@
     <string name="format_minutes">%d min</string>
 
     <!-- Launcher & Vault -->
-    <string name="isolation_manager_title">Work Alcove Isolation Manager</string>
     <string name="launcher_settings_title">Work Alcove settings</string>
     <string name="icon_group_widget_description">A 4×4 group of app icons arranged around your wallpaper.</string>
     <string name="battery_widget_description">A responsive battery level widget that changes shape as it is resized.</string>
-    <string name="vault_widget_description">Quick status, Work Alcove Vault access, and one-tap Freeze All for isolated apps.</string>
+    <string name="vault_widget_description">Work profile status, quick access to Work Alcove, and a Freeze All action.</string>
     <string name="feed_title">Your Feed</string>
-    <string name="apps_title">Apps</string>
-    <string name="folder_label">Folder</string>
-    <string name="accessibility_action_service_label">Work Alcove system actions</string>
-    <string name="accessibility_action_service_description">Allows Work Alcove to open Android system panels, show Recents, and lock the screen when you choose those actions. Work Alcove does not retrieve screen content or act on accessibility event notifications.</string>
 
     <!-- Widgets & Launcher UI -->
     <string name="widget_battery_content_description">Battery level</string>
     <string name="widget_battery_placeholder">—%%</string>
     <string name="widget_icon_group_app_icon">App shortcut</string>
     <string name="widget_icon_group_empty_hint">Choose apps in widget settings</string>
-    <string name="widget_vault_title">Work Alcove Vault</string>
+    <string name="widget_vault_title">Work Alcove</string>
     <string name="widget_vault_checking">Checking profile…</string>
-    <string name="widget_vault_open_button">Vault</string>
+    <string name="widget_vault_open_button">Open</string>
     <string name="widget_vault_freeze_button">Freeze</string>
 
-    <string name="quick_settings_show_all">Show all settings</string>
-    <string name="quick_settings_home_screen">Home screen</string>
-    <string name="quick_settings_highlight_notifications">Highlight apps that have active notifications.</string>
 
-    <string name="gesture_sheet_title">Gestures</string>
-    <string name="gesture_assign_action_title">Assign action to %1$s</string>
-    <string name="gesture_back_widgets">‹  Widgets</string>
 
-    <string name="icon_editor_title">Edit icon</string>
-    <string name="icon_editor_pack_studio">Edit with Icon Pack Studio</string>
 
-    <string name="icon_group_config_title">Icon group</string>
-    <string name="icon_group_config_subtitle">Choose up to 16 apps and arrange them in the 4×4 widget.</string>
-    <string name="icon_group_config_layout">Layout</string>
-    <string name="icon_group_config_add_to_home">Add to Home</string>
     <plurals name="icon_group_config_selected_count">
         <item quantity="one">%1$d / %2$d selected</item>
         <item quantity="other">%1$d / %2$d selected</item>
     </plurals>
 
-    <string name="widget_picker_icon_group_summary">Choose apps · Flower, Grid, Honeycomb or Arch · 4×4</string>
-    <string name="widget_picker_calendar_sample">Calendar</string>
-    <string name="widget_picker_clock_sample" translatable="false">09:41</string>
-    <string name="widget_picker_stack_title">Widget Stack</string>
-    <string name="widget_picker_stack_summary">Swipe between widgets · Horizontal or vertical</string>
-    <string name="widget_picker_sample_battery_percent" translatable="false">50%%</string>
-    <string name="widget_picker_battery_sizes">Responsive · 2×1, 1×2, 2×2, 3×2</string>
-    <string name="widget_picker_vault_summary">Profile status · Open Vault · Freeze all</string>
-    <string name="widget_picker_work_profile_label">Work Alcove (Work Profile)</string>
 
-    <string name="home_weather_prompt">Tap for weather</string>
-    <string name="home_drawer_title">All apps</string>
-    <string name="home_drawer_tab_personal">Personal</string>
-    <string name="home_drawer_tab_vault">Work Alcove Vault</string>
-    <string name="vault_state_unprovisioned_title">Work profile not set up</string>
-    <string name="vault_state_unprovisioned_subtitle">Create an isolated Work Profile to clone and freeze apps.</string>
-    <string name="vault_action_setup">Set up</string>
-    <string name="vault_state_pending_title">Setup pending</string>
-    <string name="vault_state_pending_subtitle">Tap the provisioning notification or resume setup.</string>
-    <string name="vault_action_resume">Resume</string>
-    <string name="vault_state_paused_title">Work profile paused</string>
-    <string name="vault_state_paused_subtitle">Isolated apps and background jobs are suspended.</string>
-    <string name="vault_action_pause">Pause</string>
-    <string name="folder_empty_title">This folder is empty</string>
-    <string name="folder_empty_subtitle">Tap the \"+\" button to start adding icons here</string>
-    <string name="folder_add_icon_title">Add icon</string>
-    <string name="folder_add_all_apps">ALL APPS</string>
-    <string name="action_add">Add</string>
-    <string name="home_battery_label">Battery</string>
-    <string name="home_weather_temperature_f">%1$d°F</string>
-    <string name="widget_stack_empty">Empty stack, tap to configure</string>
-    <string name="widget_stack_intro">Add widgets to the stack, then press and drag to reorder them.</string>
-    <string name="widget_stack_scroll_orientation">Scroll orientation</string>
-    <string name="widget_stack_orientation_horizontal">Horizontal</string>
-    <string name="widget_stack_orientation_vertical">Vertical</string>
-    <string name="widget_stack_auto_rotate">Auto rotate widgets</string>
-    <string name="widget_stack_switch_interval">Switch interval  ·  %1$ds</string>
-    <string name="widget_stack_reset_on_return">Reset on return</string>
-    <string name="widget_stack_widgets_header">Widgets · drag to reorder</string>
-    <string name="widget_stack_no_widgets">No widgets yet. Use Add widget to choose one.</string>
-    <string name="widget_resize_title">Resize %1$s</string>
-    <string name="action_done">Done</string>
 
-    <string name="settings_global_appearance">Global appearance</string>
-    <string name="settings_edit_theme">Edit theme</string>
-    <string name="settings_weather_preview" translatable="false">28 C°</string>
-    <string name="settings_launcher_theme_label">Launcher Theme</string>
-    <string name="settings_adaptive_icons_title">Adaptive icons</string>
-    <string name="settings_adaptive_icons_subtitle">Customize the shape of your icons</string>
-    <string name="settings_shape_heading">Shape</string>
-    <string name="settings_folder_icons">Folder icons</string>
-    <string name="settings_icon_pack_title">Icon pack</string>
-    <string name="settings_font_preview_sample">Teres Launcher · Aa 123</string>
-    <string name="settings_icon_size_label">Icon size</string>
-    <string name="settings_dp_value">%1$d dp</string>
-    <string name="settings_icon_size_cd">Icon size %1$d dp</string>
-    <string name="settings_icon_size_summary">Changes Home and dock icons together.</string>
-    <string name="settings_double_tap_title">Double tap</string>
 
     <!-- Welcome & Modular Experience Mode -->
-    <string name="welcome_mode_title">Choose how you use Work Alcove</string>
-    <string name="welcome_mode_subtitle">Pick the modules you want active on this device. You can switch modes anytime in Settings.</string>
-    <string name="welcome_mode_recommended">Recommended</string>
-    <string name="welcome_mode_both_title">Launcher &amp; Isolation</string>
-    <string name="welcome_mode_both_desc">Use Work Alcove as your home screen and app drawer with built-in Work Alcove Vault app isolation.</string>
-    <string name="welcome_mode_launcher_title">Launcher only</string>
-    <string name="welcome_mode_launcher_desc">Use the customizable home screen, widgets, gestures, and fast app drawer without work-profile isolation UI.</string>
-    <string name="welcome_mode_isolation_title">Isolation only</string>
-    <string name="welcome_mode_isolation_desc">Keep your current home screen and manage isolated apps, freezing, and File Shuttle inside Work Alcove.</string>
-    <string name="welcome_mode_continue">Continue</string>
-    <string name="welcome_mode_apply">Apply mode</string>
-    <string name="settings_experience_mode_title">Experience mode</string>
-    <string name="settings_experience_mode_pref_title">Work Alcove experience mode</string>
-    <string name="mode_isolation_disabled_hint">Isolation features are hidden in Launcher-only mode. Enable them in Experience mode settings.</string>
+    <string name="welcome_alcove_title">Welcome to Work Alcove</string>
+    <string name="welcome_alcove_intro">Set up a separate Android work profile for your apps and files.</string>
+    <string name="welcome_alcove_setup">Set up work profile</string>
+    <string name="work_widget_setup_required">Work profile setup required</string>
+    <string name="work_widget_paused">Work profile paused</string>
+    <string name="work_widget_app_counts">%1$d active · %2$d frozen</string>
+    <string name="work_widget_auto_freeze_count">Active · %1$d auto-freeze</string>
+    <string name="work_widget_active">Work profile active</string>
 </resources>

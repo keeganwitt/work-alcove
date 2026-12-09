@@ -1,3 +1,13 @@
+# Work Alcove
+
+## Unreleased
+
+- Open the work-profile manager or setup directly from the app icon. Remove the inherited home launcher and retain the work-profile control widget.
+- Update app, File Shuttle, and distribution branding.
+- Move application sources to the Work Alcove namespace while preserving existing work profiles.
+
+# Haven upstream history
+
 1.0.0
 ===
 

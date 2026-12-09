@@ -34,4 +34,7 @@
         android:title="@string/show_all"
         android:checkable="true"
         android:checked="false" />
+    <item
+        android:id="@+id/main_menu_help"
+        android:title="@string/help_title" />
 </menu>

@@ -22,7 +22,7 @@
 
     <TextView
         android:id="@+id/setup_wizard_title"
-        style="@style/TextAppearance.Haven.DisplaySmall"
+        style="@style/TextAppearance.WorkAlcove.DisplaySmall"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="28dp"
@@ -53,19 +53,29 @@
         android:clipToPadding="false"
         android:fillViewport="false"
         android:paddingBottom="24dp"
-        app:layout_constraintBottom_toTopOf="@id/setup_wizard_migration"
+        app:layout_constraintBottom_toTopOf="@id/setup_wizard_help"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/setup_wizard_progress">
 
         <TextView
             android:id="@+id/setup_wizard_generic_text"
-            style="@style/TextAppearance.Haven.BodyLarge"
+            style="@style/TextAppearance.WorkAlcove.BodyLarge"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textColor="@color/md_theme_onSurfaceVariant"
             tools:text="@string/setup_wizard_welcome_text" />
     </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/setup_wizard_help"
+        style="@style/Widget.Material3Expressive.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/setup_help"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/setup_wizard_migration"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/setup_wizard_migration"
@@ -108,7 +118,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/setup_wizard_next"
-            style="@style/Widget.Haven.Button"
+            style="@style/Widget.WorkAlcove.Button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="12dp"

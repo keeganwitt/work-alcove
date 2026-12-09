@@ -54,7 +54,7 @@ android {
         aidl = true
         buildConfig = true
     }
-    namespace = 'com.arcturus.haven'
+    namespace = 'dev.workalcove.android'
 }
 
 // Never produce a release APK that Android will sign with a temporary debug key or leave

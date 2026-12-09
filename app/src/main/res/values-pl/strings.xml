@@ -70,37 +70,37 @@
     <string name="setup_wizard_welcome">Witaj w Work Alcove</string>
     <string name="setup_wizard_welcome_text">Work Alcove to aplikacja, która pozwala uruchamiać inne aplikacje w wyizolowanym profilu. Jest to możliwe dzięki funkcji Androida <b>profil roboczy</b>.
 \n
-\nNaciśnij \"Dalej\", by otrzymać więcej informacji o Havenze oraz by otrzymać wsparcie w konfigurowaniu aplikacji.
+\nNaciśnij \"Dalej\", by otrzymać więcej informacji o Work Alcove oraz by otrzymać wsparcie w konfigurowaniu aplikacji.
 \n
 \nZalecamy przeczytać wszystko uważnie.</string>
     <string name="setup_wizard_permissions">Uprawnienia</string>
     <string name="setup_wizard_permissions_text">Domyślnie Work Alcove nie prosi o żadne uprawnienia. Jednak gdy skończysz konfigurację Work Alcove spróbuje stworzyć profil roboczy i stać się menadżerem tego profilu.
 \n
-\nTo przyzna Havenowi obszerną listę uprawnień dotyczących profilu, porównywalnych do administratora urządzenia, jednak skupionych tylko na tym profilu. Bycie menadżerem profilu jest wymagane przez większość funkcji Havena.
+\nTo przyzna Work Alcove obszerną listę uprawnień dotyczących profilu, porównywalnych do administratora urządzenia, jednak skupionych tylko na tym profilu. Bycie menadżerem profilu jest wymagane przez większość funkcji Work Alcove.
 \n
-\nNiektóre zaawansowane funkcje Havena mogą wymagać więcej uprawnień <b>poza</b> profilem roboczym. Gdy zajdzie taka potrzeba, Work Alcove poprosi o uprawnienia konieczne do działania wybranej funkcji.</string>
+\nNiektóre zaawansowane funkcje Work Alcove mogą wymagać więcej uprawnień <b>poza</b> profilem roboczym. Gdy zajdzie taka potrzeba, Work Alcove poprosi o uprawnienia konieczne do działania wybranej funkcji.</string>
     <string name="setup_wizard_compatibility">Kompatybilność</string>
     <string name="setup_wizard_compatibility_text">Work Alcove jest tworzony i testowany na pochodnych AOSP. Zaliczają się do nich: AOSP (Android Open Source Project), Google Android (na Pixelach oraz &lt;b&gt;większość opartych na AOSP otwartoźródłowych systemów,&lt;/b&gt; takich jak LineageOS. Jeśli na swoim telefonie masz jedną z wersji Androida wymienionych powyżej — gratulacje! Work Alcove prawdopodobnie zadziała poprawnie na twoim urządzeniu.
 \n
 \nNiektórzy producenci urządzeń przeprowadzają bardzo inwazyjne zmiany w bazowym kodzie Androida, doprowadzając do konfliktów, niezgodności i nieprzewidywalnych zachowań. Niektóre systemy niezwiązane z producentami również mogą wprowadzać zmiany psujące kompatybilność, ale generalnie zdarza się to rzadziej niż problemy z modyfikacjami producentów.
 \n
 \nWork Alcove jest zaledwie interfejsem dla profilu roboczego zapewnionego przez system. Jeśli funkcja dostarczona przez system jest popsuta lub niestandardowa, &lt;b&gt;Work Alcove tego magicznie nie naprawi./b&gt; Jeśli używasz zmodyfikowanej przez producenta wersji Androida, która znana jest z psucia profili roboczych, &lt;b&gt;otrzymałeś/aś ostrzeżenie.&lt;/b&gt; Oczywiście, możesz kontynuować, ale nie ma żadnej gwarancji, że Work Alcove będzie funkcjonować poprawnie w takich warunkach.</string>
-    <string name="setup_wizard_failed_text">Przykro nam, ale nie udało nam się skonfigurować Havena dla ciebie.
+    <string name="setup_wizard_failed_text">Przykro nam, ale nie udało nam się skonfigurować Work Alcove dla ciebie.
 \n
-\nJeśli nie anulowałeś konfiguracji ręcznie, powodem niepowodzenia jest najczęściej mocno zmodyfikowany system lub konflikt pomiędzy Havenem a innymi menadżerami profilu roboczego. Niestety nie możemy z tym nic zrobić.
+\nJeśli nie anulowałeś konfiguracji ręcznie, powodem niepowodzenia jest najczęściej mocno zmodyfikowany system lub konflikt pomiędzy Work Alcove a innymi menadżerami profilu roboczego. Niestety nie możemy z tym nic zrobić.
 \n
 \nNaciśnij Dalej by wyjść.</string>
-    <string name="setup_wizard_ready_text">Jesteśmy gotowi by skonfigurować Havena dla ciebie. Najpierw upewnij się, że urządzenie <b>nie jest</b> w trybie Nie Przeszkadzać, ponieważ konieczne będzie <b>kliknięcie na powiadomienie</b> w celu zakończenia konfiguracji.
+    <string name="setup_wizard_ready_text">Jesteśmy gotowi by skonfigurować Work Alcove dla ciebie. Najpierw upewnij się, że urządzenie <b>nie jest</b> w trybie Nie Przeszkadzać, ponieważ konieczne będzie <b>kliknięcie na powiadomienie</b> w celu zakończenia konfiguracji.
 \n
 \nGdy będziesz gotowy/a, naciśnij \"Dalej\" by rozpocząć proces konfiguracji.</string>
     <string name="setup_wizard_please_wait">Proszę czekać…</string>
     <string name="setup_wizard_please_wait_text">Próbujemy przygotować profil roboczy i skonfigurować Work Alcove na twoim urządzeniu.</string>
     <string name="setup_wizard_failed">Konfiguracja nieudana</string>
     <string name="setup_wizard_action_required">Wymagane działanie</string>
-    <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Havena. <b>Naciśnij na to powiadomienie</b> by zakończyć proces konfiguracji.
+    <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Work Alcove. <b>Naciśnij na to powiadomienie</b> by zakończyć proces konfiguracji.
 \n
 \nJeśli nie widzisz powiadomienia upewnij się, że nie masz włączonego trybu Nie Przeszkadzać lub spróbuj rozwinąć centrum powiadomień.
 \n
-\nBy zresetować Havena i zacząć od nowa możesz wyczyścić dane Havena w Ustawieniach.</string>
+\nBy zresetować Work Alcove i zacząć od nowa możesz wyczyścić dane Work Alcove w Ustawieniach.</string>
     <string name="setup_wizard_ready">Gotowy/a?</string>
 </resources>

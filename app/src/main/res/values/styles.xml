@@ -33,8 +33,8 @@
         <item name="android:listViewStyle">@style/ListViewTheme</item>
         <item name="android:alertDialogTheme">@style/AlertDialogTheme</item>
         <item name="alertDialogTheme">@style/AlertDialogTheme</item>
-        <item name="materialButtonStyle">@style/Widget.Haven.Button</item>
-        <item name="bottomNavigationStyle">@style/Widget.Haven.BottomNavigation</item>
+        <item name="materialButtonStyle">@style/Widget.WorkAlcove.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.WorkAlcove.BottomNavigation</item>
     </style>
 
     <style name="AppTheme.Override" parent="AppTheme.Base">
@@ -68,21 +68,21 @@
     <style name="ToolbarTheme" parent="ThemeOverlay.Material3Expressive.Toolbar.Surface">
         <item name="android:textColorPrimary">@color/md_theme_primary</item>
         <item name="colorOnSurface">@color/md_theme_primary</item>
-        <item name="popupMenuStyle">@style/Widget.Haven.PopupMenu</item>
-        <item name="actionOverflowMenuStyle">@style/Widget.Haven.PopupMenu.Overflow</item>
+        <item name="popupMenuStyle">@style/Widget.WorkAlcove.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.WorkAlcove.PopupMenu.Overflow</item>
     </style>
 
-    <style name="Widget.Haven.PopupMenu" parent="Widget.AppCompat.PopupMenu">
+    <style name="Widget.WorkAlcove.PopupMenu" parent="Widget.AppCompat.PopupMenu">
         <item name="android:popupBackground">@color/md_theme_surface</item>
     </style>
 
-    <style name="Widget.Haven.PopupMenu.Overflow" parent="Widget.AppCompat.PopupMenu.Overflow">
+    <style name="Widget.WorkAlcove.PopupMenu.Overflow" parent="Widget.AppCompat.PopupMenu.Overflow">
         <item name="android:popupBackground">@color/md_theme_surface</item>
     </style>
 
-    <style name="Widget.Haven.BottomNavigation" parent="Widget.Material3Expressive.BottomNavigationView">
+    <style name="Widget.WorkAlcove.BottomNavigation" parent="Widget.Material3Expressive.BottomNavigationView">
         <item name="android:background">@color/md_theme_surfaceContainer</item>
-        <item name="itemActiveIndicatorStyle">@style/Widget.Haven.BottomNavigation.ActiveIndicator</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.WorkAlcove.BottomNavigation.ActiveIndicator</item>
         <item name="itemIconSize">26dp</item>
         <item name="itemPaddingTop">10dp</item>
         <item name="itemPaddingBottom">12dp</item>
@@ -90,13 +90,13 @@
         <item name="labelVisibilityMode">labeled</item>
     </style>
 
-    <style name="Widget.Haven.BottomNavigation.ActiveIndicator" parent="Widget.Material3Expressive.BottomNavigationView.ActiveIndicator">
+    <style name="Widget.WorkAlcove.BottomNavigation.ActiveIndicator" parent="Widget.Material3Expressive.BottomNavigationView.ActiveIndicator">
         <item name="android:color">@color/md_theme_primaryContainer</item>
         <item name="android:width">72dp</item>
         <item name="android:height">40dp</item>
     </style>
 
-    <style name="Widget.Haven.SearchField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+    <style name="Widget.WorkAlcove.SearchField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="boxBackgroundColor">@color/md_theme_surfaceContainer</item>
         <item name="boxCornerRadiusTopStart">28dp</item>
         <item name="boxCornerRadiusTopEnd">28dp</item>
@@ -108,27 +108,27 @@
         <item name="endIconTint">@color/md_theme_onSurfaceVariant</item>
     </style>
 
-    <style name="Widget.Haven.Button" parent="Widget.Material3Expressive.Button">
+    <style name="Widget.WorkAlcove.Button" parent="Widget.Material3Expressive.Button">
         <item name="cornerRadius">24dp</item>
     </style>
 
-    <style name="TextAppearance.Haven.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+    <style name="TextAppearance.WorkAlcove.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
         <item name="android:textColor">@color/md_theme_onSurface</item>
         <item name="android:letterSpacing">0</item>
     </style>
 
-    <style name="TextAppearance.Haven.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+    <style name="TextAppearance.WorkAlcove.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
         <item name="android:textColor">@color/md_theme_onSurface</item>
         <item name="android:letterSpacing">0</item>
     </style>
 
-    <style name="TextAppearance.Haven.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+    <style name="TextAppearance.WorkAlcove.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
         <item name="android:textColor">@color/md_theme_onSurfaceVariant</item>
         <item name="android:lineSpacingExtra">4dp</item>
         <item name="android:letterSpacing">0</item>
     </style>
 
-    <style name="Theme.Haven.Translucent.NoTitleBar" parent="Theme.Material3Expressive.Light.NoActionBar">
+    <style name="Theme.WorkAlcove.Translucent.NoTitleBar" parent="Theme.Material3Expressive.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
@@ -136,85 +136,13 @@
         <item name="android:windowAnimationStyle">@android:style/Animation</item>
     </style>
 
-    <style name="Theme.Teres" parent="Theme.AppCompat.NoActionBar">
-        <item name="colorAccent">#8ED8D2</item>
-        <item name="android:fontFamily">@font/poppins</item>
-        <item name="android:colorAccent">#8ED8D2</item>
-        <item name="android:alertDialogTheme">@style/Theme.Teres.Dialog.Dark</item>
-        <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:windowBackground">@android:color/transparent</item>
-        <item name="android:windowShowWallpaper">true</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowLightNavigationBar">false</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
-        <item name="android:windowNoTitle">true</item>
-    </style>
 
-    <style name="Theme.Teres.Light" parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="colorAccent">#4CACA5</item>
-        <item name="android:fontFamily">@font/poppins</item>
-        <item name="android:colorAccent">#4CACA5</item>
-        <item name="android:alertDialogTheme">@style/Theme.Teres.Dialog.Light</item>
-        <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:windowBackground">@android:color/transparent</item>
-        <item name="android:windowShowWallpaper">true</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
-        <item name="android:windowNoTitle">true</item>
-    </style>
 
-    <style name="Theme.Teres.FullscreenDialog" parent="Theme.AppCompat.NoActionBar">
-        <item name="android:windowIsTranslucent">true</item>
-        <item name="android:windowBackground">@android:color/transparent</item>
-        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowNoTitle">true</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
-    </style>
 
-    <style name="Theme.Teres.Dialog.Dark" parent="android:style/Theme.Material.Dialog.Alert">
-        <item name="android:colorAccent">#8ED8D2</item>
-        <item name="android:colorBackground">#202A2C</item>
-        <item name="android:textColorPrimary">#F1F5F4</item>
-        <item name="android:textColorSecondary">#D0D9D7</item>
-        <item name="android:dialogCornerRadius">28dp</item>
-        <item name="android:windowMinWidthMinor">87%</item>
-        <item name="android:windowMinWidthMajor">65%</item>
-    </style>
 
-    <style name="Theme.Teres.Dialog.Light" parent="android:style/Theme.Material.Light.Dialog.Alert">
-        <item name="android:colorAccent">#4CACA5</item>
-        <item name="android:colorBackground">#FFFFFF</item>
-        <item name="android:textColorPrimary">#172021</item>
-        <item name="android:textColorSecondary">#4B5A58</item>
-        <item name="android:dialogCornerRadius">28dp</item>
-        <item name="android:windowMinWidthMinor">87%</item>
-        <item name="android:windowMinWidthMajor">65%</item>
-    </style>
 
-    <style name="TeresTypographyPoppins">
-        <item name="android:fontFamily">@font/poppins</item>
-    </style>
 
-    <style name="TeresTypographySystem">
-        <item name="android:fontFamily">sans</item>
-    </style>
 
-    <style name="TeresTypographySans">
-        <item name="android:fontFamily">sans-serif</item>
-    </style>
 
-    <style name="TeresTypographySerif">
-        <item name="android:fontFamily">serif</item>
-    </style>
 
-    <style name="TeresTypographyMono">
-        <item name="android:fontFamily">monospace</item>
-    </style>
 </resources>

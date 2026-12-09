@@ -3,7 +3,7 @@
     <string name="first_run_alert_cancel">Nashle</string>
     <string name="first_run_alert_continue">Pokračovat</string>
     <string name="device_admin_desc">Služba izolace aplikací</string>
-    <string name="setup_wizard_welcome">Vítejte v Havenu</string>
+    <string name="setup_wizard_welcome">Vítejte v Work Alcove</string>
     <string name="setup_wizard_permissions">Pár slov o oprávněních</string>
     <string name="setup_wizard_welcome_text">Work Alcove je aplikace, která pomáhá spouštět aplikace v izolovaném profilu. Dělá to za použití <b>Pracovního profilu</b>, který je součástí Androidu.
 \n
@@ -13,16 +13,16 @@
 \nDoporučujeme, aby jsi si následující stránky pečlivě přečetl.</string>
     <string name="setup_wizard_failed_text">Je nám líto, že pro Vás nemůžeme Work Alcove nastavit.
 \n
-\nPakliže máte již nastavený Pracovní profil, buď z předchozí instalace Havenu, nebo jiné aplikace, budete jej muset odstranit v Nastavení -&gt; Účty předtím, než bude Work Alcove moci pokračovat.
+\nPakliže máte již nastavený Pracovní profil, buď z předchozí instalace Work Alcove, nebo jiné aplikace, budete jej muset odstranit v Nastavení -&gt; Účty předtím, než bude Work Alcove moci pokračovat.
 \n
-\nJinak, pokud jste nezrušili nastavení ručně, pak důvodem chyby je obvykle těžce upravený systém nebo rozpor mezi Havenem a jinými správci Pracovního profilu. Bohužel, zde není nic, co s tím můžeme udělat.
+\nJinak, pokud jste nezrušili nastavení ručně, pak důvodem chyby je obvykle těžce upravený systém nebo rozpor mezi Work Alcove a jinými správci Pracovního profilu. Bohužel, zde není nic, co s tím můžeme udělat.
 \n
 \nKlikněte na \"Další\" pro ukončení.</string>
     <string name="setup_wizard_permissions_text">Ve výchozím stavu se Vás Work Alcove neptá na žádná individuální oprávnění. Nicméně, pokud budete pokračovat procesem nastavení, Work Alcove se pokusí nastavit Pracovní profil a proto se stane jeho <b>správcem</b>.
 \n
-\nTímto bude Havenu udělen rozsáhlý seznam oprávnění v rámci tohoto profilu srovnatelný s profilem správce zařízení, i když omezený na tento profil. Bytí správcem profilu je nutné k většině funkcí Havenu.
+\nTímto bude Work Alcove udělen rozsáhlý seznam oprávnění v rámci tohoto profilu srovnatelný s profilem správce zařízení, i když omezený na tento profil. Bytí správcem profilu je nutné k většině funkcí Work Alcove.
 \n
-\nNěkteré pokročilé funcke Havenu můžou vyžadovat více oprávnění <b>mimo</b> Pracovní profil. Když budou potřeba, Work Alcove se na tato oprávnění zeptá samostatně, jakmile povolíte odpovídající funkce.</string>
+\nNěkteré pokročilé funcke Work Alcove můžou vyžadovat více oprávnění <b>mimo</b> Pracovní profil. Když budou potřeba, Work Alcove se na tato oprávnění zeptá samostatně, jakmile povolíte odpovídající funkce.</string>
     <string name="setup_wizard_compatibility">Kompatibilita</string>
     <string name="fragment_profile_work">Work Alcove</string>
     <string name="setup_wizard_ready">Připraven?</string>
@@ -44,24 +44,24 @@
 \n
 \nWork Alcove je pouze rozhraní pro Pracovní profil, jenž je funkcí poskytovanou operačním systémem. Pokud je tato funkce poskytovaná systémem rozbitá nebo nestandardní, <b>Work Alcove nebude moci vyřešit takový problém sám</b>. Pokud nyní používáte výrobcem upravenou verzi Androidu, o které se ví, že v ní nefungují Pracovní profily, <b>byli jste upozorněni</b>. Pokud i tak budete pokračovat, neexistuje garance, že Work Alcove se bude za těchto okolností chovat správně.</string>
     <string name="show_all_warning">Manipulace se skrytými aplikacemi může způsobit pády a všechny druhy neočekávaného chování. Nicméně, tato funkce může být užitečná, pokud výrobcem upravená ROM nenabízí všechny systémové aplikace v pracovním profilu ve výchozím stavu. Pokračujete sami na sebe.</string>
-    <string name="settings_cross_profile_file_chooser_desc">Pokud je povoleno, budete moci prohlížet / zobrazovat / vybírat / kopírovat mezi Havenem a hlavním profilem a naopak, POUZE skrze rozhraní Dokumentů (nazýváno Soubory nebo dokumenty ve vašem spouštěči) nebo aplikace s podporou rozhraní Dokumentů (získají pouze dočasný přístup k souborům v rozhraní Dokumentů), stále při zachování izolace souborového systému.</string>
+    <string name="settings_cross_profile_file_chooser_desc">Pokud je povoleno, budete moci prohlížet / zobrazovat / vybírat / kopírovat mezi Work Alcove a hlavním profilem a naopak, POUZE skrze rozhraní Dokumentů (nazýváno Soubory nebo dokumenty ve vašem spouštěči) nebo aplikace s podporou rozhraní Dokumentů (získají pouze dočasný přístup k souborům v rozhraní Dokumentů), stále při zachování izolace souborového systému.</string>
     <string name="settings_bug_report">Hlášení chyb / Sledování problémů</string>
     <string name="batch_operation">Hromadná akce</string>
     <string name="clone_to_main_profile">Naklonovat do hlavního profilu</string>
-    <string name="clone_to_work_profile">Naklonovat do Havenu (Pracovního profilu)</string>
+    <string name="clone_to_work_profile">Naklonovat do Work Alcove (Pracovního profilu)</string>
     <string name="freeze_app">Zmrazit</string>
     <string name="payment_stub_description">Údaj o platební službě (NEPOUŽÍVAT)</string>
     <string name="setup_wizard_please_wait">Prosím čekejte…</string>
     <string name="setup_wizard_please_wait_text">Snažíme se zapnout Pracovní profil a nastavit Work Alcove.</string>
     <string name="setup_wizard_failed">Nastavení selhalo</string>
-    <string name="install_app_to_profile">Nainstalovat APK do Havenu</string>
-    <string name="setup_wizard_action_required_text">Nyní byste měli dostat oznámení od Havenu. <b>Klikněte na něj</b> k dokončení procesu nastavení.
+    <string name="install_app_to_profile">Nainstalovat APK do Work Alcove</string>
+    <string name="setup_wizard_action_required_text">Nyní byste měli dostat oznámení od Work Alcove. <b>Klikněte na něj</b> k dokončení procesu nastavení.
 \n
 \nPokud žádné oznámení nevidíte, ujistěte se, že na Vašem zařízení není zapnutý režim Nerušit a zkuste stáhnou centrum oznámení.
 \n
-\nPokud chcete resetovat Work Alcove a začít od začátku, můžete odstranit data Havenu v Nastavení.</string>
+\nPokud chcete resetovat Work Alcove a začít od začátku, můžete odstranit data Work Alcove v Nastavení.</string>
     <string name="service_desc">Work Alcove právě běží …</string>
-    <string name="service_title">Služba Havenu</string>
+    <string name="service_title">Služba Work Alcove</string>
     <string name="service_auto_freeze_title">Automatické zmrazení je pozdrženo</string>
     <string name="service_auto_freeze_desc">Work Alcove automaticky zamrazí aplikace spuštěné z \"Rozmrazit &amp; Spustit\" při dalším zamčení obrazovky.</string>
     <string name="service_auto_freeze_now">Ihned zmrazit</string>
@@ -85,8 +85,8 @@
     <string name="settings_auto_freeze_service">Služba automatického zmrazení</string>
     <string name="settings_auto_freeze_delay">Prodleva automatického zamrznutí</string>
     <string name="settings_translate">Překlad</string>
-    <string name="provision_finished">Nastavení Havenu je kompletní. Nyní se Work Alcove restartuje. Pokud se nespustí automaticky, budete jej muset znova spustit z Vašeho spouštěče.</string>
-    <string name="work_mode_disabled">Vypadá to, že jste vypnuli Pracovní režim během zapínání Havenu. Pokud jste ho nyní povolili, prosím restartujte Work Alcove.</string>
+    <string name="provision_finished">Nastavení Work Alcove je kompletní. Nyní se Work Alcove restartuje. Pokud se nespustí automaticky, budete jej muset znova spustit z Vašeho spouštěče.</string>
+    <string name="work_mode_disabled">Vypadá to, že jste vypnuli Pracovní režim během zapínání Work Alcove. Pokud jste ho nyní povolili, prosím restartujte Work Alcove.</string>
     <string name="clone_success">Aplikace \"%s\" úspěšně naklonována</string>
     <string name="settings_auto_freeze_service_desc">Pokud je obrazovka uzamčena, automaticky zamrazit aplikace spuštěné ze zkratky \"Rozmrazit a Spustit\".</string>
     <string name="settings_cross_profile_file_chooser">Výměna souborů</string>
@@ -107,7 +107,7 @@
     <string name="unfreeze_success">Aplikace \"%s\" úspěšně rozmrazena</string>
     <string name="freeze_success">Aplikace \"%s\" úspěšně zamrazena</string>
     <string name="clone_fail_system_app">Není možné naklonovat systémovou aplikaci, protože Work Alcove nad ní nemá kontrolu.</string>
-    <string name="request_usage_stats">Work Alcove potřebuje oprávnění <b>Statistiky využití</b> pro provedení této akce. Prosím povolte oprávnění pro <b>OBĚ DVĚ</b> aplikace Havenu zobrazené v dialogu poté, co stisnete \"Ok\". Pokud tak neučiníte, tato funkce nebude fungovat správně.</string>
+    <string name="request_usage_stats">Work Alcove potřebuje oprávnění <b>Statistiky využití</b> pro provedení této akce. Prosím povolte oprávnění pro <b>OBĚ DVĚ</b> aplikace Work Alcove zobrazené v dialogu poté, co stisnete \"Ok\". Pokud tak neučiníte, tato funkce nebude fungovat správně.</string>
     <string name="request_storage_manager">Work Alcove potřebuje přístup ke <b>všem souborům</b> pro funkci Výměny souborů. Prosím, udělte oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu poté, co stisknete \"Ok\".</string>
     <string name="miui_cannot_clone">Klonování nesystémových aplikací do jiného profilu není v tuto chvíli v MIUI k dispozici. Prosím, naklonujte systémový obchod s aplikacemi (např. <b>Obchod Play</b>) do druhého profilu a aplikace instalujte z něj.</string>
 </resources>

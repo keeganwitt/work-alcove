@@ -13,13 +13,14 @@ import android.os.ParcelFileDescriptor
 import android.os.RemoteException
 import android.provider.DocumentsContract
 import android.provider.DocumentsProvider
-import com.arcturus.haven.BuildConfig
-import com.arcturus.haven.R
-import com.arcturus.haven.services.FileMeta
-import com.arcturus.haven.services.FileShuttleService
-import com.arcturus.haven.services.IFileShuttleService
-import com.arcturus.haven.services.IFileShuttleServiceCallback
-import com.arcturus.haven.ui.DummyActivity
+import dev.workalcove.android.BuildConfig
+import dev.workalcove.android.R
+import dev.workalcove.android.util.Utility
+import dev.workalcove.android.services.FileMeta
+import dev.workalcove.android.services.FileShuttleService
+import dev.workalcove.android.services.IFileShuttleService
+import dev.workalcove.android.services.IFileShuttleServiceCallback
+import dev.workalcove.android.ui.DummyActivity
 
 // A document provider to show files across the profile boundary
 // in the system's Documents UI.
@@ -102,7 +103,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         val row = result.newRow()
         row.add(DocumentsContract.Root.COLUMN_ROOT_ID, DUMMY_ROOT)
         row.add(DocumentsContract.Root.COLUMN_DOCUMENT_ID, DUMMY_ROOT)
-        row.add(DocumentsContract.Root.COLUMN_ICON, R.mipmap.ic_launcher_egg)
+        row.add(DocumentsContract.Root.COLUMN_ICON, R.mipmap.ic_work_alcove)
         row.add(
             DocumentsContract.Root.COLUMN_TITLE,
             if (Utility.isProfileOwner(checkNotNull(context))) checkNotNull(context).getString(R.string.fragment_profile_main) else checkNotNull(context).getString(

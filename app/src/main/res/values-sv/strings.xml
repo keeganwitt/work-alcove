@@ -80,7 +80,7 @@
 \n
 \nOm du inte ser aviseringen, se till att din enhet inte är i \"Stör ej\"-läge och försök dra ner meddelandecentret.
 \n
-\nFör att återställa Work Alcove och börja om kan du rensa Havens data i Inställningar.</string>
+\nFör att återställa Work Alcove och börja om kan du rensa Work Alcove data i Inställningar.</string>
     <string name="setup_wizard_failed_text">Tyvärr kunde vi inte konfigurera Work Alcove åt dig.
 \n
 \nOm din enhet redan hade en arbetsprofil konfigurerad, antingen från en tidigare installation av Work Alcove eller från en annan applikation, måste du ta bort den profilen i Inställningar -&gt; Konto innan Work Alcove kan fortsätta.
@@ -90,7 +90,7 @@
 \nKlicka på \"Nästa\" för att avsluta.</string>
     <string name="setup_wizard_permissions_text">Som standard kommer Work Alcove inte att be om några individuella behörigheter. Men när du väl har gått vidare med installationsprocessen kommer Work Alcove att försöka skapa en arbetsprofil och blir därför <b>profilhanterare</b> för profilen.
 \n
-\nDetta kommer att ge Work Alcove en omfattande lista med behörigheter i profilen, jämförbar med de för en enhetsadministratör, även om detta är begränsat till profilen. Att vara profilhanterare är nödvändigt för de flesta av Havens funktionalitet.
+\nDetta kommer att ge Work Alcove en omfattande lista med behörigheter i profilen, jämförbar med de för en enhetsadministratör, även om detta är begränsat till profilen. Att vara profilhanterare är nödvändigt för de flesta av Work Alcove funktionalitet.
 \n
 \nVissa avancerade funktioner i Work Alcove kan kräva fler behörigheter <b>utanför</b> arbetsprofilen. När det behövs kommer Work Alcove att be om dessa behörigheter separat när du aktiverar motsvarande funktioner.</string>
     <string name="setup_wizard_compatibility_text">Work Alcove är utvecklad och testad på AOSP-liknande Android-derivat. Detta inkluderar AOSP (Android Open Source Project), Google Android (på Pixel/enheter) och <b>de flesta AOSP-baserade “custom ROMs” med öppen källkod,</b> som LineageOS. Om din smartphone kör en av Android-derivaten som anges ovan, grattis! Work Alcove kommer förmodligen att fungera korrekt på din enhet.
