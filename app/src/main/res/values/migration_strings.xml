@@ -16,5 +16,18 @@
     <string name="migration_settings">Open Android Settings</string>
     <string name="migration_restore_help">After setting up Work Alcove’s work profile, reinstall the apps on your checklist and sign in. Enable File Shuttle and use Restore files to choose a work folder. Reconnect Google Calendar from the work copy of Calendar.</string>
     <string name="migration_restore">Restore files</string>
+    <string name="migration_scan_apps">Scan existing work profile apps</string>
+    <string name="migration_scan_no_profile">No existing work profile found on this device.</string>
+    <string name="migration_scan_found">Found %1$d app(s) in the existing work profile. Unfreeze any frozen apps in your old manager first to include them.</string>
+    <string name="migration_scan_empty">No user apps found in the existing work profile.</string>
+    <string name="migration_reclone_apps">Re-clone scanned apps</string>
+    <string name="migration_reclone_not_ready">Set up Work Alcove’s work profile first before re-cloning apps.</string>
+    <string name="migration_reclone_none_scanned">Scan your old work profile apps before removing it to use one-tap re-clone.</string>
+    <string name="migration_reclone_dialog_title">Re-clone migrated apps</string>
+    <string name="migration_reclone_plan_cloneable">Ready to clone from Personal: %1$d</string>
+    <string name="migration_reclone_plan_already">Already in Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Install manually from store or APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Clone %1$d app(s)</string>
+    <string name="migration_reclone_done">Cloned %1$d of %2$d app(s) into Work Alcove.</string>
     <string name="migration_done">Done</string>
 </resources>
