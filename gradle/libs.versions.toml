@@ -8,6 +8,7 @@ core = "1.19.1"
 espresso = "3.7.0"
 fragment = "1.9.1"
 junit = "4.13.2"
+kotlinGradlePlugin = "2.4.21"
 lifecycle = "2.11.1"
 material = "1.14.0"
 preference = "1.2.1"
@@ -33,6 +34,7 @@ androidx-swiperefreshlayout = { module = "androidx.swiperefreshlayout:swiperefre
 androidx-test-runner = { module = "androidx.test:runner", version.ref = "testRunner" }
 androidx-viewpager2 = { module = "androidx.viewpager2:viewpager2", version.ref = "viewpager2" }
 junit = { module = "junit:junit", version.ref = "junit" }
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlinGradlePlugin" }
 material = { module = "com.google.android.material:material", version.ref = "material" }
 espresso = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso" }
 
