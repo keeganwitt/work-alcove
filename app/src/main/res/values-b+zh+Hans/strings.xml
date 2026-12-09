@@ -261,9 +261,6 @@
     <string name="settings_security_confirmation_desc">在关闭安全限制前要求验证设备 PIN 码、图案或生物识别信息。</string>
     <string name="security_confirmation_prompt">请验证您的身份以关闭此保护项。</string>
     <string name="security_confirmation_failed">身份验证已取消或失败。</string>
-    <string name="settings_admin_support_message">自定义\"操作不允许\"说明</string>
-    <string name="settings_admin_support_message_desc">在 Android 的 IT 管理员限制弹窗中显示 Work Alcove 引导信息。</string>
-    <string name="settings_admin_support_message_text">自定义弹窗信息</string>
     <string name="admin_support_message_short_default">由本设备上的 Work Alcove 管理。</string>
     <string name="admin_support_message_long_default">此限制由 Work Alcove 配置。请打开 Work Alcove → 设置 以调整工作档案策略。</string>
     <string name="settings_app_watcher">应用哨兵通知</string>

@@ -264,9 +264,6 @@
     <string name="settings_security_confirmation_desc">דרוש קוד PIN, תבנית או אימות ביומטרי של המכשיר לפני השבתת הגבלות אבטחה.</string>
     <string name="security_confirmation_prompt">אשר את זהותך כדי להשבית הגנה זו.</string>
     <string name="security_confirmation_failed">האימות בוטל או נכשל.</string>
-    <string name="settings_admin_support_message">מידע מותאם אישית של \"הפעולה אינה מותרת\"</string>
-    <string name="settings_admin_support_message_desc">הצג הנחיות של Work Alcove בתיבות הדו-שיח של הגבלות מנהל IT ב-Android.</string>
-    <string name="settings_admin_support_message_text">הודעת דו-שיח מותאמת אישית</string>
     <string name="admin_support_message_short_default">מנוהל על ידי Work Alcove במכשיר זה.</string>
     <string name="admin_support_message_long_default">הגבלה זו הוגדרה על ידי Work Alcove. פתח את Work Alcove ← הגדרות כדי להתאים את מדיניות פרופיל העבודה.</string>
     <string name="settings_app_watcher">התראות מנטר אפליקציות</string>

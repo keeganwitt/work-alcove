@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Geräte-PIN, Muster oder biometrische Authentifizierung verlangen, bevor Sicherheitseinschränkungen deaktiviert werden.</string>
     <string name="security_confirmation_prompt">Bestätigen Sie Ihre Identität, um diesen Schutz zu deaktivieren.</string>
     <string name="security_confirmation_failed">Authentifizierung abgebrochen oder fehlgeschlagen.</string>
-    <string name="settings_admin_support_message">Eigene Info für \"Aktion nicht zulässig\"</string>
-    <string name="settings_admin_support_message_desc">Hinweise von Work Alcove in Android-Dialogen zu IT-Admin-Einschränkungen anzeigen.</string>
-    <string name="settings_admin_support_message_text">Eigener Dialogtext</string>
     <string name="admin_support_message_short_default">Auf diesem Gerät von Work Alcove verwaltet.</string>
     <string name="admin_support_message_long_default">Diese Einschränkung wurde von Work Alcove konfiguriert. Öffnen Sie Work Alcove → Einstellungen, um Arbeitsprofil-Richtlinien anzupassen.</string>
     <string name="settings_app_watcher">App-Wächter-Benachrichtigungen</string>

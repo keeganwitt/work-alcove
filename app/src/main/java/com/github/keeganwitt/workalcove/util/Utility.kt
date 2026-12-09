@@ -341,17 +341,10 @@ object Utility {
         manager: DevicePolicyManager,
         adminComponent: ComponentName,
     ) {
-        if (SettingsManager.instance.adminSupportMessageEnabled) {
-            val customShort = SettingsManager.instance.adminShortSupportMessage?.trim().orEmpty()
-            val shortMsg =
-                customShort.ifEmpty { context.getString(R.string.admin_support_message_short_default) }
-            val longMsg = context.getString(R.string.admin_support_message_long_default)
-            manager.setShortSupportMessage(adminComponent, shortMsg)
-            manager.setLongSupportMessage(adminComponent, longMsg)
-        } else {
-            manager.setShortSupportMessage(adminComponent, null)
-            manager.setLongSupportMessage(adminComponent, null)
-        }
+        val shortMsg = context.getString(R.string.admin_support_message_short_default)
+        val longMsg = context.getString(R.string.admin_support_message_long_default)
+        manager.setShortSupportMessage(adminComponent, shortMsg)
+        manager.setLongSupportMessage(adminComponent, longMsg)
     }
 
     fun applyImageCaptureProvider(
@@ -428,6 +421,9 @@ object Utility {
             }
         }.getOrNull()
     }
+
+    fun hasOtherWorkProfile(context: Context): Boolean =
+        getManagedProfileUserHandle(context) != null && !isWorkProfileAvailable(context)
 
     fun isWorkProfilePaused(context: Context): Boolean {
         val users = context.getSystemService(UserManager::class.java) ?: return false

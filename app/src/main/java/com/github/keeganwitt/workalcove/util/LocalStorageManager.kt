@@ -92,8 +92,6 @@ class LocalStorageManager private constructor(
         const val PREF_ADB_SECURE: String = "adb_secure"
         const val PREF_BLOCK_USB_FILE_TRANSFER: String = "block_usb_file_transfer"
         const val PREF_SECURITY_CONFIRMATION: String = "security_confirmation"
-        const val PREF_ADMIN_SUPPORT_MESSAGE_ENABLED: String = "admin_support_message_enabled"
-        const val PREF_ADMIN_SHORT_SUPPORT_MESSAGE: String = "admin_short_support_message"
         const val PREF_IMAGE_CAPTURE_PROVIDER: String = "image_capture_provider"
         const val PREF_APP_WATCHER_ENABLED: String = "app_watcher_enabled"
         const val PREF_PROFILE_WATCHER_ENABLED: String = "profile_watcher_enabled"

@@ -24,9 +24,8 @@ class SettingsBackupTest {
                 adbSecure = true,
                 blockUsbFileTransfer = false,
                 securityConfirmation = true,
-                adminSupportMessage = true,
-                adminShortSupportMessage = "Line 1\n\"Quoted\" \\ path",
-                workProfileName = "Work \"Alcove\" 🚀",
+                workProfileName = "Work \"Alcove\" \uD83D\uDE80",
+                shortcutPrefix = "Line 1\n\"Quoted\" \\ path",
                 imageCaptureProvider = "com.example.cam/.CaptureActivity",
                 autoFreezePackages = listOf("com.example.a", "com.example.b"),
             )

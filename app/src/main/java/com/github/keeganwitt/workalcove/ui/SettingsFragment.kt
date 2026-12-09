@@ -81,8 +81,6 @@ class SettingsFragment :
     private var mPrefAdbSecure: CheckBoxPreference? = null
     private var mPrefBlockUsb: CheckBoxPreference? = null
     private var mPrefSecurityConfirm: CheckBoxPreference? = null
-    private var mPrefAdminSupportMsg: CheckBoxPreference? = null
-    private var mPrefAdminSupportMsgText: Preference? = null
 
     private var mPrefAppWatcher: CheckBoxPreference? = null
     private var mPrefProfileWatcher: CheckBoxPreference? = null
@@ -209,17 +207,6 @@ class SettingsFragment :
         mPrefSecurityConfirm = findPreference(SETTINGS_SECURITY_CONFIRMATION)
         mPrefSecurityConfirm!!.isChecked = mManager.securityConfirmationEnabled
         mPrefSecurityConfirm!!.onPreferenceChangeListener = this
-
-        mPrefAdminSupportMsg = findPreference(SETTINGS_ADMIN_SUPPORT_MESSAGE)
-        mPrefAdminSupportMsg!!.isChecked = mManager.adminSupportMessageEnabled
-        mPrefAdminSupportMsg!!.onPreferenceChangeListener = this
-
-        mPrefAdminSupportMsgText = findPreference(SETTINGS_ADMIN_SUPPORT_MESSAGE_TEXT)
-        updateAdminSupportMessageSummary()
-        mPrefAdminSupportMsgText?.setOnPreferenceClickListener {
-            showAdminSupportMessageDialog()
-            true
-        }
     }
 
     private fun bindServices() {
@@ -414,28 +401,6 @@ class SettingsFragment :
             }
     }
 
-    private fun updateAdminSupportMessageSummary() {
-        val current = mManager.adminShortSupportMessage?.trim().orEmpty()
-        mPrefAdminSupportMsgText?.summary =
-            current.ifEmpty { getString(R.string.admin_support_message_short_default) }
-    }
-
-    private fun showAdminSupportMessageDialog() {
-        val input =
-            EditText(requireContext()).apply {
-                setText(mManager.adminShortSupportMessage.orEmpty())
-                hint = getString(R.string.admin_support_message_short_default)
-            }
-        MaterialAlertDialogBuilder(requireContext())
-            .setTitle(R.string.settings_admin_support_message_text)
-            .setView(input)
-            .setPositiveButton(android.R.string.ok) { _, _ ->
-                mManager.adminShortSupportMessage = input.text.toString().trim()
-                updateAdminSupportMessageSummary()
-            }.setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
     private fun showShortcutPrefixDialog() {
         val input =
             EditText(requireContext()).apply {
@@ -531,8 +496,6 @@ class SettingsFragment :
                 adbSecure = mManager.adbSecureEnabled,
                 blockUsbFileTransfer = mManager.blockUsbFileTransferEnabled,
                 securityConfirmation = mManager.securityConfirmationEnabled,
-                adminSupportMessage = mManager.adminSupportMessageEnabled,
-                adminShortSupportMessage = mManager.adminShortSupportMessage.orEmpty(),
                 workProfileName = mManager.workProfileName.orEmpty(),
                 imageCaptureProvider = mManager.imageCaptureProvider.orEmpty(),
                 shortcutPrefix = mManager.shortcutPrefix,
@@ -599,8 +562,6 @@ class SettingsFragment :
         }
 
         mManager.securityConfirmationEnabled = snapshot.securityConfirmation
-        mManager.adminSupportMessageEnabled = snapshot.adminSupportMessage
-        mManager.adminShortSupportMessage = snapshot.adminShortSupportMessage
         mManager.workProfileName = snapshot.workProfileName
         if (snapshot.workProfileName.isNotBlank()) {
             runCatching { mServiceWork?.renameWorkProfile(snapshot.workProfileName) }
@@ -631,11 +592,9 @@ class SettingsFragment :
         mPrefAdbSecure?.isChecked = mManager.adbSecureEnabled
         mPrefBlockUsb?.isChecked = mManager.blockUsbFileTransferEnabled
         mPrefSecurityConfirm?.isChecked = mManager.securityConfirmationEnabled
-        mPrefAdminSupportMsg?.isChecked = mManager.adminSupportMessageEnabled
         updateProfileNameSummary()
         updateImageCaptureSummary()
         updateShortcutPrefixSummary()
-        updateAdminSupportMessageSummary()
         mPrefDynamicShortcutLabels?.isChecked = mManager.dynamicShortcutLabelsEnabled
     }
 
@@ -774,9 +733,6 @@ class SettingsFragment :
             }
             mManager.securityConfirmationEnabled = true
             return true
-        } else if (preference === mPrefAdminSupportMsg) {
-            mManager.adminSupportMessageEnabled = newState as Boolean
-            return true
         } else if (preference === mPrefAppWatcher) {
             mManager.appWatcherEnabled = newState as Boolean
             return true
@@ -852,8 +808,6 @@ class SettingsFragment :
         private const val SETTINGS_ADB_SECURE = "settings_adb_secure"
         private const val SETTINGS_BLOCK_USB_FILE_TRANSFER = "settings_block_usb_file_transfer"
         private const val SETTINGS_SECURITY_CONFIRMATION = "settings_security_confirmation"
-        private const val SETTINGS_ADMIN_SUPPORT_MESSAGE = "settings_admin_support_message"
-        private const val SETTINGS_ADMIN_SUPPORT_MESSAGE_TEXT = "settings_admin_support_message_text"
         private const val SETTINGS_APP_WATCHER = "settings_app_watcher"
         private const val SETTINGS_PROFILE_WATCHER = "settings_profile_watcher"
         private const val SETTINGS_EXPORT_BACKUP = "settings_export_backup"

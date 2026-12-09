@@ -261,9 +261,6 @@
     <string name="settings_security_confirmation_desc">보안 제한을 해제하기 전에 기기 PIN, 패턴 또는 생체 인식을 요구합니다.</string>
     <string name="security_confirmation_prompt">이 보호 기능을 끄려면 본인 인증을 진행하세요.</string>
     <string name="security_confirmation_failed">인증이 취소되었거나 실패했습니다.</string>
-    <string name="settings_admin_support_message">사용자 지정 \"작업이 허용되지 않음\" 정보</string>
-    <string name="settings_admin_support_message_desc">Android의 IT 관리자 제한 대화 상자에 Work Alcove 안내를 표시합니다.</string>
-    <string name="settings_admin_support_message_text">사용자 지정 대화 상자 메시지</string>
     <string name="admin_support_message_short_default">이 기기의 Work Alcove에서 관리됩니다.</string>
     <string name="admin_support_message_long_default">이 제한은 Work Alcove에서 설정했습니다. 직장 프로필 정책을 조정하려면 Work Alcove → 설정을 여세요.</string>
     <string name="settings_app_watcher">앱 워처 알림</string>

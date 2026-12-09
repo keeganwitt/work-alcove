@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">सुरक्षा प्रतिबंध अक्षम करने से पहले डिवाइस PIN, पैटर्न या बायोमेट्रिक प्रमाणीकरण आवश्यक करें।</string>
     <string name="security_confirmation_prompt">इस सुरक्षा को अक्षम करने के लिए अपनी पहचान की पुष्टि करें।</string>
     <string name="security_confirmation_failed">प्रमाणीकरण रद्द या विफल रहा।</string>
-    <string name="settings_admin_support_message">कस्टम \"कार्रवाई की अनुमति नहीं\" जानकारी</string>
-    <string name="settings_admin_support_message_desc">Android के IT व्यवस्थापक प्रतिबंध संवादों में Work Alcove मार्गदर्शन दिखाएँ।</string>
-    <string name="settings_admin_support_message_text">कस्टम संवाद संदेश</string>
     <string name="admin_support_message_short_default">इस डिवाइस पर Work Alcove द्वारा प्रबंधित।</string>
     <string name="admin_support_message_long_default">यह प्रतिबंध Work Alcove द्वारा कॉन्फ़िगर किया गया है। वर्क प्रोफ़ाइल नीतियों को समायोजित करने के लिए Work Alcove → सेटिंग्स खोलें।</string>
     <string name="settings_app_watcher">ऐप वॉचर सूचनाएँ</string>

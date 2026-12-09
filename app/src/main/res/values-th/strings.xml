@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">ต้องยืนยันด้วย PIN อุปกรณ์ รูปแบบ หรือข้อมูลชีวมิติก่อนปิดข้อจำกัดด้านความปลอดภัย</string>
     <string name="security_confirmation_prompt">ยืนยันตัวตนของคุณเพื่อปิดการป้องกันนี้</string>
     <string name="security_confirmation_failed">การยืนยันตัวตนถูกยกเลิกหรือล้มเหลว</string>
-    <string name="settings_admin_support_message">ข้อมูล \"ไม่อนุญาตให้ดำเนินการ\" แบบกำหนดเอง</string>
-    <string name="settings_admin_support_message_desc">แสดงคำแนะนำของ Work Alcove ในกล่องโต้ตอบข้อจำกัดผู้ดูแลระบบ IT ของ Android</string>
-    <string name="settings_admin_support_message_text">ข้อความกล่องโต้ตอบแบบกำหนดเอง</string>
     <string name="admin_support_message_short_default">จัดการโดย Work Alcove บนอุปกรณ์นี้</string>
     <string name="admin_support_message_long_default">ข้อจำกัดนี้กำหนดค่าโดย Work Alcove เปิด Work Alcove → การตั้งค่า เพื่อปรับนโยบายโปรไฟล์งาน</string>
     <string name="settings_app_watcher">การแจ้งเตือน App Watcher</string>

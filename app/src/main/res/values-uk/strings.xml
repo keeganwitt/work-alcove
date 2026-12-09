@@ -264,9 +264,6 @@
     <string name="settings_security_confirmation_desc">Вимагати PIN-код, графічний ключ або біометрію пристрою перед вимкненням обмежень безпеки.</string>
     <string name="security_confirmation_prompt">Підтвердьте свою особу, щоб вимкнути цей захист.</string>
     <string name="security_confirmation_failed">Автентифікацію скасовано або не пройдено.</string>
-    <string name="settings_admin_support_message">Власний текст \"Дія заборонена\"</string>
-    <string name="settings_admin_support_message_desc">Показувати підказку Work Alcove у системних вікнах Android про обмеження ІТ-адміністратора.</string>
-    <string name="settings_admin_support_message_text">Власне повідомлення діалогу</string>
     <string name="admin_support_message_short_default">Керується Work Alcove на цьому пристрої.</string>
     <string name="admin_support_message_long_default">Це обмеження налаштовано в Work Alcove. Відкрийте Work Alcove → Налаштування, щоб змінити політики робочого профілю.</string>
     <string name="settings_app_watcher">Сповіщення Контролю додатків</string>

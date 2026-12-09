@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Қауіпсіздік шектеулерін өшірмес бұрын құрылғының PIN кодын, өрнегін немесе биометриялық аутентификациясын талап ету.</string>
     <string name="security_confirmation_prompt">Бұл қорғауды өшіру үшін жеке басыңызды растаңыз.</string>
     <string name="security_confirmation_failed">Аутентификация тоқтатылды немесе сәтсіз аяқталды.</string>
-    <string name="settings_admin_support_message">Арнайы \"Әрекетке рұқсат етілмеген\" ақпараты</string>
-    <string name="settings_admin_support_message_desc">Android жүйесінің IT әкімшісі шектеу диалогтарында Work Alcove нұсқаулығын көрсету.</string>
-    <string name="settings_admin_support_message_text">Арнайы диалог хабарламасы</string>
     <string name="admin_support_message_short_default">Бұл құрылғыда Work Alcove арқылы басқарылады.</string>
     <string name="admin_support_message_long_default">Бұл шектеуді Work Alcove баптаған. Жұмыс профилі саясаттарын реттеу үшін Work Alcove → Баптаулар бөлімін ашыңыз.</string>
     <string name="settings_app_watcher">Қолданба бақылаушысы хабарландырулары</string>

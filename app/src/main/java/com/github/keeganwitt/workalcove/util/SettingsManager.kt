@@ -176,20 +176,6 @@ class SettingsManager private constructor(
             mStorage.setBoolean(LocalStorageManager.PREF_SECURITY_CONFIRMATION, enabled)
         }
 
-    var adminSupportMessageEnabled: Boolean
-        get() = mStorage.getBoolean(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED)
-        set(enabled) {
-            mStorage.setBoolean(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED, enabled)
-            syncSettingsToProfileBool(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED, enabled)
-        }
-
-    var adminShortSupportMessage: String?
-        get() = mStorage.getString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE)
-        set(message) {
-            mStorage.setString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE, message)
-            syncSettingsToProfileString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE, message)
-        }
-
     var imageCaptureProvider: String?
         get() = mStorage.getString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER)
         set(component) {

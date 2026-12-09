@@ -14,8 +14,6 @@ data class SettingsSnapshot(
     val adbSecure: Boolean = false,
     val blockUsbFileTransfer: Boolean = false,
     val securityConfirmation: Boolean = false,
-    val adminSupportMessage: Boolean = false,
-    val adminShortSupportMessage: String = "",
     val workProfileName: String = "",
     val imageCaptureProvider: String = "",
     val shortcutPrefix: String = "",
@@ -44,8 +42,6 @@ object SettingsBackup {
             append("  \"adbSecure\": ").append(snapshot.adbSecure).append(",\n")
             append("  \"blockUsbFileTransfer\": ").append(snapshot.blockUsbFileTransfer).append(",\n")
             append("  \"securityConfirmation\": ").append(snapshot.securityConfirmation).append(",\n")
-            append("  \"adminSupportMessage\": ").append(snapshot.adminSupportMessage).append(",\n")
-            append("  \"adminShortSupportMessage\": ").append(quote(snapshot.adminShortSupportMessage)).append(",\n")
             append("  \"workProfileName\": ").append(quote(snapshot.workProfileName)).append(",\n")
             append("  \"imageCaptureProvider\": ").append(quote(snapshot.imageCaptureProvider)).append(",\n")
             append("  \"shortcutPrefix\": ").append(quote(snapshot.shortcutPrefix)).append(",\n")
@@ -85,8 +81,6 @@ object SettingsBackup {
             adbSecure = root["adbSecure"] as? Boolean ?: false,
             blockUsbFileTransfer = root["blockUsbFileTransfer"] as? Boolean ?: false,
             securityConfirmation = root["securityConfirmation"] as? Boolean ?: false,
-            adminSupportMessage = root["adminSupportMessage"] as? Boolean ?: false,
-            adminShortSupportMessage = root["adminShortSupportMessage"] as? String ?: "",
             workProfileName = root["workProfileName"] as? String ?: "",
             imageCaptureProvider = root["imageCaptureProvider"] as? String ?: "",
             shortcutPrefix = root["shortcutPrefix"] as? String ?: "",

@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">নিরাপত্তা সীমাবদ্ধতা বন্ধ করার আগে ডিভাইস PIN, প্যাটার্ন বা বায়োমেট্রিক প্রমাণীকরণ আবশ্যক করুন।</string>
     <string name="security_confirmation_prompt">এই সুরক্ষা বন্ধ করতে আপনার পরিচয় নিশ্চিত করুন।</string>
     <string name="security_confirmation_failed">প্রমাণীকরণ বাতিল হয়েছে বা ব্যর্থ হয়েছে।</string>
-    <string name="settings_admin_support_message">কাস্টম \"পদক্ষেপ অনুমোদিত নয়\" তথ্য</string>
-    <string name="settings_admin_support_message_desc">Android-এর IT অ্যাডমিন সীমাবদ্ধতা ডায়ালগে Work Alcove নির্দেশিকা দেখান।</string>
-    <string name="settings_admin_support_message_text">কাস্টম ডায়ালগ বার্তা</string>
     <string name="admin_support_message_short_default">এই ডিভাইসে Work Alcove দ্বারা পরিচালিত।</string>
     <string name="admin_support_message_long_default">এই সীমাবদ্ধতাটি Work Alcove দ্বারা কনফিগার করা হয়েছে। ওয়ার্ক প্রোফাইল নীতি পরিবর্তন করতে Work Alcove → সেটিংস খুলুন।</string>
     <string name="settings_app_watcher">অ্যাপ ওয়াচার বিজ্ঞপ্তি</string>

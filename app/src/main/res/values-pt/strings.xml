@@ -263,9 +263,6 @@
     <string name="settings_security_confirmation_desc">Exigir PIN, padrão ou autenticação biométrica do dispositivo antes de desativar restrições de segurança.</string>
     <string name="security_confirmation_prompt">Confirme a sua identidade para desativar esta proteção.</string>
     <string name="security_confirmation_failed">Autenticação cancelada ou falhada.</string>
-    <string name="settings_admin_support_message">Informação personalizada \"Ação não permitida\"</string>
-    <string name="settings_admin_support_message_desc">Mostrar orientação do Work Alcove nas caixas de diálogo de restrição do administrador de TI do Android.</string>
-    <string name="settings_admin_support_message_text">Mensagem personalizada da caixa de diálogo</string>
     <string name="admin_support_message_short_default">Gerido pelo Work Alcove neste dispositivo.</string>
     <string name="admin_support_message_long_default">Esta restrição foi configurada pelo Work Alcove. Abra Work Alcove → Definições para ajustar as políticas do perfil de trabalho.</string>
     <string name="settings_app_watcher">Notificações do Vigilante de aplicações</string>

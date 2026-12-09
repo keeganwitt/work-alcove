@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Güvenlik kısıtlamalarını devre dışı bırakmadan önce cihaz PIN\'i, deseni veya biyometrik kimlik doğrulaması isteyin.</string>
     <string name="security_confirmation_prompt">Bu korumayı devre dışı bırakmak için kimliğinizi doğrulayın.</string>
     <string name="security_confirmation_failed">Kimlik doğrulama iptal edildi veya başarısız oldu.</string>
-    <string name="settings_admin_support_message">Özel \"İşleme izin verilmiyor\" bilgisi</string>
-    <string name="settings_admin_support_message_desc">Android\'in BT yöneticisi kısıtlama iletişim kutularında Work Alcove rehberliğini gösterin.</string>
-    <string name="settings_admin_support_message_text">Özel iletişim kutusu mesajı</string>
     <string name="admin_support_message_short_default">Bu cihazda Work Alcove tarafından yönetilmektedir.</string>
     <string name="admin_support_message_long_default">Bu kısıtlama Work Alcove tarafından yapılandırılmıştır. İş profili ilkelerini ayarlamak için Work Alcove → Ayarlar\'ı açın.</string>
     <string name="settings_app_watcher">Uygulama İzleyici bildirimleri</string>

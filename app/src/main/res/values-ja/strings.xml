@@ -261,9 +261,6 @@
     <string name="settings_security_confirmation_desc">セキュリティ制限を無効にする前に、端末の PIN、パターン、または生体認証を要求します。</string>
     <string name="security_confirmation_prompt">この保護機能を無効にするには本人確認を行ってください。</string>
     <string name="security_confirmation_failed">認証がキャンセルされたか失敗しました。</string>
-    <string name="settings_admin_support_message">カスタムの「操作は許可されていません」情報</string>
-    <string name="settings_admin_support_message_desc">Android の IT 管理者制限ダイアログに Work Alcove の案内を表示します。</string>
-    <string name="settings_admin_support_message_text">カスタムダイアログメッセージ</string>
     <string name="admin_support_message_short_default">この端末の Work Alcove によって管理されています。</string>
     <string name="admin_support_message_long_default">この制限は Work Alcove によって設定されています。仕事用プロファイルのポリシーを調整するには Work Alcove → 設定 を開いてください。</string>
     <string name="settings_app_watcher">アプリウォッチャー通知</string>

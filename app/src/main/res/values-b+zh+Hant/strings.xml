@@ -261,9 +261,6 @@
     <string name="settings_security_confirmation_desc">在關閉安全性限制前要求驗證裝置 PIN 碼、圖形或生物辨識。</string>
     <string name="security_confirmation_prompt">請確認您的身分以停用此防護。</string>
     <string name="security_confirmation_failed">驗證已取消或失敗。</string>
-    <string name="settings_admin_support_message">自訂\"不允許進行這項操作\"資訊</string>
-    <string name="settings_admin_support_message_desc">在 Android 的 IT 管理員限制對話方塊中顯示 Work Alcove 指引。</string>
-    <string name="settings_admin_support_message_text">自訂對話方塊訊息</string>
     <string name="admin_support_message_short_default">由本裝置上的 Work Alcove 管理。</string>
     <string name="admin_support_message_long_default">此限制由 Work Alcove 設定。請開啟 Work Alcove → 設定 以調整工作設定檔原則。</string>
     <string name="settings_app_watcher">應用程式監看器通知</string>

@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Wajibkan PIN perangkat, pola, atau autentikasi biometrik sebelum menonaktifkan pembatasan keamanan.</string>
     <string name="security_confirmation_prompt">Konfirmasi identitas Anda untuk menonaktifkan perlindungan ini.</string>
     <string name="security_confirmation_failed">Autentikasi dibatalkan atau gagal.</string>
-    <string name="settings_admin_support_message">Info \"Tindakan tidak diizinkan\" kustom</string>
-    <string name="settings_admin_support_message_desc">Tampilkan panduan Work Alcove di dialog pembatasan admin TI Android.</string>
-    <string name="settings_admin_support_message_text">Pesan dialog kustom</string>
     <string name="admin_support_message_short_default">Dikelola oleh Work Alcove di perangkat ini.</string>
     <string name="admin_support_message_long_default">Pembatasan ini dikonfigurasi oleh Work Alcove. Buka Work Alcove → Setelan untuk menyesuaikan kebijakan profil kerja.</string>
     <string name="settings_app_watcher">Notifikasi Pemantau Aplikasi</string>

@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Mangailangan ng PIN, pattern, o biometric na pagpapatotoo ng device bago i-disable ang mga paghihigpit sa seguridad.</string>
     <string name="security_confirmation_prompt">Kumpirmahin ang iyong pagkakakilanlan upang i-disable ang proteksyong ito.</string>
     <string name="security_confirmation_failed">Kinansela o nabigo ang pagpapatotoo.</string>
-    <string name="settings_admin_support_message">Custom na impormasyong \"Hindi pinapayagan ang aksyon\"</string>
-    <string name="settings_admin_support_message_desc">Ipakita ang gabay ng Work Alcove sa mga dialog ng paghihigpit ng IT admin ng Android.</string>
-    <string name="settings_admin_support_message_text">Custom na mensahe ng dialog</string>
     <string name="admin_support_message_short_default">Pinamamahalaan ng Work Alcove sa device na ito.</string>
     <string name="admin_support_message_long_default">Ang paghihigpit na ito ay na-configure ng Work Alcove. Buksan ang Work Alcove → Mga Setting upang isaayos ang mga patakaran ng profile sa trabaho.</string>
     <string name="settings_app_watcher">Mga notification ng App Watcher</string>

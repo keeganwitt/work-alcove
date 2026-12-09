@@ -82,16 +82,6 @@
             android:title="@string/settings_security_confirmation"
             android:summary="@string/settings_security_confirmation_desc" />
 
-        <androidx.preference.CheckBoxPreference
-            android:key="settings_admin_support_message"
-            android:title="@string/settings_admin_support_message"
-            android:summary="@string/settings_admin_support_message_desc" />
-
-        <androidx.preference.Preference
-            android:dependency="settings_admin_support_message"
-            android:key="settings_admin_support_message_text"
-            android:title="@string/settings_admin_support_message_text" />
-
     </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory

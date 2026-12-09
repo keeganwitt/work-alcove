@@ -266,9 +266,6 @@
     <string name="settings_security_confirmation_desc">طلب رمز PIN أو النمط أو المصادقة الحيوية للجهاز قبل تعطيل القيود الأمنية.</string>
     <string name="security_confirmation_prompt">أكّد هويتك لتعطيل هذه الحماية.</string>
     <string name="security_confirmation_failed">تم إلغاء المصادقة أو فشلت.</string>
-    <string name="settings_admin_support_message">رسالة مخصصة لـ \"الإجراء غير مسموح به\"</string>
-    <string name="settings_admin_support_message_desc">عرض إرشادات Work Alcove في مربعات حوار قيود مسؤول تقنية المعلومات في Android.</string>
-    <string name="settings_admin_support_message_text">رسالة الحوار المخصصة</string>
     <string name="admin_support_message_short_default">تتم إدارته بواسطة Work Alcove على هذا الجهاز.</string>
     <string name="admin_support_message_long_default">تم ضبط هذا القيد بواسطة Work Alcove. افتح Work Alcove ← الإعدادات لتعديل سياسات ملف العمل.</string>
     <string name="settings_app_watcher">إشعارات مراقب التطبيقات</string>

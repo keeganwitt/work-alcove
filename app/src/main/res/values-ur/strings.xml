@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">سیکیورٹی پابندیوں کو غیر فعال کرنے سے پہلے آلے کا PIN، پیٹرن، یا بائیومیٹرک تصدیق طلب کریں۔</string>
     <string name="security_confirmation_prompt">اس تحفظ کو غیر فعال کرنے کے لیے اپنی شناخت کی تصدیق کریں۔</string>
     <string name="security_confirmation_failed">تصدیق منسوخ ہو گئی یا ناکام ہو گئی۔</string>
-    <string name="settings_admin_support_message">حسب ضرورت \"کارروائی کی اجازت نہیں\" معلومات</string>
-    <string name="settings_admin_support_message_desc">Android کے IT منتظم کی پابندی والے ڈائیلاگز میں Work Alcove کی رہنمائی دکھائیں۔</string>
-    <string name="settings_admin_support_message_text">حسب ضرورت ڈائیلاگ پیغام</string>
     <string name="admin_support_message_short_default">اس آلے پر Work Alcove کے زیر انتظام۔</string>
     <string name="admin_support_message_long_default">یہ پابندی Work Alcove نے ترتیب دی ہے۔ ورک پروفائل کی پالیسیاں ایڈجسٹ کرنے کے لیے Work Alcove ← ترتیبات کھولیں۔</string>
     <string name="settings_app_watcher">ایپ واچر اطلاعات</string>

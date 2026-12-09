@@ -266,9 +266,6 @@
     <string name="settings_security_confirmation_desc">Govyn PIN, patron, po gwirheans biometrek an devis kyns disawtya lettow sekerder.</string>
     <string name="security_confirmation_prompt">Afydhya dha honanieth rag disawtya an difresyans ma.</string>
     <string name="security_confirmation_failed">Gwirheans hedhes po fyllis.</string>
-    <string name="settings_admin_support_message">Kedhlow personel \"Gwrians nag alouwys\"</string>
-    <string name="settings_admin_support_message_desc">Diskwedhes kedya Work Alcove yn dyalogow lettow menystrer IT Android.</string>
-    <string name="settings_admin_support_message_text">Messach dyalog personel</string>
     <string name="admin_support_message_short_default">Menystrys gans Work Alcove war an devis ma.</string>
     <string name="admin_support_message_long_default">An let ma yw settyes gans Work Alcove. Ygor Work Alcove → Settyansow rag adjustya polisow profil ober.</string>
     <string name="settings_app_watcher">Nothow Golyer Appys</string>

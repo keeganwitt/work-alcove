@@ -264,9 +264,6 @@
     <string name="settings_security_confirmation_desc">Před vypnutím bezpečnostních omezení vyžadovat PIN, gesto nebo biometrické ověření zařízení.</string>
     <string name="security_confirmation_prompt">Potvrďte svou totožnost, chcete-li tuto ochranu vypnout.</string>
     <string name="security_confirmation_failed">Ověření bylo zrušeno nebo selhalo.</string>
-    <string name="settings_admin_support_message">Vlastní zpráva \"Akce není povolena\"</string>
-    <string name="settings_admin_support_message_desc">Zobrazovat pokyny Work Alcove v dialozích omezení správce IT systému Android.</string>
-    <string name="settings_admin_support_message_text">Vlastní text dialogu</string>
     <string name="admin_support_message_short_default">Spravováno aplikací Work Alcove v tomto zařízení.</string>
     <string name="admin_support_message_long_default">Toto omezení je nastaveno aplikací Work Alcove. Otevřete Work Alcove → Nastavení pro úpravu zásad pracovního profilu.</string>
     <string name="settings_app_watcher">Oznámení Sledování aplikací</string>

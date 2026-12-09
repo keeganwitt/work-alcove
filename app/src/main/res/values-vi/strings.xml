@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Yêu cầu mã PIN, hình vẽ hoặc xác thực sinh trắc học của thiết bị trước khi tắt các hạn chế bảo mật.</string>
     <string name="security_confirmation_prompt">Xác nhận danh tính của bạn để tắt lớp bảo vệ này.</string>
     <string name="security_confirmation_failed">Xác thực đã bị hủy hoặc thất bại.</string>
-    <string name="settings_admin_support_message">Thông tin \"Hành động không được phép\" tùy chỉnh</string>
-    <string name="settings_admin_support_message_desc">Hiển thị hướng dẫn của Work Alcove trong hộp thoại hạn chế quản trị viên CNTT của Android.</string>
-    <string name="settings_admin_support_message_text">Thông điệp hộp thoại tùy chỉnh</string>
     <string name="admin_support_message_short_default">Được quản lý bởi Work Alcove trên thiết bị này.</string>
     <string name="admin_support_message_long_default">Hạn chế này được cấu hình bởi Work Alcove. Mở Work Alcove → Cài đặt để điều chỉnh chính sách hồ sơ công việc.</string>
     <string name="settings_app_watcher">Thông báo App Watcher</string>

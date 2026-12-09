@@ -9,7 +9,6 @@ import android.os.Build
 import android.os.Bundle
 import android.os.RemoteException
 import android.os.UserManager
-import android.provider.Settings
 import android.view.View
 import android.widget.TextView
 import android.widget.Toast
@@ -105,7 +104,7 @@ class MigrationActivity : AppCompatActivity() {
         backup.setOnClickListener { selectFiles.launch(arrayOf("*/*")) }
         recloneButton.setOnClickListener { startRecloneFlow() }
         restore.setOnClickListener { selectDestination.launch(null) }
-        settings.setOnClickListener { startActivity(Intent(Settings.ACTION_SETTINGS)) }
+        settings.setOnClickListener { Utility.openWorkProfileSettings(this) }
         findViewById<MaterialButton>(R.id.migration_done).setOnClickListener { finish() }
 
         updateRecloneButtonState()

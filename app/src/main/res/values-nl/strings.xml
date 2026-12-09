@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">Vereis pincode, patroon of biometrische verificatie van het apparaat voordat beveiligingsbeperkingen worden uitgeschakeld.</string>
     <string name="security_confirmation_prompt">Bevestig je identiteit om deze beveiliging uit te schakelen.</string>
     <string name="security_confirmation_failed">Verificatie geannuleerd of mislukt.</string>
-    <string name="settings_admin_support_message">Aangepaste info voor \"Actie niet toegestaan\"</string>
-    <string name="settings_admin_support_message_desc">Toon Work Alcove-instructies in de beperkingsdialoogvensters van de IT-beheerder van Android.</string>
-    <string name="settings_admin_support_message_text">Aangepast dialoogbericht</string>
     <string name="admin_support_message_short_default">Beheerd door Work Alcove op dit apparaat.</string>
     <string name="admin_support_message_long_default">Deze beperking is geconfigureerd door Work Alcove. Open Work Alcove → Instellingen om het werkprofielbeleid aan te passen.</string>
     <string name="settings_app_watcher">Meldingen van App-bewaker</string>

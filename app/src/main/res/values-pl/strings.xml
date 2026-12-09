@@ -264,9 +264,6 @@
     <string name="settings_security_confirmation_desc">Wymagaj kodu PIN, wzoru lub uwierzytelniania biometrycznego przed wyłączeniem ograniczeń bezpieczeństwa.</string>
     <string name="security_confirmation_prompt">Potwierdź tożsamość, aby wyłączyć tę ochronę.</string>
     <string name="security_confirmation_failed">Uwierzytelnianie anulowane lub nieudane.</string>
-    <string name="settings_admin_support_message">Własny opis \"Działanie niedozwolone\"</string>
-    <string name="settings_admin_support_message_desc">Wyświetlaj wskazówkę Work Alcove w systemowych oknach Androida dotyczących ograniczeń administratora IT.</string>
-    <string name="settings_admin_support_message_text">Własna treść komunikatu</string>
     <string name="admin_support_message_short_default">Zarządzane przez Work Alcove na tym urządzeniu.</string>
     <string name="admin_support_message_long_default">To ograniczenie jest skonfigurowane przez Work Alcove. Otwórz Work Alcove → Ustawienia, aby dostosować zasady profilu służbowego.</string>
     <string name="settings_app_watcher">Powiadomienia Monitora aplikacji</string>

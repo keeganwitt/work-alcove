@@ -262,9 +262,6 @@
     <string name="settings_security_confirmation_desc">درخواست پین، الگو یا احراز هویت بیومتریک دستگاه پیش از غیرفعال کردن محدودیت‌های امنیتی.</string>
     <string name="security_confirmation_prompt">برای غیرفعال کردن این حفاظت، هویت خود را تأیید کنید.</string>
     <string name="security_confirmation_failed">احراز هویت لغو شد یا ناموفق بود.</string>
-    <string name="settings_admin_support_message">متن سفارشی \"اقدام مجاز نیست\"</string>
-    <string name="settings_admin_support_message_desc">نمایش راهنمای Work Alcove در کادرهای گفتگوی محدودیت سرپرست فناوری اطلاعات اندروید.</string>
-    <string name="settings_admin_support_message_text">پیام سفارشی گفتگو</string>
     <string name="admin_support_message_short_default">توسط Work Alcove روی این دستگاه مدیریت می‌شود.</string>
     <string name="admin_support_message_long_default">این محدودیت توسط Work Alcove پیکربندی شده است. برای تنظیم سیاست‌های پروفایل کاری به Work Alcove ← تنظیمات بروید.</string>
     <string name="settings_app_watcher">اعلان‌های نگهبان برنامه</string>

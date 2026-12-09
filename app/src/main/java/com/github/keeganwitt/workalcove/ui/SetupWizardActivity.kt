@@ -61,12 +61,16 @@ class SetupWizardActivity : AppCompatActivity() {
         // Don't use switchToFragment for the first time
         // because we don't want animation for the first fragment
         // (it would have nothing to animate upon, resulting in a black background)
+        val initialFragment: Fragment =
+            when {
+                ACTION_RESUME_SETUP == intent.action -> ActionRequiredFragment()
+                Utility.hasOtherWorkProfile(this) -> ExistingProfileFragment()
+                else -> ReadyFragment()
+            }
         getSupportFragmentManager()
             .beginTransaction()
-            .replace(
-                R.id.setup_wizard_container,
-                if (ACTION_RESUME_SETUP == getIntent().getAction()) ActionRequiredFragment() else ReadyFragment(),
-            ).commit()
+            .replace(R.id.setup_wizard_container, initialFragment)
+            .commit()
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -191,6 +195,10 @@ class SetupWizardActivity : AppCompatActivity() {
     }
 
     private fun setupProfile() {
+        if (Utility.hasOtherWorkProfile(this)) {
+            switchToFragment(ExistingProfileFragment(), false)
+            return
+        }
         if (!mPolicyManager!!.isProvisioningAllowed(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE)) {
             switchToFragment<FailedFragment?>(FailedFragment(), false)
             return
@@ -396,6 +404,43 @@ class SetupWizardActivity : AppCompatActivity() {
             super.onViewCreated(view, savedInstanceState)
             val tv = view.findViewById<TextView>(R.id.setup_wizard_generic_text)
             tv.setText(this.textRes)
+        }
+    }
+
+    class ExistingProfileFragment : TextWizardFragment() {
+        override val layoutResource: Int
+            get() = R.layout.fragment_setup_wizard_generic_text
+
+        override val titleRes: Int
+            get() = R.string.setup_wizard_existing_profile
+
+        override val textRes: Int
+            get() = R.string.setup_wizard_existing_profile_text
+
+        override fun onViewCreated(
+            view: View,
+            savedInstanceState: Bundle?,
+        ) {
+            super.onViewCreated(view, savedInstanceState)
+            showMigration(view)
+            mNextButton!!.setText(R.string.setup_wizard_open_settings)
+        }
+
+        override fun onResume() {
+            super.onResume()
+            val ctx = requireContext()
+            when {
+                Utility.isWorkProfileAvailable(ctx) -> mActivity?.finishWithResult(true)
+                !Utility.hasOtherWorkProfile(ctx) -> mActivity?.switchToFragment(ReadyFragment(), false)
+            }
+        }
+
+        override fun onNavigateBack() {
+            mActivity?.finishWithResult(false)
+        }
+
+        override fun onNavigateNext() {
+            Utility.openWorkProfileSettings(requireContext())
         }
     }
 
