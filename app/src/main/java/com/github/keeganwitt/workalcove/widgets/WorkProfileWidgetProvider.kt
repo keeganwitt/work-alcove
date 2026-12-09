@@ -6,13 +6,10 @@ import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.content.pm.LauncherApps
-import android.os.Build
-import android.os.Process
-import android.os.UserManager
 import android.widget.RemoteViews
 import androidx.core.content.edit
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.services.ProfileWatcherNotification
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 import com.github.keeganwitt.workalcove.ui.MainActivity
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
@@ -61,7 +58,8 @@ class WorkProfileWidgetProvider : AppWidgetProvider() {
             val active = prefs.getInt(KEY_ACTIVE_COUNT, -1)
             val frozen = prefs.getInt(KEY_FROZEN_COUNT, -1)
             val available = runCatching { Utility.isWorkProfileAvailable(context) }.getOrDefault(false)
-            val paused = available && isWorkProfilePaused(context)
+            val paused = available && Utility.isWorkProfilePaused(context)
+            ProfileWatcherNotification.sync(context)
             val autoFreezeCount =
                 LocalStorageManager.instance
                     .getStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE)
@@ -102,22 +100,6 @@ class WorkProfileWidgetProvider : AppWidgetProvider() {
                     setOnClickPendingIntent(R.id.work_profile_widget_freeze_btn, freezeIntent)
                 }
             manager.updateAppWidget(appWidgetId, views)
-        }
-
-        private fun isWorkProfilePaused(context: Context): Boolean {
-            val launcherApps = context.getSystemService(LauncherApps::class.java) ?: return false
-            val users = context.getSystemService(UserManager::class.java) ?: return false
-            val currentUser = Process.myUserHandle()
-            return runCatching {
-                val workUser =
-                    launcherApps.profiles.firstOrNull { profile ->
-                        profile != currentUser && (
-                            Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM ||
-                                launcherApps.getLauncherUserInfo(profile)?.userType == UserManager.USER_TYPE_PROFILE_MANAGED
-                        )
-                    }
-                workUser != null && users.isQuietModeEnabled(workUser)
-            }.getOrDefault(false)
         }
 
         private fun pendingActivity(

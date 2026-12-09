@@ -18,6 +18,7 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.card.MaterialCardView
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.core.AppCapabilityFilter
 import com.github.keeganwitt.workalcove.services.ILoadIconCallback
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
@@ -186,11 +187,41 @@ internal class AppListAdapter(
                 mSelectOrder.clearAnimation()
 
                 val info = mList.get(mIndex)
-                mPackage.setText(info.packageName)
+                val ctx = itemView.context
+                val badges =
+                    buildList {
+                        if (info.targetSdkVersion > 0) {
+                            add(ctx.getString(R.string.app_badge_api, info.targetSdkVersion))
+                        }
+                        if (mOtherProfilePackages.isNotEmpty()) {
+                            if (info.packageName in mOtherProfilePackages) {
+                                add(ctx.getString(R.string.app_badge_cloned))
+                            } else if (mIsRemoteProfile) {
+                                add(ctx.getString(R.string.app_badge_work_only))
+                            }
+                        }
+                        if (info.isCritical) {
+                            add(ctx.getString(R.string.app_badge_critical))
+                        }
+                        if (info.hasQueryAllPackages) {
+                            add(ctx.getString(R.string.app_badge_query_all))
+                        }
+                        if (info.hasManageExternalStorage) {
+                            add(ctx.getString(R.string.app_badge_all_files))
+                        }
+                    }
+                mPackage.text =
+                    if (badges.isEmpty()) {
+                        info.packageName
+                    } else {
+                        "${info.packageName} · ${badges.joinToString(" · ")}"
+                    }
 
                 if (info.isHidden) {
                     val label = String.format(mLabelDisabled!!, info.label)
                     mTitle.setText(label)
+                } else if (info.isSuspended) {
+                    mTitle.text = ctx.getString(R.string.list_item_suspended, info.label)
                 } else {
                     mTitle.setText(info.label)
                 }
@@ -254,6 +285,9 @@ internal class AppListAdapter(
     // (after filtering by search query if applicable)
     private var mList: MutableList<ApplicationInfoWrapper> = ArrayList<ApplicationInfoWrapper>()
     private var mSearchQuery: String? = null
+    private var mCapabilityFilter: AppCapabilityFilter = AppCapabilityFilter.ALL
+    private var mOtherProfilePackages: Set<String> = emptySet()
+    private var mIsRemoteProfile: Boolean = false
     private var mLabelDisabled: String? = null
     private val mIconCache: MutableMap<String?, Bitmap?> = HashMap<String?, Bitmap?>()
     private var mContextMenuHandler: ContextMenuHandler? = null
@@ -319,26 +353,37 @@ internal class AppListAdapter(
         notifyChange()
     }
 
+    fun setCapabilityFilter(filter: AppCapabilityFilter) {
+        if (mCapabilityFilter != filter) {
+            mCapabilityFilter = filter
+            notifyChange()
+        }
+    }
+
+    fun setOtherProfilePackages(
+        packages: Set<String>,
+        isRemoteProfile: Boolean,
+    ) {
+        if (mOtherProfilePackages != packages || mIsRemoteProfile != isRemoteProfile) {
+            mOtherProfilePackages = packages
+            mIsRemoteProfile = isRemoteProfile
+            notifyItemRangeChanged(0, mList.size)
+        }
+    }
+
     // Call this on ACTUAL data set change and/or search query change
     private fun notifyChange() {
         val oldList: MutableList<ApplicationInfoWrapper> = ArrayList<ApplicationInfoWrapper>(mList)
-        val newList: MutableList<ApplicationInfoWrapper>
-        if (mSearchQuery == null) {
-            // No search query, do not filter
-            newList = ArrayList<ApplicationInfoWrapper>(mOrigList)
-        } else {
-            // Filter by search query
-            newList =
-                mOrigList
-                    .stream()
-                    .filter { app: ApplicationInfoWrapper? ->
-                        app!!.packageName.lowercase().contains(mSearchQuery!!) ||
-                            app.label
-                                .orEmpty()
-                                .lowercase()
-                                .contains(mSearchQuery!!)
-                    }.collect(Collectors.toList())
-        }
+        val newList: MutableList<ApplicationInfoWrapper> =
+            mOrigList
+                .filter { app ->
+                    mCapabilityFilter.matches(app) &&
+                        (
+                            mSearchQuery == null ||
+                                app.packageName.lowercase().contains(mSearchQuery!!) ||
+                                app.label.orEmpty().lowercase().contains(mSearchQuery!!)
+                        )
+                }.toMutableList()
         val diffResult =
             DiffUtil.calculateDiff(
                 object : DiffUtil.Callback() {
@@ -362,7 +407,12 @@ internal class AppListAdapter(
                         val oldItem = oldList.get(oldItemPosition)
                         val newItem = newList.get(newItemPosition)
                         return oldItem.label == newItem.label &&
-                            oldItem.isHidden == newItem.isHidden && oldItem.enabled == newItem.enabled
+                            oldItem.isHidden == newItem.isHidden &&
+                            oldItem.isSuspended == newItem.isSuspended &&
+                            oldItem.isCritical == newItem.isCritical &&
+                            oldItem.hasQueryAllPackages == newItem.hasQueryAllPackages &&
+                            oldItem.hasManageExternalStorage == newItem.hasManageExternalStorage &&
+                            oldItem.enabled == newItem.enabled
                     }
                 },
             )

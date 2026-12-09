@@ -11,6 +11,8 @@ import android.net.Uri
 import android.os.Bundle
 import android.os.IBinder
 import android.os.RemoteException
+import android.provider.OpenableColumns
+import android.provider.Settings
 import android.text.Editable
 import android.text.TextWatcher
 import android.util.Log
@@ -36,9 +38,11 @@ import com.google.android.material.navigation.NavigationBarView
 import com.google.android.material.textfield.TextInputEditText
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
+import com.github.keeganwitt.workalcove.core.AppCapabilityFilter
 import com.github.keeganwitt.workalcove.services.IAppInstallCallback
 import com.github.keeganwitt.workalcove.services.IStartActivityProxy
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
+import com.github.keeganwitt.workalcove.services.ProfileWatcherNotification
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.UriForwardProxy
@@ -48,6 +52,8 @@ class MainActivity : AppCompatActivity() {
     private val mStartSetup = registerForActivityResult(SetupWizardActivity.SetupWizardContract(), ::setupWizardCb)
     private val mResumeSetup = registerForActivityResult(SetupWizardActivity.ResumeSetupContract(), ::setupWizardCb)
     private val mSelectApk = registerForActivityResult(ActivityResultContracts.OpenDocument(), ::onApkSelected)
+    private val mSelectFilesToSend =
+        registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments(), ::onFilesSelectedToSend)
 
     private val mBindWorkService =
         registerForActivityResult(
@@ -128,6 +134,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         SettingsManager.instance.applyAll()
+        ProfileWatcherNotification.sync(this)
         bindServices()
     }
 
@@ -388,7 +395,24 @@ class MainActivity : AppCompatActivity() {
             return true
         }
         if (itemId == R.id.main_menu_install_app_to_profile) {
+            val workCanInstall = runCatching { mServiceWork?.hasInstallPackagesPermission() == true }.getOrDefault(true)
+            if (!workCanInstall) {
+                Toast.makeText(this, R.string.install_unknown_apps_required, Toast.LENGTH_LONG).show()
+            }
             mSelectApk.launch(arrayOf<String>("application/vnd.android.package-archive"))
+            return true
+        }
+        if (itemId == R.id.main_menu_send_files_to_work) {
+            mSelectFilesToSend.launch(arrayOf("*/*"))
+            return true
+        }
+        if (itemId == R.id.main_menu_filter) {
+            showFilterDialog()
+            return true
+        }
+        if (itemId == R.id.main_menu_quiet_mode) {
+            Toast.makeText(this, R.string.quiet_mode_settings_hint, Toast.LENGTH_LONG).show()
+            Utility.openWorkProfileSettings(this)
             return true
         }
         if (itemId == R.id.main_menu_show_all) {
@@ -431,6 +455,64 @@ class MainActivity : AppCompatActivity() {
         mShowAll = !item.isChecked()
         item.setChecked(mShowAll)
         mUiViewModel!!.refreshApps(mPager != null && mPager!!.getCurrentItem() == 1)
+    }
+
+    private fun showFilterDialog() {
+        val filters = AppCapabilityFilter.entries
+        val labels =
+            arrayOf(
+                getString(R.string.filter_all_apps),
+                getString(R.string.filter_frozen),
+                getString(R.string.filter_suspended),
+                getString(R.string.filter_query_all_packages),
+                getString(R.string.filter_manage_external_storage),
+                getString(R.string.filter_scoped_storage),
+            )
+        val current = mUiViewModel!!.appFilter().value ?: AppCapabilityFilter.ALL
+        val checkedIndex = filters.indexOf(current).coerceAtLeast(0)
+        MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.menu_filter)
+            .setSingleChoiceItems(labels, checkedIndex) { dialog, which ->
+                mUiViewModel!!.setAppFilter(filters[which])
+                dialog.dismiss()
+            }.show()
+    }
+
+    private fun onFilesSelectedToSend(uris: List<Uri>) {
+        if (uris.isEmpty()) return
+        val workService = mServiceWork ?: return
+        Thread {
+            var copied = 0
+            for (uri in uris) {
+                val displayName = resolveDisplayName(uri)
+                val mimeType = contentResolver.getType(uri) ?: "application/octet-stream"
+                val proxy = UriForwardProxy(applicationContext, uri)
+                val ok = runCatching { workService.sendFileToWorkDownloads(proxy, displayName, mimeType) }.getOrDefault(false)
+                if (ok) copied++
+            }
+            runOnUiThread {
+                val msg =
+                    if (copied == uris.size) {
+                        getString(R.string.send_files_to_work_success, copied)
+                    } else {
+                        getString(R.string.send_files_to_work_partial, copied, uris.size)
+                    }
+                Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+            }
+        }.start()
+    }
+
+    private fun resolveDisplayName(uri: Uri): String {
+        contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { cursor ->
+            if (cursor.moveToFirst()) {
+                val idx = cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME)
+                if (idx >= 0) {
+                    val name = cursor.getString(idx)
+                    if (!name.isNullOrBlank()) return name
+                }
+            }
+        }
+        return uri.lastPathSegment?.substringAfterLast('/') ?: "file_${System.currentTimeMillis()}"
     }
 
     private fun onApkSelected(uri: Uri?) {

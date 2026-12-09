@@ -45,6 +45,22 @@
         android:protectionLevel="signature" />
     <uses-permission android:name="${applicationId}.permission.INTERNAL_PROFILE_IPC" />
 
+    <permission
+        android:name="${applicationId}.permission.FREEZE_PACKAGE"
+        android:label="@string/perm_api_freeze_label"
+        android:description="@string/perm_api_freeze_desc"
+        android:protectionLevel="dangerous" />
+    <permission
+        android:name="${applicationId}.permission.LAUNCH_PACKAGE"
+        android:label="@string/perm_api_launch_label"
+        android:description="@string/perm_api_launch_desc"
+        android:protectionLevel="dangerous" />
+    <permission
+        android:name="${applicationId}.permission.SUSPEND_PACKAGE"
+        android:label="@string/perm_api_suspend_label"
+        android:description="@string/perm_api_suspend_desc"
+        android:protectionLevel="dangerous" />
+
     <application
         android:name=".WorkAlcoveApplication"
         android:allowBackup="false"
@@ -121,10 +137,36 @@
                 <action android:name="${applicationId}.action.START_FILE_SHUTTLE_2" />
                 <action android:name="${applicationId}.action.SYNCHRONIZE_PREFERENCE" />
                 <action android:name="${applicationId}.action.PACKAGEINSTALLER_CALLBACK" />
+                <action android:name="${applicationId}.action.FREEZE_PACKAGES" />
+                <action android:name="${applicationId}.action.UNFREEZE_PACKAGES" />
+                <action android:name="${applicationId}.action.SUSPEND_PACKAGES" />
+                <action android:name="${applicationId}.action.UNSUSPEND_PACKAGES" />
+                <action android:name="${applicationId}.action.SYNC_SHORTCUT_LABELS" />
 
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".api.DpcApiActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:theme="@style/Theme.WorkAlcove.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="${applicationId}.api.action.FREEZE" />
+                <action android:name="${applicationId}.api.action.UNFREEZE" />
+                <action android:name="${applicationId}.api.action.LAUNCH" />
+                <action android:name="${applicationId}.api.action.SUSPEND" />
+                <action android:name="${applicationId}.api.action.UNSUSPEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="package" />
+                <data android:scheme="packages" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".receivers.WatcherActionReceiver"
+            android:exported="false" />
 
         <!-- An activity to listen to ACTION_PROVISIONING_SUCCESSFUL for finalization -->
         <!-- This replaces the functionality of WorkAlcoveDeviceAdminReceiver on Oreo and above -->

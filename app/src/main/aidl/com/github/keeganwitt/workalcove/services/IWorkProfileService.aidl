@@ -21,9 +21,18 @@ interface IWorkProfileService {
     void uninstallApp(in ApplicationInfoWrapper app, IAppInstallCallback callback);
     void freezeApp(in ApplicationInfoWrapper app);
     void unfreezeApp(in ApplicationInfoWrapper app);
+    void suspendApp(in ApplicationInfoWrapper app);
+    void unsuspendApp(in ApplicationInfoWrapper app);
+    void batchFreezeApps(in List<String> packageNames);
+    void batchUnfreezeApps(in List<String> packageNames);
+    void batchSuspendApps(in List<String> packageNames, boolean suspend);
+    void renameWorkProfile(String name);
+    void repairWorkProfile();
+    void destroyWorkProfile();
     boolean hasUsageStatsPermission();
     boolean hasSystemAlertPermission();
     boolean hasAllFileAccessPermission();
+    boolean hasInstallPackagesPermission();
     List<String> getCrossProfileWidgetProviders();
     boolean setCrossProfileWidgetProviderEnabled(String pkgName, boolean enabled);
     void setStartActivityProxy(in IStartActivityProxy proxy);
@@ -31,4 +40,14 @@ interface IWorkProfileService {
     void setCrossProfilePackages(in List<String> packages);
     Bundle getManagedApplicationRestrictions(String packageName);
     void setManagedApplicationRestrictions(String packageName, in Bundle restrictions);
+    Bundle getPermissionSupervisionApps(String permission);
+    boolean setAppPermissionDenied(String packageName, String permission, boolean denied);
+    int batchRevokePermissionForUserApps(String permission);
+    Bundle getImageCaptureProviders();
+    void setImageCaptureProvider(String flattenedComponent);
+    boolean sendFileToWorkDownloads(in UriForwardProxy uri, String displayName, String mimeType);
+    boolean setAdbSecure(boolean enabled);
+    boolean setUsbFileTransferBlocked(boolean blocked);
+    boolean isUsbFileTransferRestrictionSupported();
+    void openAppDetails(String packageName);
 }

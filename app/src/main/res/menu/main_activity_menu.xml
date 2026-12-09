@@ -14,6 +14,18 @@
         app:showAsAction="ifRoom" />
 
     <item
+        android:id="@+id/main_menu_filter"
+        android:title="@string/menu_filter" />
+
+    <item
+        android:id="@+id/main_menu_quiet_mode"
+        android:title="@string/menu_quiet_mode" />
+
+    <item
+        android:id="@+id/main_menu_send_files_to_work"
+        android:title="@string/send_files_to_work" />
+
+    <item
         android:id="@+id/main_menu_create_freeze_all_shortcut"
         android:title="@string/create_freeze_all_shortcut" />
 

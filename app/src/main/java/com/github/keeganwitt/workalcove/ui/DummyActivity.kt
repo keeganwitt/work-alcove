@@ -30,6 +30,7 @@ import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.BuildConfig
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
+import com.github.keeganwitt.workalcove.services.AppWatcherNotification
 import com.github.keeganwitt.workalcove.services.FreezeService
 import com.github.keeganwitt.workalcove.services.IAppInstallCallback
 import com.github.keeganwitt.workalcove.services.IFileShuttleService
@@ -141,6 +142,16 @@ class DummyActivity : ComponentActivity() {
             actionStartFileShuttle()
         } else if (SYNCHRONIZE_PREFERENCE == intent.getAction()) {
             actionSynchronizePreference()
+        } else if (FREEZE_PACKAGES == intent.getAction()) {
+            actionSetPackagesHidden(true)
+        } else if (UNFREEZE_PACKAGES == intent.getAction()) {
+            actionSetPackagesHidden(false)
+        } else if (SUSPEND_PACKAGES == intent.getAction()) {
+            actionSetPackagesSuspended(true)
+        } else if (UNSUSPEND_PACKAGES == intent.getAction()) {
+            actionSetPackagesSuspended(false)
+        } else if (SYNC_SHORTCUT_LABELS == intent.getAction()) {
+            actionSyncShortcutLabels()
         } else {
             finish()
         }
@@ -536,6 +547,11 @@ class DummyActivity : ComponentActivity() {
             packageName,
             false,
         )
+        val unfrozenList = buildList {
+            packageName?.let { add(it) }
+            getIntent().getStringArrayExtra("linkedPackages")?.filterNotNull()?.let { addAll(it) }
+        }
+        Utility.notifyShortcutLabelsChanged(this, unfrozenList, frozen = false)
 
         // Query the start intent
         val launchIntent = getPackageManager().getLaunchIntentForPackage(packageName!!)
@@ -543,6 +559,13 @@ class DummyActivity : ComponentActivity() {
         if (launchIntent != null) {
             if (getIntent().getBooleanExtra("shouldFreeze", false)) {
                 registerAppToFreeze(packageName)
+            }
+            if (SettingsManager.instance.appWatcherEnabled) {
+                val appLabel =
+                    runCatching {
+                        packageManager.getApplicationLabel(packageManager.getApplicationInfo(packageName, 0)).toString()
+                    }.getOrDefault(packageName)
+                AppWatcherNotification.show(this, packageName, appLabel)
             }
             startActivity(launchIntent)
         } else {
@@ -591,6 +614,7 @@ class DummyActivity : ComponentActivity() {
                     true,
                 )
             }
+            Utility.notifyShortcutLabelsChanged(this, list.toList(), frozen = true)
             stopService(Intent(this, FreezeService::class.java)) // Stop the auto-freeze service
             Toast.makeText(this, R.string.freeze_all_success, Toast.LENGTH_SHORT).show()
             finish()
@@ -646,6 +670,49 @@ class DummyActivity : ComponentActivity() {
         )
     }
 
+    private fun actionSetPackagesHidden(hidden: Boolean) {
+        if (mIsProfileOwner) {
+            val packages = getIntent().getStringArrayExtra("packages").orEmpty()
+            val admin = ComponentName(this, WorkAlcoveDeviceAdminReceiver::class.java)
+            for (pkg in packages) {
+                if (pkg.isNotBlank()) {
+                    mPolicyManager!!.setApplicationHidden(admin, pkg, hidden)
+                    if (hidden) {
+                        AppWatcherNotification.cancel(this, pkg)
+                    } else if (SettingsManager.instance.appWatcherEnabled) {
+                        AppWatcherNotification.show(this, pkg, pkg)
+                    }
+                }
+            }
+            Utility.notifyShortcutLabelsChanged(this, packages.toList(), frozen = hidden)
+            setResult(RESULT_OK)
+        }
+        finish()
+    }
+
+    private fun actionSyncShortcutLabels() {
+        if (!mIsProfileOwner) {
+            val packages = getIntent().getStringArrayExtra("packages").orEmpty()
+            val frozen = getIntent().getBooleanExtra("frozen", false)
+            if (packages.isNotEmpty()) {
+                Utility.updatePinnedShortcutLabels(this, packages.associateWith { frozen })
+            }
+        }
+        finish()
+    }
+
+    private fun actionSetPackagesSuspended(suspended: Boolean) {
+        if (mIsProfileOwner) {
+            val packages = getIntent().getStringArrayExtra("packages").orEmpty().filter { it.isNotBlank() }.toTypedArray()
+            if (packages.isNotEmpty()) {
+                val admin = ComponentName(this, WorkAlcoveDeviceAdminReceiver::class.java)
+                mPolicyManager!!.setPackagesSuspended(admin, packages, suspended)
+            }
+            setResult(RESULT_OK)
+        }
+        finish()
+    }
+
     private fun actionSynchronizePreference() {
         val name = getIntent().getStringExtra("name")
         if (getIntent().hasExtra("boolean")) {
@@ -654,13 +721,14 @@ class DummyActivity : ComponentActivity() {
         } else if (getIntent().hasExtra("int")) {
             LocalStorageManager.instance
                 .setInt(name, getIntent().getIntExtra("int", Int.MIN_VALUE))
+        } else if (getIntent().hasExtra("string")) {
+            LocalStorageManager.instance
+                .setString(name, getIntent().getStringExtra("string"))
         }
-        // TODO: Cases for other types
         SettingsManager.instance.applyAll()
         if (mIsProfileOwner) {
-            // Refresh profile policies because
-            // settings may have been changed
             Utility.enforceWorkProfilePolicies(this)
+            Utility.enforceUserRestrictions(this)
         }
         finish()
     }
@@ -688,6 +756,11 @@ class DummyActivity : ComponentActivity() {
             BuildConfig.APPLICATION_ID + ".action.SYNCHRONIZE_PREFERENCE"
         val PACKAGEINSTALLER_CALLBACK: String =
             BuildConfig.APPLICATION_ID + ".action.PACKAGEINSTALLER_CALLBACK"
+        val FREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.FREEZE_PACKAGES"
+        val UNFREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNFREEZE_PACKAGES"
+        val SUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.SUSPEND_PACKAGES"
+        val UNSUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNSUSPEND_PACKAGES"
+        val SYNC_SHORTCUT_LABELS: String = BuildConfig.APPLICATION_ID + ".action.SYNC_SHORTCUT_LABELS"
 
         // Only these actions are allowed without a valid signature
         private val ACTIONS_ALLOWED_WITHOUT_SIGNATURE: MutableList<String?> =

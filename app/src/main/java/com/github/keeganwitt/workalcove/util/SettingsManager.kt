@@ -36,6 +36,18 @@ class SettingsManager private constructor(
         mContext.startActivity(intent)
     }
 
+    private fun syncSettingsToProfileString(
+        name: String?,
+        value: String?,
+    ) {
+        val intent: Intent = Intent(DummyActivity.SYNCHRONIZE_PREFERENCE)
+        intent.putExtra("name", name)
+        intent.putExtra("string", value.orEmpty())
+        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        Utility.transferIntentToProfile(mContext, intent)
+        mContext.startActivity(intent)
+    }
+
     // Enforce all settings
     fun applyAll() {
         applyCrossProfileFileChooser()
@@ -135,6 +147,79 @@ class SettingsManager private constructor(
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_PAYMENT_STUB, enabled)
             applyPaymentStub()
+        }
+
+    var workProfileName: String?
+        get() = mStorage.getString(LocalStorageManager.PREF_WORK_PROFILE_NAME)
+        set(name) {
+            mStorage.setString(LocalStorageManager.PREF_WORK_PROFILE_NAME, name)
+            syncSettingsToProfileString(LocalStorageManager.PREF_WORK_PROFILE_NAME, name)
+        }
+
+    var adbSecureEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_ADB_SECURE)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_ADB_SECURE, enabled)
+            syncSettingsToProfileBool(LocalStorageManager.PREF_ADB_SECURE, enabled)
+        }
+
+    var blockUsbFileTransferEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER, enabled)
+            syncSettingsToProfileBool(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER, enabled)
+        }
+
+    var securityConfirmationEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_SECURITY_CONFIRMATION)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_SECURITY_CONFIRMATION, enabled)
+        }
+
+    var adminSupportMessageEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED, enabled)
+            syncSettingsToProfileBool(LocalStorageManager.PREF_ADMIN_SUPPORT_MESSAGE_ENABLED, enabled)
+        }
+
+    var adminShortSupportMessage: String?
+        get() = mStorage.getString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE)
+        set(message) {
+            mStorage.setString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE, message)
+            syncSettingsToProfileString(LocalStorageManager.PREF_ADMIN_SHORT_SUPPORT_MESSAGE, message)
+        }
+
+    var imageCaptureProvider: String?
+        get() = mStorage.getString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER)
+        set(component) {
+            mStorage.setString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER, component)
+            syncSettingsToProfileString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER, component)
+        }
+
+    var appWatcherEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_APP_WATCHER_ENABLED)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_APP_WATCHER_ENABLED, enabled)
+            syncSettingsToProfileBool(LocalStorageManager.PREF_APP_WATCHER_ENABLED, enabled)
+        }
+
+    var profileWatcherEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_PROFILE_WATCHER_ENABLED)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_PROFILE_WATCHER_ENABLED, enabled)
+        }
+
+    var shortcutPrefix: String
+        get() = mStorage.getString(LocalStorageManager.PREF_SHORTCUT_PREFIX).orEmpty()
+        set(prefix) {
+            mStorage.setString(LocalStorageManager.PREF_SHORTCUT_PREFIX, prefix)
+        }
+
+    var dynamicShortcutLabelsEnabled: Boolean
+        get() = mStorage.getBoolean(LocalStorageManager.PREF_DYNAMIC_SHORTCUT_LABELS)
+        set(enabled) {
+            mStorage.setBoolean(LocalStorageManager.PREF_DYNAMIC_SHORTCUT_LABELS, enabled)
         }
 
     // Enable / disable the payment stub component based on settings in local storage

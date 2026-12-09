@@ -4,17 +4,20 @@ import android.app.Activity
 import android.content.ComponentName
 import android.content.DialogInterface
 import android.content.Intent
+import android.content.pm.LauncherApps
 import android.graphics.Bitmap
 import android.graphics.drawable.Drawable
 import android.graphics.drawable.Icon
 import android.os.Build
 import android.os.Bundle
+import android.os.Process
 import android.os.RemoteException
 import android.view.LayoutInflater
 import android.view.Menu
 import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
+import android.widget.EditText
 import android.widget.PopupMenu
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -28,6 +31,8 @@ import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout.OnRefreshListener
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.core.CriticalPackages
+import com.github.keeganwitt.workalcove.core.ShortcutLabelFormatter
 import com.github.keeganwitt.workalcove.services.IAppInstallCallback
 import com.github.keeganwitt.workalcove.services.IGetAppsCallback
 import com.github.keeganwitt.workalcove.services.ILoadIconCallback
@@ -39,6 +44,7 @@ import com.github.keeganwitt.workalcove.ui.AppListAdapter.ContextMenuHandler
 import com.github.keeganwitt.workalcove.ui.MainUiViewModel.UiEvent
 import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
+import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
 import com.github.keeganwitt.workalcove.widgets.WorkProfileWidgetProvider
 import java.util.stream.Collectors
@@ -65,6 +71,7 @@ class AppListFragment : BaseFragment() {
 
     // Variable to store the current action mode object if any
     private var mActionMode: ActionMode? = null
+    private var mPromptedCriticalRecovery = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -162,6 +169,12 @@ class AppListFragment : BaseFragment() {
                 mAdapter!!.setSearchQuery(filter)
             },
         )
+        mUiViewModel!!.appFilter().observe(getViewLifecycleOwner()) { filter ->
+            mAdapter!!.setCapabilityFilter(filter)
+        }
+        mUiViewModel!!.otherProfilePackages(mIsRemote).observe(getViewLifecycleOwner()) { otherPkgs ->
+            mAdapter!!.setOtherProfilePackages(otherPkgs, mIsRemote)
+        }
         mUiViewModel!!.events().observe(
             getViewLifecycleOwner(),
             Observer { event: UiEvent? ->
@@ -219,11 +232,20 @@ class AppListFragment : BaseFragment() {
                             Runnable {
                                 mSwipeRefresh!!.setRefreshing(false)
                                 mAdapter!!.setData(apps)
+                                mUiViewModel?.setProfilePackages(
+                                    mIsRemote,
+                                    apps.mapTo(HashSet()) { it.packageName },
+                                )
                                 if (mIsRemote) {
                                     context?.let { context ->
                                         val frozen = apps.count { it.isHidden }
                                         WorkProfileWidgetProvider.updateStats(context, apps.size - frozen, frozen)
+                                        Utility.updatePinnedShortcutLabels(
+                                            context,
+                                            apps.associate { it.packageName to it.isHidden },
+                                        )
                                     }
+                                    checkCriticalPackagesRecovery(apps)
                                 }
                                 mRefreshing = false
                             },
@@ -248,6 +270,15 @@ class AppListFragment : BaseFragment() {
                         menu: Menu,
                     ): Boolean {
                         menu
+                            .add(Menu.NONE, MENU_ITEM_BATCH_FREEZE, Menu.NONE, R.string.batch_freeze_selected)
+                            .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER)
+                        menu
+                            .add(Menu.NONE, MENU_ITEM_BATCH_UNFREEZE, Menu.NONE, R.string.batch_unfreeze_selected)
+                            .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER)
+                        menu
+                            .add(Menu.NONE, MENU_ITEM_BATCH_UNINSTALL, Menu.NONE, R.string.batch_uninstall_selected)
+                            .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER)
+                        menu
                             .add(
                                 Menu.NONE,
                                 MENU_ITEM_CREATE_UNFREEZE_SHORTCUT,
@@ -271,15 +302,60 @@ class AppListFragment : BaseFragment() {
                     ): Boolean {
                         val list = mAdapter!!.selectedItems
                         if (list == null) {
-                            // We can't perform any action on nothing
                             return false
                         }
 
                         when (item.getItemId()) {
+                            MENU_ITEM_BATCH_FREEZE -> {
+                                val action = {
+                                    runCatching {
+                                        mService!!.batchFreezeApps(list.map { it.packageName }.toMutableList())
+                                    }
+                                    Toast
+                                        .makeText(
+                                            context,
+                                            getString(R.string.batch_freeze_done, list.size),
+                                            Toast.LENGTH_SHORT,
+                                        ).show()
+                                    mode.finish()
+                                    refresh()
+                                }
+                                if (list.any { it.isCritical }) {
+                                    confirmCriticalAction(action)
+                                } else {
+                                    action()
+                                }
+                                return true
+                            }
+
+                            MENU_ITEM_BATCH_UNFREEZE -> {
+                                runCatching {
+                                    mService!!.batchUnfreezeApps(list.map { it.packageName }.toMutableList())
+                                }
+                                Toast
+                                    .makeText(
+                                        context,
+                                        getString(R.string.batch_unfreeze_done, list.size),
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                mode.finish()
+                                refresh()
+                                return true
+                            }
+
+                            MENU_ITEM_BATCH_UNINSTALL -> {
+                                val uninstallable = list.filter { !it.isSystem }
+                                if (uninstallable.isEmpty()) {
+                                    Toast.makeText(context, R.string.batch_uninstall_none, Toast.LENGTH_SHORT).show()
+                                    mode.finish()
+                                    return true
+                                }
+                                mode.finish()
+                                uninstallSequentially(uninstallable, 0)
+                                return true
+                            }
+
                             MENU_ITEM_CREATE_UNFREEZE_SHORTCUT -> {
-                                // When multiple apps are selected for creating unfreeze & launch shortcut
-                                // the shortcut will launch the first one, before which all the others
-                                // will be unfrozen. This helps apps that has dependency relationships.
                                 loadIconAndAddUnfreezeShortcut(list.first(), list)
                                 mode.finish()
                                 return true
@@ -316,6 +392,11 @@ class AppListFragment : BaseFragment() {
                 menu.add(Menu.NONE, MENU_ITEM_LAUNCH, Menu.NONE, R.string.unfreeze_and_launch)
             } else {
                 menu.add(Menu.NONE, MENU_ITEM_FREEZE, Menu.NONE, R.string.freeze_app_action)
+                if (mSelectedApp!!.isSuspended) {
+                    menu.add(Menu.NONE, MENU_ITEM_UNSUSPEND, Menu.NONE, R.string.unsuspend_app)
+                } else {
+                    menu.add(Menu.NONE, MENU_ITEM_SUSPEND, Menu.NONE, R.string.suspend_app)
+                }
                 menu.add(Menu.NONE, MENU_ITEM_LAUNCH, Menu.NONE, R.string.launch)
             }
             // Cross-profile widget / packages settings is also limited to work profile
@@ -376,6 +457,8 @@ class AppListFragment : BaseFragment() {
             menu.add(Menu.NONE, MENU_ITEM_CLONE, Menu.NONE, R.string.clone_to_work_profile)
         }
 
+        menu.add(Menu.NONE, MENU_ITEM_APP_INFO, Menu.NONE, R.string.open_app_info)
+
         if (!mSelectedApp!!.isSystem) {
             // We can't uninstall system apps in both cases
             // but we'll be able to "freeze" them
@@ -416,17 +499,22 @@ class AppListFragment : BaseFragment() {
             }
 
             MENU_ITEM_FREEZE -> {
-                try {
-                    mService!!.freezeApp(mSelectedApp)
-                } catch (e: RemoteException) {
+                val app = mSelectedApp!!
+                val freezeAction = {
+                    runCatching { mService!!.freezeApp(app) }
+                    Toast
+                        .makeText(
+                            getContext(),
+                            getString(R.string.freeze_success, app.label),
+                            Toast.LENGTH_SHORT,
+                        ).show()
+                    refresh()
                 }
-                Toast
-                    .makeText(
-                        getContext(),
-                        getString(R.string.freeze_success, mSelectedApp!!.label),
-                        Toast.LENGTH_SHORT,
-                    ).show()
-                refresh()
+                if (app.isCritical) {
+                    confirmCriticalAction(freezeAction)
+                } else {
+                    freezeAction()
+                }
                 return true
             }
 
@@ -442,6 +530,44 @@ class AppListFragment : BaseFragment() {
                         Toast.LENGTH_SHORT,
                     ).show()
                 refresh()
+                return true
+            }
+
+            MENU_ITEM_SUSPEND -> {
+                val app = mSelectedApp!!
+                val suspendAction = {
+                    runCatching { mService!!.suspendApp(app) }
+                    Toast
+                        .makeText(
+                            context,
+                            getString(R.string.suspend_success, app.label),
+                            Toast.LENGTH_SHORT,
+                        ).show()
+                    refresh()
+                }
+                if (app.isCritical) {
+                    confirmCriticalAction(suspendAction)
+                } else {
+                    suspendAction()
+                }
+                return true
+            }
+
+            MENU_ITEM_UNSUSPEND -> {
+                val app = mSelectedApp!!
+                runCatching { mService!!.unsuspendApp(app) }
+                Toast
+                    .makeText(
+                        context,
+                        getString(R.string.unsuspend_success, app.label),
+                        Toast.LENGTH_SHORT,
+                    ).show()
+                refresh()
+                return true
+            }
+
+            MENU_ITEM_APP_INFO -> {
+                openAppInfo(mSelectedApp!!)
                 return true
             }
 
@@ -604,50 +730,150 @@ class AppListFragment : BaseFragment() {
         app: ApplicationInfoWrapper,
         linkedApps: List<ApplicationInfoWrapper>?,
     ) {
-        try {
-            // Call the service to load the latest icon
-            mService!!.loadIcon(
-                app,
-                object : ILoadIconCallback.Stub() {
-                    override fun callback(icon: Bitmap?) {
-                        runOnUiThread(Runnable { addUnfreezeShortcut(app, linkedApps, icon) })
-                    }
-                },
-            )
-        } catch (e: RemoteException) {
-            // Ignore
-        }
+        val ctx = context ?: return
+        val defaultBase = app.label ?: app.packageName
+        val input =
+            EditText(ctx).apply {
+                setText(defaultBase)
+                setSingleLine(true)
+            }
+        MaterialAlertDialogBuilder(ctx)
+            .setTitle(R.string.shortcut_label_dialog_title)
+            .setMessage(R.string.shortcut_label_dialog_message)
+            .setView(input)
+            .setPositiveButton(android.R.string.ok) { _, _ ->
+                val customBase = input.text.toString().trim().ifEmpty { defaultBase }
+                try {
+                    mService!!.loadIcon(
+                        app,
+                        object : ILoadIconCallback.Stub() {
+                            override fun callback(icon: Bitmap?) {
+                                runOnUiThread(Runnable { addUnfreezeShortcut(app, linkedApps, icon, customBase) })
+                            }
+                        },
+                    )
+                } catch (_: RemoteException) {
+                }
+            }.setNegativeButton(android.R.string.cancel, null)
+            .show()
     }
 
     fun addUnfreezeShortcut(
         app: ApplicationInfoWrapper,
         linkedApps: List<ApplicationInfoWrapper>?,
         icon: Bitmap?,
+        baseLabel: String = app.label ?: app.packageName,
     ) {
         var id = "WorkAlcove-" + app.packageName
-        // First, create an Intent to be sent when clicking on the shortcut
         val launchIntent: Intent = Intent(DummyActivity.PUBLIC_UNFREEZE_AND_LAUNCH)
         launchIntent.setComponent(ComponentName(requireContext(), DummyActivity::class.java))
         launchIntent.putExtra("packageName", app.packageName)
         if (linkedApps != null) {
             val appListStr = linkedApps.joinToString(",") { it.packageName }
             id += appListStr.hashCode()
-            // Multiple apps can be added so that
-            // these "linked" apps are all unfrozen
-            // before launching the main app
-            // Note: PersistableBundle doesn't support String array lists inside them
             launchIntent.putExtra("linkedPackages", appListStr)
         }
         launchIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
-        // Then tell the launcher to add the shortcut
+        val settings = SettingsManager.instance
+        val formattedLabel =
+            ShortcutLabelFormatter.formatLabel(
+                baseLabel = baseLabel,
+                configuredPrefix = settings.shortcutPrefix,
+                dynamicMode = settings.dynamicShortcutLabelsEnabled,
+                isFrozen = app.isHidden,
+            )
+        Utility.saveShortcutBaseLabel(requireContext(), id, baseLabel)
         Utility.createLauncherShortcut(
             requireContext(),
             launchIntent,
             Icon.createWithBitmap(icon),
             id,
-            app.label ?: app.packageName,
+            formattedLabel,
         )
+    }
+
+    private fun confirmCriticalAction(onConfirm: () -> Unit) {
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.critical_component_warning_title)
+            .setMessage(R.string.critical_component_warning_message)
+            .setPositiveButton(R.string.first_run_alert_continue) { _, _ -> onConfirm() }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    private fun checkCriticalPackagesRecovery(apps: List<ApplicationInfoWrapper>) {
+        if (mPromptedCriticalRecovery) return
+        val disabledCritical = CriticalPackages.findDisabledCriticalPackages(apps)
+        if (disabledCritical.isEmpty()) return
+        mPromptedCriticalRecovery = true
+        val names = disabledCritical.joinToString(", ") { it.label ?: it.packageName }
+        val ctx = context ?: return
+        MaterialAlertDialogBuilder(ctx)
+            .setTitle(R.string.critical_component_recovery_title)
+            .setMessage(getString(R.string.critical_component_recovery_message, names))
+            .setPositiveButton(R.string.critical_component_recovery_action) { _, _ ->
+                val pkgs = disabledCritical.map { it.packageName }.toMutableList()
+                runCatching {
+                    mService!!.batchUnfreezeApps(pkgs)
+                    mService!!.batchSuspendApps(pkgs, false)
+                }
+                refresh()
+            }.setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    private fun openAppInfo(app: ApplicationInfoWrapper) {
+        val ctx = context ?: return
+        val launcherApps = ctx.getSystemService(LauncherApps::class.java)
+        val targetUser =
+            if (mIsRemote) {
+                Utility.getManagedProfileUserHandle(ctx)
+            } else {
+                Process.myUserHandle()
+            }
+        if (launcherApps != null && targetUser != null) {
+            val activityInfo =
+                runCatching {
+                    launcherApps.getActivityList(app.packageName, targetUser).firstOrNull()
+                }.getOrNull()
+            if (activityInfo != null) {
+                runCatching {
+                    launcherApps.startAppDetailsActivity(activityInfo.componentName, targetUser, null, null)
+                    return
+                }
+            }
+        }
+        runCatching { mService!!.openAppDetails(app.packageName) }
+    }
+
+    private fun uninstallSequentially(
+        apps: List<ApplicationInfoWrapper>,
+        index: Int,
+    ) {
+        if (index >= apps.size) {
+            refresh()
+            return
+        }
+        val app = apps[index]
+        val callback =
+            object : IAppInstallCallback.Stub() {
+                override fun callback(result: Int) {
+                    runOnUiThread {
+                        if (result == Activity.RESULT_OK) {
+                            Toast
+                                .makeText(
+                                    context,
+                                    getString(R.string.uninstall_success, app.label),
+                                    Toast.LENGTH_SHORT,
+                                ).show()
+                        }
+                        uninstallSequentially(apps, index + 1)
+                    }
+                }
+            }
+        runCatching { mService!!.uninstallApp(app, callback) }
+            .onFailure { uninstallSequentially(apps, index + 1) }
     }
 
     companion object {
@@ -662,6 +888,12 @@ class AppListFragment : BaseFragment() {
         private const val MENU_ITEM_ALLOW_CROSS_PROFILE_WIDGET = 10008
         private const val MENU_ITEM_ALLOW_CROSS_PROFILE_INTERACTION = 10009
         private const val MENU_ITEM_MANAGE_APP_RESTRICTIONS = 10010
+        private const val MENU_ITEM_SUSPEND = 10011
+        private const val MENU_ITEM_UNSUSPEND = 10012
+        private const val MENU_ITEM_APP_INFO = 10013
+        private const val MENU_ITEM_BATCH_FREEZE = 10014
+        private const val MENU_ITEM_BATCH_UNFREEZE = 10015
+        private const val MENU_ITEM_BATCH_UNINSTALL = 10016
 
         fun newInstance(
             service: IWorkProfileService,

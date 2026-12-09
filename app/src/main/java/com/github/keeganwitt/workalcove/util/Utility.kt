@@ -12,6 +12,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.IntentFilter.MalformedMimeTypeException
+import android.content.pm.LauncherApps
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import android.content.pm.ShortcutInfo
@@ -27,14 +28,17 @@ import android.os.Environment
 import android.os.Handler
 import android.os.Looper
 import android.os.Process
+import android.os.UserHandle
 import android.os.UserManager
 import android.os.ext.SdkExtensions
 import android.provider.MediaStore
+import android.provider.Settings
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContract
 import androidx.annotation.RequiresApi
 import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.core.ShortcutLabelFormatter
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 import com.github.keeganwitt.workalcove.ui.WelcomeModeActivity
@@ -201,6 +205,36 @@ object Utility {
             DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT,
         )
 
+        manager.addCrossProfileIntentFilter(
+            adminComponent,
+            IntentFilter(DummyActivity.FREEZE_PACKAGES),
+            DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT,
+        )
+
+        manager.addCrossProfileIntentFilter(
+            adminComponent,
+            IntentFilter(DummyActivity.UNFREEZE_PACKAGES),
+            DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT,
+        )
+
+        manager.addCrossProfileIntentFilter(
+            adminComponent,
+            IntentFilter(DummyActivity.SUSPEND_PACKAGES),
+            DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT,
+        )
+
+        manager.addCrossProfileIntentFilter(
+            adminComponent,
+            IntentFilter(DummyActivity.UNSUSPEND_PACKAGES),
+            DevicePolicyManager.FLAG_MANAGED_CAN_ACCESS_PARENT,
+        )
+
+        manager.addCrossProfileIntentFilter(
+            adminComponent,
+            IntentFilter(DummyActivity.SYNC_SHORTCUT_LABELS),
+            DevicePolicyManager.FLAG_PARENT_CAN_ACCESS_MANAGED,
+        )
+
         // Allow ACTION_SEND and ACTION_SEND_MULTIPLE to cross from managed to parent
         val actionSendFilter = IntentFilter()
         actionSendFilter.addAction(Intent.ACTION_SEND)
@@ -291,7 +325,46 @@ object Utility {
             manager.setCrossProfileContactsSearchDisabled(adminComponent, blockContacts)
         }
 
+        val customProfileName = SettingsManager.instance.workProfileName?.trim().orEmpty()
+        if (customProfileName.isNotEmpty()) {
+            manager.setProfileName(adminComponent, customProfileName)
+        }
+
+        applyAdminSupportMessages(context, manager, adminComponent)
+        applyImageCaptureProvider(manager, adminComponent)
+
         manager.setProfileEnabled(adminComponent)
+    }
+
+    fun applyAdminSupportMessages(
+        context: Context,
+        manager: DevicePolicyManager,
+        adminComponent: ComponentName,
+    ) {
+        if (SettingsManager.instance.adminSupportMessageEnabled) {
+            val customShort = SettingsManager.instance.adminShortSupportMessage?.trim().orEmpty()
+            val shortMsg =
+                customShort.ifEmpty { context.getString(R.string.admin_support_message_short_default) }
+            val longMsg = context.getString(R.string.admin_support_message_long_default)
+            manager.setShortSupportMessage(adminComponent, shortMsg)
+            manager.setLongSupportMessage(adminComponent, longMsg)
+        } else {
+            manager.setShortSupportMessage(adminComponent, null)
+            manager.setLongSupportMessage(adminComponent, null)
+        }
+    }
+
+    fun applyImageCaptureProvider(
+        manager: DevicePolicyManager,
+        adminComponent: ComponentName,
+    ) {
+        val flattened = SettingsManager.instance.imageCaptureProvider?.trim().orEmpty()
+        val component = if (flattened.isNotEmpty()) ComponentName.unflattenFromString(flattened) else null
+        if (component != null) {
+            val filter = IntentFilter(MediaStore.ACTION_IMAGE_CAPTURE)
+            filter.addCategory(Intent.CATEGORY_DEFAULT)
+            manager.addPersistentPreferredActivity(adminComponent, filter, component)
+        }
     }
 
     /** Hide all launcher and main-profile UI components inside the managed work profile.  */
@@ -325,6 +398,56 @@ object Utility {
         manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_UNINSTALL_APPS)
 
         manager.addUserRestriction(adminComponent, UserManager.ALLOW_PARENT_PROFILE_APP_LINKING)
+
+        if (SettingsManager.instance.adbSecureEnabled) {
+            manager.addUserRestriction(adminComponent, UserManager.DISALLOW_DEBUGGING_FEATURES)
+        } else {
+            manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_DEBUGGING_FEATURES)
+        }
+
+        try {
+            if (SettingsManager.instance.blockUsbFileTransferEnabled) {
+                manager.addUserRestriction(adminComponent, UserManager.DISALLOW_USB_FILE_TRANSFER)
+            } else {
+                manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_USB_FILE_TRANSFER)
+            }
+        } catch (_: SecurityException) {
+            // BYOD profile owners on Android 11+ may not be permitted to toggle USB file transfer.
+        }
+    }
+
+    fun getManagedProfileUserHandle(context: Context): UserHandle? {
+        val launcherApps = context.getSystemService(LauncherApps::class.java) ?: return null
+        val currentUser = Process.myUserHandle()
+        return runCatching {
+            launcherApps.profiles.firstOrNull { profile ->
+                profile != currentUser && (
+                    Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM ||
+                        launcherApps.getLauncherUserInfo(profile)?.userType == UserManager.USER_TYPE_PROFILE_MANAGED
+                )
+            }
+        }.getOrNull()
+    }
+
+    fun isWorkProfilePaused(context: Context): Boolean {
+        val users = context.getSystemService(UserManager::class.java) ?: return false
+        val workUser = getManagedProfileUserHandle(context) ?: return false
+        return runCatching { users.isQuietModeEnabled(workUser) }.getOrDefault(false)
+    }
+
+    fun openWorkProfileSettings(context: Context) {
+        val candidates =
+            listOf(
+                Intent(Settings.ACTION_SYNC_SETTINGS),
+                Intent(Settings.ACTION_SETTINGS),
+            )
+        for (intent in candidates) {
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            if (intent.resolveActivity(context.packageManager) != null) {
+                context.startActivity(intent)
+                return
+            }
+        }
     }
 
     val isMIUI: Boolean
@@ -436,6 +559,72 @@ object Utility {
                         ).show()
                 },
             )
+        }
+    }
+
+    private const val PREF_SHORTCUT_BASE_LABELS = "shortcut_base_labels"
+
+    fun saveShortcutBaseLabel(
+        context: Context,
+        shortcutId: String,
+        baseLabel: String,
+    ) {
+        context
+            .getSharedPreferences(PREF_SHORTCUT_BASE_LABELS, Context.MODE_PRIVATE)
+            .edit()
+            .putString(shortcutId, baseLabel)
+            .apply()
+    }
+
+    fun updatePinnedShortcutLabels(
+        context: Context,
+        frozenStateByPackage: Map<String, Boolean>,
+    ) {
+        val appContext = context.applicationContext
+        val shortcutManager = appContext.getSystemService(ShortcutManager::class.java) ?: return
+        val baseLabelPrefs = appContext.getSharedPreferences(PREF_SHORTCUT_BASE_LABELS, Context.MODE_PRIVATE)
+        val prefix = SettingsManager.instance.shortcutPrefix
+        val dynamicMode = SettingsManager.instance.dynamicShortcutLabelsEnabled
+
+        SHORTCUT_EXECUTOR.execute {
+            val updated = ArrayList<ShortcutInfo>()
+            for (existing in shortcutManager.pinnedShortcuts) {
+                val id = existing.id
+                if (!id.startsWith("WorkAlcove-") || id == "WorkAlcove-freeze-all") continue
+                val pkg = existing.intent?.getStringExtra("packageName") ?: continue
+                val isFrozen = frozenStateByPackage[pkg] ?: continue
+                val baseLabel = baseLabelPrefs.getString(id, null) ?: existing.shortLabel?.toString() ?: pkg
+                val formatted = ShortcutLabelFormatter.formatLabel(baseLabel, prefix, dynamicMode, isFrozen)
+                if (formatted == existing.shortLabel?.toString()) continue
+                val rebuilt =
+                    ShortcutInfo
+                        .Builder(appContext, id)
+                        .setIntent(existing.intent!!)
+                        .setShortLabel(formatted)
+                        .setLongLabel(formatted)
+                        .build()
+                updated.add(rebuilt)
+            }
+            if (updated.isNotEmpty()) {
+                runCatching { shortcutManager.updateShortcuts(updated) }
+            }
+        }
+    }
+
+    fun notifyShortcutLabelsChanged(
+        context: Context,
+        packages: Collection<String>,
+        frozen: Boolean,
+    ) {
+        val list = packages.filter { it.isNotBlank() }.distinct()
+        if (list.isEmpty()) return
+        runCatching {
+            val intent = Intent(DummyActivity.SYNC_SHORTCUT_LABELS)
+            transferIntentToProfile(context, intent)
+            intent.putExtra("packages", list.toTypedArray())
+            intent.putExtra("frozen", frozen)
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            context.startActivity(intent)
         }
     }
 

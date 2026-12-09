@@ -88,6 +88,17 @@ class LocalStorageManager private constructor(
         const val PREF_AUTO_FREEZE_DELAY: String = "auto_freeze_delay"
         const val PREF_BLOCK_CONTACTS_SEARCHING: String = "block_contacts_searching"
         const val PREF_PAYMENT_STUB: String = "payment_stub"
+        const val PREF_WORK_PROFILE_NAME: String = "work_profile_name"
+        const val PREF_ADB_SECURE: String = "adb_secure"
+        const val PREF_BLOCK_USB_FILE_TRANSFER: String = "block_usb_file_transfer"
+        const val PREF_SECURITY_CONFIRMATION: String = "security_confirmation"
+        const val PREF_ADMIN_SUPPORT_MESSAGE_ENABLED: String = "admin_support_message_enabled"
+        const val PREF_ADMIN_SHORT_SUPPORT_MESSAGE: String = "admin_short_support_message"
+        const val PREF_IMAGE_CAPTURE_PROVIDER: String = "image_capture_provider"
+        const val PREF_APP_WATCHER_ENABLED: String = "app_watcher_enabled"
+        const val PREF_PROFILE_WATCHER_ENABLED: String = "profile_watcher_enabled"
+        const val PREF_SHORTCUT_PREFIX: String = "shortcut_prefix"
+        const val PREF_DYNAMIC_SHORTCUT_LABELS: String = "dynamic_shortcut_labels"
 
         private const val LIST_DIVIDER = ","
         private val listDividerPattern = Pattern.compile(LIST_DIVIDER)

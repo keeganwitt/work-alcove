@@ -2,6 +2,23 @@
 <androidx.preference.PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <androidx.preference.PreferenceCategory
+        android:title="@string/settings_necessary_permissions">
+
+        <androidx.preference.Preference
+            android:key="settings_perm_install_unknown"
+            android:title="@string/settings_perm_install_unknown" />
+
+        <androidx.preference.Preference
+            android:key="settings_perm_notifications"
+            android:title="@string/settings_perm_notifications" />
+
+        <androidx.preference.Preference
+            android:key="settings_perm_hyperos_start_apps"
+            android:title="@string/settings_perm_hyperos_start_apps"
+            android:summary="@string/settings_perm_hyperos_start_apps_desc" />
+
+    </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory
         android:title="@string/settings_interaction">
@@ -26,6 +43,55 @@
             android:title="@string/settings_payment_stub"
             android:summary="@string/settings_payment_stub_desc" />
 
+        <androidx.preference.Preference
+            android:key="settings_image_capture_provider"
+            android:title="@string/settings_image_capture_provider"
+            android:summary="@string/settings_image_capture_provider_default" />
+
+        <androidx.preference.Preference
+            android:key="settings_shortcut_prefix"
+            android:title="@string/settings_shortcut_prefix" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_dynamic_shortcut_labels"
+            android:title="@string/settings_dynamic_shortcut_labels"
+            android:summary="@string/settings_dynamic_shortcut_labels_desc" />
+
+    </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory
+        android:title="@string/settings_security_privacy">
+
+        <androidx.preference.Preference
+            android:key="settings_permission_supervision"
+            android:title="@string/settings_permission_supervision"
+            android:summary="@string/settings_permission_supervision_desc" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_adb_secure"
+            android:title="@string/settings_adb_secure"
+            android:summary="@string/settings_adb_secure_desc" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_block_usb_file_transfer"
+            android:title="@string/settings_block_usb_file_transfer"
+            android:summary="@string/settings_block_usb_file_transfer_desc" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_security_confirmation"
+            android:title="@string/settings_security_confirmation"
+            android:summary="@string/settings_security_confirmation_desc" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_admin_support_message"
+            android:title="@string/settings_admin_support_message"
+            android:summary="@string/settings_admin_support_message_desc" />
+
+        <androidx.preference.Preference
+            android:dependency="settings_admin_support_message"
+            android:key="settings_admin_support_message_text"
+            android:title="@string/settings_admin_support_message_text" />
+
     </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory
@@ -47,6 +113,45 @@
             android:title="@string/settings_dont_freeze_foreground"
             android:summary="@string/settings_dont_freeze_foreground_desc" />
 
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_app_watcher"
+            android:title="@string/settings_app_watcher"
+            android:summary="@string/settings_app_watcher_desc" />
+
+        <androidx.preference.CheckBoxPreference
+            android:key="settings_profile_watcher"
+            android:title="@string/settings_profile_watcher"
+            android:summary="@string/settings_profile_watcher_desc" />
+
+    </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory
+        android:title="@string/settings_profile_lifecycle">
+
+        <androidx.preference.Preference
+            android:key="settings_export_backup"
+            android:title="@string/settings_export_backup"
+            android:summary="@string/settings_export_backup_desc" />
+
+        <androidx.preference.Preference
+            android:key="settings_import_backup"
+            android:title="@string/settings_import_backup"
+            android:summary="@string/settings_import_backup_desc" />
+
+        <androidx.preference.Preference
+            android:key="settings_rename_work_profile"
+            android:title="@string/settings_rename_work_profile" />
+
+        <androidx.preference.Preference
+            android:key="settings_repair_work_profile"
+            android:title="@string/settings_repair_work_profile"
+            android:summary="@string/settings_repair_work_profile_desc" />
+
+        <androidx.preference.Preference
+            android:key="settings_destroy_work_profile"
+            android:title="@string/settings_destroy_work_profile"
+            android:summary="@string/settings_destroy_work_profile_desc" />
+
     </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory
@@ -60,9 +165,6 @@
             android:key="settings_source_code"
             android:title="@string/settings_source_code"
             android:summary="@string/settings_source_code_url" />
-
-
-
 
     </androidx.preference.PreferenceCategory>
 

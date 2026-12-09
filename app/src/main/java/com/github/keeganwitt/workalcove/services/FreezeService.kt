@@ -100,6 +100,7 @@ class FreezeService : Service() {
                     val dpm = checkNotNull(getSystemService(DevicePolicyManager::class.java))
                     val adminComponent =
                         ComponentName(this@FreezeService, WorkAlcoveDeviceAdminReceiver::class.java)
+                    val frozenNow = ArrayList<String>()
                     for (app in sAppToFreeze) {
                         var shouldFreeze = true
                         val stats = mUsageStats.get(app)
@@ -110,10 +111,12 @@ class FreezeService : Service() {
                             shouldFreeze = false
                         }
 
-                        if (shouldFreeze) {
+                        if (shouldFreeze && !app.isNullOrBlank()) {
                             dpm.setApplicationHidden(adminComponent, app, true)
+                            frozenNow.add(app)
                         }
                     }
+                    Utility.notifyShortcutLabelsChanged(this@FreezeService, frozenNow, frozen = true)
                     sAppToFreeze.clear()
                 }
                 stopSelf()
