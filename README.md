@@ -24,6 +24,6 @@ For Google Calendar, enable **Allow Connected App Requests** for Calendar in the
 
 ## Build and attribution
 
-The Android application ID is `dev.workalcove.android`. The app and tests are written in Kotlin. To build the debug APK, run `./gradlew :app:assembleDebug` or `.\gradlew.bat :app:assembleDebug` on Windows.
+The Android application ID is `com.github.keeganwitt.workalcove`. The app and tests are written in Kotlin. To build the debug APK, run `./gradlew :app:assembleDebug` or `.\gradlew.bat :app:assembleDebug` on Windows.
 
 Work Alcove is a fork of [Haven](https://github.com/Kenneth-Cho-InfoSec/Haven), which builds on [Shelter](https://github.com/PeterCxy/Shelter). See [LICENSE](LICENSE) for the GPLv3 terms.

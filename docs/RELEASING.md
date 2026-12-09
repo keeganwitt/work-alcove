@@ -1,6 +1,6 @@
 # Release signing
 
-Work Alcove release APKs use the application ID `dev.workalcove.android`. Create a signing key dedicated to Work Alcove and keep its backup secure. Android uses the signing certificate to identify future updates.
+Work Alcove release APKs use the application ID `com.github.keeganwitt.workalcove`. Create a signing key dedicated to Work Alcove and keep its backup secure. Android uses the signing certificate to identify future updates.
 
 Place the keystore in the ignored `release/` directory. Configure the ignored `release/keystore.properties` file with the matching values.
 

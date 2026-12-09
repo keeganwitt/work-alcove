@@ -152,22 +152,12 @@
     <!-- Formats -->
     <string name="format_minutes">%d min</string>
 
-    <!-- Launcher & Vault -->
-    <string name="launcher_settings_title">Work Alcove settings</string>
-    <string name="icon_group_widget_description">A 4×4 group of app icons arranged around your wallpaper.</string>
-    <string name="battery_widget_description">A responsive battery level widget that changes shape as it is resized.</string>
-    <string name="vault_widget_description">Work profile status, quick access to Work Alcove, and a Freeze All action.</string>
-    <string name="feed_title">Your Feed</string>
-
-    <!-- Widgets & Launcher UI -->
-    <string name="widget_battery_content_description">Battery level</string>
-    <string name="widget_battery_placeholder">—%%</string>
-    <string name="widget_icon_group_app_icon">App shortcut</string>
-    <string name="widget_icon_group_empty_hint">Choose apps in widget settings</string>
-    <string name="widget_vault_title">Work Alcove</string>
-    <string name="widget_vault_checking">Checking profile…</string>
-    <string name="widget_vault_open_button">Open</string>
-    <string name="widget_vault_freeze_button">Freeze</string>
+    <!-- Work profile widget -->
+    <string name="work_profile_widget_description">Work profile status, quick access to Work Alcove, and a Freeze All action.</string>
+    <string name="widget_work_profile_title">Work Alcove</string>
+    <string name="widget_work_profile_checking">Checking profile…</string>
+    <string name="widget_work_profile_open_button">Open</string>
+    <string name="widget_work_profile_freeze_button">Freeze</string>
 
 
 
