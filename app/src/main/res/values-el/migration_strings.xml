@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Μετεγκατάσταση προφίλ εργασίας</string>
+    <string name="migration_use_personal">Ανοίξτε το Work Alcove στο προσωπικό σας προφίλ για να αποθηκεύσετε αρχεία εκεί.</string>
+    <string name="migration_intro">Μεταβείτε από το Shelter, το Island, το Insular ή άλλον διαχειριστή. Χρησιμοποιήστε τη λειτουργία εξαγωγής ή συγχρονισμού κάθε εφαρμογής πριν καταργήσετε το παλιό σας προφίλ — οι συνδέσεις και τα ιδιωτικά δεδομένα εφαρμογών δεν μπορούν να αντιγραφούν αυτόματα.</string>
+    <string name="migration_step1_title">1. Αποθήκευση εφαρμογών και αρχείων</string>
+    <string name="migration_section_apps">Εφαρμογές</string>
+    <string name="migration_section_files">Αρχεία</string>
+    <string name="migration_step2_title">2. Κατάργηση παλιού προφίλ εργασίας</string>
+    <string name="migration_step3_title">3. Ρύθμιση προφίλ Work Alcove</string>
+    <string name="migration_scanned_hint">Αποθηκεύτηκε στο Work Alcove. Οι επιλεγμένες εφαρμογές θα κλωνοποιηθούν ξανά στο Βήμα 4.</string>
+    <string name="migration_scanned_system_label">Εφαρμογές συστήματος (ενδέχεται να μην περιλαμβάνονται σε νέο προφίλ εργασίας)</string>
+    <string name="migration_checklist">Εφαρμογές προς επανεγκατάσταση</string>
+    <string name="migration_export_help">Επιλέξτε αρχεία από το παλιό σας προφίλ εργασίας εάν εμφανίζονται στον επιλογέα. Διαφορετικά, χρησιμοποιήστε πρώτα τη λειτουργία μεταφοράς αρχείων ή Κοινοποίησης του παλιού σας διαχειριστή για να τα αντιγράψετε στο προσωπικό προφίλ. Το Work Alcove αποθηκεύει και επαληθεύει ένα αντίγραφο στον προσωπικό χώρο αποθήκευσης της εφαρμογής. Κρατήστε το Work Alcove εγκατεστημένο μέχρι να επαναφέρετε τα αρχεία σας.</string>
+    <string name="migration_backup">Επιλογή αρχείων για αντίγραφο ασφαλείας</string>
+    <string name="migration_copying">Αντιγραφή και επαλήθευση αρχείων…</string>
+    <string name="migration_verified">Επαληθευμένα αρχεία: %1$d</string>
+    <string name="migration_failed">Αδυναμία επαλήθευσης: %1$s</string>
+    <string name="migration_no_files">Δεν έχουν δημιουργηθεί ακόμα αντίγραφα ασφαλείας αρχείων.</string>
+    <string name="migration_saved_files">Αποθηκευμένα σε αυτό το τηλέφωνο:\n%1$s</string>
+    <string name="migration_remove_help">Κρατήστε το παλιό προφίλ εάν λείπει κάποια σημαντική εξαγωγή. Η κατάργησή του στις Ρυθμίσεις του Android διαγράφει μόνιμα τις τοπικές εφαρμογές, τους λογαριασμούς και τα αρχεία του. Μόλις καταργηθεί, επιστρέψτε εδώ για να συνεχίσετε με το Βήμα 3.</string>
+    <string name="migration_settings">Άνοιγμα Ρυθμίσεων για κατάργηση προφίλ</string>
+    <string name="migration_restore_help">Αφού ρυθμίσετε το προφίλ εργασίας του Work Alcove, κλωνοποιήστε ξανά τις αποθηκευμένες εφαρμογές σας παρακάτω και επαναφέρετε τυχόν αρχεία αντιγράφων ασφαλείας. Συνδέστε ξανά το Google Calendar από το αντίγραφο εργασίας του Ημερολογίου, εάν χρειάζεται.</string>
+    <string name="migration_restore">Επαναφορά αρχείων</string>
+    <string name="migration_scan_apps">Σάρωση υπαρχουσών εφαρμογών προφίλ εργασίας</string>
+    <string name="migration_scan_no_profile">Δεν βρέθηκε υπάρχον προφίλ εργασίας σε αυτήν τη συσκευή.</string>
+    <string name="migration_scan_found">Βρέθηκαν %1$d εφαρμογές στο υπάρχον προφίλ εργασίας. Ξεπαγώστε πρώτα τυχόν παγωμένες εφαρμογές στον παλιό σας διαχειριστή για να συμπεριληφθούν.</string>
+    <string name="migration_scan_empty">Δεν βρέθηκαν εφαρμογές στο υπάρχον προφίλ εργασίας.</string>
+    <string name="migration_reclone_apps">Εκ νέου κλωνοποίηση σαρωμένων εφαρμογών</string>
+    <string name="migration_reclone_not_ready">Ρυθμίστε πρώτα το προφίλ εργασίας του Work Alcove πριν από την εκ νέου κλωνοποίηση εφαρμογών.</string>
+    <string name="migration_reclone_none_scanned">Σαρώστε τις εφαρμογές του παλιού σας προφίλ εργασίας πριν το καταργήσετε, για να χρησιμοποιήσετε την εκ νέου κλωνοποίηση με ένα πάτημα.</string>
+    <string name="migration_reclone_dialog_title">Εκ νέου κλωνοποίηση μετεγκατεστημένων εφαρμογών</string>
+    <string name="migration_reclone_plan_cloneable">Έτοιμες για κλωνοποίηση από το Προσωπικό: %1$d</string>
+    <string name="migration_reclone_plan_already">Ήδη στο Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Χειροκίνητη εγκατάσταση από κατάστημα ή APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Κλωνοποίηση %1$d εφαρμογών</string>
+    <string name="migration_reclone_done">Κλωνοποιήθηκαν %1$d από %2$d εφαρμογές στο Work Alcove.</string>
+    <string name="migration_done">Τέλος</string>
+    <string name="migration_step4_title">4. Επαναφορά στο Work Alcove</string>
+    <string name="migration_setup_help">Αφού καταργήσετε το παλιό προφίλ εργασίας, ρυθμίστε εδώ το προφίλ εργασίας του Work Alcove πριν επαναφέρετε τις εφαρμογές και τα αρχεία σας.</string>
+    <string name="migration_setup_profile">Ρύθμιση προφίλ Work Alcove</string>
+    <string name="migration_setup_profile_done">Το προφίλ εργασίας του Work Alcove είναι έτοιμο. Συνεχίστε με το Βήμα 4 παρακάτω.</string>
+</resources>

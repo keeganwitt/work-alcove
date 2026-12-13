@@ -2,23 +2,23 @@
 <resources>
     <string name="migration_title">Dyvriva profil ober</string>
     <string name="migration_use_personal">Ygor Work Alcove y\'th profil personel rag gwitha restrennow ena.</string>
-    <string name="migration_intro">Usya an gid ma rag chanjya dhyworth Shelter, Island, Insular, po menystrer aral. Rol an appys ober a vynnydh dasinstalea. Usya esperthi po kesoleth an appen hy honan kyns dilea an koth brofil. Omgelmiow ha data appen privedh a wovyn gwitha po kesoleth dhyworth an appen na.</string>
+    <string name="migration_intro">Chanjya dhyworth Shelter, Island, Insular po menystrer aral. Devnydhya eskorra po kesunyans pub app y honan kyns remuvya dha brofil koth—ny yllir kopia omgelmow ha data privedh appow yn awtomatek.</string>
     <string name="migration_checklist">Appys dhe dhasinstalea</string>
     <string name="migration_export_help">Dewis restrennow dhyworth dha goth brofil ober mar omhedhons y\'n dewiser. Kyns na, usya Karyer Restrennow po gwrians Kevrenna dha goth venystrer rag aga kopi dhe\'n profil personel kyns oll. Work Alcove a with hag a wirhe kopi yn y withva appen personel. Gwitha Work Alcove instales bys pan dhaswullogh dha restrennow.</string>
-    <string name="migration_backup">Gwitha restrennow dewisys</string>
+    <string name="migration_backup">Dewis restrennow dhe witha</string>
     <string name="migration_copying">Ow kopi hag ow kwirhe restrennow…</string>
     <string name="migration_verified">Restrennow gwirhes: %1$d</string>
     <string name="migration_failed">Ny allas gwirhe: %1$s</string>
     <string name="migration_no_files">Nyns eus restrennow gwithys hwath.</string>
     <string name="migration_saved_files">Gwithys war an pellgowsell ma:\n%1$s</string>
-    <string name="migration_remove_help">Gwitha an koth brofil mar fowt esperthyans poesek vyth. Y dhilea yn Settyansow Android a dhilea yn tien y appys leel, akontow, ha restrennow.</string>
-    <string name="migration_settings">Ygeri Settyansow Android</string>
-    <string name="migration_restore_help">Wosa settya profil ober Work Alcove, dasinstalea an appys war dha rol checkya hag omgelmi. Enabi Karyer Restrennow hag usya Daswul restrennow rag dewis restrennell ober. Dasjunnya Google Kalender dhyworth gopi ober Kalender.</string>
+    <string name="migration_remove_help">Gwith an profil koth mars eus eskorrans posek ow fyllel. Y remuvya yn Settyansow Android a dhile rag bys vykken y appow leel, akontow ha restrennow. Pan vo remuvys, devedh omma arta rag pesya gans Kam 3.</string>
+    <string name="migration_settings">Ygeri Settyansow rag remuvya an profil</string>
+    <string name="migration_restore_help">Wosa settya profil ober Work Alcove, dassklon dha appow gwithys a-woles ha daskor restrennow gwithys. Dastuny Google Calendar dhyworth kopi ober Kalendyer mars yw res.</string>
     <string name="migration_restore">Daswul restrennow</string>
     <string name="migration_scan_apps">Skannya appys profil ober kavadow</string>
     <string name="migration_scan_no_profile">Ny veu profil ober kavadow kefys war an devis ma.</string>
     <string name="migration_scan_found">Kefys %1$d appen(ow) y\'n profil ober kavadow. Disrew appys rewys vyth y\'th koth venystrer kyns oll rag aga homprehendya.</string>
-    <string name="migration_scan_empty">Ny veu appys usyer kefys y\'n profil ober kavadow.</string>
+    <string name="migration_scan_empty">Ny veu app vyth kavys y’n profil ober yw kavys.</string>
     <string name="migration_reclone_apps">Dasklona appys skannyes</string>
     <string name="migration_reclone_not_ready">Settya profil ober Work Alcove kyns dasklona appys.</string>
     <string name="migration_reclone_none_scanned">Skannya dha goth appys profil ober kyns y dhilea rag usya dasklona gans unn tap.</string>
@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Appow</string>
     <string name="migration_section_files">Restrennow</string>
     <string name="migration_step2_title">2. Remuvya an profil ober koth</string>
-    <string name="migration_step3_title">3. Daskor yn Work Alcove</string>
-    <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 3.</string>
+    <string name="migration_step3_title">3. Settya profil Work Alcove</string>
+    <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 4.</string>
     <string name="migration_scanned_system_label">Appow system (ny yllons bos komprehendys yn profil ober nowydh)</string>
+    <string name="migration_step4_title">4. Daskor yn Work Alcove</string>
+    <string name="migration_setup_help">Wosa remuvya an profil ober koth, settya profil ober Work Alcove omma kyns daskor dha appow ha restrennow.</string>
+    <string name="migration_setup_profile">Settya profil Work Alcove</string>
+    <string name="migration_setup_profile_done">Profil ober Work Alcove yw parys. Pesya gans Kam 4 a-woles.</string>
 </resources>

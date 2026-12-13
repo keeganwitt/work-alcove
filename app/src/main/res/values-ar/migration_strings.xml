@@ -2,23 +2,23 @@
 <resources>
     <string name="migration_title">ترحيل ملف عمل</string>
     <string name="migration_use_personal">افتح Work Alcove في ملفك الشخصي لحفظ الملفات هناك.</string>
-    <string name="migration_intro">استخدم هذا الدليل للانتقال من Shelter أو Island أو Insular أو أي مدير آخر. أدرج تطبيقات العمل التي تريد إعادة تثبيتها. استخدم ميزة التصدير أو المزامنة الخاصة بكل تطبيق قبل إزالة الملف القديم. تتطلب عمليات تسجيل الدخول وبيانات التطبيق الخاصة نسخة احتياطية أو مزامنة من ذلك التطبيق.</string>
+    <string name="migration_intro">انتقل من Shelter أو Island أو Insular أو أي مدير آخر. استخدم ميزة التصدير أو المزامنة الخاصة بكل تطبيق قبل إزالة ملفك القديم—لا يمكن نسخ عمليات تسجيل الدخول وبيانات التطبيقات الخاصة تلقائيًا.</string>
     <string name="migration_checklist">تطبيقات لإعادة التثبيت</string>
     <string name="migration_export_help">اختر الملفات من ملف العمل القديم إذا ظهرت في منتقي الملفات. وإلا فاستخدم مكوك الملفات أو إجراء المشاركة في المدير القديم لنسخها إلى الملف الشخصي أولًا. يحفظ Work Alcove نسخة ويتحقق منها في مساحة تخزين تطبيقه الشخصية. أبقِ Work Alcove مثبتًا حتى تستعيد ملفاتك.</string>
-    <string name="migration_backup">نسخ الملفات المحددة احتياطيًا</string>
+    <string name="migration_backup">تحديد ملفات للنسخ الاحتياطي</string>
     <string name="migration_copying">جارٍ نسخ الملفات والتحقق منها…</string>
     <string name="migration_verified">الملفات المتحقق منها: %1$d</string>
     <string name="migration_failed">تعذر التحقق من: %1$s</string>
     <string name="migration_no_files">لم يتم نسخ أي ملفات احتياطيًا بعد.</string>
     <string name="migration_saved_files">محفوظة على هذا الهاتف:\n%1$s</string>
-    <string name="migration_remove_help">احتفظ بالملف القديم إذا كان هناك تصدير مهم مفقودًا. تؤدي إزالته من إعدادات Android إلى حذف تطبيقاته المحلية وحساباته وملفاته نهائيًا.</string>
-    <string name="migration_settings">فتح إعدادات Android</string>
-    <string name="migration_restore_help">بعد إعداد ملف العمل في Work Alcove، أعد تثبيت التطبيقات الموجودة في قائمتك وسجّل الدخول. فعّل مكوك الملفات واستخدم «استعادة الملفات» لاختيار مجلد عمل. أعد ربط تقويم Google من نسخة العمل لتطبيق التقويم.</string>
+    <string name="migration_remove_help">احتفظ بالملف القديم إذا كان هناك تصدير مهم مفقودًا. تؤدي إزالته من إعدادات Android إلى حذف تطبيقاته المحلية وحساباته وملفاته نهائيًا. بعد الإزالة، عُد إلى هنا للمتابعة مع الخطوة 3.</string>
+    <string name="migration_settings">فتح الإعدادات لإزالة الملف</string>
+    <string name="migration_restore_help">بعد إعداد ملف عمل Work Alcove، أعد استنساخ تطبيقاتك المحفوظة أدناه واستعد أي ملفات تم نسخها احتياطيًا. أعد ربط تقويم Google من نسخة العمل للتقويم إذا لزم الأمر.</string>
     <string name="migration_restore">استعادة الملفات</string>
     <string name="migration_scan_apps">فحص تطبيقات ملف العمل الحالي</string>
     <string name="migration_scan_no_profile">لم يتم العثور على ملف عمل حالي على هذا الجهاز.</string>
     <string name="migration_scan_found">تم العثور على %1$d تطبيق(ات) في ملف العمل الحالي. ألغِ تجميد أي تطبيقات مجمّدة في مديرك القديم أولًا لتضمينها.</string>
-    <string name="migration_scan_empty">لم يتم العثور على تطبيقات مستخدم في ملف العمل الحالي.</string>
+    <string name="migration_scan_empty">لم يتم العثور على تطبيقات في ملف العمل الحالي.</string>
     <string name="migration_reclone_apps">إعادة استنساخ التطبيقات المفحوصة</string>
     <string name="migration_reclone_not_ready">أعدّ ملف العمل في Work Alcove أولًا قبل إعادة استنساخ التطبيقات.</string>
     <string name="migration_reclone_none_scanned">افحص تطبيقات ملف العمل القديم قبل إزالته لاستخدام إعادة الاستنساخ بنقرة واحدة.</string>
@@ -33,7 +33,11 @@
     <string name="migration_section_apps">التطبيقات</string>
     <string name="migration_section_files">الملفات</string>
     <string name="migration_step2_title">2. إزالة ملف العمل القديم</string>
-    <string name="migration_step3_title">3. الاستعادة إلى Work Alcove</string>
-    <string name="migration_scanned_hint">محفوظة في Work Alcove. سيتم إعادة استنساخ التطبيقات المحددة في الخطوة 3.</string>
+    <string name="migration_step3_title">3. إعداد ملف Work Alcove</string>
+    <string name="migration_scanned_hint">محفوظة في Work Alcove. سيتم إعادة استنساخ التطبيقات المحددة في الخطوة 4.</string>
     <string name="migration_scanned_system_label">تطبيقات النظام (قد لا تكون مضمّنة في ملف عمل جديد)</string>
+    <string name="migration_step4_title">4. الاستعادة إلى Work Alcove</string>
+    <string name="migration_setup_help">بعد إزالة ملف العمل القديم، قم بإعداد ملف عمل Work Alcove هنا قبل استعادة تطبيقاتك وملفاتك.</string>
+    <string name="migration_setup_profile">إعداد ملف Work Alcove</string>
+    <string name="migration_setup_profile_done">ملف عمل Work Alcove جاهز. تابع مع الخطوة 4 أدناه.</string>
 </resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrar un perfil de trabayu</string>
+    <string name="migration_use_personal">Abri Work Alcove nel perfil personal pa guardar ficheros ellí.</string>
+    <string name="migration_intro">Cambia dende Shelter, Island, Insular o otru xestor. Usa la esportación o sincronización propia de cada aplicación enantes de desaniciar el perfil vieyu: los anicios de sesión y los datos privaos de les aplicaciones nun puen copiase automáticamente.</string>
+    <string name="migration_step1_title">1. Guardar aplicaciones y ficheros</string>
+    <string name="migration_section_apps">Aplicaciones</string>
+    <string name="migration_section_files">Ficheros</string>
+    <string name="migration_step2_title">2. Desaniciar el perfil de trabayu vieyu</string>
+    <string name="migration_step3_title">3. Configurar el perfil de Work Alcove</string>
+    <string name="migration_scanned_hint">Guardáu en Work Alcove. Les aplicaciones marcaes van volver clonase nel Pasu 4.</string>
+    <string name="migration_scanned_system_label">Aplicaciones del sistema (pueden nun incluyise nun perfil de trabayu nuevu)</string>
+    <string name="migration_checklist">Aplicaciones pa reinstalar</string>
+    <string name="migration_export_help">Escueyi ficheros del perfil de trabayu vieyu si apaecen nel seleutor. Si non, usa la pasera de ficheros o l\'aición Compartir del xestor vieyu pa copialos primero al perfil personal. Work Alcove guarda y verifica una copia nel so almacenamientu d\'aplicación personal. Caltién instaláu Work Alcove hasta que restaures los ficheros.</string>
+    <string name="migration_backup">Escoyer ficheros pa copia de seguridá</string>
+    <string name="migration_copying">Copiando y verificando ficheros…</string>
+    <string name="migration_verified">Ficheros verificaos: %1$d</string>
+    <string name="migration_failed">Nun pudo verificase: %1$s</string>
+    <string name="migration_no_files">Entá nun se fixo copia de seguridá de nengún ficheru.</string>
+    <string name="migration_saved_files">Guardao nesti teléfonu:\n%1$s</string>
+    <string name="migration_remove_help">Caltién el perfil vieyu si falta dalguna esportación importante. Desanicialu nos Axustes d’Android borra pa siempre les sos aplicaciones locales, cuentes y ficheros. Cuando tea desaniciáu, volvi equí pa siguir col Pasu 3.</string>
+    <string name="migration_settings">Abrir Axustes pa desaniciar el perfil</string>
+    <string name="migration_restore_help">Dempués de configurar el perfil de trabayu de Work Alcove, volvi clonar abaxo les aplicaciones guardaes y restaura les copies de seguridá de ficheros. Vuelve coneutar Google Calendar dende la copia de trabayu de Calendar si fai falta.</string>
+    <string name="migration_restore">Restaurar ficheros</string>
+    <string name="migration_scan_apps">Escanear les aplicaciones del perfil de trabayu esistente</string>
+    <string name="migration_scan_no_profile">Nun s\'atopó nengún perfil de trabayu esistente nesti preséu.</string>
+    <string name="migration_scan_found">Atopáronse %1$d aplicaciones nel perfil de trabayu esistente. Activa primero les aplicaciones desactivaes nel xestor vieyu pa incluyiles.</string>
+    <string name="migration_scan_empty">Nun s\'atopó nenguna aplicación nel perfil de trabayu esistente.</string>
+    <string name="migration_reclone_apps">Volver clonar les aplicaciones escaneaes</string>
+    <string name="migration_reclone_not_ready">Configura primero\'l perfil de trabayu de Work Alcove enantes de volver clonar aplicaciones.</string>
+    <string name="migration_reclone_none_scanned">Escanea les aplicaciones del perfil de trabayu vieyu enantes de desanicialu pa usar la reclonación nun toque.</string>
+    <string name="migration_reclone_dialog_title">Volver clonar aplicaciones migraes</string>
+    <string name="migration_reclone_plan_cloneable">Llistes pa clonar dende Personal: %1$d</string>
+    <string name="migration_reclone_plan_already">Yá en Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Instalar manualmente dende la tienda o APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Clonar %1$d aplicaciones</string>
+    <string name="migration_reclone_done">Clonáronse %1$d de %2$d aplicaciones en Work Alcove.</string>
+    <string name="migration_done">Fecho</string>
+    <string name="migration_step4_title">4. Restaurar en Work Alcove</string>
+    <string name="migration_setup_help">Dempués de quitar el perfil de trabayu vieyu, configura equí el perfil de trabayu de Work Alcove enantes de restaurar les tos aplicaciones y ficheros.</string>
+    <string name="migration_setup_profile">Configurar el perfil de Work Alcove</string>
+    <string name="migration_setup_profile_done">El perfil de trabayu de Work Alcove ta llistu. Sigui col Pasu 4 embaxo.</string>
+</resources>

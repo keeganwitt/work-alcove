@@ -2,23 +2,23 @@
 <resources>
     <string name="migration_title">Arbeitsprofil migrieren</string>
     <string name="migration_use_personal">Öffnen Sie Work Alcove in Ihrem persönlichen Profil, um Dateien dort zu speichern.</string>
-    <string name="migration_intro">Nutzen Sie diese Anleitung, um von Shelter, Island, Insular oder einem anderen Verwalter zu wechseln. Listen Sie die Arbeits-Apps auf, die Sie neu installieren möchten. Nutzen Sie vor dem Entfernen des alten Profils die eigene Export- oder Synchronisierungsfunktion jeder App. Anmeldungen und private App-Daten erfordern eine Sicherung oder Synchronisierung aus der jeweiligen App.</string>
+    <string name="migration_intro">Wechseln Sie von Shelter, Island, Insular oder einem anderen Verwalter. Nutzen Sie vor dem Entfernen Ihres alten Profils die eigene Export- oder Synchronisierungsfunktion jeder App – Anmeldungen und private App-Daten können nicht automatisch kopiert werden.</string>
     <string name="migration_checklist">Neu zu installierende Apps</string>
     <string name="migration_export_help">Wählen Sie Dateien aus Ihrem alten Arbeitsprofil aus, falls sie in der Auswahl erscheinen. Nutzen Sie andernfalls die Datei-Shuttle- oder Teilen-Aktion Ihres alten Verwalters, um sie zuerst in das persönliche Profil zu kopieren. Work Alcove speichert und überprüft eine Kopie in seinem persönlichen App-Speicher. Lassen Sie Work Alcove installiert, bis Sie Ihre Dateien wiederhergestellt haben.</string>
-    <string name="migration_backup">Ausgewählte Dateien sichern</string>
+    <string name="migration_backup">Dateien zum Sichern auswählen</string>
     <string name="migration_copying">Dateien werden kopiert und überprüft…</string>
     <string name="migration_verified">Überprüfte Dateien: %1$d</string>
     <string name="migration_failed">Konnte nicht überprüft werden: %1$s</string>
     <string name="migration_no_files">Noch keine Dateien gesichert.</string>
     <string name="migration_saved_files">Auf diesem Telefon gespeichert:\n%1$s</string>
-    <string name="migration_remove_help">Behalten Sie das alte Profil, falls ein wichtiger Export fehlt. Das Entfernen in den Android-Einstellungen löscht dessen lokale Apps, Konten und Dateien dauerhaft.</string>
-    <string name="migration_settings">Android-Einstellungen öffnen</string>
-    <string name="migration_restore_help">Installieren Sie nach dem Einrichten des Arbeitsprofils von Work Alcove die Apps auf Ihrer Checkliste neu und melden Sie sich an. Aktivieren Sie Datei-Shuttle und verwenden Sie \"Dateien wiederherstellen\", um einen Arbeitsordner auszuwählen. Verbinden Sie Google Kalender über die Arbeitskopie von Kalender erneut.</string>
+    <string name="migration_remove_help">Behalten Sie das alte Profil, falls ein wichtiger Export fehlt. Das Entfernen in den Android-Einstellungen löscht dessen lokale Apps, Konten und Dateien dauerhaft. Kehren Sie nach dem Entfernen hierher zurück, um mit Schritt 3 fortzufahren.</string>
+    <string name="migration_settings">Einstellungen zum Entfernen des Profils öffnen</string>
+    <string name="migration_restore_help">Klonen Sie nach dem Einrichten des Arbeitsprofils von Work Alcove unten Ihre gespeicherten Apps erneut und stellen Sie gesicherte Dateien wieder her. Verbinden Sie Google Kalender bei Bedarf über die Arbeitskopie von Kalender erneut.</string>
     <string name="migration_restore">Dateien wiederherstellen</string>
     <string name="migration_scan_apps">Vorhandene Arbeitsprofil-Apps scannen</string>
     <string name="migration_scan_no_profile">Kein vorhandenes Arbeitsprofil auf diesem Gerät gefunden.</string>
     <string name="migration_scan_found">%1$d App(s) im vorhandenen Arbeitsprofil gefunden. Tauen Sie eingefrorene Apps zuerst in Ihrem alten Verwalter auf, um sie einzubeziehen.</string>
-    <string name="migration_scan_empty">Keine Benutzer-Apps im vorhandenen Arbeitsprofil gefunden.</string>
+    <string name="migration_scan_empty">Keine Apps im vorhandenen Arbeitsprofil gefunden.</string>
     <string name="migration_reclone_apps">Gescannte Apps erneut klonen</string>
     <string name="migration_reclone_not_ready">Richten Sie zuerst das Arbeitsprofil von Work Alcove ein, bevor Sie Apps erneut klonen.</string>
     <string name="migration_reclone_none_scanned">Scannen Sie die Apps Ihres alten Arbeitsprofils, bevor Sie es entfernen, um das Ein-Tipp-Neuklonen zu nutzen.</string>
@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Apps</string>
     <string name="migration_section_files">Dateien</string>
     <string name="migration_step2_title">2. Altes Arbeitsprofil entfernen</string>
-    <string name="migration_step3_title">3. In Work Alcove wiederherstellen</string>
-    <string name="migration_scanned_hint">In Work Alcove gespeichert. Ausgewählte Apps werden in Schritt 3 erneut geklont.</string>
+    <string name="migration_step3_title">3. Work Alcove-Profil einrichten</string>
+    <string name="migration_scanned_hint">In Work Alcove gespeichert. Ausgewählte Apps werden in Schritt 4 erneut geklont.</string>
     <string name="migration_scanned_system_label">System-Apps (im neuen Arbeitsprofil möglicherweise nicht enthalten)</string>
+    <string name="migration_step4_title">4. In Work Alcove wiederherstellen</string>
+    <string name="migration_setup_help">Richten Sie nach dem Entfernen des alten Arbeitsprofils hier das Arbeitsprofil von Work Alcove ein, bevor Sie Ihre Apps und Dateien wiederherstellen.</string>
+    <string name="migration_setup_profile">Work Alcove-Profil einrichten</string>
+    <string name="migration_setup_profile_done">Das Arbeitsprofil von Work Alcove ist bereit. Fahren Sie unten mit Schritt 4 fort.</string>
 </resources>

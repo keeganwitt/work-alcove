@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">వర్క్ ప్రొఫైల్‌ను మైగ్రేట్ చేయండి</string>
+    <string name="migration_use_personal">ఫైల్‌లను అక్కడ సేవ్ చేయడానికి మీ వ్యక్తిగత ప్రొఫైల్‌లో Work Alcove తెరవండి.</string>
+    <string name="migration_intro">Shelter, Island, Insular లేదా మరొక మేనేజర్ నుండి మారండి. మీ పాత ప్రొఫైల్‌ను తీసివేసే ముందు ప్రతి యాప్ యొక్క స్వంత ఎగుమతి లేదా సింక్ ఉపయోగించండి—సైన్-ఇన్‌లు మరియు ప్రైవేట్ యాప్ డేటా స్వయంచాలకంగా కాపీ చేయబడవు.</string>
+    <string name="migration_step1_title">1. యాప్‌లు మరియు ఫైల్‌లను సేవ్ చేయండి</string>
+    <string name="migration_section_apps">యాప్‌లు</string>
+    <string name="migration_section_files">ఫైల్‌లు</string>
+    <string name="migration_step2_title">2. పాత వర్క్ ప్రొఫైల్‌ను తీసివేయండి</string>
+    <string name="migration_step3_title">3. Work Alcove ప్రొఫైల్‌ను సెటప్ చేయండి</string>
+    <string name="migration_scanned_hint">Work Alcove లో సేవ్ చేయబడింది. ఎంచుకున్న యాప్‌లు దశ 4 లో మళ్లీ క్లోన్ చేయబడతాయి.</string>
+    <string name="migration_scanned_system_label">సిస్టమ్ యాప్‌లు (కొత్త వర్క్ ప్రొఫైల్‌లో చేర్చబడకపోవచ్చు)</string>
+    <string name="migration_checklist">మళ్లీ ఇన్‌స్టాల్ చేయాల్సిన యాప్‌లు</string>
+    <string name="migration_export_help">పికర్‌లో కనిపిస్తే మీ పాత వర్క్ ప్రొఫైల్ నుండి ఫైల్‌లను ఎంచుకోండి. లేకపోతే, ముందుగా వాటిని వ్యక్తిగత ప్రొఫైల్‌కు కాపీ చేయడానికి మీ పాత మేనేజర్ యొక్క ఫైల్ షట్ల్ లేదా షేర్ చర్యను ఉపయోగించండి. Work Alcove దాని వ్యక్తిగత యాప్ స్టోరేజ్‌లో కాపీని సేవ్ చేసి ధృవీకరిస్తుంది. మీ ఫైల్‌లను పునరుద్ధరించే వరకు Work Alcove ఇన్‌స్టాల్ చేసి ఉంచండి.</string>
+    <string name="migration_backup">బ్యాకప్ చేయడానికి ఫైల్‌లను ఎంచుకోండి</string>
+    <string name="migration_copying">ఫైల్‌లను కాపీ చేసి ధృవీకరిస్తోంది…</string>
+    <string name="migration_verified">ధృవీకరించిన ఫైల్‌లు: %1$d</string>
+    <string name="migration_failed">ధృవీకరించలేకపోయాము: %1$s</string>
+    <string name="migration_no_files">ఇంకా ఫైల్‌లు ఏవీ బ్యాకప్ చేయబడలేదు.</string>
+    <string name="migration_saved_files">ఈ ఫోన్‌లో సేవ్ చేయబడినవి:\n%1$s</string>
+    <string name="migration_remove_help">ముఖ్యమైన ఎగుమతి మిస్ అయితే పాత ప్రొఫైల్‌ను ఉంచండి. Android సెట్టింగ్స్‌లో దాన్ని తీసివేయడం వల్ల దాని లోకల్ యాప్‌లు, ఖాతాలు మరియు ఫైల్‌లు శాశ్వతంగా తొలగించబడతాయి. తీసివేసిన తర్వాత, దశ 3 తో కొనసాగడానికి ఇక్కడికి తిరిగి రండి.</string>
+    <string name="migration_settings">ప్రొఫైల్ తీసివేయడానికి సెట్టింగ్స్ తెరవండి</string>
+    <string name="migration_restore_help">Work Alcove వర్క్ ప్రొఫైల్‌ను సెటప్ చేసిన తర్వాత, క్రింద మీ సేవ్ చేసిన యాప్‌లను మళ్లీ క్లోన్ చేయండి మరియు బ్యాకప్ చేసిన ఫైల్‌లను పునరుద్ధరించండి. అవసరమైతే Calendar వర్క్ కాపీ నుండి Google Calendar ను మళ్లీ కనెక్ట్ చేయండి.</string>
+    <string name="migration_restore">ఫైల్‌లను పునరుద్ధరించండి</string>
+    <string name="migration_scan_apps">ఇప్పటికే ఉన్న వర్క్ ప్రొఫైల్ యాప్‌లను స్కాన్ చేయండి</string>
+    <string name="migration_scan_no_profile">ఈ పరికరంలో ఇప్పటికే ఉన్న వర్క్ ప్రొఫైల్ కనుగొనబడలేదు.</string>
+    <string name="migration_scan_found">ఇప్పటికే ఉన్న వర్క్ ప్రొఫైల్‌లో %1$d యాప్(లు) కనుగొనబడ్డాయి. వాటిని చేర్చడానికి ముందుగా మీ పాత మేనేజర్‌లో ఫ్రీజ్ చేసిన యాప్‌లను అన్‌ఫ్రీజ్ చేయండి.</string>
+    <string name="migration_scan_empty">ఇప్పటికే ఉన్న వర్క్ ప్రొఫైల్‌లో యాప్‌లు ఏవీ కనుగొనబడలేదు.</string>
+    <string name="migration_reclone_apps">స్కాన్ చేసిన యాప్‌లను మళ్లీ క్లోన్ చేయండి</string>
+    <string name="migration_reclone_not_ready">యాప్‌లను మళ్లీ క్లోన్ చేసే ముందు Work Alcove వర్క్ ప్రొఫైల్‌ను సెటప్ చేయండి.</string>
+    <string name="migration_reclone_none_scanned">వన్-ట్యాప్ రీ-క్లోన్ ఉపయోగించడానికి పాత వర్క్ ప్రొఫైల్‌ను తీసివేసే ముందు దాని యాప్‌లను స్కాన్ చేయండి.</string>
+    <string name="migration_reclone_dialog_title">మైగ్రేట్ చేసిన యాప్‌లను మళ్లీ క్లోన్ చేయండి</string>
+    <string name="migration_reclone_plan_cloneable">వ్యక్తిగతం నుండి క్లోన్ చేయడానికి సిద్ధంగా ఉన్నవి: %1$d</string>
+    <string name="migration_reclone_plan_already">ఇప్పటికే Work Alcove లో ఉన్నవి: %1$d</string>
+    <string name="migration_reclone_plan_manual">స్టోర్ లేదా APK నుండి మాన్యువల్‌గా ఇన్‌స్టాల్ చేయండి (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d యాప్(ల)ను క్లోన్ చేయండి</string>
+    <string name="migration_reclone_done">%2$d లో %1$d యాప్(లు) Work Alcove లోకి క్లోన్ చేయబడ్డాయి.</string>
+    <string name="migration_done">పూర్తయింది</string>
+    <string name="migration_step4_title">4. Work Alcove లోకి పునరుద్ధరించండి</string>
+    <string name="migration_setup_help">పాత వర్క్ ప్రొఫైల్‌ను తీసివేసిన తర్వాత, మీ యాప్‌లు మరియు ఫైల్‌లను పునరుద్ధరించడానికి ముందు ఇక్కడ Work Alcove వర్క్ ప్రొఫైల్‌ను సెటప్ చేయండి.</string>
+    <string name="migration_setup_profile">Work Alcove ప్రొఫైల్‌ను సెటప్ చేయండి</string>
+    <string name="migration_setup_profile_done">Work Alcove వర్క్ ప్రొఫైల్ సిద్ధంగా ఉంది. క్రింద ఉన్న దశ 4 తో కొనసాగండి.</string>
+</resources>
