@@ -53,6 +53,13 @@ class WelcomeModeActivity : AppCompatActivity() {
         }
     }
 
+    override fun onResume() {
+        super.onResume()
+        if (!isFinishing && Utility.isWorkProfileAvailable(this)) {
+            openManager()
+        }
+    }
+
     private fun openManager() {
         startActivity(Intent(this, MainActivity::class.java))
         finish()
