@@ -381,16 +381,17 @@ class SetupWizardActivity : AppCompatActivity() {
             mNextButton!!.setVisibility(if (nextVisible) View.VISIBLE else View.GONE)
         }
 
+        protected fun openMigration() {
+            startActivity(Intent(requireContext(), MigrationActivity::class.java))
+            // SetupWizardActivity is singleTask; leaving it underneath MigrationActivity
+            // would clear MigrationActivity when setup is launched from Step 2.
+            mActivity?.finishWithResult(false)
+        }
+
         protected fun showMigration(view: View) {
             val migration = view.findViewById<MaterialButton>(R.id.setup_wizard_migration)
             migration.setVisibility(View.VISIBLE)
-            migration.setOnClickListener(
-                View.OnClickListener { button: View? ->
-                    startActivity(
-                        Intent(requireContext(), MigrationActivity::class.java),
-                    )
-                },
-            )
+            migration.setOnClickListener { openMigration() }
         }
     }
 
@@ -446,7 +447,7 @@ class SetupWizardActivity : AppCompatActivity() {
         }
 
         override fun onNavigateNext() {
-            startActivity(Intent(requireContext(), MigrationActivity::class.java))
+            openMigration()
         }
     }
 

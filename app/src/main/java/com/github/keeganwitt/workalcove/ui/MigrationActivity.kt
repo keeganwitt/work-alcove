@@ -47,8 +47,17 @@ class MigrationActivity : AppCompatActivity() {
     private lateinit var model: MigrationViewModel
     private lateinit var scannedHint: TextView
     private lateinit var scannedList: LinearLayout
+    private lateinit var setupProfileButton: MaterialButton
     private lateinit var recloneButton: MaterialButton
     private var mServiceWork: IWorkProfileService? = null
+
+    private val setUpProfile =
+        registerForActivityResult(SetupWizardActivity.SetupWizardContract()) { completed ->
+            updateSetupProfileButtonState()
+            if (completed || Utility.isWorkProfileAvailable(this)) {
+                showFeedback(getString(R.string.migration_setup_profile_done))
+            }
+        }
 
     private val selectFiles =
         registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { files ->
@@ -92,6 +101,7 @@ class MigrationActivity : AppCompatActivity() {
 
         val scanApps = findViewById<MaterialButton>(R.id.migration_scan_apps)
         val backup = findViewById<MaterialButton>(R.id.migration_backup)
+        setupProfileButton = findViewById(R.id.migration_setup_profile)
         recloneButton = findViewById(R.id.migration_reclone)
         val restore = findViewById<MaterialButton>(R.id.migration_restore)
         val settings = findViewById<MaterialButton>(R.id.migration_settings)
@@ -99,18 +109,26 @@ class MigrationActivity : AppCompatActivity() {
 
         scanApps.setOnClickListener { scanExistingWorkProfileApps() }
         backup.setOnClickListener { selectFiles.launch(arrayOf("*/*")) }
+        setupProfileButton.setOnClickListener { setUpProfile.launch(null) }
         recloneButton.setOnClickListener { startRecloneFlow() }
         restore.setOnClickListener { selectDestination.launch(null) }
         settings.setOnClickListener { Utility.openWorkProfileSettings(this) }
-        findViewById<MaterialButton>(R.id.migration_done).setOnClickListener { finish() }
+        findViewById<MaterialButton>(R.id.migration_done).setOnClickListener {
+            if (isTaskRoot && Utility.isWorkProfileAvailable(this)) {
+                startActivity(Intent(this, MainActivity::class.java))
+            }
+            finish()
+        }
 
         renderScannedApps()
+        updateSetupProfileButtonState()
 
         model.state.observe(this) { state ->
             scanApps.isEnabled = !state.busy
             backup.isEnabled = !state.busy
             restore.isEnabled = !state.busy && state.backups.isNotEmpty()
             settings.isEnabled = !state.busy
+            updateSetupProfileButtonState()
             status.text =
                 buildList {
                     if (state.busy) add(getString(R.string.migration_copying))
@@ -130,6 +148,11 @@ class MigrationActivity : AppCompatActivity() {
                     )
                 }.joinToString("\n\n")
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        updateSetupProfileButtonState()
     }
 
     override fun onDestroy() {
@@ -244,6 +267,12 @@ class MigrationActivity : AppCompatActivity() {
     private fun loadSelectedScannedApps(): List<ScannedWorkApp> {
         val excluded = loadExcludedPackages()
         return loadScannedApps().filterNot { it.packageName in excluded }
+    }
+
+    private fun updateSetupProfileButtonState() {
+        val busy = model.state.value?.busy == true
+        setupProfileButton.isEnabled =
+            !busy && !Utility.hasOtherWorkProfile(this) && !Utility.isWorkProfileAvailable(this)
     }
 
     private fun updateRecloneButtonState() {

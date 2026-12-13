@@ -21,6 +21,8 @@
     <string name="migration_saved_files">Saved on this phone:\n%1$s</string>
     <string name="migration_remove_help">Keep the old profile if an important export is missing. Removing it in Android Settings permanently deletes its local apps, accounts, and files. Once removed, return to Work Alcove to set up your new work profile.</string>
     <string name="migration_settings">Open Settings to remove profile</string>
+    <string name="migration_setup_profile">Set up Work Alcove profile</string>
+    <string name="migration_setup_profile_done">Work Alcove work profile is ready. Continue with Step 3 below.</string>
     <string name="migration_restore_help">After setting up Work Alcove’s work profile, re-clone your saved apps below and restore any backed-up files. Reconnect Google Calendar from the work copy of Calendar if needed.</string>
     <string name="migration_restore">Restore files</string>
     <string name="migration_scan_apps">Scan existing work profile apps</string>
