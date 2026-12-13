@@ -1,0 +1,5 @@
+Initial Work Alcove release.
+
+- Standalone Android work-profile manager with setup wizard and migration guide.
+- Clone compatible apps, install APKs, freeze/unfreeze apps, and auto-freeze on screen lock.
+- Cross-profile File Shuttle, connected app requests, work widgets, and managed app restrictions.

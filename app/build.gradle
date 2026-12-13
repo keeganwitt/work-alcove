@@ -14,7 +14,7 @@ android {
         applicationId = "com.github.keeganwitt.workalcove"
         minSdk = 28
         targetSdk = 37
-        versionCode = 10
+        versionCode = 1
         versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -54,15 +54,20 @@ android {
         aidl = true
         buildConfig = true
     }
+    // Omit Google's encrypted dependency signing block for F-Droid reproducible builds.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
     namespace = 'com.github.keeganwitt.workalcove'
 }
 
-// Never produce a release APK that Android will sign with a temporary debug key or leave
-// unsigned. Debug builds remain available without the private release credentials.
+// Allow unsigned release builds by default for F-Droid's source-build pipeline;
+// pass -PrequireReleaseSigning=true when cutting a signed release.
 tasks.configureEach { task ->
     if (task.name == 'packageRelease' || task.name == 'bundleRelease') {
         task.doFirst {
-            if (releaseKeystoreProperties.isEmpty()) {
+            if (project.findProperty('requireReleaseSigning') == 'true' && releaseKeystoreProperties.isEmpty()) {
                 throw new GradleException('Release signing is required. Configure release/keystore.properties; see docs/RELEASING.md.')
             }
         }

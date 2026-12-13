@@ -1,9 +1,0 @@
-Work Alcove uses Android’s work profile to keep a separate copy of the apps you use for work.
-
-- Clone compatible apps or install an APK in the work profile.
-- Copy files between personal and work storage with File Shuttle.
-- Freeze work apps when you’re done and unfreeze them to launch.
-- Choose which apps can request cross-profile connections or supply work widgets.
-- Back up selected files and restore them when migrating from another work-profile manager.
-
-Requires Android 9 or later and a device that supports managed profiles.
