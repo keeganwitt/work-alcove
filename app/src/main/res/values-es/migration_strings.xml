@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Eliminar el perfil de trabajo anterior</string>
     <string name="migration_step3_title">3. Restaurar en Work Alcove</string>
     <string name="migration_scanned_hint">Guardado en Work Alcove. Las aplicaciones marcadas se volverán a clonar en el paso 3.</string>
-    <string name="migration_scanned_system_label">Aplicaciones preinstaladas (opcional)</string>
+    <string name="migration_scanned_system_label">Aplicaciones del sistema (pueden no incluirse en un nuevo perfil de trabajo)</string>
 </resources>

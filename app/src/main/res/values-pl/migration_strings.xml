@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Usuń stary profil służbowy</string>
     <string name="migration_step3_title">3. Przywróć do Work Alcove</string>
     <string name="migration_scanned_hint">Zapisano w Work Alcove. Zaznaczone aplikacje zostaną ponownie sklonowane w kroku 3.</string>
-    <string name="migration_scanned_system_label">Aplikacje preinstalowane (opcjonalnie)</string>
+    <string name="migration_scanned_system_label">Aplikacje systemowe (mogą nie być uwzględnione w nowym profilu służbowym)</string>
 </resources>

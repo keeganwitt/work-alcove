@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. পুরানো ওয়ার্ক প্রোফাইল সরান</string>
     <string name="migration_step3_title">3. Work Alcove-এ পুনরুদ্ধার করুন</string>
     <string name="migration_scanned_hint">Work Alcove-এ সংরক্ষিত। নির্বাচিত অ্যাপগুলো ধাপ 3-এ আবার ক্লোন করা হবে।</string>
-    <string name="migration_scanned_system_label">প্রি-ইনস্টল করা অ্যাপ (ঐচ্ছিক)</string>
+    <string name="migration_scanned_system_label">সিস্টেম অ্যাপ (নতুন ওয়ার্ক প্রোফাইলে নাও থাকতে পারে)</string>
 </resources>

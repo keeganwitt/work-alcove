@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Odebrat starý pracovní profil</string>
     <string name="migration_step3_title">3. Obnovit do Work Alcove</string>
     <string name="migration_scanned_hint">Uloženo ve Work Alcove. Zaškrtnuté aplikace budou znovu naklonovány v kroku 3.</string>
-    <string name="migration_scanned_system_label">Předinstalované aplikace (volitelné)</string>
+    <string name="migration_scanned_system_label">Systémové aplikace (nemusí být součástí nového pracovního profilu)</string>
 </resources>
