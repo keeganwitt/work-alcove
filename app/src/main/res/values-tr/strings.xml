@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları aktifleştirmesine ve çalıştırmasına izin verir.</string>
     <string name="perm_api_suspend_label">İş uygulamalarını askıya al ve askıdan çıkar</string>
     <string name="perm_api_suspend_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları duraklatmasına veya sürdürmesine izin verir.</string>
+    <string name="setup_wizard_existing_profile">Mevcut iş profili bulundu</string>
+    <string name="setup_wizard_existing_profile_text">Bu cihazda başka bir uygulama tarafından yönetilen bir iş profili zaten var. Android aynı anda yalnızca bir iş profiline izin verir.\n\nÖnce iş uygulamalarınızı taramak ve dosyaları yedeklemek için Geçiş yardımcısını kullanın, ardından mevcut iş profilini kaldırmak için Android Ayarları’nı açın. Kaldırıldıktan sonra kuruluma devam etmek için buraya dönün.</string>
+    <string name="setup_wizard_open_settings">Ayarları Aç</string>
+    <string name="settings_connected_apps">Bağlı iş ve kişisel uygulamalar</string>
+    <string name="settings_connected_apps_none">İzin verilen yok (ör. Takvim’in kişisel takvimleri göstermesine izin verin)</string>
+    <string name="settings_connected_apps_empty">İş profilinde kullanılabilir uygulama yok.</string>
+    <string name="settings_cross_profile_widgets">Profiller arası widget’lar</string>
+    <string name="settings_cross_profile_widgets_none">İzin verilen yok (iş uygulaması widget’larını ana ekranınızda gösterin)</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Sistem varsayılanı</string>
+    <string name="settings_theme_mode_light">Açık</string>
+    <string name="settings_theme_mode_dark">Koyu</string>
 </resources>

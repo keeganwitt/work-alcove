@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">克隆 %1$d 个应用</string>
     <string name="migration_reclone_done">已将 %1$d / %2$d 个应用克隆到 Work Alcove。</string>
     <string name="migration_done">完成</string>
+    <string name="migration_step1_title">1. 保存应用和文件</string>
+    <string name="migration_section_apps">应用</string>
+    <string name="migration_section_files">文件</string>
+    <string name="migration_step2_title">2. 移除旧的工作资料</string>
+    <string name="migration_step3_title">3. 恢复到 Work Alcove</string>
+    <string name="migration_scanned_hint">已保存在 Work Alcove 中。选中的应用将在第 3 步重新克隆。</string>
+    <string name="migration_scanned_system_label">预装应用（可选）</string>
 </resources>

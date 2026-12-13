@@ -301,4 +301,17 @@
     <string name="perm_api_launch_desc">A as dhe\'n appen ma disrewi ha dalleth appys a-ji dhe\'th profil Work Alcove.</string>
     <string name="perm_api_suspend_label">Astel ha disastel appys ober</string>
     <string name="perm_api_suspend_desc">A as dhe\'n appen ma powes po dalleth arta appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Profil ober yw kavys seulabrys</string>
+    <string name="setup_wizard_existing_profile_text">An devis ma a’n jeves seulabrys profil ober menystrys gans app aral. Android a alow saw unn profil ober yn unn prys.\n\nDevnydhya an gwereser tremena kyns rag skannya dha appow ober ha gwitha restrennow, ena ygeri Settyansow Android rag remuvya an profil ober yw kavys. Devedh omma arta pan vo remuvys rag pesya an settyans.</string>
+    <string name="setup_wizard_open_settings">Ygeri Settyansow</string>
+    <string name="settings_connected_apps">Appow ober &amp; personel junys</string>
+    <string name="settings_connected_apps_none">Nagonan alowys (r.e. alowa Kalendyer dhe dhiskwedhes kalendyerow personel)</string>
+    <string name="settings_connected_apps_empty">Nyns eus app vyth kavadow y’n profil ober.</string>
+    <string name="settings_cross_profile_widgets">Widjettow a-dreus profilow</string>
+    <string name="settings_cross_profile_widgets_none">Nagonan alowys (diskwedhes widjettow appow ober war dha skrin tre)</string>
+    <string name="settings_appearance">Semlant</string>
+    <string name="settings_theme_mode">Thema</string>
+    <string name="settings_theme_mode_system">Defowt an system</string>
+    <string name="settings_theme_mode_light">Golow</string>
+    <string name="settings_theme_mode_dark">Tewl</string>
 </resources>

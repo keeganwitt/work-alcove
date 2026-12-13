@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">อนุญาตให้แอปนี้เลิกแช่แข็งและเปิดแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
     <string name="perm_api_suspend_label">พักการทำงานและยกเลิกการพักการทำงานของแอปงาน</string>
     <string name="perm_api_suspend_desc">อนุญาตให้แอปนี้หยุดชั่วคราวหรือใช้งานต่อแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="setup_wizard_existing_profile">พบโปรไฟล์งานที่มีอยู่แล้ว</string>
+    <string name="setup_wizard_existing_profile_text">อุปกรณ์นี้มีโปรไฟล์งานที่จัดการโดยแอปอื่นอยู่แล้ว Android อนุญาตให้มีโปรไฟล์งานได้ครั้งละหนึ่งโปรไฟล์เท่านั้น\n\nใช้ผู้ช่วยการย้ายข้อมูลเพื่อสแกนแอปงานและสำรองไฟล์ก่อน จากนั้นเปิดการตั้งค่า Android เพื่อลบโปรไฟล์งานเดิม แล้วกลับมาที่นี่หลังจากลบเสร็จเพื่อดำเนินการตั้งค่าต่อ</string>
+    <string name="setup_wizard_open_settings">เปิดการตั้งค่า</string>
+    <string name="settings_connected_apps">แอปงานและแอปส่วนตัวที่เชื่อมต่อ</string>
+    <string name="settings_connected_apps_none">ไม่มีที่อนุญาต (เช่น อนุญาตให้ปฏิทินแสดงปฏิทินส่วนตัว)</string>
+    <string name="settings_connected_apps_empty">ไม่มีแอปที่ใช้ได้ในโปรไฟล์งาน</string>
+    <string name="settings_cross_profile_widgets">วิดเจ็ตข้ามโปรไฟล์</string>
+    <string name="settings_cross_profile_widgets_none">ไม่มีที่อนุญาต (แสดงวิดเจ็ตแอปงานบนหน้าจอหลักของคุณ)</string>
+    <string name="settings_appearance">รูปลักษณ์</string>
+    <string name="settings_theme_mode">ธีม</string>
+    <string name="settings_theme_mode_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="settings_theme_mode_light">สว่าง</string>
+    <string name="settings_theme_mode_dark">มืด</string>
 </resources>

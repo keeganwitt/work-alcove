@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Cho phép ứng dụng này hủy đóng băng và chạy các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
     <string name="perm_api_suspend_label">Tạm dừng và bỏ tạm dừng ứng dụng công việc</string>
     <string name="perm_api_suspend_desc">Cho phép ứng dụng này tạm dừng hoặc tiếp tục các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="setup_wizard_existing_profile">Đã tìm thấy hồ sơ công việc hiện có</string>
+    <string name="setup_wizard_existing_profile_text">Thiết bị này đã có hồ sơ công việc do một ứng dụng khác quản lý. Android chỉ cho phép một hồ sơ công việc tại một thời điểm.\n\nHãy dùng Trợ lý di chuyển để quét các ứng dụng công việc và sao lưu tệp trước, sau đó mở Cài đặt Android để xóa hồ sơ công việc hiện có. Quay lại đây sau khi xóa xong để tiếp tục thiết lập.</string>
+    <string name="setup_wizard_open_settings">Mở Cài đặt</string>
+    <string name="settings_connected_apps">Ứng dụng công việc &amp; cá nhân được kết nối</string>
+    <string name="settings_connected_apps_none">Chưa cho phép ứng dụng nào (ví dụ: cho phép Lịch hiển thị lịch cá nhân)</string>
+    <string name="settings_connected_apps_empty">Không có ứng dụng nào khả dụng trong hồ sơ công việc.</string>
+    <string name="settings_cross_profile_widgets">Tiện ích liên hồ sơ</string>
+    <string name="settings_cross_profile_widgets_none">Chưa cho phép tiện ích nào (hiển thị tiện ích ứng dụng công việc trên màn hình chính)</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme_mode">Chủ đề</string>
+    <string name="settings_theme_mode_system">Mặc định hệ thống</string>
+    <string name="settings_theme_mode_light">Sáng</string>
+    <string name="settings_theme_mode_dark">Tối</string>
 </resources>

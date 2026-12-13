@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">Gandakan %1$d aplikasi</string>
     <string name="migration_reclone_done">Menggandakan %1$d dari %2$d aplikasi ke Work Alcove.</string>
     <string name="migration_done">Selesai</string>
+    <string name="migration_step1_title">1. Simpan aplikasi dan file</string>
+    <string name="migration_section_apps">Aplikasi</string>
+    <string name="migration_section_files">File</string>
+    <string name="migration_step2_title">2. Hapus profil kerja lama</string>
+    <string name="migration_step3_title">3. Pulihkan ke Work Alcove</string>
+    <string name="migration_scanned_hint">Disimpan di Work Alcove. Aplikasi yang dicentang akan dikloning ulang di Langkah 3.</string>
+    <string name="migration_scanned_system_label">Aplikasi bawaan (opsional)</string>
 </resources>

@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">I-clone ang %1$d (na) app</string>
     <string name="migration_reclone_done">Na-clone ang %1$d sa %2$d (na) app sa Work Alcove.</string>
     <string name="migration_done">Tapos na</string>
+    <string name="migration_step1_title">1. I-save ang mga app at file</string>
+    <string name="migration_section_apps">Mga App</string>
+    <string name="migration_section_files">Mga File</string>
+    <string name="migration_step2_title">2. Alisin ang lumang work profile</string>
+    <string name="migration_step3_title">3. I-restore sa Work Alcove</string>
+    <string name="migration_scanned_hint">Naka-save sa Work Alcove. Muling iko-clone sa Hakbang 3 ang mga naka-check na app.</string>
+    <string name="migration_scanned_system_label">Mga pre-installed na app (opsyonal)</string>
 </resources>

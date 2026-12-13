@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">اس ایپ کو آپ کی Work Alcove پروفائل کے اندر ایپس کو ان فریز اور لانچ کرنے کی اجازت دیتا ہے۔</string>
     <string name="perm_api_suspend_label">ورک ایپس کو معطل اور بحال کریں</string>
     <string name="perm_api_suspend_desc">اس ایپ کو آپ کی Work Alcove پروفائل کے اندر ایپس کو عارضی طور پر روکنے یا دوبارہ شروع کرنے کی اجازت دیتا ہے۔</string>
+    <string name="setup_wizard_existing_profile">موجودہ ورک پروفائل مل گئی</string>
+    <string name="setup_wizard_existing_profile_text">اس آلے پر پہلے سے ہی کسی اور ایپ کے زیرِ انتظام ورک پروفائل موجود ہے۔ Android ایک وقت میں صرف ایک ورک پروفائل کی اجازت دیتا ہے۔\n\nپہلے اپنی ورک ایپس اسکین کرنے اور فائلوں کا بیک اپ لینے کے لیے مائیگریشن اسسٹنٹ استعمال کریں، پھر موجودہ ورک پروفائل ہٹانے کے لیے Android سیٹنگز کھولیں۔ ہٹانے کے بعد سیٹ اپ جاری رکھنے کے لیے یہاں واپس آئیں۔</string>
+    <string name="setup_wizard_open_settings">سیٹنگز کھولیں</string>
+    <string name="settings_connected_apps">منسلک ورک اور ذاتی ایپس</string>
+    <string name="settings_connected_apps_none">کوئی اجازت نہیں (مثلاً کیلنڈر کو ذاتی کیلنڈر دکھانے کی اجازت دیں)</string>
+    <string name="settings_connected_apps_empty">ورک پروفائل میں کوئی ایپ دستیاب نہیں ہے۔</string>
+    <string name="settings_cross_profile_widgets">کراس پروفائل ویجٹس</string>
+    <string name="settings_cross_profile_widgets_none">کوئی اجازت نہیں (اپنی ہوم اسکرین پر ورک ایپ کے ویجٹس دکھائیں)</string>
+    <string name="settings_appearance">ظاہری شکل</string>
+    <string name="settings_theme_mode">تھیم</string>
+    <string name="settings_theme_mode_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_theme_mode_light">ہلکا</string>
+    <string name="settings_theme_mode_dark">گہرا</string>
 </resources>

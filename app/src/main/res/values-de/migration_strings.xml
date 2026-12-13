@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">%1$d App(s) klonen</string>
     <string name="migration_reclone_done">%1$d von %2$d App(s) in Work Alcove geklont.</string>
     <string name="migration_done">Fertig</string>
+    <string name="migration_step1_title">1. Apps und Dateien sichern</string>
+    <string name="migration_section_apps">Apps</string>
+    <string name="migration_section_files">Dateien</string>
+    <string name="migration_step2_title">2. Altes Arbeitsprofil entfernen</string>
+    <string name="migration_step3_title">3. In Work Alcove wiederherstellen</string>
+    <string name="migration_scanned_hint">In Work Alcove gespeichert. Ausgewählte Apps werden in Schritt 3 erneut geklont.</string>
+    <string name="migration_scanned_system_label">Vorinstallierte Apps (optional)</string>
 </resources>

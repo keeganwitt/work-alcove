@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">Клонувати %1$d дод.</string>
     <string name="migration_reclone_done">Клоновано %1$d із %2$d додатків до Work Alcove.</string>
     <string name="migration_done">Готово</string>
+    <string name="migration_step1_title">1. Збережіть застосунки та файли</string>
+    <string name="migration_section_apps">Застосунки</string>
+    <string name="migration_section_files">Файли</string>
+    <string name="migration_step2_title">2. Видаліть старий робочий профіль</string>
+    <string name="migration_step3_title">3. Відновіть у Work Alcove</string>
+    <string name="migration_scanned_hint">Збережено у Work Alcove. Позначені застосунки буде повторно клоновано на кроці 3.</string>
+    <string name="migration_scanned_system_label">Попередньо встановлені застосунки (необов’язково)</string>
 </resources>

@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Staat deze app toe apps in je Work Alcove-profiel te ontdooien en te starten.</string>
     <string name="perm_api_suspend_label">Werk-apps onderbreken en hervatten</string>
     <string name="perm_api_suspend_desc">Staat deze app toe apps in je Work Alcove-profiel te pauzeren of te hervatten.</string>
+    <string name="setup_wizard_existing_profile">Bestaand werkprofiel gevonden</string>
+    <string name="setup_wizard_existing_profile_text">Dit apparaat heeft al een werkprofiel dat door een andere app wordt beheerd. Android staat slechts één werkprofiel tegelijk toe.\n\nGebruik eerst de migratieassistent om je werk-apps te scannen en een back-up van bestanden te maken, en open daarna de Android-instellingen om het bestaande werkprofiel te verwijderen. Keer hier terug zodra het is verwijderd om door te gaan met instellen.</string>
+    <string name="setup_wizard_open_settings">Instellingen openen</string>
+    <string name="settings_connected_apps">Gekoppelde werk- en persoonlijke apps</string>
+    <string name="settings_connected_apps_none">Geen toegestaan (bijv. Agenda toestaan persoonlijke agenda’s weer te geven)</string>
+    <string name="settings_connected_apps_empty">Geen apps beschikbaar in werkprofiel.</string>
+    <string name="settings_cross_profile_widgets">Widgets tussen profielen</string>
+    <string name="settings_cross_profile_widgets_none">Geen toegestaan (widgets van werk-apps op je startscherm weergeven)</string>
+    <string name="settings_appearance">Weergave</string>
+    <string name="settings_theme_mode">Thema</string>
+    <string name="settings_theme_mode_system">Systeemstandaard</string>
+    <string name="settings_theme_mode_light">Licht</string>
+    <string name="settings_theme_mode_dark">Donker</string>
 </resources>

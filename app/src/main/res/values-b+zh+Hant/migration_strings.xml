@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">複製 %1$d 個應用程式</string>
     <string name="migration_reclone_done">已將 %1$d / %2$d 個應用程式複製到 Work Alcove。</string>
     <string name="migration_done">完成</string>
+    <string name="migration_step1_title">1. 儲存應用程式與檔案</string>
+    <string name="migration_section_apps">應用程式</string>
+    <string name="migration_section_files">檔案</string>
+    <string name="migration_step2_title">2. 移除舊的工作設定檔</string>
+    <string name="migration_step3_title">3. 還原至 Work Alcove</string>
+    <string name="migration_scanned_hint">已儲存在 Work Alcove 中。已勾選的應用程式將於步驟 3 重新複製。</string>
+    <string name="migration_scanned_system_label">預先安裝的應用程式（選用）</string>
 </resources>

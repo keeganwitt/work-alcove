@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را رفع انجماد و اجرا کند.</string>
     <string name="perm_api_suspend_label">تعلیق و رفع تعلیق برنامه‌های کاری</string>
     <string name="perm_api_suspend_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را موقتاً متوقف یا ادامه دهد.</string>
+    <string name="setup_wizard_existing_profile">نمایه کاری موجود پیدا شد</string>
+    <string name="setup_wizard_existing_profile_text">این دستگاه از قبل دارای یک نمایه کاری است که توسط برنامه دیگری مدیریت می‌شود. Android فقط اجازه یک نمایه کاری در هر زمان را می‌دهد.\n\nابتدا از دستیار انتقال برای اسکن برنامه‌های کاری و پشتیبان‌گیری از فایل‌ها استفاده کنید، سپس تنظیمات Android را باز کرده و نمایه کاری فعلی را حذف کنید. پس از حذف، برای ادامه راه‌اندازی به اینجا برگردید.</string>
+    <string name="setup_wizard_open_settings">باز کردن تنظیمات</string>
+    <string name="settings_connected_apps">برنامه‌های کاری و شخصی متصل</string>
+    <string name="settings_connected_apps_none">هیچ‌کدام مجاز نیست (مثلاً اجازه به تقویم برای نمایش تقویم‌های شخصی)</string>
+    <string name="settings_connected_apps_empty">هیچ برنامه‌ای در نمایه کاری موجود نیست.</string>
+    <string name="settings_cross_profile_widgets">ویجت‌های میان‌نمایه‌ای</string>
+    <string name="settings_cross_profile_widgets_none">هیچ‌کدام مجاز نیست (نمایش ویجت‌های برنامه‌های کاری در صفحه اصلی)</string>
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_theme_mode">پوسته</string>
+    <string name="settings_theme_mode_system">پیش‌فرض سیستم</string>
+    <string name="settings_theme_mode_light">روشن</string>
+    <string name="settings_theme_mode_dark">تیره</string>
 </resources>

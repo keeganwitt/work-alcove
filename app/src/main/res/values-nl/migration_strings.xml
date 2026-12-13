@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">%1$d app(s) klonen</string>
     <string name="migration_reclone_done">%1$d van %2$d app(s) gekloond naar Work Alcove.</string>
     <string name="migration_done">Klaar</string>
+    <string name="migration_step1_title">1. Apps en bestanden opslaan</string>
+    <string name="migration_section_apps">Apps</string>
+    <string name="migration_section_files">Bestanden</string>
+    <string name="migration_step2_title">2. Oud werkprofiel verwijderen</string>
+    <string name="migration_step3_title">3. Herstellen in Work Alcove</string>
+    <string name="migration_scanned_hint">Opgeslagen in Work Alcove. Aangevinkte apps worden opnieuw gekloond in stap 3.</string>
+    <string name="migration_scanned_system_label">Vooraf geïnstalleerde apps (optioneel)</string>
 </resources>

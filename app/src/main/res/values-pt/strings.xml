@@ -298,4 +298,17 @@
     <string name="perm_api_launch_desc">Permite que esta aplicação descongele e inicie aplicações dentro do seu perfil Work Alcove.</string>
     <string name="perm_api_suspend_label">Suspender e anular suspensão de apps de trabalho</string>
     <string name="perm_api_suspend_desc">Permite que esta aplicação pause ou retome aplicações dentro do seu perfil Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Perfil de trabalho existente encontrado</string>
+    <string name="setup_wizard_existing_profile_text">Este dispositivo já possui um perfil de trabalho gerenciado por outro app. O Android permite apenas um perfil de trabalho por vez.\n\nUse primeiro o assistente de migração para verificar seus apps de trabalho e fazer backup dos arquivos e, em seguida, abra as Configurações do Android para remover o perfil de trabalho existente. Volte aqui após removê-lo para continuar a configuração.</string>
+    <string name="setup_wizard_open_settings">Abrir Configurações</string>
+    <string name="settings_connected_apps">Apps de trabalho e pessoais conectados</string>
+    <string name="settings_connected_apps_none">Nenhum permitido (ex.: permitir que a Agenda mostre agendas pessoais)</string>
+    <string name="settings_connected_apps_empty">Nenhum app disponível no perfil de trabalho.</string>
+    <string name="settings_cross_profile_widgets">Widgets entre perfis</string>
+    <string name="settings_cross_profile_widgets_none">Nenhum permitido (mostrar widgets de apps de trabalho na tela inicial)</string>
+    <string name="settings_appearance">Aparência</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Padrão do sistema</string>
+    <string name="settings_theme_mode_light">Claro</string>
+    <string name="settings_theme_mode_dark">Escuro</string>
 </resources>

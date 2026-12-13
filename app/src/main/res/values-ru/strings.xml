@@ -299,4 +299,17 @@
     <string name="perm_api_launch_desc">Позволяет этому приложению размораживать и запускать приложения внутри вашего профиля Work Alcove.</string>
     <string name="perm_api_suspend_label">Приостановка и возобновление рабочих приложений</string>
     <string name="perm_api_suspend_desc">Позволяет этому приложению приостанавливать или возобновлять приложения внутри вашего профиля Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Найден существующий рабочий профиль</string>
+    <string name="setup_wizard_existing_profile_text">На этом устройстве уже есть рабочий профиль, управляемый другим приложением. Android допускает только один рабочий профиль одновременно.\n\nСначала используйте помощник миграции, чтобы просканировать рабочие приложения и сохранить резервную копию файлов, затем откройте настройки Android и удалите существующий рабочий профиль. Вернитесь сюда после удаления, чтобы продолжить настройку.</string>
+    <string name="setup_wizard_open_settings">Открыть настройки</string>
+    <string name="settings_connected_apps">Связанные рабочие и личные приложения</string>
+    <string name="settings_connected_apps_none">Нет разрешённых (например, разрешить Календарю показывать личные календари)</string>
+    <string name="settings_connected_apps_empty">В рабочем профиле нет доступных приложений.</string>
+    <string name="settings_cross_profile_widgets">Межпрофильные виджеты</string>
+    <string name="settings_cross_profile_widgets_none">Нет разрешённых (показывать виджеты рабочих приложений на главном экране)</string>
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_theme_mode_system">Системная</string>
+    <string name="settings_theme_mode_light">Светлая</string>
+    <string name="settings_theme_mode_dark">Тёмная</string>
 </resources>

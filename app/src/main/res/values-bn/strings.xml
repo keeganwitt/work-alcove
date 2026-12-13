@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">এই অ্যাপটিকে আপনার Work Alcove প্রোফাইলের ভেতরে অ্যাপ আনফ্রিজ ও চালু করার অনুমতি দেয়।</string>
     <string name="perm_api_suspend_label">ওয়ার্ক অ্যাপ স্থগিত ও পুনরায় চালু করুন</string>
     <string name="perm_api_suspend_desc">এই অ্যাপটিকে আপনার Work Alcove প্রোফাইলের ভেতরে অ্যাপ থামানো বা চালু করার অনুমতি দেয়।</string>
+    <string name="setup_wizard_existing_profile">বিদ্যমান ওয়ার্ক প্রোফাইল পাওয়া গেছে</string>
+    <string name="setup_wizard_existing_profile_text">এই ডিভাইসে ইতিমধ্যেই অন্য অ্যাপ দ্বারা পরিচালিত একটি ওয়ার্ক প্রোফাইল রয়েছে। Android একসাথে শুধুমাত্র একটি ওয়ার্ক প্রোফাইল অনুমোদন করে।\n\nপ্রথমে আপনার কাজের অ্যাপ স্ক্যান করতে এবং ফাইল ব্যাকআপ নিতে মাইগ্রেশন অ্যাসিস্ট্যান্ট ব্যবহার করুন, তারপর বিদ্যমান ওয়ার্ক প্রোফাইল সরাতে Android সেটিংস খুলুন। এটি সরানোর পর সেটআপ চালিয়ে যেতে এখানে ফিরে আসুন।</string>
+    <string name="setup_wizard_open_settings">সেটিংস খুলুন</string>
+    <string name="settings_connected_apps">সংযুক্ত কাজ ও ব্যক্তিগত অ্যাপ</string>
+    <string name="settings_connected_apps_none">কোনোটি অনুমোদিত নয় (যেমন ক্যালেন্ডারকে ব্যক্তিগত ক্যালেন্ডার দেখানোর অনুমতি দিন)</string>
+    <string name="settings_connected_apps_empty">ওয়ার্ক প্রোফাইলে কোনো অ্যাপ উপলব্ধ নেই।</string>
+    <string name="settings_cross_profile_widgets">ক্রস-প্রোফাইল উইজেট</string>
+    <string name="settings_cross_profile_widgets_none">কোনোটি অনুমোদিত নয় (আপনার হোম স্ক্রিনে কাজের অ্যাপের উইজেট দেখান)</string>
+    <string name="settings_appearance">চেহারা</string>
+    <string name="settings_theme_mode">থিম</string>
+    <string name="settings_theme_mode_system">সিস্টেম ডিফল্ট</string>
+    <string name="settings_theme_mode_light">হালকা</string>
+    <string name="settings_theme_mode_dark">গাঢ়</string>
 </resources>

@@ -301,4 +301,17 @@
     <string name="perm_api_launch_desc">يسمح لهذا التطبيق بإلغاء تجميد التطبيقات وتشغيلها داخل ملف Work Alcove الخاص بك.</string>
     <string name="perm_api_suspend_label">تعليق وإلغاء تعليق تطبيقات العمل</string>
     <string name="perm_api_suspend_desc">يسمح لهذا التطبيق بإيقاف التطبيقات مؤقتًا أو استئنافها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="setup_wizard_existing_profile">تم العثور على ملف عمل موجود</string>
+    <string name="setup_wizard_existing_profile_text">يحتوي هذا الجهاز بالفعل على ملف عمل يُدار بواسطة تطبيق آخر. يسمح Android بملف عمل واحد فقط في كل مرة.\n\nاستخدم مساعد الترحيل لفحص تطبيقات العمل ونسخ الملفات احتياطيًا أولاً، ثم افتح إعدادات Android لإزالة ملف العمل الحالي. عُد إلى هنا بعد إزالته لمتابعة الإعداد.</string>
+    <string name="setup_wizard_open_settings">فتح الإعدادات</string>
+    <string name="settings_connected_apps">تطبيقات العمل والتطبيقات الشخصية المتصلة</string>
+    <string name="settings_connected_apps_none">لا يوجد تطبيقات مسموح بها (مثلاً: السماح للتقويم بعرض التقاويم الشخصية)</string>
+    <string name="settings_connected_apps_empty">لا توجد تطبيقات متاحة في ملف العمل.</string>
+    <string name="settings_cross_profile_widgets">عناصر واجهة المستخدم عبر الملفات الشخصية</string>
+    <string name="settings_cross_profile_widgets_none">لا يوجد عناصر مسموح بها (عرض عناصر واجهة تطبيقات العمل على شاشتك الرئيسية)</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme_mode">السمة</string>
+    <string name="settings_theme_mode_system">الافتراضي للنظام</string>
+    <string name="settings_theme_mode_light">فاتح</string>
+    <string name="settings_theme_mode_dark">داكن</string>
 </resources>

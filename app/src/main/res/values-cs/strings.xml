@@ -299,4 +299,17 @@
     <string name="perm_api_launch_desc">Umožňuje této aplikaci rozmrazovat a spouštět aplikace ve vašem profilu Work Alcove.</string>
     <string name="perm_api_suspend_label">Pozastavit a obnovit pracovní aplikace</string>
     <string name="perm_api_suspend_desc">Umožňuje této aplikaci pozastavovat nebo obnovovat aplikace ve vašem profilu Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Nalezen existující pracovní profil</string>
+    <string name="setup_wizard_existing_profile_text">Toto zařízení již má pracovní profil spravovaný jinou aplikací. Android povoluje vždy pouze jeden pracovní profil.\n\nNejprve použijte Průvodce migrací k vyhledání pracovních aplikací a zálohování souborů a poté otevřete Nastavení systému Android a odeberte existující pracovní profil. Po jeho odebrání se sem vraťte a pokračujte v nastavení.</string>
+    <string name="setup_wizard_open_settings">Otevřít Nastavení</string>
+    <string name="settings_connected_apps">Propojené pracovní a osobní aplikace</string>
+    <string name="settings_connected_apps_none">Žádné povoleny (např. povolit Kalendáři zobrazovat osobní kalendáře)</string>
+    <string name="settings_connected_apps_empty">V pracovním profilu nejsou k dispozici žádné aplikace.</string>
+    <string name="settings_cross_profile_widgets">Widgety napříč profily</string>
+    <string name="settings_cross_profile_widgets_none">Žádné povoleny (zobrazovat widgety pracovních aplikací na domovské obrazovce)</string>
+    <string name="settings_appearance">Vzhled</string>
+    <string name="settings_theme_mode">Motiv</string>
+    <string name="settings_theme_mode_system">Výchozí systému</string>
+    <string name="settings_theme_mode_light">Světlý</string>
+    <string name="settings_theme_mode_dark">Tmavý</string>
 </resources>
