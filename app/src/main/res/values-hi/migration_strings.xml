@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. पुरानी कार्य प्रोफ़ाइल हटाएँ</string>
     <string name="migration_step3_title">3. Work Alcove में पुनर्स्थापित करें</string>
     <string name="migration_scanned_hint">Work Alcove में सहेजा गया। चुने गए ऐप्स चरण 3 में फिर से क्लोन किए जाएँगे।</string>
-    <string name="migration_scanned_system_label">पहले से इंस्टॉल ऐप्स (वैकल्पिक)</string>
+    <string name="migration_scanned_system_label">सिस्टम ऐप्स (हो सकता है नए वर्क प्रोफ़ाइल में शामिल न हों)</string>
 </resources>

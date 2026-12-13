@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. پرانی ورک پروفائل ہٹائیں</string>
     <string name="migration_step3_title">3. Work Alcove میں بحال کریں</string>
     <string name="migration_scanned_hint">Work Alcove میں محفوظ کر دیا گیا۔ منتخب ایپس کو مرحلہ 3 میں دوبارہ کلون کیا جائے گا۔</string>
-    <string name="migration_scanned_system_label">پہلے سے انسٹال شدہ ایپس (اختیاری)</string>
+    <string name="migration_scanned_system_label">سسٹم ایپس (ممکن ہے نئے ورک پروفائل میں شامل نہ ہوں)</string>
 </resources>

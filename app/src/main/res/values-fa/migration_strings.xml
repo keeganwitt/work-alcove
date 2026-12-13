@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. حذف نمایه کاری قدیمی</string>
     <string name="migration_step3_title">3. بازیابی در Work Alcove</string>
     <string name="migration_scanned_hint">در Work Alcove ذخیره شد. برنامه‌های انتخاب‌شده در مرحله 3 دوباره کلون می‌شوند.</string>
-    <string name="migration_scanned_system_label">برنامه‌های از پیش نصب‌شده (اختیاری)</string>
+    <string name="migration_scanned_system_label">برنامه‌های سیستمی (ممکن است در پروفایل کاری جدید وجود نداشته باشند)</string>
 </resources>

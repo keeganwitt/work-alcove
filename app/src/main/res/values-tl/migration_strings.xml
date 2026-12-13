@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Alisin ang lumang work profile</string>
     <string name="migration_step3_title">3. I-restore sa Work Alcove</string>
     <string name="migration_scanned_hint">Naka-save sa Work Alcove. Muling iko-clone sa Hakbang 3 ang mga naka-check na app.</string>
-    <string name="migration_scanned_system_label">Mga pre-installed na app (opsyonal)</string>
+    <string name="migration_scanned_system_label">Mga system app (maaaring hindi kasama sa bagong profile sa trabaho)</string>
 </resources>

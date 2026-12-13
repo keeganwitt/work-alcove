@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Remuvya an profil ober koth</string>
     <string name="migration_step3_title">3. Daskor yn Work Alcove</string>
     <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 3.</string>
-    <string name="migration_scanned_system_label">Appow kyns-ynstallys (dewisel)</string>
+    <string name="migration_scanned_system_label">Appow system (ny yllons bos komprehendys yn profil ober nowydh)</string>
 </resources>

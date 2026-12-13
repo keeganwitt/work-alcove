@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Удалите старый рабочий профиль</string>
     <string name="migration_step3_title">3. Восстановите в Work Alcove</string>
     <string name="migration_scanned_hint">Сохранено в Work Alcove. Отмеченные приложения будут повторно клонированы на шаге 3.</string>
-    <string name="migration_scanned_system_label">Предустановленные приложения (необязательно)</string>
+    <string name="migration_scanned_system_label">Системные приложения (могут отсутствовать в новом рабочем профиле)</string>
 </resources>

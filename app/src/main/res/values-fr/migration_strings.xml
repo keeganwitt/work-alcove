@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Supprimer l’ancien profil professionnel</string>
     <string name="migration_step3_title">3. Restaurer dans Work Alcove</string>
     <string name="migration_scanned_hint">Enregistré dans Work Alcove. Les applications cochées seront reclonées à l’étape 3.</string>
-    <string name="migration_scanned_system_label">Applications préinstallées (facultatif)</string>
+    <string name="migration_scanned_system_label">Applications système (peuvent ne pas être incluses dans un nouveau profil professionnel)</string>
 </resources>

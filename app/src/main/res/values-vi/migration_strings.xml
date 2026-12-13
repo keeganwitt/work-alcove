@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Xóa hồ sơ công việc cũ</string>
     <string name="migration_step3_title">3. Khôi phục vào Work Alcove</string>
     <string name="migration_scanned_hint">Đã lưu trong Work Alcove. Các ứng dụng đã chọn sẽ được nhân bản lại ở Bước 3.</string>
-    <string name="migration_scanned_system_label">Ứng dụng cài sẵn (tùy chọn)</string>
+    <string name="migration_scanned_system_label">Ứng dụng hệ thống (có thể không có sẵn trong hồ sơ công việc mới)</string>
 </resources>

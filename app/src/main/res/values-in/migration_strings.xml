@@ -35,5 +35,5 @@
     <string name="migration_step2_title">2. Hapus profil kerja lama</string>
     <string name="migration_step3_title">3. Pulihkan ke Work Alcove</string>
     <string name="migration_scanned_hint">Disimpan di Work Alcove. Aplikasi yang dicentang akan dikloning ulang di Langkah 3.</string>
-    <string name="migration_scanned_system_label">Aplikasi bawaan (opsional)</string>
+    <string name="migration_scanned_system_label">Aplikasi sistem (mungkin tidak disertakan di profil kerja baru)</string>
 </resources>
