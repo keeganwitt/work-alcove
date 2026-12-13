@@ -18,7 +18,7 @@
     <string name="migration_failed">Nu s-a putut verifica: %1$s</string>
     <string name="migration_no_files">Încă nu s-a făcut backup pentru niciun fișier.</string>
     <string name="migration_saved_files">Salvate pe acest telefon:\n%1$s</string>
-    <string name="migration_remove_help">Păstrați vechiul profil dacă lipsește un export important. Eliminarea lui din Setările Android șterge permanent aplicațiile locale, conturile și fișierele din el. După eliminare, reveniți în Work Alcove pentru a configura noul profil de lucru.</string>
+    <string name="migration_remove_help">Păstrați vechiul profil dacă lipsește un export important. Eliminarea lui din Setările Android șterge permanent aplicațiile locale, conturile și fișierele din el. După eliminare, reveniți aici pentru a continua cu Pasul 3.</string>
     <string name="migration_settings">Deschideți Setările pentru a elimina profilul</string>
     <string name="migration_restore_help">După configurarea profilului de lucru Work Alcove, reclonați aplicațiile salvate mai jos și restaurați fișierele din backup. Reconectați Google Calendar din copia de lucru a aplicației Calendar dacă este necesar.</string>
     <string name="migration_restore">Restaurați fișierele</string>

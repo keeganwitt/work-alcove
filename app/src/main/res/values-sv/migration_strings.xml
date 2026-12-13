@@ -18,7 +18,7 @@
     <string name="migration_failed">Kunde inte verifiera: %1$s</string>
     <string name="migration_no_files">Inga filer säkerhetskopierade ännu.</string>
     <string name="migration_saved_files">Sparat på den här telefonen:\n%1$s</string>
-    <string name="migration_remove_help">Behåll den gamla profilen om en viktig export saknas. Om du tar bort den i Android-inställningarna raderas dess lokala appar, konton och filer permanent. När den har tagits bort återvänder du till Work Alcove för att konfigurera din nya arbetsprofil.</string>
+    <string name="migration_remove_help">Behåll den gamla profilen om en viktig export saknas. Om du tar bort den i Android-inställningarna raderas dess lokala appar, konton och filer permanent. När den har tagits bort återvänder du hit för att fortsätta med steg 3.</string>
     <string name="migration_settings">Öppna Inställningar för att ta bort profil</string>
     <string name="migration_restore_help">När du har konfigurerat Work Alcoves arbetsprofil klonar du dina sparade appar på nytt nedan och återställer eventuella säkerhetskopierade filer. Anslut Google Kalender igen från arbetskopian av Kalender om det behövs.</string>
     <string name="migration_restore">Återställ filer</string>

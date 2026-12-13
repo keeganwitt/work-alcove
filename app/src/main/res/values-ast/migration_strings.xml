@@ -18,7 +18,7 @@
     <string name="migration_failed">Nun pudo verificase: %1$s</string>
     <string name="migration_no_files">Entá nun se fixo copia de seguridá de nengún ficheru.</string>
     <string name="migration_saved_files">Guardao nesti teléfonu:\n%1$s</string>
-    <string name="migration_remove_help">Caltién el perfil vieyu si falta dalguna esportación importante. Desanicialu nos Axustes d\'Android borra pa siempre les sos aplicaciones locales, cuentes y ficheros. Cuando tea desaniciáu, volvi a Work Alcove pa configurar el perfil de trabayu nuevu.</string>
+    <string name="migration_remove_help">Caltién el perfil vieyu si falta dalguna esportación importante. Desanicialu nos Axustes d’Android borra pa siempre les sos aplicaciones locales, cuentes y ficheros. Cuando tea desaniciáu, volvi equí pa siguir col Pasu 3.</string>
     <string name="migration_settings">Abrir Axustes pa desaniciar el perfil</string>
     <string name="migration_restore_help">Dempués de configurar el perfil de trabayu de Work Alcove, volvi clonar abaxo les aplicaciones guardaes y restaura les copies de seguridá de ficheros. Vuelve coneutar Google Calendar dende la copia de trabayu de Calendar si fai falta.</string>
     <string name="migration_restore">Restaurar ficheros</string>

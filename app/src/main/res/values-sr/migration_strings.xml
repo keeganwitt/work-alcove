@@ -18,7 +18,7 @@
     <string name="migration_failed">Није могуће проверити: %1$s</string>
     <string name="migration_no_files">Још нема сачуваних датотека.</string>
     <string name="migration_saved_files">Сачувано на овом телефону:\n%1$s</string>
-    <string name="migration_remove_help">Задржите стари профил ако недостаје важан извоз. Његовим уклањањем у Android подешавањима трајно се бришу локалне апликације, налози и датотеке. Када га уклоните, вратите се у Work Alcove да подесите нови радни профил.</string>
+    <string name="migration_remove_help">Задржите стари профил ако недостаје важан извоз. Његовим уклањањем у Android подешавањима трајно се бришу локалне апликације, налози и датотеке. Када га уклоните, вратите се овде да наставите са Кораком 3.</string>
     <string name="migration_settings">Отвори подешавања за уклањање профила</string>
     <string name="migration_restore_help">Након подешавања радног профила у апликацији Work Alcove, поново клонирајте сачуване апликације испод и вратите сачуване датотеке. Поново повежите Google Календар из радне копије Календара ако је потребно.</string>
     <string name="migration_restore">Врати датотеке</string>
