@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Applications</string>
     <string name="migration_section_files">Fichiers</string>
     <string name="migration_step2_title">2. Supprimer l’ancien profil professionnel</string>
-    <string name="migration_step3_title">3. Restaurer dans Work Alcove</string>
-    <string name="migration_scanned_hint">Enregistré dans Work Alcove. Les applications cochées seront reclonées à l’étape 3.</string>
+    <string name="migration_step3_title">3. Configurer le profil Work Alcove</string>
+    <string name="migration_scanned_hint">Enregistré dans Work Alcove. Les applications cochées seront reclonées à l’étape 4.</string>
     <string name="migration_scanned_system_label">Applications système (peuvent ne pas être incluses dans un nouveau profil professionnel)</string>
+    <string name="migration_step4_title">4. Restaurer dans Work Alcove</string>
+    <string name="migration_setup_help">Après avoir supprimé l’ancien profil professionnel, configurez ici le profil professionnel de Work Alcove avant de restaurer vos applications et fichiers.</string>
+    <string name="migration_setup_profile">Configurer le profil Work Alcove</string>
+    <string name="migration_setup_profile_done">Le profil professionnel de Work Alcove est prêt. Poursuivez avec l’étape 4 ci-dessous.</string>
 </resources>

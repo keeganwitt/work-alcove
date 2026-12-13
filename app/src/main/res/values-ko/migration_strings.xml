@@ -33,7 +33,11 @@
     <string name="migration_section_apps">앱</string>
     <string name="migration_section_files">파일</string>
     <string name="migration_step2_title">2. 이전 직장 프로필 제거</string>
-    <string name="migration_step3_title">3. Work Alcove로 복원</string>
-    <string name="migration_scanned_hint">Work Alcove에 저장되었습니다. 선택한 앱은 3단계에서 다시 복제됩니다.</string>
+    <string name="migration_step3_title">3. Work Alcove 프로필 설정</string>
+    <string name="migration_scanned_hint">Work Alcove에 저장되었습니다. 선택한 앱은 4단계에서 다시 복제됩니다.</string>
     <string name="migration_scanned_system_label">시스템 앱(새 직장 프로필에 포함되지 않을 수 있음)</string>
+    <string name="migration_step4_title">4. Work Alcove로 복원</string>
+    <string name="migration_setup_help">이전 직장 프로필을 제거한 후, 앱과 파일을 복원하기 전에 여기에서 Work Alcove 직장 프로필을 설정하세요.</string>
+    <string name="migration_setup_profile">Work Alcove 프로필 설정</string>
+    <string name="migration_setup_profile_done">Work Alcove 직장 프로필이 준비되었습니다. 아래 4단계를 계속 진행하세요.</string>
 </resources>

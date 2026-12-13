@@ -288,4 +288,9 @@
     <string name="perm_api_launch_desc">Permite acestei aplicații să dezghețe și să lanseze aplicații din profilul dvs. Work Alcove.</string>
     <string name="perm_api_suspend_label">Suspendare și reluare aplicații de lucru</string>
     <string name="perm_api_suspend_desc">Permite acestei aplicații să pună pe pauză sau să reia aplicații din profilul dvs. Work Alcove.</string>
+    <string name="settings_appearance">Aspect</string>
+    <string name="settings_theme_mode">Temă</string>
+    <string name="settings_theme_mode_system">Implicit sistem</string>
+    <string name="settings_theme_mode_light">Luminos</string>
+    <string name="settings_theme_mode_dark">Întunecat</string>
 </resources>

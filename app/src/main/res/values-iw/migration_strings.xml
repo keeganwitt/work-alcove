@@ -33,7 +33,11 @@
     <string name="migration_section_apps">אפליקציות</string>
     <string name="migration_section_files">קבצים</string>
     <string name="migration_step2_title">2. הסרת פרופיל העבודה הישן</string>
-    <string name="migration_step3_title">3. שחזור אל Work Alcove</string>
-    <string name="migration_scanned_hint">נשמר ב-Work Alcove. אפליקציות מסומנות ישוכפלו מחדש בשלב 3.</string>
+    <string name="migration_step3_title">3. הגדרת פרופיל Work Alcove</string>
+    <string name="migration_scanned_hint">נשמר ב-Work Alcove. אפליקציות מסומנות ישוכפלו מחדש בשלב 4.</string>
     <string name="migration_scanned_system_label">אפליקציות מערכת (ייתכן שלא ייכללו בפרופיל עבודה חדש)</string>
+    <string name="migration_step4_title">4. שחזור אל Work Alcove</string>
+    <string name="migration_setup_help">לאחר הסרת פרופיל העבודה הישן, הגדר כאן את פרופיל העבודה של Work Alcove לפני שחזור האפליקציות והקבצים שלך.</string>
+    <string name="migration_setup_profile">הגדר פרופיל Work Alcove</string>
+    <string name="migration_setup_profile_done">פרופיל העבודה של Work Alcove מוכן. המשך לשלב 4 למטה.</string>
 </resources>

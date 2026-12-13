@@ -288,4 +288,9 @@
     <string name="perm_api_launch_desc">Tillåter att den här appen tinar upp och startar appar i din Work Alcove-profil.</string>
     <string name="perm_api_suspend_label">Pausa och återuppta arbetsappar</string>
     <string name="perm_api_suspend_desc">Tillåter att den här appen pausar eller återupptar appar i din Work Alcove-profil.</string>
+    <string name="settings_appearance">Utseende</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Systemstandard</string>
+    <string name="settings_theme_mode_light">Ljust</string>
+    <string name="settings_theme_mode_dark">Mörkt</string>
 </resources>

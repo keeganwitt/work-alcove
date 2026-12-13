@@ -33,7 +33,11 @@
     <string name="migration_section_apps">App</string>
     <string name="migration_section_files">File</string>
     <string name="migration_step2_title">2. Rimuovi il vecchio profilo di lavoro</string>
-    <string name="migration_step3_title">3. Ripristina in Work Alcove</string>
-    <string name="migration_scanned_hint">Salvato in Work Alcove. Le app selezionate verranno riclonate nel passaggio 3.</string>
+    <string name="migration_step3_title">3. Configura il profilo Work Alcove</string>
+    <string name="migration_scanned_hint">Salvato in Work Alcove. Le app selezionate verranno riclonate nel passaggio 4.</string>
     <string name="migration_scanned_system_label">App di sistema (potrebbero non essere incluse in un nuovo profilo di lavoro)</string>
+    <string name="migration_step4_title">4. Ripristina in Work Alcove</string>
+    <string name="migration_setup_help">Dopo aver rimosso il vecchio profilo di lavoro, configura qui il profilo di lavoro di Work Alcove prima di ripristinare app e file.</string>
+    <string name="migration_setup_profile">Configura il profilo Work Alcove</string>
+    <string name="migration_setup_profile_done">Il profilo di lavoro di Work Alcove è pronto. Continua con il passaggio 4 qui sotto.</string>
 </resources>

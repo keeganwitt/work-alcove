@@ -270,4 +270,9 @@
     <string name="perm_api_launch_desc">உங்கள் Work Alcove சுயவிவரத்திற்குள் உள்ள செயலிகளின் முடக்கத்தை நீக்கி இயக்க இந்தச் செயலியை அனுமதிக்கிறது.</string>
     <string name="perm_api_suspend_label">பணிச் செயலிகளை இடைநிறுத்து மற்றும் தொடரவும்</string>
     <string name="perm_api_suspend_desc">உங்கள் Work Alcove சுயவிவரத்திற்குள் உள்ள செயலிகளை இடைநிறுத்தவும் தொடரவும் இந்தச் செயலியை அனுமதிக்கிறது.</string>
+    <string name="settings_appearance">தோற்றம்</string>
+    <string name="settings_theme_mode">தீம்</string>
+    <string name="settings_theme_mode_system">கணினி இயல்புநிலை</string>
+    <string name="settings_theme_mode_light">ஒளி</string>
+    <string name="settings_theme_mode_dark">இருள்</string>
 </resources>

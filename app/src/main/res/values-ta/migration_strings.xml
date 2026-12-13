@@ -7,9 +7,9 @@
     <string name="migration_section_apps">செயலிகள்</string>
     <string name="migration_section_files">கோப்புகள்</string>
     <string name="migration_step2_title">2. பழைய பணி சுயவிவரத்தை அகற்று</string>
-    <string name="migration_step3_title">3. Work Alcove-இல் மீட்டெடு</string>
-    <string name="migration_scanned_hint">Work Alcove-இல் சேமிக்கப்பட்டது. தேர்ந்தெடுக்கப்பட்ட செயலிகள் படி 3-இல் மீண்டும் நகலெடுக்கப்படும்.</string>
-    <string name="migration_scanned_system_label">முன்-நிறுவப்பட்ட செயலிகள் (விருப்பம்)</string>
+    <string name="migration_step3_title">3. Work Alcove சுயவிவரத்தை அமைக்கவும்</string>
+    <string name="migration_scanned_hint">Work Alcove இல் சேமிக்கப்பட்டது. தேர்ந்தெடுக்கப்பட்ட செயலிகள் படி 4 இல் மீண்டும் நகலெடுக்கப்படும்.</string>
+    <string name="migration_scanned_system_label">கணினி செயலிகள் (புதிய பணி சுயவிவரத்தில் சேர்க்கப்படாமல் இருக்கலாம்)</string>
     <string name="migration_checklist">மீண்டும் நிறுவ வேண்டிய செயலிகள்</string>
     <string name="migration_export_help">தேர்வியில் தோன்றினால் உங்கள் பழைய பணி சுயவிவரத்திலிருந்து கோப்புகளைத் தேர்ந்தெடுக்கவும். இல்லையெனில், முதலில் உங்கள் பழைய மேலாளரின் கோப்பு பரிமாற்றி அல்லது பகிர் செயலைப் பயன்படுத்தி அவற்றைத் தனிப்பட்ட சுயவிவரத்திற்கு நகலெடுக்கவும். Work Alcove அதன் தனிப்பட்ட செயலி சேமிப்பகத்தில் ஒரு நகலைச் சேமித்துச் சரிபார்க்கிறது. உங்கள் கோப்புகளை மீட்டெடுக்கும் வரை Work Alcove-ஐ நிறுவியே வைத்திருங்கள்.</string>
     <string name="migration_backup">காப்புப்பிரதி எடுக்கக் கோப்புகளைத் தேர்ந்தெடு</string>
@@ -36,4 +36,8 @@
     <string name="migration_reclone_start">%1$d செயலி(கள்) நகலெடு</string>
     <string name="migration_reclone_done">%2$d செயலிகளில் %1$d செயலி(கள்) Work Alcove-இல் நகலெடுக்கப்பட்டன.</string>
     <string name="migration_done">முடிந்தது</string>
+    <string name="migration_step4_title">4. Work Alcove இல் மீட்டமைக்கவும்</string>
+    <string name="migration_setup_help">பழைய பணி சுயவிவரத்தை அகற்றிய பிறகு, உங்கள் செயலிகள் மற்றும் கோப்புகளை மீட்டமைக்கும் முன் Work Alcove இன் பணி சுயவிவரத்தை இங்கே அமைக்கவும்.</string>
+    <string name="migration_setup_profile">Work Alcove சுயவிவரத்தை அமைக்கவும்</string>
+    <string name="migration_setup_profile_done">Work Alcove பணி சுயவிவரம் தயாராக உள்ளது. கீழே உள்ள படி 4 உடன் தொடரவும்.</string>
 </resources>

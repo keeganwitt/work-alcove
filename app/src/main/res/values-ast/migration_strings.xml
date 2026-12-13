@@ -7,9 +7,9 @@
     <string name="migration_section_apps">Aplicaciones</string>
     <string name="migration_section_files">Ficheros</string>
     <string name="migration_step2_title">2. Desaniciar el perfil de trabayu vieyu</string>
-    <string name="migration_step3_title">3. Restaurar en Work Alcove</string>
-    <string name="migration_scanned_hint">Guardao en Work Alcove. Les aplicaciones marcaes van volver clonase nel pasu 3.</string>
-    <string name="migration_scanned_system_label">Aplicaciones preinstalaes (opcional)</string>
+    <string name="migration_step3_title">3. Configurar el perfil de Work Alcove</string>
+    <string name="migration_scanned_hint">Guardáu en Work Alcove. Les aplicaciones marcaes van volver clonase nel Pasu 4.</string>
+    <string name="migration_scanned_system_label">Aplicaciones del sistema (pueden nun incluyise nun perfil de trabayu nuevu)</string>
     <string name="migration_checklist">Aplicaciones pa reinstalar</string>
     <string name="migration_export_help">Escueyi ficheros del perfil de trabayu vieyu si apaecen nel seleutor. Si non, usa la pasera de ficheros o l\'aición Compartir del xestor vieyu pa copialos primero al perfil personal. Work Alcove guarda y verifica una copia nel so almacenamientu d\'aplicación personal. Caltién instaláu Work Alcove hasta que restaures los ficheros.</string>
     <string name="migration_backup">Escoyer ficheros pa copia de seguridá</string>
@@ -36,4 +36,8 @@
     <string name="migration_reclone_start">Clonar %1$d aplicaciones</string>
     <string name="migration_reclone_done">Clonáronse %1$d de %2$d aplicaciones en Work Alcove.</string>
     <string name="migration_done">Fecho</string>
+    <string name="migration_step4_title">4. Restaurar en Work Alcove</string>
+    <string name="migration_setup_help">Dempués de quitar el perfil de trabayu vieyu, configura equí el perfil de trabayu de Work Alcove enantes de restaurar les tos aplicaciones y ficheros.</string>
+    <string name="migration_setup_profile">Configurar el perfil de Work Alcove</string>
+    <string name="migration_setup_profile_done">El perfil de trabayu de Work Alcove ta llistu. Sigui col Pasu 4 embaxo.</string>
 </resources>

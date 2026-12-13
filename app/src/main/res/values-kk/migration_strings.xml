@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Қолданбалар</string>
     <string name="migration_section_files">Файлдар</string>
     <string name="migration_step2_title">2. Ескі жұмыс профилін жою</string>
-    <string name="migration_step3_title">3. Work Alcove ішіне қалпына келтіру</string>
-    <string name="migration_scanned_hint">Work Alcove ішінде сақталды. Белгіленген қолданбалар 3-қадамда қайта клондалады.</string>
+    <string name="migration_step3_title">3. Work Alcove профилін баптау</string>
+    <string name="migration_scanned_hint">Work Alcove ішінде сақталды. Белгіленген қолданбалар 4-қадамда қайта клондалады.</string>
     <string name="migration_scanned_system_label">Жүйелік қолданбалар (жаңа жұмыс профилінде болмауы мүмкін)</string>
+    <string name="migration_step4_title">4. Work Alcove ішіне қалпына келтіру</string>
+    <string name="migration_setup_help">Ескі жұмыс профилін жойғаннан кейін, қолданбалар мен файлдарды қалпына келтірмес бұрын осында Work Alcove жұмыс профилін баптаңыз.</string>
+    <string name="migration_setup_profile">Work Alcove профилін баптау</string>
+    <string name="migration_setup_profile_done">Work Alcove жұмыс профилі дайын. Төмендегі 4-қадаммен жалғастырыңыз.</string>
 </resources>

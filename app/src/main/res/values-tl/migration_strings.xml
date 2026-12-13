@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Mga App</string>
     <string name="migration_section_files">Mga File</string>
     <string name="migration_step2_title">2. Alisin ang lumang work profile</string>
-    <string name="migration_step3_title">3. I-restore sa Work Alcove</string>
-    <string name="migration_scanned_hint">Naka-save sa Work Alcove. Muling iko-clone sa Hakbang 3 ang mga naka-check na app.</string>
+    <string name="migration_step3_title">3. I-set up ang Work Alcove profile</string>
+    <string name="migration_scanned_hint">Naka-save sa Work Alcove. Muling iko-clone sa Hakbang 4 ang mga naka-check na app.</string>
     <string name="migration_scanned_system_label">Mga system app (maaaring hindi kasama sa bagong profile sa trabaho)</string>
+    <string name="migration_step4_title">4. I-restore sa Work Alcove</string>
+    <string name="migration_setup_help">Pagkatapos alisin ang lumang work profile, i-set up dito ang work profile ng Work Alcove bago i-restore ang iyong mga app at file.</string>
+    <string name="migration_setup_profile">I-set up ang Work Alcove profile</string>
+    <string name="migration_setup_profile_done">Handa na ang work profile ng Work Alcove. Magpatuloy sa Hakbang 4 sa ibaba.</string>
 </resources>

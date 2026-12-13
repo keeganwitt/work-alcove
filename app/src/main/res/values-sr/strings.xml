@@ -288,4 +288,9 @@
     <string name="perm_api_launch_desc">Дозвољава овој апликацији да одмрзава и покреће апликације унутар вашег Work Alcove профила.</string>
     <string name="perm_api_suspend_label">Суспендовање и укидање суспензије радних апликација</string>
     <string name="perm_api_suspend_desc">Дозвољава овој апликацији да паузира или настави апликације унутар вашег Work Alcove профила.</string>
+    <string name="settings_appearance">Изглед</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_theme_mode_system">Системски подразумевано</string>
+    <string name="settings_theme_mode_light">Светла</string>
+    <string name="settings_theme_mode_dark">Тамна</string>
 </resources>

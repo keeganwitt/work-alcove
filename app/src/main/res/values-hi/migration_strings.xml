@@ -33,7 +33,11 @@
     <string name="migration_section_apps">ऐप्स</string>
     <string name="migration_section_files">फ़ाइलें</string>
     <string name="migration_step2_title">2. पुरानी कार्य प्रोफ़ाइल हटाएँ</string>
-    <string name="migration_step3_title">3. Work Alcove में पुनर्स्थापित करें</string>
-    <string name="migration_scanned_hint">Work Alcove में सहेजा गया। चुने गए ऐप्स चरण 3 में फिर से क्लोन किए जाएँगे।</string>
+    <string name="migration_step3_title">3. Work Alcove प्रोफ़ाइल सेट करें</string>
+    <string name="migration_scanned_hint">Work Alcove में सहेजा गया। चुने गए ऐप्स चरण 4 में फिर से क्लोन किए जाएँगे।</string>
     <string name="migration_scanned_system_label">सिस्टम ऐप्स (हो सकता है नए वर्क प्रोफ़ाइल में शामिल न हों)</string>
+    <string name="migration_step4_title">4. Work Alcove में पुनर्स्थापित करें</string>
+    <string name="migration_setup_help">पुरानी कार्य प्रोफ़ाइल हटाने के बाद, अपने ऐप्स और फ़ाइलें पुनर्स्थापित करने से पहले यहाँ Work Alcove की कार्य प्रोफ़ाइल सेट करें।</string>
+    <string name="migration_setup_profile">Work Alcove प्रोफ़ाइल सेट करें</string>
+    <string name="migration_setup_profile_done">Work Alcove कार्य प्रोफ़ाइल तैयार है। नीचे चरण 4 के साथ जारी रखें।</string>
 </resources>

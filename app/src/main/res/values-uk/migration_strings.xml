@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Застосунки</string>
     <string name="migration_section_files">Файли</string>
     <string name="migration_step2_title">2. Видаліть старий робочий профіль</string>
-    <string name="migration_step3_title">3. Відновіть у Work Alcove</string>
-    <string name="migration_scanned_hint">Збережено у Work Alcove. Позначені застосунки буде повторно клоновано на кроці 3.</string>
+    <string name="migration_step3_title">3. Налаштуйте профіль Work Alcove</string>
+    <string name="migration_scanned_hint">Збережено у Work Alcove. Позначені застосунки буде повторно клоновано на кроці 4.</string>
     <string name="migration_scanned_system_label">Системні застосунки (можуть бути відсутні в новому робочому профілі)</string>
+    <string name="migration_step4_title">4. Відновіть у Work Alcove</string>
+    <string name="migration_setup_help">Після видалення старого робочого профілю налаштуйте тут робочий профіль Work Alcove перед відновленням застосунків і файлів.</string>
+    <string name="migration_setup_profile">Налаштувати профіль Work Alcove</string>
+    <string name="migration_setup_profile_done">Робочий профіль Work Alcove готовий. Переходьте до кроку 4 нижче.</string>
 </resources>

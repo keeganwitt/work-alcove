@@ -288,4 +288,9 @@
     <string name="perm_api_launch_desc">Επιτρέπει σε αυτήν την εφαρμογή να ξεπαγώνει και να εκκινεί εφαρμογές εντός του προφίλ Work Alcove.</string>
     <string name="perm_api_suspend_label">Αναστολή και άρση αναστολής εφαρμογών εργασίας</string>
     <string name="perm_api_suspend_desc">Επιτρέπει σε αυτήν την εφαρμογή να θέτει σε παύση ή να συνεχίζει εφαρμογές εντός του προφίλ Work Alcove.</string>
+    <string name="settings_appearance">Εμφάνιση</string>
+    <string name="settings_theme_mode">Θέμα</string>
+    <string name="settings_theme_mode_system">Προεπιλογή συστήματος</string>
+    <string name="settings_theme_mode_light">Φωτεινό</string>
+    <string name="settings_theme_mode_dark">Σκούρο</string>
 </resources>

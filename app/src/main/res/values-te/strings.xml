@@ -288,4 +288,9 @@
     <string name="perm_api_launch_desc">ఈ యాప్ మీ Work Alcove ప్రొఫైల్‌లోని యాప్‌లను అన్‌ఫ్రీజ్ చేసి ప్రారంభించడానికి అనుమతిస్తుంది.</string>
     <string name="perm_api_suspend_label">వర్క్ యాప్‌లను సస్పెండ్ మరియు అన్‌సస్పెండ్ చేయండి</string>
     <string name="perm_api_suspend_desc">ఈ యాప్ మీ Work Alcove ప్రొఫైల్‌లోని యాప్‌లను పాజ్ లేదా పునఃప్రారంభం చేయడానికి అనుమతిస్తుంది.</string>
+    <string name="settings_appearance">రూపం</string>
+    <string name="settings_theme_mode">థీమ్</string>
+    <string name="settings_theme_mode_system">సిస్టమ్ డిఫాల్ట్</string>
+    <string name="settings_theme_mode_light">లైట్</string>
+    <string name="settings_theme_mode_dark">డార్క్</string>
 </resources>

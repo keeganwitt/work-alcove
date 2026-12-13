@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Appow</string>
     <string name="migration_section_files">Restrennow</string>
     <string name="migration_step2_title">2. Remuvya an profil ober koth</string>
-    <string name="migration_step3_title">3. Daskor yn Work Alcove</string>
-    <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 3.</string>
+    <string name="migration_step3_title">3. Settya profil Work Alcove</string>
+    <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 4.</string>
     <string name="migration_scanned_system_label">Appow system (ny yllons bos komprehendys yn profil ober nowydh)</string>
+    <string name="migration_step4_title">4. Daskor yn Work Alcove</string>
+    <string name="migration_setup_help">Wosa remuvya an profil ober koth, settya profil ober Work Alcove omma kyns daskor dha appow ha restrennow.</string>
+    <string name="migration_setup_profile">Settya profil Work Alcove</string>
+    <string name="migration_setup_profile_done">Profil ober Work Alcove yw parys. Pesya gans Kam 4 a-woles.</string>
 </resources>

@@ -33,7 +33,11 @@
     <string name="migration_section_apps">ایپس</string>
     <string name="migration_section_files">فائلیں</string>
     <string name="migration_step2_title">2. پرانی ورک پروفائل ہٹائیں</string>
-    <string name="migration_step3_title">3. Work Alcove میں بحال کریں</string>
-    <string name="migration_scanned_hint">Work Alcove میں محفوظ کر دیا گیا۔ منتخب ایپس کو مرحلہ 3 میں دوبارہ کلون کیا جائے گا۔</string>
+    <string name="migration_step3_title">3. Work Alcove پروفائل سیٹ اپ کریں</string>
+    <string name="migration_scanned_hint">Work Alcove میں محفوظ کر دیا گیا۔ منتخب ایپس کو مرحلہ 4 میں دوبارہ کلون کیا جائے گا۔</string>
     <string name="migration_scanned_system_label">سسٹم ایپس (ممکن ہے نئے ورک پروفائل میں شامل نہ ہوں)</string>
+    <string name="migration_step4_title">4. Work Alcove میں بحال کریں</string>
+    <string name="migration_setup_help">پرانی ورک پروفائل ہٹانے کے بعد، اپنی ایپس اور فائلیں بحال کرنے سے پہلے یہاں Work Alcove کی ورک پروفائل سیٹ اپ کریں۔</string>
+    <string name="migration_setup_profile">Work Alcove پروفائل سیٹ اپ کریں</string>
+    <string name="migration_setup_profile_done">Work Alcove ورک پروفائل تیار ہے۔ نیچے مرحلہ 4 کے ساتھ جاری رکھیں۔</string>
 </resources>

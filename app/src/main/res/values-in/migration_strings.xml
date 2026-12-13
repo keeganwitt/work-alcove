@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Aplikasi</string>
     <string name="migration_section_files">File</string>
     <string name="migration_step2_title">2. Hapus profil kerja lama</string>
-    <string name="migration_step3_title">3. Pulihkan ke Work Alcove</string>
-    <string name="migration_scanned_hint">Disimpan di Work Alcove. Aplikasi yang dicentang akan dikloning ulang di Langkah 3.</string>
+    <string name="migration_step3_title">3. Siapkan profil Work Alcove</string>
+    <string name="migration_scanned_hint">Disimpan di Work Alcove. Aplikasi yang dicentang akan dikloning ulang di Langkah 4.</string>
     <string name="migration_scanned_system_label">Aplikasi sistem (mungkin tidak disertakan di profil kerja baru)</string>
+    <string name="migration_step4_title">4. Pulihkan ke Work Alcove</string>
+    <string name="migration_setup_help">Setelah menghapus profil kerja lama, siapkan profil kerja Work Alcove di sini sebelum memulihkan aplikasi dan file Anda.</string>
+    <string name="migration_setup_profile">Siapkan profil Work Alcove</string>
+    <string name="migration_setup_profile_done">Profil kerja Work Alcove siap. Lanjutkan ke Langkah 4 di bawah.</string>
 </resources>

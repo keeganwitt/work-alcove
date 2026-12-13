@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Uygulamalar</string>
     <string name="migration_section_files">Dosyalar</string>
     <string name="migration_step2_title">2. Eski iş profilini kaldırın</string>
-    <string name="migration_step3_title">3. Work Alcove’a geri yükleyin</string>
-    <string name="migration_scanned_hint">Work Alcove’a kaydedildi. İşaretli uygulamalar 3. Adımda yeniden klonlanacaktır.</string>
+    <string name="migration_step3_title">3. Work Alcove profilini kurun</string>
+    <string name="migration_scanned_hint">Work Alcove’a kaydedildi. İşaretli uygulamalar 4. Adımda yeniden klonlanacaktır.</string>
     <string name="migration_scanned_system_label">Sistem uygulamaları (yeni bir iş profilinde bulunmayabilir)</string>
+    <string name="migration_step4_title">4. Work Alcove’a geri yükleyin</string>
+    <string name="migration_setup_help">Eski iş profilini kaldırdıktan sonra, uygulamalarınızı ve dosyalarınızı geri yüklemeden önce Work Alcove iş profilini buradan kurun.</string>
+    <string name="migration_setup_profile">Work Alcove profilini kurun</string>
+    <string name="migration_setup_profile_done">Work Alcove iş profili hazır. Aşağıdaki 4. Adım ile devam edin.</string>
 </resources>

@@ -7,9 +7,9 @@
     <string name="migration_section_apps">Апликације</string>
     <string name="migration_section_files">Датотеке</string>
     <string name="migration_step2_title">2. Уклони стари радни профил</string>
-    <string name="migration_step3_title">3. Врати у Work Alcove</string>
-    <string name="migration_scanned_hint">Сачувано у апликацији Work Alcove. Означене апликације биће поново клониране у кораку 3.</string>
-    <string name="migration_scanned_system_label">Унапред инсталиране апликације (опционо)</string>
+    <string name="migration_step3_title">3. Подесите Work Alcove профил</string>
+    <string name="migration_scanned_hint">Сачувано у Work Alcove-у. Означене апликације ће бити поново клониране у Кораку 4.</string>
+    <string name="migration_scanned_system_label">Системске апликације (можда неће бити укључене у нови пословни профил)</string>
     <string name="migration_checklist">Апликације за поновну инсталацију</string>
     <string name="migration_export_help">Изаберите датотеке из старог радног профила ако се појављују у бирачу. У супротном, користите Фајл шатл или радњу Дели у старом менаџеру да их прво копирате у лични профил. Work Alcove чува и проверава копију у свом складишту у личном профилу. Задржите Work Alcove инсталираним док не вратите своје датотеке.</string>
     <string name="migration_backup">Изабери датотеке за резервну копију</string>
@@ -36,4 +36,8 @@
     <string name="migration_reclone_start">Клонирај %1$d апликација</string>
     <string name="migration_reclone_done">Клонирано %1$d од %2$d апликација у Work Alcove.</string>
     <string name="migration_done">Готово</string>
+    <string name="migration_step4_title">4. Вратите у Work Alcove</string>
+    <string name="migration_setup_help">Након уклањања старог пословног профила, подесите Work Alcove пословни профил овде пре враћања апликација и датотека.</string>
+    <string name="migration_setup_profile">Подесите Work Alcove профил</string>
+    <string name="migration_setup_profile_done">Work Alcove пословни профил је спреман. Наставите са Кораком 4 испод.</string>
 </resources>

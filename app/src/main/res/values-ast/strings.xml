@@ -286,4 +286,9 @@
     <string name="perm_api_launch_desc">Permite a esta aplicación activar y llanzar aplicaciones dientro del to perfil de Work Alcove.</string>
     <string name="perm_api_suspend_label">Suspender y quitar suspensión a aplicaciones de trabayu</string>
     <string name="perm_api_suspend_desc">Permite a esta aplicación pausar o retomar aplicaciones dientro del to perfil de Work Alcove.</string>
+    <string name="settings_appearance">Aspeutu</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Predetermináu del sistema</string>
+    <string name="settings_theme_mode_light">Claru</string>
+    <string name="settings_theme_mode_dark">Escuru</string>
 </resources>

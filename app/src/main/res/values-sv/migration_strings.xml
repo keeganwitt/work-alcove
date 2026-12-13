@@ -7,9 +7,9 @@
     <string name="migration_section_apps">Appar</string>
     <string name="migration_section_files">Filer</string>
     <string name="migration_step2_title">2. Ta bort gammal arbetsprofil</string>
-    <string name="migration_step3_title">3. Återställ i Work Alcove</string>
-    <string name="migration_scanned_hint">Sparat i Work Alcove. Markerade appar klonas på nytt i steg 3.</string>
-    <string name="migration_scanned_system_label">Förinstallerade appar (valfritt)</string>
+    <string name="migration_step3_title">3. Konfigurera Work Alcove-profil</string>
+    <string name="migration_scanned_hint">Sparat i Work Alcove. Markerade appar klonas igen i steg 4.</string>
+    <string name="migration_scanned_system_label">Systemappar (ingår eventuellt inte i en ny jobbprofil)</string>
     <string name="migration_checklist">Appar att installera om</string>
     <string name="migration_export_help">Välj filer från din gamla arbetsprofil om de visas i väljaren. Annars använder du din gamla hanterares File Shuttle eller delningsåtgärd för att först kopiera dem till den personliga profilen. Work Alcove sparar och verifierar en kopia i sin personliga applagring. Behåll Work Alcove installerat tills du har återställt dina filer.</string>
     <string name="migration_backup">Välj filer att säkerhetskopiera</string>
@@ -36,4 +36,8 @@
     <string name="migration_reclone_start">Klona %1$d app(ar)</string>
     <string name="migration_reclone_done">Klonade %1$d av %2$d app(ar) till Work Alcove.</string>
     <string name="migration_done">Klar</string>
+    <string name="migration_step4_title">4. Återställ till Work Alcove</string>
+    <string name="migration_setup_help">När du har tagit bort den gamla jobbprofilen konfigurerar du Work Alcoves jobbprofil här innan du återställer dina appar och filer.</string>
+    <string name="migration_setup_profile">Konfigurera Work Alcove-profil</string>
+    <string name="migration_setup_profile_done">Work Alcoves jobbprofil är klar. Fortsätt med steg 4 nedan.</string>
 </resources>

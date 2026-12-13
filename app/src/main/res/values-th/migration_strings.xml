@@ -33,7 +33,11 @@
     <string name="migration_section_apps">แอป</string>
     <string name="migration_section_files">ไฟล์</string>
     <string name="migration_step2_title">2. ลบโปรไฟล์งานเดิม</string>
-    <string name="migration_step3_title">3. กู้คืนไปยัง Work Alcove</string>
-    <string name="migration_scanned_hint">บันทึกไว้ใน Work Alcove แล้ว แอปที่เลือกไว้จะถูกโคลนใหม่ในขั้นตอนที่ 3</string>
+    <string name="migration_step3_title">3. ตั้งค่าโปรไฟล์ Work Alcove</string>
+    <string name="migration_scanned_hint">บันทึกไว้ใน Work Alcove แล้ว แอปที่เลือกไว้จะถูกโคลนใหม่ในขั้นตอนที่ 4</string>
     <string name="migration_scanned_system_label">แอประบบ (อาจไม่รวมอยู่ในโปรไฟล์งานใหม่)</string>
+    <string name="migration_step4_title">4. กู้คืนไปยัง Work Alcove</string>
+    <string name="migration_setup_help">หลังจากลบโปรไฟล์งานเดิมแล้ว ให้ตั้งค่าโปรไฟล์งานของ Work Alcove ที่นี่ก่อนกู้คืนแอปและไฟล์ของคุณ</string>
+    <string name="migration_setup_profile">ตั้งค่าโปรไฟล์ Work Alcove</string>
+    <string name="migration_setup_profile_done">โปรไฟล์งานของ Work Alcove พร้อมใช้งานแล้ว ดำเนินการต่อในขั้นตอนที่ 4 ด้านล่าง</string>
 </resources>

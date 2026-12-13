@@ -33,7 +33,11 @@
     <string name="migration_section_apps">Ứng dụng</string>
     <string name="migration_section_files">Tệp</string>
     <string name="migration_step2_title">2. Xóa hồ sơ công việc cũ</string>
-    <string name="migration_step3_title">3. Khôi phục vào Work Alcove</string>
-    <string name="migration_scanned_hint">Đã lưu trong Work Alcove. Các ứng dụng đã chọn sẽ được nhân bản lại ở Bước 3.</string>
+    <string name="migration_step3_title">3. Thiết lập hồ sơ Work Alcove</string>
+    <string name="migration_scanned_hint">Đã lưu trong Work Alcove. Các ứng dụng đã chọn sẽ được nhân bản lại ở Bước 4.</string>
     <string name="migration_scanned_system_label">Ứng dụng hệ thống (có thể không có sẵn trong hồ sơ công việc mới)</string>
+    <string name="migration_step4_title">4. Khôi phục vào Work Alcove</string>
+    <string name="migration_setup_help">Sau khi xóa hồ sơ công việc cũ, hãy thiết lập hồ sơ công việc của Work Alcove tại đây trước khi khôi phục ứng dụng và tệp của bạn.</string>
+    <string name="migration_setup_profile">Thiết lập hồ sơ Work Alcove</string>
+    <string name="migration_setup_profile_done">Hồ sơ công việc của Work Alcove đã sẵn sàng. Tiếp tục với Bước 4 bên dưới.</string>
 </resources>
