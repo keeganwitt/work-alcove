@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrera en arbetsprofil</string>
+    <string name="migration_use_personal">Öppna Work Alcove i din personliga profil för att spara filer där.</string>
+    <string name="migration_intro">Byt från Shelter, Island, Insular eller en annan hanterare. Använd varje apps egen export- eller synkroniseringsfunktion innan du tar bort din gamla profil – inloggningar och privata appdata kan inte kopieras automatiskt.</string>
+    <string name="migration_step1_title">1. Spara appar och filer</string>
+    <string name="migration_section_apps">Appar</string>
+    <string name="migration_section_files">Filer</string>
+    <string name="migration_step2_title">2. Ta bort gammal arbetsprofil</string>
+    <string name="migration_step3_title">3. Återställ i Work Alcove</string>
+    <string name="migration_scanned_hint">Sparat i Work Alcove. Markerade appar klonas på nytt i steg 3.</string>
+    <string name="migration_scanned_system_label">Förinstallerade appar (valfritt)</string>
+    <string name="migration_checklist">Appar att installera om</string>
+    <string name="migration_export_help">Välj filer från din gamla arbetsprofil om de visas i väljaren. Annars använder du din gamla hanterares File Shuttle eller delningsåtgärd för att först kopiera dem till den personliga profilen. Work Alcove sparar och verifierar en kopia i sin personliga applagring. Behåll Work Alcove installerat tills du har återställt dina filer.</string>
+    <string name="migration_backup">Välj filer att säkerhetskopiera</string>
+    <string name="migration_copying">Kopierar och verifierar filer…</string>
+    <string name="migration_verified">Verifierade filer: %1$d</string>
+    <string name="migration_failed">Kunde inte verifiera: %1$s</string>
+    <string name="migration_no_files">Inga filer säkerhetskopierade ännu.</string>
+    <string name="migration_saved_files">Sparat på den här telefonen:\n%1$s</string>
+    <string name="migration_remove_help">Behåll den gamla profilen om en viktig export saknas. Om du tar bort den i Android-inställningarna raderas dess lokala appar, konton och filer permanent. När den har tagits bort återvänder du till Work Alcove för att konfigurera din nya arbetsprofil.</string>
+    <string name="migration_settings">Öppna Inställningar för att ta bort profil</string>
+    <string name="migration_restore_help">När du har konfigurerat Work Alcoves arbetsprofil klonar du dina sparade appar på nytt nedan och återställer eventuella säkerhetskopierade filer. Anslut Google Kalender igen från arbetskopian av Kalender om det behövs.</string>
+    <string name="migration_restore">Återställ filer</string>
+    <string name="migration_scan_apps">Skanna appar i befintlig arbetsprofil</string>
+    <string name="migration_scan_no_profile">Ingen befintlig arbetsprofil hittades på den här enheten.</string>
+    <string name="migration_scan_found">Hittade %1$d app(ar) i den befintliga arbetsprofilen. Tina upp eventuella frusna appar i din gamla hanterare först för att inkludera dem.</string>
+    <string name="migration_scan_empty">Inga appar hittades i den befintliga arbetsprofilen.</string>
+    <string name="migration_reclone_apps">Klona skannade appar på nytt</string>
+    <string name="migration_reclone_not_ready">Konfigurera Work Alcoves arbetsprofil först innan du klonar appar på nytt.</string>
+    <string name="migration_reclone_none_scanned">Skanna apparna i din gamla arbetsprofil innan du tar bort den för att använda omkloning med ett tryck.</string>
+    <string name="migration_reclone_dialog_title">Klona migrerade appar på nytt</string>
+    <string name="migration_reclone_plan_cloneable">Redo att klonas från Privat: %1$d</string>
+    <string name="migration_reclone_plan_already">Redan i Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Installera manuellt från butik eller APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Klona %1$d app(ar)</string>
+    <string name="migration_reclone_done">Klonade %1$d av %2$d app(ar) till Work Alcove.</string>
+    <string name="migration_done">Klar</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Migrați un profil de lucru</string>
+    <string name="migration_use_personal">Deschideți Work Alcove în profilul personal pentru a salva fișierele acolo.</string>
+    <string name="migration_intro">Treceți de la Shelter, Island, Insular sau un alt manager. Folosiți funcția de export sau sincronizare proprie fiecărei aplicații înainte de a elimina vechiul profil — autentificările și datele private ale aplicațiilor nu pot fi copiate automat.</string>
+    <string name="migration_step1_title">1. Salvați aplicațiile și fișierele</string>
+    <string name="migration_section_apps">Aplicații</string>
+    <string name="migration_section_files">Fișiere</string>
+    <string name="migration_step2_title">2. Eliminați vechiul profil de lucru</string>
+    <string name="migration_step3_title">3. Restaurați în Work Alcove</string>
+    <string name="migration_scanned_hint">Salvate în Work Alcove. Aplicațiile bifate vor fi reclonate în Pasul 3.</string>
+    <string name="migration_scanned_system_label">Aplicații preinstalate (opțional)</string>
+    <string name="migration_checklist">Aplicații de reinstalat</string>
+    <string name="migration_export_help">Alegeți fișierele din vechiul profil de lucru dacă apar în selector. În caz contrar, folosiți File Shuttle sau acțiunea Partajare din vechiul manager pentru a le copia mai întâi în profilul personal. Work Alcove salvează și verifică o copie în stocarea sa din profilul personal. Păstrați Work Alcove instalat până când vă restaurați fișierele.</string>
+    <string name="migration_backup">Selectați fișiere pentru backup</string>
+    <string name="migration_copying">Se copiază și se verifică fișierele…</string>
+    <string name="migration_verified">Fișiere verificate: %1$d</string>
+    <string name="migration_failed">Nu s-a putut verifica: %1$s</string>
+    <string name="migration_no_files">Încă nu s-a făcut backup pentru niciun fișier.</string>
+    <string name="migration_saved_files">Salvate pe acest telefon:\n%1$s</string>
+    <string name="migration_remove_help">Păstrați vechiul profil dacă lipsește un export important. Eliminarea lui din Setările Android șterge permanent aplicațiile locale, conturile și fișierele din el. După eliminare, reveniți în Work Alcove pentru a configura noul profil de lucru.</string>
+    <string name="migration_settings">Deschideți Setările pentru a elimina profilul</string>
+    <string name="migration_restore_help">După configurarea profilului de lucru Work Alcove, reclonați aplicațiile salvate mai jos și restaurați fișierele din backup. Reconectați Google Calendar din copia de lucru a aplicației Calendar dacă este necesar.</string>
+    <string name="migration_restore">Restaurați fișierele</string>
+    <string name="migration_scan_apps">Scanați aplicațiile din profilul de lucru existent</string>
+    <string name="migration_scan_no_profile">Nu s-a găsit niciun profil de lucru existent pe acest dispozitiv.</string>
+    <string name="migration_scan_found">S-au găsit %1$d aplicație/aplicații în profilul de lucru existent. Dezghețați mai întâi aplicațiile înghețate în vechiul manager pentru a le include.</string>
+    <string name="migration_scan_empty">Nu s-au găsit aplicații în profilul de lucru existent.</string>
+    <string name="migration_reclone_apps">Reclonați aplicațiile scanate</string>
+    <string name="migration_reclone_not_ready">Configurați mai întâi profilul de lucru Work Alcove înainte de a reclona aplicațiile.</string>
+    <string name="migration_reclone_none_scanned">Scanați aplicațiile din vechiul profil de lucru înainte de a-l elimina pentru a folosi reclonarea dintr-o atingere.</string>
+    <string name="migration_reclone_dialog_title">Reclonați aplicațiile migrate</string>
+    <string name="migration_reclone_plan_cloneable">Gata de clonare din Personal: %1$d</string>
+    <string name="migration_reclone_plan_already">Deja în Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Instalați manual din magazin sau APK (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Clonați %1$d aplicație/aplicații</string>
+    <string name="migration_reclone_done">S-au clonat %1$d din %2$d aplicație/aplicații în Work Alcove.</string>
+    <string name="migration_done">Gata</string>
+</resources>

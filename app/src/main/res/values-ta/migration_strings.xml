@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">பணி சுயவிவரத்தை இடமாற்று</string>
+    <string name="migration_use_personal">கோப்புகளை அங்கு சேமிக்க உங்கள் தனிப்பட்ட சுயவிவரத்தில் Work Alcove-ஐத் திறக்கவும்.</string>
+    <string name="migration_intro">Shelter, Island, Insular அல்லது வேறொரு மேலாளரிலிருந்து மாறவும். உங்கள் பழைய சுயவிவரத்தை அகற்றும் முன் ஒவ்வொரு செயலியின் சொந்த ஏற்றுமதி அல்லது ஒத்திசைவைப் பயன்படுத்தவும்—உள்நுழைவுகளையும் தனிப்பட்ட செயலித் தரவையும் தானாக நகலெடுக்க முடியாது.</string>
+    <string name="migration_step1_title">1. செயலிகள் மற்றும் கோப்புகளைச் சேமி</string>
+    <string name="migration_section_apps">செயலிகள்</string>
+    <string name="migration_section_files">கோப்புகள்</string>
+    <string name="migration_step2_title">2. பழைய பணி சுயவிவரத்தை அகற்று</string>
+    <string name="migration_step3_title">3. Work Alcove-இல் மீட்டெடு</string>
+    <string name="migration_scanned_hint">Work Alcove-இல் சேமிக்கப்பட்டது. தேர்ந்தெடுக்கப்பட்ட செயலிகள் படி 3-இல் மீண்டும் நகலெடுக்கப்படும்.</string>
+    <string name="migration_scanned_system_label">முன்-நிறுவப்பட்ட செயலிகள் (விருப்பம்)</string>
+    <string name="migration_checklist">மீண்டும் நிறுவ வேண்டிய செயலிகள்</string>
+    <string name="migration_export_help">தேர்வியில் தோன்றினால் உங்கள் பழைய பணி சுயவிவரத்திலிருந்து கோப்புகளைத் தேர்ந்தெடுக்கவும். இல்லையெனில், முதலில் உங்கள் பழைய மேலாளரின் கோப்பு பரிமாற்றி அல்லது பகிர் செயலைப் பயன்படுத்தி அவற்றைத் தனிப்பட்ட சுயவிவரத்திற்கு நகலெடுக்கவும். Work Alcove அதன் தனிப்பட்ட செயலி சேமிப்பகத்தில் ஒரு நகலைச் சேமித்துச் சரிபார்க்கிறது. உங்கள் கோப்புகளை மீட்டெடுக்கும் வரை Work Alcove-ஐ நிறுவியே வைத்திருங்கள்.</string>
+    <string name="migration_backup">காப்புப்பிரதி எடுக்கக் கோப்புகளைத் தேர்ந்தெடு</string>
+    <string name="migration_copying">கோப்புகள் நகலெடுக்கப்பட்டு சரிபார்க்கப்படுகின்றன…</string>
+    <string name="migration_verified">சரிபார்க்கப்பட்ட கோப்புகள்: %1$d</string>
+    <string name="migration_failed">சரிபார்க்க முடியவில்லை: %1$s</string>
+    <string name="migration_no_files">இன்னும் கோப்புகள் எதுவும் காப்புப்பிரதி எடுக்கப்படவில்லை.</string>
+    <string name="migration_saved_files">இந்தத் தொலைபேசியில் சேமிக்கப்பட்டது:\n%1$s</string>
+    <string name="migration_remove_help">முக்கியமான ஏற்றுமதி எதுவும் விடுபட்டிருந்தால் பழைய சுயவிவரத்தை வைத்திருங்கள். Android அமைப்புகளில் அதை அகற்றுவது அதன் உள்ளூர் செயலிகள், கணக்குகள் மற்றும் கோப்புகளை நிரந்தரமாக நீக்கும். அகற்றியவுடன், உங்கள் புதிய பணி சுயவிவரத்தை அமைக்க Work Alcove-க்குத் திரும்பவும்.</string>
+    <string name="migration_settings">சுயவிவரத்தை அகற்ற அமைப்புகளைத் திற</string>
+    <string name="migration_restore_help">Work Alcove-இன் பணி சுயவிவரத்தை அமைத்த பிறகு, கீழே உங்கள் சேமிக்கப்பட்ட செயலிகளை மீண்டும் நகலெடுத்து காப்புப்பிரதி எடுத்த கோப்புகளை மீட்டெடுக்கவும். தேவைப்பட்டால் Calendar-இன் பணி நகலிலிருந்து Google Calendar-ஐ மீண்டும் இணைக்கவும்.</string>
+    <string name="migration_restore">கோப்புகளை மீட்டெடு</string>
+    <string name="migration_scan_apps">ஏற்கனவே உள்ள பணி சுயவிவர செயலிகளை ஸ்கேன் செய்</string>
+    <string name="migration_scan_no_profile">இந்தச் சாதனத்தில் ஏற்கனவே உள்ள பணி சுயவிவரம் எதுவும் காணப்படவில்லை.</string>
+    <string name="migration_scan_found">ஏற்கனவே உள்ள பணி சுயவிவரத்தில் %1$d செயலி(கள்) கண்டறியப்பட்டன. முடக்கப்பட்ட செயலிகளையும் சேர்க்க, முதலில் உங்கள் பழைய மேலாளரில் அவற்றின் முடக்கத்தை நீக்கவும்.</string>
+    <string name="migration_scan_empty">ஏற்கனவே உள்ள பணி சுயவிவரத்தில் செயலிகள் எதுவும் காணப்படவில்லை.</string>
+    <string name="migration_reclone_apps">ஸ்கேன் செய்யப்பட்ட செயலிகளை மீண்டும் நகலெடு</string>
+    <string name="migration_reclone_not_ready">செயலிகளை மீண்டும் நகலெடுக்கும் முன் முதலில் Work Alcove-இன் பணி சுயவிவரத்தை அமைக்கவும்.</string>
+    <string name="migration_reclone_none_scanned">ஒரே தட்டலில் மீண்டும் நகலெடுக்க, அதை அகற்றும் முன் உங்கள் பழைய பணி சுயவிவர செயலிகளை ஸ்கேன் செய்யவும்.</string>
+    <string name="migration_reclone_dialog_title">இடமாற்றப்பட்ட செயலிகளை மீண்டும் நகலெடு</string>
+    <string name="migration_reclone_plan_cloneable">தனிப்பட்ட சுயவிவரத்திலிருந்து நகலெடுக்கத் தயார்: %1$d</string>
+    <string name="migration_reclone_plan_already">ஏற்கனவே Work Alcove-இல் உள்ளது: %1$d</string>
+    <string name="migration_reclone_plan_manual">அங்காடி அல்லது APK-இலிருந்து கைமுறையாக நிறுவவும் (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">%1$d செயலி(கள்) நகலெடு</string>
+    <string name="migration_reclone_done">%2$d செயலிகளில் %1$d செயலி(கள்) Work Alcove-இல் நகலெடுக்கப்பட்டன.</string>
+    <string name="migration_done">முடிந்தது</string>
+</resources>

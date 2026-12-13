@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="migration_title">Миграција радног профила</string>
+    <string name="migration_use_personal">Отворите Work Alcove у личном профилу да бисте тамо сачували датотеке.</string>
+    <string name="migration_intro">Пређите са Shelter, Island, Insular или другог менаџера. Искористите сопствени извоз или синхронизацију сваке апликације пре уклањања старог профила — пријаве и приватни подаци апликација не могу се копирати аутоматски.</string>
+    <string name="migration_step1_title">1. Сачувај апликације и датотеке</string>
+    <string name="migration_section_apps">Апликације</string>
+    <string name="migration_section_files">Датотеке</string>
+    <string name="migration_step2_title">2. Уклони стари радни профил</string>
+    <string name="migration_step3_title">3. Врати у Work Alcove</string>
+    <string name="migration_scanned_hint">Сачувано у апликацији Work Alcove. Означене апликације биће поново клониране у кораку 3.</string>
+    <string name="migration_scanned_system_label">Унапред инсталиране апликације (опционо)</string>
+    <string name="migration_checklist">Апликације за поновну инсталацију</string>
+    <string name="migration_export_help">Изаберите датотеке из старог радног профила ако се појављују у бирачу. У супротном, користите Фајл шатл или радњу Дели у старом менаџеру да их прво копирате у лични профил. Work Alcove чува и проверава копију у свом складишту у личном профилу. Задржите Work Alcove инсталираним док не вратите своје датотеке.</string>
+    <string name="migration_backup">Изабери датотеке за резервну копију</string>
+    <string name="migration_copying">Копирање и провера датотека…</string>
+    <string name="migration_verified">Проверено датотека: %1$d</string>
+    <string name="migration_failed">Није могуће проверити: %1$s</string>
+    <string name="migration_no_files">Још нема сачуваних датотека.</string>
+    <string name="migration_saved_files">Сачувано на овом телефону:\n%1$s</string>
+    <string name="migration_remove_help">Задржите стари профил ако недостаје важан извоз. Његовим уклањањем у Android подешавањима трајно се бришу локалне апликације, налози и датотеке. Када га уклоните, вратите се у Work Alcove да подесите нови радни профил.</string>
+    <string name="migration_settings">Отвори подешавања за уклањање профила</string>
+    <string name="migration_restore_help">Након подешавања радног профила у апликацији Work Alcove, поново клонирајте сачуване апликације испод и вратите сачуване датотеке. Поново повежите Google Календар из радне копије Календара ако је потребно.</string>
+    <string name="migration_restore">Врати датотеке</string>
+    <string name="migration_scan_apps">Скенирај апликације постојећег радног профила</string>
+    <string name="migration_scan_no_profile">На овом уређају није пронађен постојећи радни профил.</string>
+    <string name="migration_scan_found">Пронађено апликација у постојећем радном профилу: %1$d. Прво одмрзните све замрзнуте апликације у старом менаџеру да би биле укључене.</string>
+    <string name="migration_scan_empty">Нису пронађене апликације у постојећем радном профилу.</string>
+    <string name="migration_reclone_apps">Поново клонирај скениране апликације</string>
+    <string name="migration_reclone_not_ready">Прво подесите радни профил у апликацији Work Alcove пре поновног клонирања апликација.</string>
+    <string name="migration_reclone_none_scanned">Скенирајте апликације старог радног профила пре његовог уклањања да бисте користили поновно клонирање једним додиром.</string>
+    <string name="migration_reclone_dialog_title">Поново клонирај мигриране апликације</string>
+    <string name="migration_reclone_plan_cloneable">Спремно за клонирање из личног профила: %1$d</string>
+    <string name="migration_reclone_plan_already">Већ у апликацији Work Alcove: %1$d</string>
+    <string name="migration_reclone_plan_manual">Инсталирај ручно из продавнице или APK датотеке (%1$d):\n%2$s</string>
+    <string name="migration_reclone_start">Клонирај %1$d апликација</string>
+    <string name="migration_reclone_done">Клонирано %1$d од %2$d апликација у Work Alcove.</string>
+    <string name="migration_done">Готово</string>
+</resources>
