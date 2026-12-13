@@ -23,8 +23,8 @@ import android.os.RemoteException
 import android.os.StrictMode
 import android.os.StrictMode.VmPolicy
 import android.widget.Toast
-import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
+import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.BuildConfig
@@ -54,7 +54,7 @@ import kotlin.concurrent.Volatile
 // that might be required to perform across user profiles
 // which is only possible through Intents that are in
 // the crossProfileIntentFilter
-class DummyActivity : ComponentActivity() {
+class DummyActivity : AppCompatActivity() {
     private val mLegacyStoragePermissionLauncher =
         registerForActivityResult(RequestPermission()) { granted ->
             if (granted) doStartFileShuttle() else finish()

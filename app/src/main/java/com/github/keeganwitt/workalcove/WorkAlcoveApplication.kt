@@ -17,6 +17,7 @@ class WorkAlcoveApplication : Application() {
         super.onCreate()
         LocalStorageManager.initialize(this)
         SettingsManager.initialize(this)
+        SettingsManager.instance.applyThemeMode()
         if (Utility.isProfileOwner(this)) {
             Utility.hideMainActivityInManagedProfile(this)
         }

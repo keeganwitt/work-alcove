@@ -97,6 +97,7 @@ class LocalStorageManager private constructor(
         const val PREF_PROFILE_WATCHER_ENABLED: String = "profile_watcher_enabled"
         const val PREF_SHORTCUT_PREFIX: String = "shortcut_prefix"
         const val PREF_DYNAMIC_SHORTCUT_LABELS: String = "dynamic_shortcut_labels"
+        const val PREF_THEME_MODE: String = "theme_mode"
 
         private const val LIST_DIVIDER = ","
         private val listDividerPattern = Pattern.compile(LIST_DIVIDER)

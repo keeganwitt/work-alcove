@@ -310,6 +310,12 @@
     <string name="destroy_work_profile_confirm_message">This action cannot be undone. Proceed with destroying the work profile?</string>
     <string name="destroy_work_profile_action">Destroy</string>
 
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_mode">Theme</string>
+    <string name="settings_theme_mode_system">System default</string>
+    <string name="settings_theme_mode_light">Light</string>
+    <string name="settings_theme_mode_dark">Dark</string>
+
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Freeze and unfreeze work apps</string>
     <string name="perm_api_freeze_desc">Allows this app to freeze and unfreeze apps inside your Work Alcove profile.</string>

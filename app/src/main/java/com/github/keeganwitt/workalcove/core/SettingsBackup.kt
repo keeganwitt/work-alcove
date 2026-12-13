@@ -18,6 +18,7 @@ data class SettingsSnapshot(
     val imageCaptureProvider: String = "",
     val shortcutPrefix: String = "",
     val dynamicShortcutLabels: Boolean = false,
+    val themeMode: String = ThemeMode.SYSTEM,
     val autoFreezePackages: List<String> = emptyList(),
 ) {
     companion object {
@@ -46,6 +47,7 @@ object SettingsBackup {
             append("  \"imageCaptureProvider\": ").append(quote(snapshot.imageCaptureProvider)).append(",\n")
             append("  \"shortcutPrefix\": ").append(quote(snapshot.shortcutPrefix)).append(",\n")
             append("  \"dynamicShortcutLabels\": ").append(snapshot.dynamicShortcutLabels).append(",\n")
+            append("  \"themeMode\": ").append(quote(ThemeMode.normalize(snapshot.themeMode))).append(",\n")
             append("  \"autoFreezePackages\": [")
             val cleaned = snapshot.autoFreezePackages.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
             cleaned.forEachIndexed { index, pkg ->
@@ -85,6 +87,7 @@ object SettingsBackup {
             imageCaptureProvider = root["imageCaptureProvider"] as? String ?: "",
             shortcutPrefix = root["shortcutPrefix"] as? String ?: "",
             dynamicShortcutLabels = root["dynamicShortcutLabels"] as? Boolean ?: false,
+            themeMode = ThemeMode.normalize(root["themeMode"] as? String),
             autoFreezePackages = pkgs,
         )
     }

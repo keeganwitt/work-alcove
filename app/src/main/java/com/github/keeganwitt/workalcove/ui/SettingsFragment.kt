@@ -32,6 +32,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.SettingsBackup
 import com.github.keeganwitt.workalcove.core.SettingsSnapshot
+import com.github.keeganwitt.workalcove.core.ThemeMode
 import com.github.keeganwitt.workalcove.services.IGetAppsCallback
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.services.ProfileWatcherNotification
@@ -91,6 +92,7 @@ class SettingsFragment :
     private var mPrefRenameProfile: Preference? = null
 
     private var mPrefAutoFreezeDelay: DropDownPreference? = null
+    private var mPrefThemeMode: DropDownPreference? = null
 
     override fun onViewCreated(
         view: View,
@@ -118,6 +120,7 @@ class SettingsFragment :
             )
 
         bindNecessaryPermissions()
+        bindAppearance()
         bindInteractions()
         bindSecurityAndPrivacy()
         bindServices()
@@ -143,6 +146,21 @@ class SettingsFragment :
             true
         }
         refreshNecessaryPermissionsStatus()
+    }
+
+    private fun bindAppearance() {
+        mPrefThemeMode = findPreference(SETTINGS_THEME_MODE)
+        mPrefThemeMode?.apply {
+            entries =
+                arrayOf(
+                    getString(R.string.settings_theme_mode_system),
+                    getString(R.string.settings_theme_mode_light),
+                    getString(R.string.settings_theme_mode_dark),
+                )
+            entryValues = arrayOf(ThemeMode.SYSTEM, ThemeMode.LIGHT, ThemeMode.DARK)
+            onPreferenceChangeListener = this@SettingsFragment
+        }
+        updateThemeMode()
     }
 
     private fun bindInteractions() {
@@ -386,6 +404,17 @@ class SettingsFragment :
                         Uri.fromParts("package", requireContext().packageName, null),
                     )
                 runCatching { startActivity(fallback) }
+            }
+    }
+
+    private fun updateThemeMode() {
+        val current = mManager.themeMode
+        mPrefThemeMode?.value = current
+        mPrefThemeMode?.summary =
+            when (current) {
+                ThemeMode.LIGHT -> getString(R.string.settings_theme_mode_light)
+                ThemeMode.DARK -> getString(R.string.settings_theme_mode_dark)
+                else -> getString(R.string.settings_theme_mode_system)
             }
     }
 
@@ -660,6 +689,7 @@ class SettingsFragment :
                 imageCaptureProvider = mManager.imageCaptureProvider.orEmpty(),
                 shortcutPrefix = mManager.shortcutPrefix,
                 dynamicShortcutLabels = mManager.dynamicShortcutLabelsEnabled,
+                themeMode = mManager.themeMode,
                 autoFreezePackages =
                     LocalStorageManager.instance
                         .getStringList(LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE)
@@ -730,6 +760,7 @@ class SettingsFragment :
         runCatching { mServiceWork?.setImageCaptureProvider(snapshot.imageCaptureProvider) }
         mManager.shortcutPrefix = snapshot.shortcutPrefix
         mManager.dynamicShortcutLabelsEnabled = snapshot.dynamicShortcutLabels
+        mManager.themeMode = snapshot.themeMode
         LocalStorageManager.instance.setStringList(
             LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE,
             snapshot.autoFreezePackages.toTypedArray(),
@@ -756,6 +787,7 @@ class SettingsFragment :
         updateImageCaptureSummary()
         updateShortcutPrefixSummary()
         mPrefDynamicShortcutLabels?.isChecked = mManager.dynamicShortcutLabelsEnabled
+        updateThemeMode()
     }
 
     private fun requireSecurityConfirmation(onVerified: () -> Unit) {
@@ -901,6 +933,10 @@ class SettingsFragment :
             mManager.profileWatcherEnabled = enabled
             ProfileWatcherNotification.sync(requireContext())
             return true
+        } else if (preference === mPrefThemeMode) {
+            mManager.themeMode = ThemeMode.normalize(newState as String?)
+            updateThemeMode()
+            return true
         } else if (preference === mPrefDynamicShortcutLabels) {
             mManager.dynamicShortcutLabelsEnabled = newState as Boolean
             return true
@@ -966,6 +1002,7 @@ class SettingsFragment :
         private const val SETTINGS_IMAGE_CAPTURE_PROVIDER = "settings_image_capture_provider"
         private const val SETTINGS_SHORTCUT_PREFIX = "settings_shortcut_prefix"
         private const val SETTINGS_DYNAMIC_SHORTCUT_LABELS = "settings_dynamic_shortcut_labels"
+        private const val SETTINGS_THEME_MODE = "settings_theme_mode"
         private const val SETTINGS_PERMISSION_SUPERVISION = "settings_permission_supervision"
         private const val SETTINGS_ADB_SECURE = "settings_adb_secure"
         private const val SETTINGS_BLOCK_USB_FILE_TRANSFER = "settings_block_usb_file_transfer"

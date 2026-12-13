@@ -4,6 +4,8 @@ import android.app.Application
 import android.content.ComponentName
 import android.content.Intent
 import android.content.pm.PackageManager
+import androidx.appcompat.app.AppCompatDelegate
+import com.github.keeganwitt.workalcove.core.ThemeMode
 import com.github.keeganwitt.workalcove.services.PaymentStubService
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 
@@ -50,8 +52,19 @@ class SettingsManager private constructor(
 
     // Enforce all settings
     fun applyAll() {
+        applyThemeMode()
         applyCrossProfileFileChooser()
         applyPaymentStub()
+    }
+
+    fun applyThemeMode() {
+        val nightMode =
+            when (themeMode) {
+                ThemeMode.LIGHT -> AppCompatDelegate.MODE_NIGHT_NO
+                ThemeMode.DARK -> AppCompatDelegate.MODE_NIGHT_YES
+                else -> AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
+            }
+        AppCompatDelegate.setDefaultNightMode(nightMode)
     }
 
     // Read and apply the enabled state of the cross profile file chooser
@@ -206,6 +219,15 @@ class SettingsManager private constructor(
         get() = mStorage.getBoolean(LocalStorageManager.PREF_DYNAMIC_SHORTCUT_LABELS)
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_DYNAMIC_SHORTCUT_LABELS, enabled)
+        }
+
+    var themeMode: String
+        get() = ThemeMode.normalize(mStorage.getString(LocalStorageManager.PREF_THEME_MODE))
+        set(mode) {
+            val normalized = ThemeMode.normalize(mode)
+            mStorage.setString(LocalStorageManager.PREF_THEME_MODE, normalized)
+            applyThemeMode()
+            syncSettingsToProfileString(LocalStorageManager.PREF_THEME_MODE, normalized)
         }
 
     // Enable / disable the payment stub component based on settings in local storage
