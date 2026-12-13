@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Permet à cette application de dégeler et lancer des applications dans votre profil Work Alcove.</string>
     <string name="perm_api_suspend_label">Suspendre et réactiver des applications professionnelles</string>
     <string name="perm_api_suspend_desc">Permet à cette application de mettre en pause ou reprendre des applications dans votre profil Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Profil professionnel existant détecté</string>
+    <string name="setup_wizard_existing_profile_text">Cet appareil dispose déjà d’un profil professionnel géré par une autre application. Android n’autorise qu’un seul profil professionnel à la fois.\n\nUtilisez d’abord l’assistant de migration pour analyser vos applications professionnelles et sauvegarder vos fichiers, puis ouvrez les paramètres Android pour supprimer le profil professionnel existant. Revenez ici une fois supprimé pour poursuivre la configuration.</string>
+    <string name="setup_wizard_open_settings">Ouvrir les paramètres</string>
+    <string name="settings_connected_apps">Applications professionnelles et personnelles connectées</string>
+    <string name="settings_connected_apps_none">Aucune autorisée (p. ex. autoriser Agenda à afficher les agendas personnels)</string>
+    <string name="settings_connected_apps_empty">Aucune application disponible dans le profil professionnel.</string>
+    <string name="settings_cross_profile_widgets">Widgets inter-profils</string>
+    <string name="settings_cross_profile_widgets_none">Aucun autorisé (afficher les widgets des applications professionnelles sur votre écran d’accueil)</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_theme_mode">Thème</string>
+    <string name="settings_theme_mode_system">Par défaut du système</string>
+    <string name="settings_theme_mode_light">Clair</string>
+    <string name="settings_theme_mode_dark">Sombre</string>
 </resources>

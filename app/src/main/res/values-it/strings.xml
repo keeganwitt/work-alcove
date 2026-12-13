@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Consente a questa app di scongelare e avviare le app all\'interno del tuo profilo Work Alcove.</string>
     <string name="perm_api_suspend_label">Sospendi e riattiva app di lavoro</string>
     <string name="perm_api_suspend_desc">Consente a questa app di mettere in pausa o riprendere le app all\'interno del tuo profilo Work Alcove.</string>
+    <string name="setup_wizard_existing_profile">Trovato profilo di lavoro esistente</string>
+    <string name="setup_wizard_existing_profile_text">Questo dispositivo ha già un profilo di lavoro gestito da un’altra app. Android consente un solo profilo di lavoro alla volta.\n\nUsa prima l’assistente alla migrazione per analizzare le app di lavoro ed eseguire il backup dei file, poi apri le Impostazioni di Android per rimuovere il profilo di lavoro esistente. Torna qui una volta rimosso per continuare la configurazione.</string>
+    <string name="setup_wizard_open_settings">Apri Impostazioni</string>
+    <string name="settings_connected_apps">App di lavoro e personali collegate</string>
+    <string name="settings_connected_apps_none">Nessuna consentita (es. consenti a Calendario di mostrare i calendari personali)</string>
+    <string name="settings_connected_apps_empty">Nessuna app disponibile nel profilo di lavoro.</string>
+    <string name="settings_cross_profile_widgets">Widget tra profili</string>
+    <string name="settings_cross_profile_widgets_none">Nessuno consentito (mostra i widget delle app di lavoro nella schermata Home)</string>
+    <string name="settings_appearance">Aspetto</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Predefinito di sistema</string>
+    <string name="settings_theme_mode_light">Chiaro</string>
+    <string name="settings_theme_mode_dark">Scuro</string>
 </resources>

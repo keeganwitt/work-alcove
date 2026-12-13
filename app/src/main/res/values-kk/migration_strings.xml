@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">%1$d қолданбаны клондау</string>
     <string name="migration_reclone_done">%2$d қолданбаның %1$d қолданбасы Work Alcove ішіне клондалды.</string>
     <string name="migration_done">Дайын</string>
+    <string name="migration_step1_title">1. Қолданбалар мен файлдарды сақтау</string>
+    <string name="migration_section_apps">Қолданбалар</string>
+    <string name="migration_section_files">Файлдар</string>
+    <string name="migration_step2_title">2. Ескі жұмыс профилін жою</string>
+    <string name="migration_step3_title">3. Work Alcove ішіне қалпына келтіру</string>
+    <string name="migration_scanned_hint">Work Alcove ішінде сақталды. Белгіленген қолданбалар 3-қадамда қайта клондалады.</string>
+    <string name="migration_scanned_system_label">Алдын ала орнатылған қолданбалар (міндетті емес)</string>
 </resources>

@@ -16,7 +16,7 @@
         android:indeterminate="false"
         android:max="100"
         app:indicatorColor="?attr/colorPrimary"
-        app:trackColor="?attr/colorSurfaceVariant"
+        app:trackColor="?attr/colorPrimaryContainer"
         app:trackCornerRadius="4dp"
         app:trackThickness="8dp" />
 

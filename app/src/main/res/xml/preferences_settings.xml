@@ -21,6 +21,15 @@
     </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory
+        android:title="@string/settings_appearance">
+
+        <androidx.preference.DropDownPreference
+            android:key="settings_theme_mode"
+            android:title="@string/settings_theme_mode" />
+
+    </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory
         android:title="@string/settings_interaction">
 
         <androidx.preference.CheckBoxPreference

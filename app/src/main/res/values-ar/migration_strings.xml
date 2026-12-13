@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">استنساخ %1$d تطبيق(ات)</string>
     <string name="migration_reclone_done">تم استنساخ %1$d من أصل %2$d تطبيق(ات) إلى Work Alcove.</string>
     <string name="migration_done">تم</string>
+    <string name="migration_step1_title">1. حفظ التطبيقات والملفات</string>
+    <string name="migration_section_apps">التطبيقات</string>
+    <string name="migration_section_files">الملفات</string>
+    <string name="migration_step2_title">2. إزالة ملف العمل القديم</string>
+    <string name="migration_step3_title">3. الاستعادة إلى Work Alcove</string>
+    <string name="migration_scanned_hint">محفوظة في Work Alcove. سيتم إعادة استنساخ التطبيقات المحددة في الخطوة 3.</string>
+    <string name="migration_scanned_system_label">التطبيقات المثبتة مسبقًا (اختياري)</string>
 </resources>

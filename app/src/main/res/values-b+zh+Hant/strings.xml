@@ -296,4 +296,17 @@
     <string name="perm_api_launch_desc">允許此應用程式解除凍結並啟動您 Work Alcove 設定檔內的應用程式。</string>
     <string name="perm_api_suspend_label">暫停與取消暫停工作應用程式</string>
     <string name="perm_api_suspend_desc">允許此應用程式暫停或恢復您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="setup_wizard_existing_profile">找到現有的工作設定檔</string>
+    <string name="setup_wizard_existing_profile_text">此裝置已有由其他應用程式管理的工作設定檔。Android 一次僅允許一個工作設定檔。\n\n請先使用遷移助理掃描工作應用程式並備份檔案，然後開啟 Android 設定以移除現有的工作設定檔。移除後返回此處繼續設定。</string>
+    <string name="setup_wizard_open_settings">開啟設定</string>
+    <string name="settings_connected_apps">已連結的工作與個人應用程式</string>
+    <string name="settings_connected_apps_none">未允許任何應用程式（例如允許日曆顯示個人日曆）</string>
+    <string name="settings_connected_apps_empty">工作設定檔中沒有可用的應用程式。</string>
+    <string name="settings_cross_profile_widgets">跨設定檔小工具</string>
+    <string name="settings_cross_profile_widgets_none">未允許任何應用程式（在主畫面上顯示工作應用程式小工具）</string>
+    <string name="settings_appearance">外觀</string>
+    <string name="settings_theme_mode">主題</string>
+    <string name="settings_theme_mode_system">系統預設</string>
+    <string name="settings_theme_mode_light">淺色</string>
+    <string name="settings_theme_mode_dark">深色</string>
 </resources>

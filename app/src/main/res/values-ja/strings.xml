@@ -296,4 +296,17 @@
     <string name="perm_api_launch_desc">このアプリが Work Alcove プロファイル内のアプリを凍結解除して起動することを許可します。</string>
     <string name="perm_api_suspend_label">仕事用アプリの一時停止と解除</string>
     <string name="perm_api_suspend_desc">このアプリが Work Alcove プロファイル内のアプリを一時停止または再開することを許可します。</string>
+    <string name="setup_wizard_existing_profile">既存の仕事用プロファイルが見つかりました</string>
+    <string name="setup_wizard_existing_profile_text">このデバイスには、すでに別のアプリで管理されている仕事用プロファイルがあります。Android では一度に 1 つの仕事用プロファイルしか利用できません。\n\nまず移行アシスタントを使って仕事用アプリのスキャンとファイルのバックアップを行い、その後 Android の設定を開いて既存の仕事用プロファイルを削除してください。削除後にここへ戻ってセットアップを続行してください。</string>
+    <string name="setup_wizard_open_settings">設定を開く</string>
+    <string name="settings_connected_apps">連携された仕事用アプリと個人用アプリ</string>
+    <string name="settings_connected_apps_none">許可なし（例: カレンダーに個人用カレンダーの表示を許可）</string>
+    <string name="settings_connected_apps_empty">仕事用プロファイルに利用可能なアプリがありません。</string>
+    <string name="settings_cross_profile_widgets">プロファイル間ウィジェット</string>
+    <string name="settings_cross_profile_widgets_none">許可なし（ホーム画面に仕事用アプリのウィジェットを表示）</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme_mode">テーマ</string>
+    <string name="settings_theme_mode_system">システムのデフォルト</string>
+    <string name="settings_theme_mode_light">ライト</string>
+    <string name="settings_theme_mode_dark">ダーク</string>
 </resources>

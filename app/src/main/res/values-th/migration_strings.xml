@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">โคลน %1$d แอป</string>
     <string name="migration_reclone_done">โคลน %1$d จาก %2$d แอปเข้าสู่ Work Alcove แล้ว</string>
     <string name="migration_done">เสร็จสิ้น</string>
+    <string name="migration_step1_title">1. บันทึกแอปและไฟล์</string>
+    <string name="migration_section_apps">แอป</string>
+    <string name="migration_section_files">ไฟล์</string>
+    <string name="migration_step2_title">2. ลบโปรไฟล์งานเดิม</string>
+    <string name="migration_step3_title">3. กู้คืนไปยัง Work Alcove</string>
+    <string name="migration_scanned_hint">บันทึกไว้ใน Work Alcove แล้ว แอปที่เลือกไว้จะถูกโคลนใหม่ในขั้นตอนที่ 3</string>
+    <string name="migration_scanned_system_label">แอปที่ติดตั้งไว้ล่วงหน้า (ไม่บังคับ)</string>
 </resources>

@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil aufzutauen und zu starten.</string>
     <string name="perm_api_suspend_label">Arbeits-Apps aussetzen und wieder aktivieren</string>
     <string name="perm_api_suspend_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil zu pausieren oder fortzusetzen.</string>
+    <string name="setup_wizard_existing_profile">Vorhandenes Arbeitsprofil gefunden</string>
+    <string name="setup_wizard_existing_profile_text">Auf diesem Gerät gibt es bereits ein Arbeitsprofil, das von einer anderen App verwaltet wird. Android erlaubt immer nur ein Arbeitsprofil gleichzeitig.\n\nVerwenden Sie zuerst den Migrationsassistenten, um Ihre Arbeits-Apps zu scannen und Dateien zu sichern, und öffnen Sie dann die Android-Einstellungen, um das vorhandene Arbeitsprofil zu entfernen. Kehren Sie danach hierher zurück, um die Einrichtung fortzusetzen.</string>
+    <string name="setup_wizard_open_settings">Einstellungen öffnen</string>
+    <string name="settings_connected_apps">Verbundene Arbeits- &amp; persönliche Apps</string>
+    <string name="settings_connected_apps_none">Keine erlaubt (z. B. Kalender erlauben, persönliche Kalender anzuzeigen)</string>
+    <string name="settings_connected_apps_empty">Keine Apps im Arbeitsprofil verfügbar.</string>
+    <string name="settings_cross_profile_widgets">Profilübergreifende Widgets</string>
+    <string name="settings_cross_profile_widgets_none">Keine erlaubt (Widgets von Arbeits-Apps auf dem Startbildschirm anzeigen)</string>
+    <string name="settings_appearance">Erscheinungsbild</string>
+    <string name="settings_theme_mode">Design</string>
+    <string name="settings_theme_mode_system">Systemstandard</string>
+    <string name="settings_theme_mode_light">Hell</string>
+    <string name="settings_theme_mode_dark">Dunkel</string>
 </resources>

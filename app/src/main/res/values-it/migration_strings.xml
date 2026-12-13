@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">Clona %1$d app</string>
     <string name="migration_reclone_done">Clonata/e %1$d di %2$d app in Work Alcove.</string>
     <string name="migration_done">Fatto</string>
+    <string name="migration_step1_title">1. Salva app e file</string>
+    <string name="migration_section_apps">App</string>
+    <string name="migration_section_files">File</string>
+    <string name="migration_step2_title">2. Rimuovi il vecchio profilo di lavoro</string>
+    <string name="migration_step3_title">3. Ripristina in Work Alcove</string>
+    <string name="migration_scanned_hint">Salvato in Work Alcove. Le app selezionate verranno riclonate nel passaggio 3.</string>
+    <string name="migration_scanned_system_label">App preinstallate (facoltativo)</string>
 </resources>

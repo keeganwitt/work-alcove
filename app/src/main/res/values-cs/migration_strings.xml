@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">Naklonovat %1$d aplikací</string>
     <string name="migration_reclone_done">Naklonováno %1$d z %2$d aplikací do Work Alcove.</string>
     <string name="migration_done">Hotovo</string>
+    <string name="migration_step1_title">1. Uložit aplikace a soubory</string>
+    <string name="migration_section_apps">Aplikace</string>
+    <string name="migration_section_files">Soubory</string>
+    <string name="migration_step2_title">2. Odebrat starý pracovní profil</string>
+    <string name="migration_step3_title">3. Obnovit do Work Alcove</string>
+    <string name="migration_scanned_hint">Uloženo ve Work Alcove. Zaškrtnuté aplikace budou znovu naklonovány v kroku 3.</string>
+    <string name="migration_scanned_system_label">Předinstalované aplikace (volitelné)</string>
 </resources>

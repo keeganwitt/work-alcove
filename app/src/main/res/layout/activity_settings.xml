@@ -24,8 +24,7 @@
             android:theme="@style/ToolbarTheme"
             app:navigationIconTint="@color/md_theme_primary"
             app:titleTextAppearance="@style/TextAppearance.WorkAlcove.TitleLarge"
-            app:layout_scrollFlags="scroll|enterAlways"
-            app:popupTheme="@style/ThemeOverlay.Material3Expressive.Light" />
+            app:layout_scrollFlags="scroll|enterAlways" />
 
     </com.google.android.material.appbar.AppBarLayout>
 

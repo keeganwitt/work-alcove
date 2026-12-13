@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">Klona %1$d appen(ow)</string>
     <string name="migration_reclone_done">Klonys %1$d a %2$d appen(ow) dhe Work Alcove.</string>
     <string name="migration_done">Gwrys</string>
+    <string name="migration_step1_title">1. Gwitha appow ha restrennow</string>
+    <string name="migration_section_apps">Appow</string>
+    <string name="migration_section_files">Restrennow</string>
+    <string name="migration_step2_title">2. Remuvya an profil ober koth</string>
+    <string name="migration_step3_title">3. Daskor yn Work Alcove</string>
+    <string name="migration_scanned_hint">Gwithys yn Work Alcove. Appow merkys a vydh dassklonys yn Kam 3.</string>
+    <string name="migration_scanned_system_label">Appow kyns-ynstallys (dewisel)</string>
 </resources>

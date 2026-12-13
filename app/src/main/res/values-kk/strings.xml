@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Бұл қолданбаға Work Alcove профиліңіздің ішіндегі қолданбаларды ерітуге және іске қосуға рұқсат береді.</string>
     <string name="perm_api_suspend_label">Жұмыс қолданбаларын тоқтата тұру және қайта қосу</string>
     <string name="perm_api_suspend_desc">Бұл қолданбаға Work Alcove профиліңіздің ішіндегі қолданбаларды кідіртуге немесе жалғастыруға рұқсат береді.</string>
+    <string name="setup_wizard_existing_profile">Қолданыстағы жұмыс профилі табылды</string>
+    <string name="setup_wizard_existing_profile_text">Бұл құрылғыда басқа қолданба басқаратын жұмыс профилі бұрыннан бар. Android бір уақытта тек бір жұмыс профиліне рұқсат береді.\n\nАлдымен жұмыс қолданбаларын сканерлеп, файлдардың сақтық көшірмесін жасау үшін Көшіру көмекшісін пайдаланыңыз, содан кейін бар жұмыс профилін жою үшін Android параметрлерін ашыңыз. Жойылғаннан кейін баптауды жалғастыру үшін осында оралыңыз.</string>
+    <string name="setup_wizard_open_settings">Параметрлерді ашу</string>
+    <string name="settings_connected_apps">Байланыстырылған жұмыс және жеке қолданбалар</string>
+    <string name="settings_connected_apps_none">Ешқайсысына рұқсат етілмеген (мыс., Күнтізбеге жеке күнтізбелерді көрсетуге рұқсат беру)</string>
+    <string name="settings_connected_apps_empty">Жұмыс профилінде қолжетімді қолданбалар жоқ.</string>
+    <string name="settings_cross_profile_widgets">Профильаралық виджеттер</string>
+    <string name="settings_cross_profile_widgets_none">Ешқайсысына рұқсат етілмеген (негізгі экранда жұмыс қолданбаларының виджеттерін көрсету)</string>
+    <string name="settings_appearance">Сыртқы түрі</string>
+    <string name="settings_theme_mode">Тақырып</string>
+    <string name="settings_theme_mode_system">Жүйелік әдепкі</string>
+    <string name="settings_theme_mode_light">Ашық</string>
+    <string name="settings_theme_mode_dark">Қараңғы</string>
 </resources>

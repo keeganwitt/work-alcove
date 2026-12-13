@@ -2,6 +2,7 @@ package com.github.keeganwitt.workalcove
 
 import com.github.keeganwitt.workalcove.core.SettingsBackup
 import com.github.keeganwitt.workalcove.core.SettingsSnapshot
+import com.github.keeganwitt.workalcove.core.ThemeMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows
@@ -27,6 +28,7 @@ class SettingsBackupTest {
                 workProfileName = "Work \"Alcove\" \uD83D\uDE80",
                 shortcutPrefix = "Line 1\n\"Quoted\" \\ path",
                 imageCaptureProvider = "com.example.cam/.CaptureActivity",
+                themeMode = ThemeMode.DARK,
                 autoFreezePackages = listOf("com.example.a", "com.example.b"),
             )
 
@@ -46,6 +48,7 @@ class SettingsBackupTest {
         assertEquals(listOf("com.a", "com.b"), restored.autoFreezePackages)
         assertFalse(restored.adbSecure)
         assertEquals(0, restored.autoFreezeDelay)
+        assertEquals(ThemeMode.SYSTEM, restored.themeMode)
     }
 
     @Test

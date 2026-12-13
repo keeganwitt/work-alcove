@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Pinapayagan ang app na ito na i-unfreeze at ilunsad ang mga app sa loob ng iyong Work Alcove profile.</string>
     <string name="perm_api_suspend_label">I-suspend at i-unsuspend ang mga app sa trabaho</string>
     <string name="perm_api_suspend_desc">Pinapayagan ang app na ito na i-pause o ipagpatuloy ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="setup_wizard_existing_profile">May nakitang umiiral na work profile</string>
+    <string name="setup_wizard_existing_profile_text">Mayroon nang work profile ang device na ito na pinamamahalaan ng ibang app. Isang work profile lang ang pinapayagan ng Android nang sabay.\n\nGamitin muna ang Migration assistant para i-scan ang iyong mga work app at i-back up ang mga file, pagkatapos ay buksan ang Android Settings para alisin ang umiiral na work profile. Bumalik dito kapag naalis na ito para ipagpatuloy ang setup.</string>
+    <string name="setup_wizard_open_settings">Buksan ang Settings</string>
+    <string name="settings_connected_apps">Mga konektadong work at personal na app</string>
+    <string name="settings_connected_apps_none">Walang pinapayagan (hal. payagan ang Calendar na ipakita ang mga personal na kalendaryo)</string>
+    <string name="settings_connected_apps_empty">Walang available na app sa work profile.</string>
+    <string name="settings_cross_profile_widgets">Mga cross-profile widget</string>
+    <string name="settings_cross_profile_widgets_none">Walang pinapayagan (ipakita ang mga widget ng work app sa iyong home screen)</string>
+    <string name="settings_appearance">Hitsura</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Default ng system</string>
+    <string name="settings_theme_mode_light">Maliwanag</string>
+    <string name="settings_theme_mode_dark">Madilim</string>
 </resources>

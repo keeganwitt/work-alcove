@@ -299,4 +299,17 @@
     <string name="perm_api_launch_desc">מאפשר לאפליקציה זו לבטל הקפאה ולהפעיל אפליקציות בתוך פרופיל Work Alcove שלך.</string>
     <string name="perm_api_suspend_label">השעיה וביטול השעיה של אפליקציות עבודה</string>
     <string name="perm_api_suspend_desc">מאפשר לאפליקציה זו להשהות או לחדש אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="setup_wizard_existing_profile">נמצא פרופיל עבודה קיים</string>
+    <string name="setup_wizard_existing_profile_text">במכשיר זה כבר קיים פרופיל עבודה המנוהל על ידי אפליקציה אחרת. Android מאפשרת פרופיל עבודה אחד בלבד בכל פעם.\n\nהשתמש תחילה באשף ההעברה כדי לסרוק את אפליקציות העבודה ולגבות קבצים, ולאחר מכן פתח את הגדרות Android כדי להסיר את פרופיל העבודה הקיים. חזור לכאן לאחר ההסרה כדי להמשיך בהגדרה.</string>
+    <string name="setup_wizard_open_settings">פתח הגדרות</string>
+    <string name="settings_connected_apps">אפליקציות עבודה ואפליקציות אישיות מחוברות</string>
+    <string name="settings_connected_apps_none">אין אפליקציות מורשות (למשל, לאפשר ליומן להציג יומנים אישיים)</string>
+    <string name="settings_connected_apps_empty">אין אפליקציות זמינות בפרופיל העבודה.</string>
+    <string name="settings_cross_profile_widgets">ווידג’טים בין פרופילים</string>
+    <string name="settings_cross_profile_widgets_none">אין מורשים (הצגת ווידג’טים של אפליקציות עבודה במסך הבית)</string>
+    <string name="settings_appearance">מראה</string>
+    <string name="settings_theme_mode">ערכת נושא</string>
+    <string name="settings_theme_mode_system">ברירת מחדל של המערכת</string>
+    <string name="settings_theme_mode_light">בהיר</string>
+    <string name="settings_theme_mode_dark">כהה</string>
 </resources>

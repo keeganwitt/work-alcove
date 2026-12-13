@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">%1$d 個のアプリを複製</string>
     <string name="migration_reclone_done">%2$d 個中 %1$d 個のアプリを Work Alcove に複製しました。</string>
     <string name="migration_done">完了</string>
+    <string name="migration_step1_title">1. アプリとファイルを保存</string>
+    <string name="migration_section_apps">アプリ</string>
+    <string name="migration_section_files">ファイル</string>
+    <string name="migration_step2_title">2. 古い仕事用プロファイルを削除</string>
+    <string name="migration_step3_title">3. Work Alcove に復元</string>
+    <string name="migration_scanned_hint">Work Alcove に保存されました。チェックしたアプリはステップ 3 で再クローンされます。</string>
+    <string name="migration_scanned_system_label">プリインストールアプリ（任意）</string>
 </resources>

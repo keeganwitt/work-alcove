@@ -297,4 +297,17 @@
     <string name="perm_api_launch_desc">Mengizinkan aplikasi ini mencairkan dan meluncurkan aplikasi di dalam profil Work Alcove Anda.</string>
     <string name="perm_api_suspend_label">Tangguhkan dan batalkan penangguhan aplikasi kerja</string>
     <string name="perm_api_suspend_desc">Mengizinkan aplikasi ini menjeda atau melanjutkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="setup_wizard_existing_profile">Profil kerja yang ada ditemukan</string>
+    <string name="setup_wizard_existing_profile_text">Perangkat ini sudah memiliki profil kerja yang dikelola oleh aplikasi lain. Android hanya mengizinkan satu profil kerja dalam satu waktu.\n\nGunakan asisten Migrasi untuk memindai aplikasi kerja dan mencadangkan file terlebih dahulu, lalu buka Setelan Android untuk menghapus profil kerja yang ada. Kembali ke sini setelah dihapus untuk melanjutkan penyiapan.</string>
+    <string name="setup_wizard_open_settings">Buka Setelan</string>
+    <string name="settings_connected_apps">Aplikasi kerja &amp; pribadi yang terhubung</string>
+    <string name="settings_connected_apps_none">Tidak ada yang diizinkan (mis. izinkan Kalender menampilkan kalender pribadi)</string>
+    <string name="settings_connected_apps_empty">Tidak ada aplikasi tersedia di profil kerja.</string>
+    <string name="settings_cross_profile_widgets">Widget lintas profil</string>
+    <string name="settings_cross_profile_widgets_none">Tidak ada yang diizinkan (tampilkan widget aplikasi kerja di layar utama Anda)</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_theme_mode">Tema</string>
+    <string name="settings_theme_mode_system">Default sistem</string>
+    <string name="settings_theme_mode_light">Terang</string>
+    <string name="settings_theme_mode_dark">Gelap</string>
 </resources>

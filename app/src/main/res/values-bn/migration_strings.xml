@@ -29,4 +29,11 @@
     <string name="migration_reclone_start">%1$dটি অ্যাপ ক্লোন করুন</string>
     <string name="migration_reclone_done">Work Alcove-এ %2$dটির মধ্যে %1$dটি অ্যাপ ক্লোন করা হয়েছে।</string>
     <string name="migration_done">সম্পন্ন</string>
+    <string name="migration_step1_title">1. অ্যাপ ও ফাইল সংরক্ষণ করুন</string>
+    <string name="migration_section_apps">অ্যাপ</string>
+    <string name="migration_section_files">ফাইল</string>
+    <string name="migration_step2_title">2. পুরানো ওয়ার্ক প্রোফাইল সরান</string>
+    <string name="migration_step3_title">3. Work Alcove-এ পুনরুদ্ধার করুন</string>
+    <string name="migration_scanned_hint">Work Alcove-এ সংরক্ষিত। নির্বাচিত অ্যাপগুলো ধাপ 3-এ আবার ক্লোন করা হবে।</string>
+    <string name="migration_scanned_system_label">প্রি-ইনস্টল করা অ্যাপ (ঐচ্ছিক)</string>
 </resources>
