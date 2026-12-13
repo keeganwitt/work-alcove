@@ -8,8 +8,9 @@
     <string name="migration_section_apps">Apps</string>
     <string name="migration_section_files">Files</string>
     <string name="migration_step2_title">2. Remove old work profile</string>
-    <string name="migration_step3_title">3. Restore into Work Alcove</string>
-    <string name="migration_scanned_hint">Saved in Work Alcove. Checked apps will be re-cloned in Step 3.</string>
+    <string name="migration_step3_title">3. Set up Work Alcove profile</string>
+    <string name="migration_step4_title">4. Restore into Work Alcove</string>
+    <string name="migration_scanned_hint">Saved in Work Alcove. Checked apps will be re-cloned in Step 4.</string>
     <string name="migration_scanned_system_label">Pre-installed apps (optional)</string>
     <string name="migration_checklist">Apps to reinstall</string>
     <string name="migration_export_help">Pick files from your old work profile if they appear in the picker. Otherwise, use your old manager’s File Shuttle or Share action to copy them to the personal profile first. Work Alcove saves and verifies a copy in its personal app storage. Keep Work Alcove installed until you restore your files.</string>
@@ -19,10 +20,11 @@
     <string name="migration_failed">Could not verify: %1$s</string>
     <string name="migration_no_files">No files backed up yet.</string>
     <string name="migration_saved_files">Saved on this phone:\n%1$s</string>
-    <string name="migration_remove_help">Keep the old profile if an important export is missing. Removing it in Android Settings permanently deletes its local apps, accounts, and files. Once removed, return to Work Alcove to set up your new work profile.</string>
+    <string name="migration_remove_help">Keep the old profile if an important export is missing. Removing it in Android Settings permanently deletes its local apps, accounts, and files. Once removed, return here to continue with Step 3.</string>
     <string name="migration_settings">Open Settings to remove profile</string>
+    <string name="migration_setup_help">After removing the old work profile, set up Work Alcove’s work profile here before restoring your apps and files.</string>
     <string name="migration_setup_profile">Set up Work Alcove profile</string>
-    <string name="migration_setup_profile_done">Work Alcove work profile is ready. Continue with Step 3 below.</string>
+    <string name="migration_setup_profile_done">Work Alcove work profile is ready. Continue with Step 4 below.</string>
     <string name="migration_restore_help">After setting up Work Alcove’s work profile, re-clone your saved apps below and restore any backed-up files. Reconnect Google Calendar from the work copy of Calendar if needed.</string>
     <string name="migration_restore">Restore files</string>
     <string name="migration_scan_apps">Scan existing work profile apps</string>

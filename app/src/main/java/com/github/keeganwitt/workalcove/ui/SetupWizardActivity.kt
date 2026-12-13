@@ -384,7 +384,7 @@ class SetupWizardActivity : AppCompatActivity() {
         protected fun openMigration() {
             startActivity(Intent(requireContext(), MigrationActivity::class.java))
             // SetupWizardActivity is singleTask; leaving it underneath MigrationActivity
-            // would clear MigrationActivity when setup is launched from Step 2.
+            // would clear MigrationActivity when setup is launched from Step 3.
             mActivity?.finishWithResult(false)
         }
 
