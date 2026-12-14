@@ -184,15 +184,12 @@
     <string name="filter_all_apps">అన్ని యాప్‌లు</string>
     <string name="filter_frozen">ఫ్రీజ్ చేసినవి</string>
     <string name="filter_suspended">సస్పెండ్ చేసినవి</string>
+    <string name="filter_cloned">క్లోన్ చేసినవి</string>
+    <string name="filter_not_cloned">క్లోన్ చేయనివి</string>
     <string name="filter_query_all_packages">ఇతర యాప్‌లను చూడగలవు (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">అన్ని ఫైళ్ల యాక్సెస్ (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">క్లోన్ చేసినది</string>
-    <string name="app_badge_work_only">వర్క్ మాత్రమే</string>
-    <string name="app_badge_critical">కీలకమైనది</string>
-    <string name="app_badge_query_all">అన్ని యాప్‌లు</string>
-    <string name="app_badge_all_files">అన్ని ఫైల్‌లు</string>
     <string name="critical_component_warning_title">కీలకమైన సిస్టమ్ భాగం</string>
     <string name="critical_component_warning_message">ఈ ప్యాకేజీ Android లేదా వర్క్ ప్రొఫైల్‌లోని ఇతర యాప్‌లకు కీలకమైనది. దీన్ని ఫ్రీజ్ లేదా సస్పెండ్ చేయడం వల్ల అస్థిరత ఏర్పడవచ్చు. అయినా కొనసాగాలా?</string>
     <string name="critical_component_recovery_title">నిలిపివేసిన కీలక భాగాలు</string>

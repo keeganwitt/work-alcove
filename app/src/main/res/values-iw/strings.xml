@@ -189,15 +189,12 @@
     <string name="filter_all_apps">כל האפליקציות</string>
     <string name="filter_frozen">מוקפאות</string>
     <string name="filter_suspended">מושהות</string>
+    <string name="filter_cloned">משוכפלות</string>
+    <string name="filter_not_cloned">לא משוכפלות</string>
     <string name="filter_query_all_packages">רואה אפליקציות אחרות (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">גישה לכל הקבצים (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">אחסון תחום (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">משוכפלת</string>
-    <string name="app_badge_work_only">עבודה בלבד</string>
-    <string name="app_badge_critical">קריטית</string>
-    <string name="app_badge_query_all">כל האפליקציות</string>
-    <string name="app_badge_all_files">כל הקבצים</string>
     <string name="critical_component_warning_title">רכיב מערכת קריטי</string>
     <string name="critical_component_warning_message">חבילה זו קריטית עבור Android או אפליקציות אחרות בתוך פרופיל העבודה. הקפאתה או השעייתה עלולות לגרום לחוסר יציבות. להמשיך בכל זאת?</string>
     <string name="critical_component_recovery_title">רכיבים קריטיים מושבתים</string>

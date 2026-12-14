@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Tất cả ứng dụng</string>
     <string name="filter_frozen">Đã đóng băng</string>
     <string name="filter_suspended">Đã tạm dừng</string>
+    <string name="filter_cloned">Đã nhân bản</string>
+    <string name="filter_not_cloned">Chưa nhân bản</string>
     <string name="filter_query_all_packages">Xem được ứng dụng khác (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Truy cập tất cả tệp (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Đã nhân bản</string>
-    <string name="app_badge_work_only">Chỉ công việc</string>
-    <string name="app_badge_critical">Quan trọng</string>
-    <string name="app_badge_query_all">Mọi ứng dụng</string>
-    <string name="app_badge_all_files">Tất cả tệp</string>
     <string name="critical_component_warning_title">Thành phần hệ thống quan trọng</string>
     <string name="critical_component_warning_message">Gói này rất quan trọng đối với Android hoặc các ứng dụng khác trong hồ sơ công việc. Đóng băng hoặc tạm dừng nó có thể gây mất ổn định. Vẫn tiếp tục?</string>
     <string name="critical_component_recovery_title">Các thành phần quan trọng bị tắt</string>

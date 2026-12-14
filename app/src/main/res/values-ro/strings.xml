@@ -184,15 +184,12 @@
     <string name="filter_all_apps">Toate aplicațiile</string>
     <string name="filter_frozen">Înghețate</string>
     <string name="filter_suspended">Suspendate</string>
+    <string name="filter_cloned">Clonate</string>
+    <string name="filter_not_cloned">Neclonate</string>
     <string name="filter_query_all_packages">Pot vedea alte aplicații (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Acces la toate fișierele (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Stocare izolată (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Clonată</string>
-    <string name="app_badge_work_only">Doar lucru</string>
-    <string name="app_badge_critical">Critică</string>
-    <string name="app_badge_query_all">Toate aplicațiile</string>
-    <string name="app_badge_all_files">Toate fișierele</string>
     <string name="critical_component_warning_title">Componentă critică de sistem</string>
     <string name="critical_component_warning_message">Acest pachet este critic pentru Android sau pentru alte aplicații din profilul de lucru. Înghețarea sau suspendarea lui poate provoca instabilitate. Continuați oricum?</string>
     <string name="critical_component_recovery_title">Componente critice dezactivate</string>

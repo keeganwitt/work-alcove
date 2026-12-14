@@ -186,15 +186,12 @@
     <string name="filter_all_apps">모든 앱</string>
     <string name="filter_frozen">동결됨</string>
     <string name="filter_suspended">일시 중지됨</string>
+    <string name="filter_cloned">복제됨</string>
+    <string name="filter_not_cloned">복제되지 않음</string>
     <string name="filter_query_all_packages">다른 앱 조회 가능 (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">모든 파일 액세스 (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">복제됨</string>
-    <string name="app_badge_work_only">직장 전용</string>
-    <string name="app_badge_critical">핵심</string>
-    <string name="app_badge_query_all">모든 앱</string>
-    <string name="app_badge_all_files">모든 파일</string>
     <string name="critical_component_warning_title">핵심 시스템 구성 요소</string>
     <string name="critical_component_warning_message">이 패키지는 직장 프로필 내부의 Android 또는 다른 앱에 필수적입니다. 동결하거나 일시 중지하면 불안정해질 수 있습니다. 계속하시겠습니까?</string>
     <string name="critical_component_recovery_title">비활성화된 핵심 구성 요소</string>

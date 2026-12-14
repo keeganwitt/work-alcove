@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Tüm uygulamalar</string>
     <string name="filter_frozen">Dondurulmuş</string>
     <string name="filter_suspended">Askıya alınmış</string>
+    <string name="filter_cloned">Klonlanmış</string>
+    <string name="filter_not_cloned">Klonlanmamış</string>
     <string name="filter_query_all_packages">Diğer uygulamaları görebilir (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Tüm dosyalara erişim (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Klonlanmış</string>
-    <string name="app_badge_work_only">Yalnızca iş</string>
-    <string name="app_badge_critical">Kritik</string>
-    <string name="app_badge_query_all">Tüm uygulamalar</string>
-    <string name="app_badge_all_files">Tüm dosyalar</string>
     <string name="critical_component_warning_title">Kritik sistem bileşeni</string>
     <string name="critical_component_warning_message">Bu paket, Android veya iş profili içindeki diğer uygulamalar için kritiktir. Dondurmak veya askıya almak kararsızlığa neden olabilir. Yine de devam edilsin mi?</string>
     <string name="critical_component_recovery_title">Devre dışı bırakılan kritik bileşenler</string>

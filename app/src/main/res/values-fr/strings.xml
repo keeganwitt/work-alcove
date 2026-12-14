@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Toutes les applications</string>
     <string name="filter_frozen">Gelées</string>
     <string name="filter_suspended">Suspendues</string>
+    <string name="filter_cloned">Clonées</string>
+    <string name="filter_not_cloned">Non clonées</string>
     <string name="filter_query_all_packages">Peut voir les autres applis (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Accès à tous les fichiers (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Stockage cloisonné (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Clonée</string>
-    <string name="app_badge_work_only">Travail uniquement</string>
-    <string name="app_badge_critical">Critique</string>
-    <string name="app_badge_query_all">Toutes applis</string>
-    <string name="app_badge_all_files">Tous fichiers</string>
     <string name="critical_component_warning_title">Composant système critique</string>
     <string name="critical_component_warning_message">Ce paquet est critique pour Android ou d\'autres applications dans le profil professionnel. Le geler ou le suspendre peut provoquer une instabilité. Continuer quand même ?</string>
     <string name="critical_component_recovery_title">Composants critiques désactivés</string>

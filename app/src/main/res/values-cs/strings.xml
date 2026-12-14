@@ -189,15 +189,12 @@
     <string name="filter_all_apps">Všechny aplikace</string>
     <string name="filter_frozen">Zmrazené</string>
     <string name="filter_suspended">Pozastavené</string>
+    <string name="filter_cloned">Naklonované</string>
+    <string name="filter_not_cloned">Nenaklonované</string>
     <string name="filter_query_all_packages">Vidí ostatní aplikace (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Přístup ke všem souborům (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Naklonováno</string>
-    <string name="app_badge_work_only">Pouze pracovní</string>
-    <string name="app_badge_critical">Kritická</string>
-    <string name="app_badge_query_all">Všechny aplikace</string>
-    <string name="app_badge_all_files">Všechny soubory</string>
     <string name="critical_component_warning_title">Kritická součást systému</string>
     <string name="critical_component_warning_message">Tento balíček je kritický pro Android nebo pro jiné aplikace v pracovním profilu. Jeho zmrazení nebo pozastavení může způsobit nestabilitu. Přesto pokračovat?</string>
     <string name="critical_component_recovery_title">Zakázané kritické součásti</string>

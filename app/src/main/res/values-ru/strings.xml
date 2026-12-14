@@ -189,15 +189,12 @@
     <string name="filter_all_apps">Все приложения</string>
     <string name="filter_frozen">Замороженные</string>
     <string name="filter_suspended">Приостановленные</string>
+    <string name="filter_cloned">Клонированные</string>
+    <string name="filter_not_cloned">Не клонированные</string>
     <string name="filter_query_all_packages">Видит другие приложения (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Доступ ко всем файлам (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Изолированное хранилище (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Клонировано</string>
-    <string name="app_badge_work_only">Только рабочее</string>
-    <string name="app_badge_critical">Критическое</string>
-    <string name="app_badge_query_all">Все приложения</string>
-    <string name="app_badge_all_files">Все файлы</string>
     <string name="critical_component_warning_title">Критический системный компонент</string>
     <string name="critical_component_warning_message">Этот пакет критически важен для Android или других приложений в рабочем профиле. Его заморозка или приостановка может привести к нестабильной работе. Всё равно продолжить?</string>
     <string name="critical_component_recovery_title">Отключены критические компоненты</string>

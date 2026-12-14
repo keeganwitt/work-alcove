@@ -189,15 +189,12 @@
     <string name="filter_all_apps">Усі додатки</string>
     <string name="filter_frozen">Заморожені</string>
     <string name="filter_suspended">Призупинені</string>
+    <string name="filter_cloned">Клоновані</string>
+    <string name="filter_not_cloned">Не клоновані</string>
     <string name="filter_query_all_packages">Бачить інші додатки (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Доступ до всіх файлів (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Ізольоване сховище (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Клоновано</string>
-    <string name="app_badge_work_only">Лише робочий</string>
-    <string name="app_badge_critical">Критичний</string>
-    <string name="app_badge_query_all">Усі додатки</string>
-    <string name="app_badge_all_files">Усі файли</string>
     <string name="critical_component_warning_title">Критичний системний компонент</string>
     <string name="critical_component_warning_message">Цей пакет критично важливий для Android або інших додатків у робочому профілі. Заморожування або призупинення може спричинити нестабільність. Усе одно продовжити?</string>
     <string name="critical_component_recovery_title">Вимкнені критичні компоненти</string>

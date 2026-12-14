@@ -65,6 +65,24 @@
                 android:maxLines="1"
                 android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
                 android:textColor="@color/colorTextSecondary" />
+
+            <TextView
+                android:id="@+id/list_app_badges"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/bg_cloned_badge"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="2dp"
+                android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
+                android:textColor="@color/md_theme_onSecondaryContainer"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_clone_badge"
+                app:drawableTint="@color/md_theme_onSecondaryContainer" />
         </LinearLayout>
 
         <TextView

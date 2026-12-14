@@ -139,9 +139,23 @@ class AppListFragment : BaseFragment() {
                 },
             )
         }
-        mList!!.setAdapter(mAdapter)
-        mList!!.setLayoutManager(LinearLayoutManager(getActivity()))
-        mList!!.setHasFixedSize(true)
+        val layoutManager = LinearLayoutManager(getActivity())
+        val recyclerView = mList!!
+        recyclerView.setAdapter(mAdapter)
+        recyclerView.setLayoutManager(layoutManager)
+        recyclerView.setHasFixedSize(true)
+
+        val locale = resources.configuration.locales[0]
+        val scrollbar =
+            AppListScrollbar(recyclerView, mAdapter!!) {
+                val firstVisible = layoutManager.findFirstVisibleItemPosition()
+                val adapterPosition =
+                    recyclerView.findViewHolderForLayoutPosition(firstVisible)?.bindingAdapterPosition
+                val item = adapterPosition?.let { mAdapter!!.getItem(it) }
+                item?.let { scrollbarLabel(it.label, it.packageName, locale) }
+            }
+        recyclerView.addItemDecoration(scrollbar)
+        recyclerView.addOnItemTouchListener(scrollbar)
 
         mSwipeRefresh!!.setColorSchemeColors(
             ContextCompat.getColor(requireContext(), R.color.md_theme_primary),
@@ -173,7 +187,7 @@ class AppListFragment : BaseFragment() {
             mAdapter!!.setCapabilityFilter(filter)
         }
         mUiViewModel!!.otherProfilePackages(mIsRemote).observe(getViewLifecycleOwner()) { otherPkgs ->
-            mAdapter!!.setOtherProfilePackages(otherPkgs, mIsRemote)
+            mAdapter!!.setOtherProfilePackages(otherPkgs)
         }
         mUiViewModel!!.events().observe(
             getViewLifecycleOwner(),

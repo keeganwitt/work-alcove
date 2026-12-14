@@ -473,6 +473,8 @@ class MainActivity : AppCompatActivity() {
                 getString(R.string.filter_all_apps),
                 getString(R.string.filter_frozen),
                 getString(R.string.filter_suspended),
+                getString(R.string.filter_cloned),
+                getString(R.string.filter_not_cloned),
                 getString(R.string.filter_query_all_packages),
                 getString(R.string.filter_manage_external_storage),
                 getString(R.string.filter_scoped_storage),

@@ -207,15 +207,12 @@
     <string name="filter_all_apps">All apps</string>
     <string name="filter_frozen">Frozen</string>
     <string name="filter_suspended">Suspended</string>
+    <string name="filter_cloned">Cloned</string>
+    <string name="filter_not_cloned">Not cloned</string>
     <string name="filter_query_all_packages">Can see other apps (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">All files access (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Cloned</string>
-    <string name="app_badge_work_only">Work only</string>
-    <string name="app_badge_critical">Critical</string>
-    <string name="app_badge_query_all">All apps</string>
-    <string name="app_badge_all_files">All files</string>
     <string name="critical_component_warning_title">Critical system component</string>
     <string name="critical_component_warning_message">This package is critical for Android or other apps inside the work profile. Freezing or suspending it can cause instability. Continue anyway?</string>
     <string name="critical_component_recovery_title">Disabled critical components</string>

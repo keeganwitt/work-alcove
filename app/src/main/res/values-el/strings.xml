@@ -184,15 +184,12 @@
     <string name="filter_all_apps">Όλες οι εφαρμογές</string>
     <string name="filter_frozen">Παγωμένες</string>
     <string name="filter_suspended">Σε αναστολή</string>
+    <string name="filter_cloned">Κλωνοποιημένες</string>
+    <string name="filter_not_cloned">Μη κλωνοποιημένες</string>
     <string name="filter_query_all_packages">Πρόσβαση σε άλλες εφαρμογές (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Πρόσβαση σε όλα τα αρχεία (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Κλωνοποιημένη</string>
-    <string name="app_badge_work_only">Μόνο εργασίας</string>
-    <string name="app_badge_critical">Κρίσιμη</string>
-    <string name="app_badge_query_all">Όλες οι εφαρμογές</string>
-    <string name="app_badge_all_files">Όλα τα αρχεία</string>
     <string name="critical_component_warning_title">Κρίσιμο στοιχείο συστήματος</string>
     <string name="critical_component_warning_message">Αυτό το πακέτο είναι κρίσιμο για το Android ή άλλες εφαρμογές εντός του προφίλ εργασίας. Το πάγωμα ή η αναστολή του μπορεί να προκαλέσει αστάθεια. Συνέχεια ούτως ή άλλως;</string>
     <string name="critical_component_recovery_title">Απενεργοποιημένα κρίσιμα στοιχεία</string>
