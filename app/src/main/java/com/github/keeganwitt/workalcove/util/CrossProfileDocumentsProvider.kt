@@ -109,9 +109,8 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
             if (Utility.isProfileOwner(checkNotNull(context))) {
                 checkNotNull(context).getString(R.string.fragment_profile_main)
             } else {
-                checkNotNull(context).getString(
-                    R.string.fragment_profile_work,
-                )
+                val customName = runCatching { SettingsManager.instance.workProfileName }.getOrNull()?.trim().orEmpty()
+                customName.ifEmpty { checkNotNull(context).getString(R.string.fragment_profile_work) }
             },
         )
         row.add(

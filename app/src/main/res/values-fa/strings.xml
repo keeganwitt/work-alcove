@@ -19,7 +19,7 @@
     <string name="help_title">راهنما</string>
     <string name="help_topics">همه موضوعات</string>
     <string name="help_work_apps_title">همسان‌سازی برنامه‌ها</string>
-    <string name="help_work_apps_text">در زبانه <b>اصلی</b>، روی یک برنامه بزنید و <b>همسان‌سازی در پروفایل کاری</b> را انتخاب کنید. نسخه کاری را از زبانه <b>پروفایل کاری</b> باز کنید یا در لانچر خود به دنبال نشان کیف اداری روی آیکون آن بگردید.\n\nنسخه کاری داده‌ها و حساب کاربری جداگانه‌ای دارد. آن را با حسابی که می‌خواهید در آن پروفایل استفاده کنید تنظیم نمایید.</string>
+    <string name="help_work_apps_text">در زبانه <b>شخصی</b>، روی یک برنامه بزنید و <b>همسان‌سازی در پروفایل کاری</b> را انتخاب کنید. نسخه کاری را از زبانه <b>کاری</b> باز کنید یا در لانچر خود به دنبال نشان کیف اداری روی آیکون آن بگردید.\n\nنسخه کاری داده‌ها و حساب کاربری جداگانه‌ای دارد. آن را با حسابی که می‌خواهید در آن پروفایل استفاده کنید تنظیم نمایید.</string>
     <string name="help_freezing_title">انجماد و تعلیق برنامه‌ها</string>
     <string name="help_freezing_text"><b>انجماد</b> یک برنامه کاری را پنهان کرده و ضمن حفظ داده‌هایش، فعالیت پس‌زمینه آن را به طور کامل مسدود می‌کند. برای استفاده دوباره، <b>رفع انجماد</b> یا <b>رفع انجماد و اجرا</b> را انتخاب کنید.\n\n<b>تعلیق</b> برنامه کاری را موقتاً متوقف کرده و اعلان‌های آن را بی‌صدا می‌کند در حالی که آیکونش (به صورت خاکستری) نمایان می‌ماند.\n\n<b>انجماد خودکار</b> برنامه‌های علامت‌گذاری‌شده را پس از قفل شدن صفحه، در صورتی که از Work Alcove یا میانبر <b>رفع انجماد و اجرا</b> باز شده باشند، منجمد می‌کند. برای دریافت یک اعلان سریع جهت انجماد برنامه فعال یا لغو دسترسی‌های تحت نظارت آن، <b>نگهبان برنامه</b> را در تنظیمات فعال کنید.</string>
     <string name="help_files_title">فایل‌ها بین پروفایل‌ها</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">حریم خصوصی و امنیت</string>
     <string name="help_privacy_text"><b>نظارت بر دسترسی‌ها</b> به شما امکان می‌دهد دسترسی‌های سراسری (تلفن، پیامک، مکان، حافظه) را برای برنامه‌های کاری به اجبار رد کنید یا آن‌ها را به صورت گروهی برای همه برنامه‌های کاربر لغو نمایید.\n\n<b>امن‌سازی ADB</b> و <b>مسدود کردن انتقال فایل USB</b> در صورت پشتیبانی، اشکال‌زدایی و دسترسی USB را محدود می‌کنند و <b>تأیید امنیتی</b> پیش از خاموش کردن حفاظت‌ها، پین یا احراز هویت بیومتریک دستگاه شما را می‌خواهد.\n\nاز <b>فیلتر برنامه‌ها</b> در منو برای دیدن برنامه‌هایی که <b>QUERY_ALL_PACKAGES</b> یا <b>MANAGE_EXTERNAL_STORAGE</b> درخواست می‌کنند یا از Scoped Storage استفاده می‌کنند کمک بگیرید.</string>
     <string name="help_calendar_title">تقویم‌های شخصی</string>
-    <string name="help_calendar_text">برای دیدن تقویم‌های شخصی در نسخه کاری Google Calendar، تقویم را در هر دو پروفایل نصب کنید. در زبانه <b>پروفایل کاری</b> در Work Alcove، روی Calendar بزنید و <b>اجازه به درخواست‌های برنامه‌های متصل</b> را فعال کنید.\n\nتقویم دارای نشان کیف اداری را باز کرده و به <b>تنظیمات ← تقویم‌های شخصی</b> بروید. گزینه <b>اتصال این برنامه‌ها</b> را انتخاب کرده و مراحل اندروید را دنبال کنید. این گزینه به برنامه تقویم و حساب شما بستگی دارد.</string>
+    <string name="help_calendar_text">برای دیدن تقویم‌های شخصی در نسخه کاری Google Calendar، تقویم را در هر دو پروفایل نصب کنید. Work Alcove ← <b>تنظیمات ← برنامه‌های کاری و شخصی متصل</b> را باز کنید (یا در زبانه <b>کاری</b> روی Calendar بزنید و <b>اجازه به درخواست‌های برنامه‌های متصل</b> را فعال کنید) و Calendar را تیک بزنید.\n\nسپس تقویم دارای نشان کیف اداری را باز کرده و به <b>تنظیمات ← تقویم‌های شخصی</b> بروید. گزینه <b>اتصال این برنامه‌ها</b> را انتخاب کرده و مراحل اندروید را دنبال کنید. این گزینه به برنامه تقویم و حساب شما بستگی دارد.</string>
     <string name="setup_wizard_ready_text">وقتی روی \"بعدی\" بزنید، اندروید از شما می‌خواهد یک پروفایل کاری تنظیم کنید.\n\nاگر اندروید هنگام راه‌اندازی به <b>سرپرست فناوری اطلاعات (IT administrator)</b> اشاره کرد، منظورش Work Alcove است. شما تصمیم می‌گیرید چگونه از پروفایل استفاده کنید و Work Alcove آن را به نیابت از شما مدیریت می‌کند.</string>
     <string name="setup_wizard_please_wait">لطفاً صبر کنید…</string>
     <string name="setup_wizard_please_wait_text">در حال تلاش برای آماده‌سازی پروفایل کاری و راه‌اندازی Work Alcove روی دستگاه شما هستیم.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">در حال نصب…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">اصلی</string>
-    <string name="fragment_profile_work">پروفایل کاری</string>
+    <string name="fragment_profile_main">شخصی</string>
+    <string name="fragment_profile_work">کاری</string>
     <string name="list_item_disabled">[منجمد] %s</string>
     <string name="batch_operation">عملیات گروهی</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">همسان‌سازی در پروفایل کاری</string>
-    <string name="clone_to_main_profile">همسان‌سازی در پروفایل اصلی</string>
+    <string name="clone_to_main_profile">همسان‌سازی در پروفایل شخصی</string>
     <string name="uninstall_app">حذف نصب</string>
     <string name="freeze_app">انجماد</string>
     <string name="freeze_app_action">انجماد (پنهان‌سازی و توقف)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">ایجاد میانبر رفع انجماد و/یا اجرا</string>
     <string name="unfreeze_and_launch">رفع انجماد و اجرا</string>
     <string name="auto_freeze">انجماد خودکار</string>
-    <string name="allow_cross_profile_widgets">اجازه ابزارک‌ها در پروفایل اصلی</string>
+    <string name="allow_cross_profile_widgets">اجازه ابزارک‌ها در پروفایل شخصی</string>
     <string name="allow_cross_profile_interaction">اجازه به درخواست‌های برنامه‌های متصل</string>
     <string name="manage_app_restrictions">مدیریت محدودیت‌های برنامه</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">روشن</string>
     <string name="managed_restrictions_disabled">خاموش</string>
     <string name="settings_block_contacts_searching">مسدود کردن جستجوی مخاطبین</string>
-    <string name="settings_block_contacts_searching_desc">رد دسترسی از پروفایل اصلی به مخاطبین داخل پروفایل کاری.</string>
+    <string name="settings_block_contacts_searching_desc">رد دسترسی از پروفایل شخصی به مخاطبین داخل پروفایل کاری.</string>
     <string name="settings_payment_stub">سرویس آزمایشی پرداخت</string>
-    <string name="settings_payment_stub_desc">یک سرویس پرداخت NFC ساختگی در پروفایل اصلی فعال می‌کند تا گزینه \"پرداخت بدون تماس\" در تنظیمات - NFC فعال شود و بتوانید یک برنامه پرداخت در پروفایل کاری انتخاب کنید. این کار یک باگ اندروید را دور می‌زند که در صورت نبود برنامه پرداخت در پروفایل اصلی، انتخاب آن را در پروفایل کاری ناممکن می‌کند.</string>
+    <string name="settings_payment_stub_desc">\"سرویس آزمایشی پرداخت (استفاده نکنید)\" را در پروفایل شخصی ثبت می‌کند تا زمانی که هیچ برنامه پرداختی در پروفایل شخصی تنظیم نشده باشد، بتوانید یک برنامه پرداخت بدون تماس از پروفایل کاری انتخاب کنید.</string>
     <string name="settings_services">سرویس‌ها</string>
     <string name="settings_auto_freeze_service">سرویس انجماد خودکار</string>
     <string name="settings_auto_freeze_service_desc">پس از خاموش شدن صفحه، برنامه‌های علامت‌گذاری‌شده برای انجماد خودکار را که از Work Alcove یا میانبر رفع انجماد و اجرا باز کرده‌اید منجمد کن.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">انجماد و رفع انجماد برنامه‌های کاری</string>
-    <string name="perm_api_freeze_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را منجمد و رفع انجماد کند.</string>
+    <string name="perm_api_freeze_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل کاری شما را منجمد و رفع انجماد کند.</string>
     <string name="perm_api_launch_label">اجرای برنامه‌های کاری</string>
-    <string name="perm_api_launch_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را رفع انجماد و اجرا کند.</string>
+    <string name="perm_api_launch_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل کاری شما را رفع انجماد و اجرا کند.</string>
     <string name="perm_api_suspend_label">تعلیق و رفع تعلیق برنامه‌های کاری</string>
-    <string name="perm_api_suspend_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل Work Alcove شما را موقتاً متوقف یا ادامه دهد.</string>
+    <string name="perm_api_suspend_desc">به این برنامه اجازه می‌دهد برنامه‌های داخل پروفایل کاری شما را موقتاً متوقف یا ادامه دهد.</string>
     <string name="setup_wizard_existing_profile">نمایه کاری موجود پیدا شد</string>
     <string name="setup_wizard_existing_profile_text">این دستگاه از قبل دارای یک نمایه کاری است که توسط برنامه دیگری مدیریت می‌شود. Android فقط اجازه یک نمایه کاری در هر زمان را می‌دهد.\n\nابتدا از دستیار انتقال برای اسکن برنامه‌های کاری و پشتیبان‌گیری از فایل‌ها استفاده کنید، سپس تنظیمات Android را باز کرده و نمایه کاری فعلی را حذف کنید. پس از حذف، برای ادامه راه‌اندازی به اینجا برگردید.</string>
     <string name="setup_wizard_open_settings">باز کردن تنظیمات</string>

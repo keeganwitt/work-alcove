@@ -19,7 +19,7 @@
     <string name="help_title">सहायता</string>
     <string name="help_topics">सभी विषय</string>
     <string name="help_work_apps_title">ऐप्स क्लोन करना</string>
-    <string name="help_work_apps_text"><b>मुख्य</b> टैब पर किसी ऐप पर टैप करें और <b>वर्क प्रोफ़ाइल में क्लोन करें</b> चुनें। <b>वर्क प्रोफ़ाइल</b> टैब से वर्क कॉपी खोलें या अपने लॉन्चर में ब्रीफ़केस बैज वाला आइकन देखें।\n\nवर्क कॉपी का अपना ऐप डेटा और साइन-इन होता है। इसे उस खाते से सेट करें जिसे आप उस प्रोफ़ाइल में उपयोग करना चाहते हैं।</string>
+    <string name="help_work_apps_text"><b>व्यक्तिगत</b> टैब पर किसी ऐप पर टैप करें और <b>वर्क प्रोफ़ाइल में क्लोन करें</b> चुनें। <b>वर्क</b> टैब से वर्क कॉपी खोलें या अपने लॉन्चर में ब्रीफ़केस बैज वाला आइकन देखें।\n\nवर्क कॉपी का अपना ऐप डेटा और साइन-इन होता है। इसे उस खाते से सेट करें जिसे आप उस प्रोफ़ाइल में उपयोग करना चाहते हैं।</string>
     <string name="help_freezing_title">ऐप्स को फ़्रीज़ और निलंबित करना</string>
     <string name="help_freezing_text"><b>फ़्रीज़</b> वर्क ऐप को छिपा देता है और उसका डेटा सुरक्षित रखते हुए उसकी बैकग्राउंड गतिविधि को पूरी तरह रोक देता है। इसे फिर से उपयोग करने के लिए <b>अनफ़्रीज़ करें</b> या <b>अनफ़्रीज़ करें और चलाएँ</b> चुनें।\n\n<b>निलंबित करें</b> वर्क ऐप को अस्थायी रूप से रोकता है और सूचनाओं को शांत कर देता है, जबकि उसका आइकन (धूसर रंग में) दिखाई देता रहता है।\n\n<b>ऑटो फ़्रीज़</b> Work Alcove या <b>अनफ़्रीज़ करें और चलाएँ</b> शॉर्टकट से खोले गए चिह्नित ऐप्स को स्क्रीन लॉक होने के बाद फ़्रीज़ कर देता है। सक्रिय ऐप को फ़्रीज़ करने या उसकी निगरानी वाली अनुमतियाँ रद्द करने के लिए त्वरित सूचना हेतु सेटिंग्स में <b>ऐप वॉचर</b> सक्षम करें।</string>
     <string name="help_files_title">प्रोफ़ाइलों के बीच फ़ाइलें</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">गोपनीयता और सुरक्षा</string>
     <string name="help_privacy_text"><b>अनुमति निगरानी</b> आपको वर्क ऐप्स के लिए वैश्विक अनुमतियाँ (फ़ोन, SMS, स्थान, स्टोरेज) बलपूर्वक अस्वीकार करने या सभी यूज़र ऐप्स के लिए एक साथ रद्द करने देती है।\n\n<b>ADB सुरक्षित</b> और <b>USB फ़ाइल ट्रांसफ़र ब्लॉक करें</b> समर्थित डिवाइस पर डिबगिंग और USB एक्सेस को सीमित करते हैं, और <b>सुरक्षा पुष्टि</b> सुरक्षा बंद करने से पहले आपका डिवाइस PIN या बायोमेट्रिक्स माँगती है।\n\nयह देखने के लिए कि कौन-से ऐप्स <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> माँगते हैं या Scoped Storage का उपयोग करते हैं, मेनू में <b>ऐप्स फ़िल्टर करें</b> का उपयोग करें।</string>
     <string name="help_calendar_title">व्यक्तिगत कैलेंडर</string>
-    <string name="help_calendar_text">Google Calendar की वर्क कॉपी में व्यक्तिगत कैलेंडर देखने के लिए, दोनों प्रोफ़ाइलों में Calendar इंस्टॉल करें। Work Alcove के <b>वर्क प्रोफ़ाइल</b> टैब में, Calendar पर टैप करें और <b>कनेक्टेड ऐप अनुरोधों की अनुमति दें</b> सक्षम करें।\n\nब्रीफ़केस बैज वाला Calendar खोलें और <b>सेटिंग्स → व्यक्तिगत कैलेंडर</b> पर जाएँ। <b>इन ऐप्स को कनेक्ट करें</b> चुनें और Android के निर्देशों का पालन करें। यह विकल्प आपके Calendar ऐप और खाते पर निर्भर करता है।</string>
+    <string name="help_calendar_text">Google Calendar की वर्क कॉपी में व्यक्तिगत कैलेंडर देखने के लिए, दोनों प्रोफ़ाइलों में Calendar इंस्टॉल करें। Work Alcove → <b>सेटिंग्स → कनेक्ट किए गए कार्य और व्यक्तिगत ऐप्स</b> खोलें (या <b>वर्क</b> टैब में Calendar पर टैप करें और <b>कनेक्टेड ऐप अनुरोधों की अनुमति दें</b> सक्षम करें) और Calendar चुनें।\n\nफिर ब्रीफ़केस बैज वाला Calendar खोलें और <b>सेटिंग्स → व्यक्तिगत कैलेंडर</b> पर जाएँ। <b>इन ऐप्स को कनेक्ट करें</b> चुनें और Android के निर्देशों का पालन करें। यह विकल्प आपके Calendar ऐप और खाते पर निर्भर करता है।</string>
     <string name="setup_wizard_ready_text">जब आप “आगे” पर टैप करेंगे, तो Android आपसे वर्क प्रोफ़ाइल सेट करने के लिए कहेगा।\n\nयदि सेटअप के दौरान Android किसी <b>IT व्यवस्थापक</b> का उल्लेख करता है, तो इसका अर्थ Work Alcove है। आप तय करते हैं कि प्रोफ़ाइल का उपयोग कैसे करना है, और Work Alcove आपकी ओर से इसका प्रबंधन करता है।</string>
     <string name="setup_wizard_please_wait">कृपया प्रतीक्षा करें…</string>
     <string name="setup_wizard_please_wait_text">हम आपके डिवाइस पर वर्क प्रोफ़ाइल प्रारंभ करने और Work Alcove सेट करने का प्रयास कर रहे हैं।</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">इंस्टॉल हो रहा है…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">मुख्य</string>
-    <string name="fragment_profile_work">वर्क प्रोफ़ाइल</string>
+    <string name="fragment_profile_main">व्यक्तिगत</string>
+    <string name="fragment_profile_work">वर्क</string>
     <string name="list_item_disabled">[फ़्रीज़] %s</string>
     <string name="batch_operation">बैच ऑपरेशन</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">वर्क प्रोफ़ाइल में क्लोन करें</string>
-    <string name="clone_to_main_profile">मुख्य प्रोफ़ाइल में क्लोन करें</string>
+    <string name="clone_to_main_profile">व्यक्तिगत प्रोफ़ाइल में क्लोन करें</string>
     <string name="uninstall_app">अनइंस्टॉल करें</string>
     <string name="freeze_app">फ़्रीज़ करें</string>
     <string name="freeze_app_action">फ़्रीज़ करें (छिपाएँ और रोकें)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">अनफ़्रीज़ और/या चलाने का शॉर्टकट बनाएँ</string>
     <string name="unfreeze_and_launch">अनफ़्रीज़ करें और चलाएँ</string>
     <string name="auto_freeze">ऑटो फ़्रीज़</string>
-    <string name="allow_cross_profile_widgets">मुख्य प्रोफ़ाइल में विजेट की अनुमति दें</string>
+    <string name="allow_cross_profile_widgets">व्यक्तिगत प्रोफ़ाइल में विजेट की अनुमति दें</string>
     <string name="allow_cross_profile_interaction">कनेक्टेड ऐप अनुरोधों की अनुमति दें</string>
     <string name="manage_app_restrictions">ऐप प्रतिबंध प्रबंधित करें</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">चालू</string>
     <string name="managed_restrictions_disabled">बंद</string>
     <string name="settings_block_contacts_searching">संपर्क खोज ब्लॉक करें</string>
-    <string name="settings_block_contacts_searching_desc">मुख्य प्रोफ़ाइल से वर्क प्रोफ़ाइल के अंदर मौजूद संपर्कों तक पहुँच अस्वीकार करें।</string>
+    <string name="settings_block_contacts_searching_desc">व्यक्तिगत प्रोफ़ाइल से वर्क प्रोफ़ाइल के अंदर मौजूद संपर्कों तक पहुँच अस्वीकार करें।</string>
     <string name="settings_payment_stub">भुगतान सेवा स्टब</string>
-    <string name="settings_payment_stub_desc">मुख्य प्रोफ़ाइल में एक नकली NFC भुगतान सेवा सक्षम करें, ताकि सेटिंग्स - NFC के अंतर्गत \"कॉन्टैक्टलेस भुगतान\" विकल्प सक्षम हो जाए और आप वर्क प्रोफ़ाइल के अंदर एक भुगतान ऐप चुन सकें। यह Android के एक बग का समाधान करता है जिसके कारण मुख्य प्रोफ़ाइल में कोई भुगतान ऐप न होने पर वर्क प्रोफ़ाइल में भुगतान ऐप चुनना असंभव हो जाता है।</string>
+    <string name="settings_payment_stub_desc">व्यक्तिगत प्रोफ़ाइल में \"भुगतान सेवा स्टब (उपयोग न करें)\" को पंजीकृत करता है ताकि व्यक्तिगत प्रोफ़ाइल में कोई भुगतान ऐप सेट न होने पर आप वर्क प्रोफ़ाइल से कॉन्टैक्टलेस भुगतान ऐप चुन सकें।</string>
     <string name="settings_services">सेवाएँ</string>
     <string name="settings_auto_freeze_service">ऑटो फ़्रीज़ सेवा</string>
     <string name="settings_auto_freeze_service_desc">स्क्रीन बंद होने के बाद, Work Alcove या अनफ़्रीज़ करें और चलाएँ शॉर्टकट से खोले गए ऑटो फ़्रीज़ चिह्नित ऐप्स को फ़्रीज़ करें।</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">वर्क ऐप्स को फ़्रीज़ और अनफ़्रीज़ करें</string>
-    <string name="perm_api_freeze_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को फ़्रीज़ और अनफ़्रीज़ करने की अनुमति देता है।</string>
+    <string name="perm_api_freeze_desc">इस ऐप को आपकी वर्क प्रोफ़ाइल के अंदर ऐप्स को फ़्रीज़ और अनफ़्रीज़ करने की अनुमति देता है।</string>
     <string name="perm_api_launch_label">वर्क ऐप्स चलाएँ</string>
-    <string name="perm_api_launch_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को अनफ़्रीज़ करने और चलाने की अनुमति देता है।</string>
+    <string name="perm_api_launch_desc">इस ऐप को आपकी वर्क प्रोफ़ाइल के अंदर ऐप्स को अनफ़्रीज़ करने और चलाने की अनुमति देता है।</string>
     <string name="perm_api_suspend_label">वर्क ऐप्स को निलंबित और बहाल करें</string>
-    <string name="perm_api_suspend_desc">इस ऐप को आपकी Work Alcove प्रोफ़ाइल के अंदर ऐप्स को रोकने या फिर से शुरू करने की अनुमति देता है।</string>
+    <string name="perm_api_suspend_desc">इस ऐप को आपकी वर्क प्रोफ़ाइल के अंदर ऐप्स को रोकने या फिर से शुरू करने की अनुमति देता है।</string>
     <string name="setup_wizard_existing_profile">मौजूदा कार्य प्रोफ़ाइल मिली</string>
     <string name="setup_wizard_existing_profile_text">इस डिवाइस पर पहले से ही किसी अन्य ऐप द्वारा प्रबंधित कार्य प्रोफ़ाइल है। Android एक समय में केवल एक ही कार्य प्रोफ़ाइल की अनुमति देता है।\n\nपहले अपने कार्य ऐप्स को स्कैन करने और फ़ाइलों का बैकअप लेने के लिए माइग्रेशन सहायक का उपयोग करें, फिर मौजूदा कार्य प्रोफ़ाइल को हटाने के लिए Android सेटिंग्स खोलें। हटने के बाद सेटअप जारी रखने के लिए यहाँ वापस आएँ।</string>
     <string name="setup_wizard_open_settings">सेटिंग्स खोलें</string>

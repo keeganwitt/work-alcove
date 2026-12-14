@@ -20,7 +20,7 @@
     <string name="help_title">Help</string>
     <string name="help_topics">All topics</string>
     <string name="help_work_apps_title">Cloning apps</string>
-    <string name="help_work_apps_text">On the <b>Main</b> tab, tap an app and choose <b>Clone to work profile</b>. Open the work copy from the <b>Work profile</b> tab or look for its briefcase badge in your launcher.\n\nThe work copy has its own app data and sign-in. Set it up with the account you want to use in that profile.</string>
+    <string name="help_work_apps_text">On the <b>Personal</b> tab, tap an app and choose <b>Clone to work profile</b>. Open the work copy from the <b>Work</b> tab or look for its briefcase badge in your launcher.\n\nThe work copy has its own app data and sign-in. Set it up with the account you want to use in that profile.</string>
     <string name="help_freezing_title">Freezing &amp; suspending apps</string>
     <string name="help_freezing_text"><b>Freeze</b> hides a work app and completely blocks its background activity while keeping its data. Choose <b>Unfreeze</b> or <b>Unfreeze and Launch</b> to use it again.\n\n<b>Suspend</b> pauses a work app and silences notifications while leaving its icon visible (greyed out).\n\n<b>Auto Freeze</b> freezes marked apps after the screen locks when opened from Work Alcove or an <b>Unfreeze and Launch</b> shortcut. Enable <b>App Watcher</b> in Settings for a quick notification to freeze an active app or revoke its supervised permissions.</string>
     <string name="help_files_title">Files between profiles</string>
@@ -28,7 +28,7 @@
     <string name="help_privacy_title">Privacy &amp; security</string>
     <string name="help_privacy_text"><b>Permission supervision</b> lets you force-deny global permissions (Phone, SMS, Location, Storage) for work apps or batch-revoke them for all user apps.\n\n<b>ADB Secure</b> and <b>Block USB file transfer</b> restrict debugging and USB access where supported, and <b>Security confirmation</b> requires your device PIN or biometrics before turning protections off.\n\nUse <b>Filter apps</b> in the menu to see which apps request <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, or use Scoped Storage.</string>
     <string name="help_calendar_title">Personal calendars</string>
-    <string name="help_calendar_text">To see personal calendars in the work copy of Google Calendar, install Calendar in both profiles. Open Work Alcove → <b>Settings → Connected work &amp; personal apps</b> (or tap Calendar in the <b>Work profile</b> tab and enable <b>Allow Connected App Requests</b>) and check Calendar.\n\nThen open the briefcase-badged Calendar and go to <b>Settings → Personal calendars</b>. Choose <b>Connect these apps</b> and follow Android’s prompts. The option depends on your Calendar app and account.</string>
+    <string name="help_calendar_text">To see personal calendars in the work copy of Google Calendar, install Calendar in both profiles. Open Work Alcove → <b>Settings → Connected work &amp; personal apps</b> (or tap Calendar in the <b>Work</b> tab and enable <b>Allow Connected App Requests</b>) and check Calendar.\n\nThen open the briefcase-badged Calendar and go to <b>Settings → Personal calendars</b>. Choose <b>Connect these apps</b> and follow Android’s prompts. The option depends on your Calendar app and account.</string>
     <string name="setup_wizard_existing_profile">Existing work profile found</string>
     <string name="setup_wizard_existing_profile_text">This device already has a work profile managed by another app. Android only allows one work profile at a time.\n\nUse the Migration assistant to scan your work apps and back up files first, then open Android Settings to remove the existing work profile. Return here once it’s removed to continue setup.</string>
     <string name="setup_wizard_open_settings">Open Settings</string>
@@ -52,14 +52,14 @@
     <string name="app_installing">Installing…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Main</string>
-    <string name="fragment_profile_work">Work profile</string>
+    <string name="fragment_profile_main">Personal</string>
+    <string name="fragment_profile_work">Work</string>
     <string name="list_item_disabled">[Frozen] %s</string>
     <string name="batch_operation">Batch operation</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Clone to work profile</string>
-    <string name="clone_to_main_profile">Clone to Main Profile</string>
+    <string name="clone_to_main_profile">Clone to personal profile</string>
     <string name="uninstall_app">Uninstall</string>
     <string name="freeze_app">Freeze</string>
     <string name="freeze_app_action">Freeze (hide and stop)</string>
@@ -68,7 +68,7 @@
     <string name="create_unfreeze_shortcut">Create Unfreeze and/or Launch Shortcut</string>
     <string name="unfreeze_and_launch">Unfreeze and Launch</string>
     <string name="auto_freeze">Auto Freeze</string>
-    <string name="allow_cross_profile_widgets">Allow Widgets in Main Profile</string>
+    <string name="allow_cross_profile_widgets">Allow Widgets in Personal Profile</string>
     <string name="allow_cross_profile_interaction">Allow Connected App Requests</string>
     <string name="manage_app_restrictions">Manage app restrictions</string>
 
@@ -110,14 +110,14 @@
     <string name="managed_restrictions_enabled">On</string>
     <string name="managed_restrictions_disabled">Off</string>
     <string name="settings_block_contacts_searching">Block Contacts Searching</string>
-    <string name="settings_block_contacts_searching_desc">Deny access from main profile to contacts inside work profile.</string>
+    <string name="settings_block_contacts_searching_desc">Deny access from personal profile to contacts inside work profile.</string>
     <string name="settings_connected_apps">Connected work &amp; personal apps</string>
     <string name="settings_connected_apps_none">None allowed (e.g. allow Calendar to show personal calendars)</string>
     <string name="settings_connected_apps_empty">No apps available in work profile.</string>
     <string name="settings_cross_profile_widgets">Cross-profile widgets</string>
     <string name="settings_cross_profile_widgets_none">None allowed (show work app widgets on your home screen)</string>
     <string name="settings_payment_stub">Payment Service Stub</string>
-    <string name="settings_payment_stub_desc">Enable a fake NFC payment service in the main profile, so that the "contactless payments" option under Settings - NFC becomes enabled to allow you to choose a payment app inside the work profile. This works around an Android bug that makes it impossible to select a payment app inside the work profile if none is available in the main profile.</string>
+    <string name="settings_payment_stub_desc">Registers \"Payment Service Stub (DO NOT USE)\" in the personal profile so you can choose a contactless payment app from the work profile when none is set up in the personal profile.</string>
     <string name="settings_services">Services</string>
     <string name="settings_auto_freeze_service">Auto Freeze Service</string>
     <string name="settings_auto_freeze_service_desc">After the screen turns off, freeze apps marked Auto Freeze that you opened from Work Alcove or an Unfreeze and Launch shortcut.</string>
@@ -318,9 +318,9 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Freeze and unfreeze work apps</string>
-    <string name="perm_api_freeze_desc">Allows this app to freeze and unfreeze apps inside your Work Alcove profile.</string>
+    <string name="perm_api_freeze_desc">Allows this app to freeze and unfreeze apps inside your work profile.</string>
     <string name="perm_api_launch_label">Launch work apps</string>
-    <string name="perm_api_launch_desc">Allows this app to unfreeze and launch apps inside your Work Alcove profile.</string>
+    <string name="perm_api_launch_desc">Allows this app to unfreeze and launch apps inside your work profile.</string>
     <string name="perm_api_suspend_label">Suspend and unsuspend work apps</string>
-    <string name="perm_api_suspend_desc">Allows this app to pause or resume apps inside your Work Alcove profile.</string>
+    <string name="perm_api_suspend_desc">Allows this app to pause or resume apps inside your work profile.</string>
 </resources>

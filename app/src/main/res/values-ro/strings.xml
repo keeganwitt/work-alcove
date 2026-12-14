@@ -25,7 +25,7 @@
     <string name="service_auto_freeze_desc">Work Alcove va îngheța automat aplicațiile lansate din „Deblocați și lansați” la următorul eveniment de blocare a ecranului.</string>
     <string name="service_auto_freeze_now">Îngheață acum</string>
     <string name="app_installing">Se instalează …</string>
-    <string name="fragment_profile_main">Principal</string>
+    <string name="fragment_profile_main">Personal</string>
     <string name="list_item_disabled">[S-a Inghetat] %s</string>
     <string name="clone_to_work_profile">Clonați la Work Alcove (profilul de lucru)</string>
     <string name="uninstall_app">Dezinstalați</string>
@@ -39,10 +39,10 @@
     <string name="settings">Setări</string>
     <string name="settings_interaction">Interacţiune</string>
     <string name="settings_cross_profile_file_chooser">Tranzit de fișiere</string>
-    <string name="fragment_profile_work">Work Alcove</string>
-    <string name="clone_to_main_profile">Clonați la Profilul Principal</string>
+    <string name="fragment_profile_work">Serviciu</string>
+    <string name="clone_to_main_profile">Clonați la profilul personal</string>
     <string name="auto_freeze">Înghețare Automată</string>
-    <string name="allow_cross_profile_widgets">Permiteți widgeturile în Profilul Principal</string>
+    <string name="allow_cross_profile_widgets">Permiteți widgeturile în profilul personal</string>
     <string name="freeze_all">Înghețare in Grup(lot)</string>
     <string name="install_app_to_profile_success">Instalarea aplicației a fost finalizată în Profilul de Lucru.</string>
     <string name="show_all">Afișați toate Aplicațiile</string>
@@ -59,7 +59,7 @@
     <string name="unsupported_launcher">Nu se pot adăuga comenzi rapide la launcher-ul dvs. Vă rugăm să contactați dezvoltatorul pentru mai multe informații.</string>
     <string name="freeze_all_success">Toate aplicațiile din lista „Inghetare Automata” au fost înghețate cu succes.</string>
     <string name="launch_app_fail">Nu se poate porni %s deoarece nu are GUI.</string>
-    <string name="settings_block_contacts_searching_desc">Refuzați accesul din Profilul Principal la contactele din Profilul de Lucru.</string>
+    <string name="settings_block_contacts_searching_desc">Refuzați accesul din profilul personal la contactele din profilul de lucru.</string>
     <string name="settings_auto_freeze_service">Serviciu de înghețare Automată</string>
     <string name="settings_auto_freeze_service_desc">Când ecranul este blocat, înghețați automat aplicațiile pornite din „Deblocați și Porniti comanda rapidă”.</string>
     <string name="work_profile_not_found">Profilul de Lucru nu a fost găsit. Reporniți aplicația pentru a re-furniza profilul.</string>
@@ -106,7 +106,7 @@
     <string name="help_title">Ajutor</string>
     <string name="help_topics">Toate subiectele</string>
     <string name="help_work_apps_title">Clonarea aplicațiilor</string>
-    <string name="help_work_apps_text">În fila <b>Principal</b>, atinge o aplicație și alege <b>Clonează în profilul de serviciu</b>. Deschide copia de serviciu din fila <b>Profil de serviciu</b> sau caută pictograma cu insigna de servietă în lansator.\n\nCopia de serviciu are propriile date și autentificare. Configureaz-o cu contul pe care vrei să îl folosești în acel profil.</string>
+    <string name="help_work_apps_text">În fila <b>Personal</b>, atinge o aplicație și alege <b>Clonați la Work Alcove (profilul de lucru)</b>. Deschide copia de serviciu din fila <b>Serviciu</b> sau caută pictograma cu insigna de servietă în lansator.\n\nCopia de serviciu are propriile date și autentificare. Configureaz-o cu contul pe care vrei să îl folosești în acel profil.</string>
     <string name="help_freezing_title">Înghețarea și suspendarea aplicațiilor</string>
     <string name="help_freezing_text"><b>Înghețare</b> ascunde o aplicație de serviciu și îi blochează complet activitatea în fundal, păstrându-i datele. Alege <b>Dezghețare</b> sau <b>Dezghețare și lansare</b> pentru a o folosi din nou.\n\n<b>Suspendare</b> pune în pauză o aplicație de serviciu și dezactivează notificările, lăsând pictograma vizibilă (estompată).\n\n<b>Înghețare automată</b> îngheață aplicațiile marcate după blocarea ecranului atunci când sunt deschise din Work Alcove sau dintr-o comandă rapidă <b>Dezghețare și lansare</b>. Activează <b>App Watcher</b> în Setări pentru o notificare rapidă de înghețare a unei aplicații active sau de revocare a permisiunilor supravegheate.</string>
     <string name="help_files_title">Fișiere între profiluri</string>
@@ -114,7 +114,7 @@
     <string name="help_privacy_title">Confidențialitate și securitate</string>
     <string name="help_privacy_text"><b>Supravegherea permisiunilor</b> îți permite să refuzi forțat permisiuni globale (Telefon, SMS, Locație, Stocare) pentru aplicațiile de serviciu sau să le revoci în bloc pentru toate aplicațiile utilizatorului.\n\n<b>ADB securizat</b> și <b>Blochează transferul de fișiere USB</b> restricționează depanarea și accesul USB acolo unde este suportat, iar <b>Confirmarea de securitate</b> necesită PIN-ul sau datele biometrice ale dispozitivului înainte de a dezactiva protecțiile.\n\nFolosește <b>Filtrează aplicațiile</b> din meniu pentru a vedea ce aplicații solicită <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> sau folosesc Stocare limitată.</string>
     <string name="help_calendar_title">Calendare personale</string>
-    <string name="help_calendar_text">Pentru a vedea calendarele personale în copia de serviciu a Google Calendar, instalează Calendar în ambele profiluri. Deschide Work Alcove → <b>Setări → Aplicații de serviciu și personale conectate</b> (sau atinge Calendar în fila <b>Profil de serviciu</b> și activează <b>Permite solicitările aplicațiilor conectate</b>) și bifează Calendar.\n\nApoi deschide Calendarul cu insigna de servietă și accesează <b>Setări → Calendare personale</b>. Alege <b>Conectează aceste aplicații</b> și urmează instrucțiunile Android. Opțiunea depinde de aplicația Calendar și de contul tău.</string>
+    <string name="help_calendar_text">Pentru a vedea calendarele personale în copia de serviciu a Google Calendar, instalează Calendar în ambele profiluri. Deschide Work Alcove → <b>Setări → Aplicații de lucru și personale conectate</b> (sau atinge Calendar în fila <b>Serviciu</b> și activează <b>Permiteți solicitările aplicațiilor conectate</b>) și bifează Calendar.\n\nApoi deschide Calendarul cu insigna de servietă și accesează <b>Setări → Calendare personale</b>. Alege <b>Conectează aceste aplicații</b> și urmează instrucțiunile Android. Opțiunea depinde de aplicația Calendar și de contul tău.</string>
     <string name="setup_wizard_existing_profile">Profil de lucru existent detectat</string>
     <string name="setup_wizard_existing_profile_text">Acest dispozitiv are deja un profil de lucru gestionat de o altă aplicație. Android permite un singur profil de lucru simultan.\n\nFolosiți asistentul de migrare pentru a scana aplicațiile de lucru și a face backup fișierelor mai întâi, apoi deschideți Setările Android pentru a elimina profilul de lucru existent. Reveniți aici după eliminare pentru a continua configurarea.</string>
     <string name="setup_wizard_open_settings">Deschideți Setările</string>
@@ -150,7 +150,7 @@
     <string name="settings_cross_profile_widgets">Widgeturi între profiluri</string>
     <string name="settings_cross_profile_widgets_none">Niciunul permis (afișați widgeturile aplicațiilor de lucru pe ecranul principal)</string>
     <string name="settings_payment_stub">Serviciu de plată fictiv</string>
-    <string name="settings_payment_stub_desc">Activați un serviciu fictiv de plată NFC în profilul principal, astfel încât opțiunea „plăți fără contact” din Setări - NFC să devină activă și să vă permită să alegeți o aplicație de plată din profilul de lucru. Aceasta ocolește o eroare Android care face imposibilă selectarea unei aplicații de plată din profilul de lucru dacă nu există niciuna disponibilă în profilul principal.</string>
+    <string name="settings_payment_stub_desc">Înregistrează \"Serviciu de plată fictiv (NU UTILIZAȚI)\" în profilul personal, astfel încât să puteți alege o aplicație de plată fără contact din profilul de lucru atunci când nu este configurată niciuna în profilul personal.</string>
     <string name="work_profile_connection_failed">Work Alcove nu s-a putut conecta la profilul de lucru. Dacă aplicațiile de lucru sunt puse pe pauză, activați-le și încercați din nou.</string>
     <string name="work_profile_connection_retry">Reîncearcă</string>
     <string name="app_operation_cancelled">Operațiunea aplicației a fost anulată sau nu a putut fi pornită. Încercați din nou.</string>
@@ -283,11 +283,11 @@
     <string name="destroy_work_profile_confirm_message">Această acțiune nu poate fi anulată. Continuați distrugerea profilului de lucru?</string>
     <string name="destroy_work_profile_action">Distruge</string>
     <string name="perm_api_freeze_label">Înghețare și dezghețare aplicații de lucru</string>
-    <string name="perm_api_freeze_desc">Permite acestei aplicații să înghețe și să dezghețe aplicații din profilul dvs. Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Permite acestei aplicații să înghețe și să dezghețe aplicații din profilul dvs. de lucru.</string>
     <string name="perm_api_launch_label">Lansare aplicații de lucru</string>
-    <string name="perm_api_launch_desc">Permite acestei aplicații să dezghețe și să lanseze aplicații din profilul dvs. Work Alcove.</string>
+    <string name="perm_api_launch_desc">Permite acestei aplicații să dezghețe și să lanseze aplicații din profilul dvs. de lucru.</string>
     <string name="perm_api_suspend_label">Suspendare și reluare aplicații de lucru</string>
-    <string name="perm_api_suspend_desc">Permite acestei aplicații să pună pe pauză sau să reia aplicații din profilul dvs. Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Permite acestei aplicații să pună pe pauză sau să reia aplicații din profilul dvs. de lucru.</string>
     <string name="settings_appearance">Aspect</string>
     <string name="settings_theme_mode">Temă</string>
     <string name="settings_theme_mode_system">Implicit sistem</string>

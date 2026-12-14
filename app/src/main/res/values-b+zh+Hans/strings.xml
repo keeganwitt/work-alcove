@@ -19,7 +19,7 @@
     <string name="help_title">帮助</string>
     <string name="help_topics">全部主题</string>
     <string name="help_work_apps_title">克隆应用</string>
-    <string name="help_work_apps_text">在<b>主空间</b>选项卡中点击某个应用，选择<b>克隆到工作档案</b>。之后可在<b>工作档案</b>选项卡中打开工作版应用，或在桌面启动器中查找带有公文包角标的图标。\n\n工作版应用拥有独立的应用数据和登录状态，请使用您希望在该档案中使用的账号进行设置。</string>
+    <string name="help_work_apps_text">在<b>个人</b>选项卡中点击某个应用，选择<b>克隆到工作档案</b>。之后可在<b>工作</b>选项卡中打开工作版应用，或在桌面启动器中查找带有公文包角标的图标。\n\n工作版应用拥有独立的应用数据和登录状态，请使用您希望在该档案中使用的账号进行设置。</string>
     <string name="help_freezing_title">冻结与暂停应用</string>
     <string name="help_freezing_text"><b>冻结</b>会隐藏工作应用并彻底阻止其后台活动，同时保留应用数据。如需再次使用，请选择<b>解冻</b>或<b>解冻并运行</b>。\n\n<b>暂停</b>会暂停工作应用并静音其通知，同时保留图标显示（呈灰色）。\n\n<b>自动冻结</b>会在通过 Work Alcove 或<b>解冻并运行</b>快捷方式打开并标记的应用处于锁屏状态时自动将其冻结。在设置中启用<b>应用哨兵</b>，即可通过快捷通知冻结活跃应用或撤销其受监管的权限。</string>
     <string name="help_files_title">在配置文件间传输文件</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">隐私与安全</string>
     <string name="help_privacy_text"><b>权限监管</b>可为工作应用强制拒绝全局权限（电话、短信、位置信息、存储空间），或一键批量撤销所有用户应用的相应权限。\n\n<b>ADB 安全模式</b>与<b>阻止 USB 文件传输</b>可在系统支持时限制调试与 USB 访问；<b>安全确认</b>则要求在关闭保护项前验证设备 PIN 码或生物识别。\n\n使用菜单中的<b>筛选应用</b>可查看哪些应用请求了 <b>QUERY_ALL_PACKAGES</b>、<b>MANAGE_EXTERNAL_STORAGE</b> 权限，或使用了分区存储。</string>
     <string name="help_calendar_title">个人日历</string>
-    <string name="help_calendar_text">要在工作版 Google 日历中查看个人日历，请先在两个配置文件中都安装“日历”。在 Work Alcove 的<b>工作档案</b>选项卡中点击“日历”，并开启<b>允许关联应用请求</b>。\n\n打开带有公文包角标的“日历”，进入<b>设置 → 个人日历</b>，选择<b>关联这些应用</b>并按 Android 提示操作。该选项是否可用取决于您的日历应用和账号类型。</string>
+    <string name="help_calendar_text">要在工作版 Google 日历中查看个人日历，请先在两个配置文件中都安装“日历”。打开 Work Alcove → <b>设置 → 已关联的工作和个人应用</b>（或在<b>工作</b>选项卡中点击“日历”并开启<b>允许关联应用请求</b>），然后勾选“日历”。\n\n随后打开带有公文包角标的“日历”，进入<b>设置 → 个人日历</b>，选择<b>关联这些应用</b>并按 Android 提示操作。该选项是否可用取决于您的日历应用和账号类型。</string>
     <string name="setup_wizard_ready_text">点击“下一步”后，Android 将提示您设置工作档案。\n\n如果 Android 在设置过程中提及<b>IT 管理员</b>，指的就是 Work Alcove。工作档案如何使用完全由您决定，Work Alcove 仅代表您对其加以管理。</string>
     <string name="setup_wizard_please_wait">请稍候…</string>
     <string name="setup_wizard_please_wait_text">正在尝试初始化工作档案并在您的设备上设置 Work Alcove。</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">正在安装…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">主空间</string>
-    <string name="fragment_profile_work">工作档案</string>
+    <string name="fragment_profile_main">个人</string>
+    <string name="fragment_profile_work">工作</string>
     <string name="list_item_disabled">[已冻结] %s</string>
     <string name="batch_operation">批量操作</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">克隆到工作档案</string>
-    <string name="clone_to_main_profile">克隆到主空间</string>
+    <string name="clone_to_main_profile">克隆到个人配置文件</string>
     <string name="uninstall_app">卸载</string>
     <string name="freeze_app">冻结</string>
     <string name="freeze_app_action">冻结（隐藏并停止）</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">创建解冻/运行快捷方式</string>
     <string name="unfreeze_and_launch">解冻并运行</string>
     <string name="auto_freeze">自动冻结</string>
-    <string name="allow_cross_profile_widgets">允许在主空间显示微件</string>
+    <string name="allow_cross_profile_widgets">允许在个人配置文件中显示微件</string>
     <string name="allow_cross_profile_interaction">允许关联应用请求</string>
     <string name="manage_app_restrictions">管理应用受管配置</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">开启</string>
     <string name="managed_restrictions_disabled">关闭</string>
     <string name="settings_block_contacts_searching">阻止搜索联系人</string>
-    <string name="settings_block_contacts_searching_desc">拒绝主空间应用访问工作档案中的联系人。</string>
+    <string name="settings_block_contacts_searching_desc">拒绝个人配置文件访问工作档案中的联系人。</string>
     <string name="settings_payment_stub">模拟支付服务</string>
-    <string name="settings_payment_stub_desc">在主空间中启用一个虚拟 NFC 支付服务，从而使“设置 - NFC”下的“免接触付款”选项变为可用，以便您选择工作档案内的支付应用。这可绕过主空间无支付应用时无法选择工作档案支付应用的 Android 系统缺陷。</string>
+    <string name="settings_payment_stub_desc">在个人配置文件中注册\"模拟支付服务（请勿使用）\"，以便在个人配置文件未设置免接触付款应用时，仍可选择工作档案中的免接触付款应用。</string>
     <string name="settings_services">服务</string>
     <string name="settings_auto_freeze_service">自动冻结服务</string>
     <string name="settings_auto_freeze_service_desc">在屏幕关闭后，自动冻结通过 Work Alcove 或“解冻并运行”快捷方式打开的已标记自动冻结的应用。</string>
@@ -291,11 +291,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">冻结与解冻工作应用</string>
-    <string name="perm_api_freeze_desc">允许此应用冻结和解冻您 Work Alcove 档案中的应用。</string>
+    <string name="perm_api_freeze_desc">允许此应用冻结和解冻您工作档案中的应用。</string>
     <string name="perm_api_launch_label">启动工作应用</string>
-    <string name="perm_api_launch_desc">允许此应用解冻并启动您 Work Alcove 档案中的应用。</string>
+    <string name="perm_api_launch_desc">允许此应用解冻并启动您工作档案中的应用。</string>
     <string name="perm_api_suspend_label">暂停与恢复工作应用</string>
-    <string name="perm_api_suspend_desc">允许此应用暂停或恢复您 Work Alcove 档案中的应用。</string>
+    <string name="perm_api_suspend_desc">允许此应用暂停或恢复您工作档案中的应用。</string>
     <string name="setup_wizard_existing_profile">发现现有工作资料</string>
     <string name="setup_wizard_existing_profile_text">此设备已存在由其他应用管理的工作资料。Android 一次仅允许一个工作资料。\n\n请先使用迁移助手扫描工作应用并备份文件，然后打开 Android 设置以移除现有工作资料。移除后返回此处继续设置。</string>
     <string name="setup_wizard_open_settings">打开设置</string>

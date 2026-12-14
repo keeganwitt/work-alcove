@@ -19,7 +19,7 @@
     <string name="help_title">Ayuda</string>
     <string name="help_topics">Todos los temas</string>
     <string name="help_work_apps_title">Clonar aplicaciones</string>
-    <string name="help_work_apps_text">En la pestaña <b>Principal</b>, pulsa una aplicación y elige <b>Clonar al perfil de trabajo</b>. Abre la copia de trabajo desde la pestaña <b>Perfil de trabajo</b> o busca su icono con el distintivo del maletín en tu lanzador.\n\nLa copia de trabajo tiene sus propios datos de aplicación e inicio de sesión. Configúrala con la cuenta que quieras usar en ese perfil.</string>
+    <string name="help_work_apps_text">En la pestaña <b>Personal</b>, pulsa una aplicación y elige <b>Clonar al perfil de trabajo</b>. Abre la copia de trabajo desde la pestaña <b>Trabajo</b> o busca su icono con el distintivo del maletín en tu lanzador.\n\nLa copia de trabajo tiene sus propios datos de aplicación e inicio de sesión. Configúrala con la cuenta que quieras usar en ese perfil.</string>
     <string name="help_freezing_title">Congelar y suspender aplicaciones</string>
     <string name="help_freezing_text"><b>Congelar</b> oculta una aplicación de trabajo y bloquea por completo su actividad en segundo plano manteniendo sus datos. Elige <b>Descongelar</b> o <b>Descongelar y abrir</b> para volver a usarla.\n\n<b>Suspender</b> pausa una aplicación de trabajo y silencia sus notificaciones dejando su icono visible (en gris).\n\n<b>Congelación automática</b> congela las aplicaciones marcadas tras bloquear la pantalla cuando se abrieron desde Work Alcove o un acceso directo de <b>Descongelar y abrir</b>. Activa <b>Monitor de aplicaciones</b> en Ajustes para recibir una notificación rápida con la que congelar una aplicación activa o revocar sus permisos supervisados.</string>
     <string name="help_files_title">Archivos entre perfiles</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Privacidad y seguridad</string>
     <string name="help_privacy_text"><b>Supervisión de permisos</b> te permite denegar de forma forzada permisos globales (Teléfono, SMS, Ubicación, Almacenamiento) para aplicaciones de trabajo o revocarlos por lotes en todas las aplicaciones de usuario.\n\n<b>ADB Secure</b> y <b>Bloquear transferencia de archivos USB</b> restringen la depuración y el acceso USB cuando es compatible, y <b>Confirmación de seguridad</b> exige el PIN o la biometría del dispositivo antes de desactivar protecciones.\n\nUsa <b>Filtrar aplicaciones</b> en el menú para ver qué aplicaciones solicitan <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> o usan almacenamiento con alcance limitado (Scoped Storage).</string>
     <string name="help_calendar_title">Calendarios personales</string>
-    <string name="help_calendar_text">Para ver tus calendarios personales en la copia de trabajo de Google Calendar, instala Calendar en ambos perfiles. En la pestaña <b>Perfil de trabajo</b> de Work Alcove, pulsa Calendar y activa <b>Permitir solicitudes de aplicaciones conectadas</b>.\n\nAbre el Calendar con el distintivo del maletín y ve a <b>Ajustes → Calendarios personales</b>. Elige <b>Conectar estas aplicaciones</b> y sigue las indicaciones de Android. La opción depende de tu aplicación Calendar y tu cuenta.</string>
+    <string name="help_calendar_text">Para ver tus calendarios personales en la copia de trabajo de Google Calendar, instala Calendar en ambos perfiles. Abre Work Alcove → <b>Ajustes → Aplicaciones de trabajo y personales conectadas</b> (o pulsa Calendar en la pestaña <b>Trabajo</b> y activa <b>Permitir solicitudes de aplicaciones conectadas</b>) y marca Calendar.\n\nLuego abre el Calendar con el distintivo del maletín y ve a <b>Ajustes → Calendarios personales</b>. Elige <b>Conectar estas aplicaciones</b> y sigue las indicaciones de Android. La opción depende de tu aplicación Calendar y tu cuenta.</string>
     <string name="setup_wizard_ready_text">Al pulsar \"Siguiente\", Android te pedirá que configures un perfil de trabajo.\n\nSi Android menciona a un <b>administrador de TI</b> durante la configuración, se refiere a Work Alcove. Tú decides cómo usar el perfil, y Work Alcove lo administra en tu nombre.</string>
     <string name="setup_wizard_please_wait">Espera por favor…</string>
     <string name="setup_wizard_please_wait_text">Estamos intentando inicializar el Perfil de trabajo y configurar Work Alcove en tu dispositivo.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Instalando…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Principal</string>
-    <string name="fragment_profile_work">Perfil de trabajo</string>
+    <string name="fragment_profile_main">Personal</string>
+    <string name="fragment_profile_work">Trabajo</string>
     <string name="list_item_disabled">[Congelada] %s</string>
     <string name="batch_operation">Operación por lotes</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Clonar al perfil de trabajo</string>
-    <string name="clone_to_main_profile">Clonar al perfil principal</string>
+    <string name="clone_to_main_profile">Clonar al perfil personal</string>
     <string name="uninstall_app">Desinstalar</string>
     <string name="freeze_app">Congelar</string>
     <string name="freeze_app_action">Congelar (ocultar y detener)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Crear acceso directo para descongelar y/o abrir</string>
     <string name="unfreeze_and_launch">Descongelar y abrir</string>
     <string name="auto_freeze">Congelación automática</string>
-    <string name="allow_cross_profile_widgets">Permitir widgets en el perfil principal</string>
+    <string name="allow_cross_profile_widgets">Permitir widgets en el perfil personal</string>
     <string name="allow_cross_profile_interaction">Permitir solicitudes de aplicaciones conectadas</string>
     <string name="manage_app_restrictions">Gestionar restricciones de la aplicación</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Activado</string>
     <string name="managed_restrictions_disabled">Desactivado</string>
     <string name="settings_block_contacts_searching">Bloquear búsqueda de contactos</string>
-    <string name="settings_block_contacts_searching_desc">Denegar el acceso desde el perfil principal a los contactos dentro del perfil de trabajo.</string>
+    <string name="settings_block_contacts_searching_desc">Denegar el acceso desde el perfil personal a los contactos dentro del perfil de trabajo.</string>
     <string name="settings_payment_stub">Simulador de servicio de pago</string>
-    <string name="settings_payment_stub_desc">Activa un servicio de pago NFC ficticio en el perfil principal para que la opción \"pagos sin contacto\" en Ajustes – NFC se habilite y te permita elegir una aplicación de pago dentro del perfil de trabajo. Esto evita un error de Android que impide seleccionar una aplicación de pago en el perfil de trabajo si no hay ninguna disponible en el perfil principal.</string>
+    <string name="settings_payment_stub_desc">Registra \"Simulador de servicio de pago (NO USAR)\" en el perfil personal para que puedas elegir una aplicación de pago sin contacto desde el perfil de trabajo cuando no haya ninguna configurada en el perfil personal.</string>
     <string name="settings_services">Servicios</string>
     <string name="settings_auto_freeze_service">Servicio de congelación automática</string>
     <string name="settings_auto_freeze_service_desc">Al apagarse la pantalla, congela las aplicaciones marcadas con Congelación automática que hayas abierto desde Work Alcove o desde un acceso directo de Descongelar y abrir.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Congelar y descongelar aplicaciones de trabajo</string>
-    <string name="perm_api_freeze_desc">Permite que esta aplicación congele y descongele aplicaciones dentro de tu perfil de Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Permite que esta aplicación congele y descongele aplicaciones dentro de tu perfil de trabajo.</string>
     <string name="perm_api_launch_label">Abrir aplicaciones de trabajo</string>
-    <string name="perm_api_launch_desc">Permite que esta aplicación descongele y abra aplicaciones dentro de tu perfil de Work Alcove.</string>
+    <string name="perm_api_launch_desc">Permite que esta aplicación descongele y abra aplicaciones dentro de tu perfil de trabajo.</string>
     <string name="perm_api_suspend_label">Suspender y reactivar aplicaciones de trabajo</string>
-    <string name="perm_api_suspend_desc">Permite que esta aplicación pause o reanude aplicaciones dentro de tu perfil de Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Permite que esta aplicación pause o reanude aplicaciones dentro de tu perfil de trabajo.</string>
     <string name="setup_wizard_existing_profile">Se encontró un perfil de trabajo existente</string>
     <string name="setup_wizard_existing_profile_text">Este dispositivo ya tiene un perfil de trabajo administrado por otra aplicación. Android solo permite un perfil de trabajo a la vez.\n\nUse primero el asistente de migración para escanear sus aplicaciones de trabajo y hacer una copia de seguridad de los archivos, y luego abra los Ajustes de Android para eliminar el perfil de trabajo existente. Vuelva aquí una vez eliminado para continuar la configuración.</string>
     <string name="setup_wizard_open_settings">Abrir Ajustes</string>

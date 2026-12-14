@@ -19,7 +19,7 @@
     <string name="help_title">Nápověda</string>
     <string name="help_topics">Všechna témata</string>
     <string name="help_work_apps_title">Klonování aplikací</string>
-    <string name="help_work_apps_text">Na kartě <b>Hlavní</b> klepněte na aplikaci a vyberte <b>Naklonovat do pracovního profilu</b>. Pracovní kopii otevřete z karty <b>Pracovní profil</b> nebo podle ikony kufříku ve spouštěči.\n\nPracovní kopie má vlastní data aplikací i přihlášení. Nastavte ji s účtem, který chcete v tomto profilu používat.</string>
+    <string name="help_work_apps_text">Na kartě <b>Osobní</b> klepněte na aplikaci a vyberte <b>Naklonovat do pracovního profilu</b>. Pracovní kopii otevřete z karty <b>Pracovní</b> nebo podle ikony kufříku ve spouštěči.\n\nPracovní kopie má vlastní data aplikací i přihlášení. Nastavte ji s účtem, který chcete v tomto profilu používat.</string>
     <string name="help_freezing_title">Zmrazení a pozastavení aplikací</string>
     <string name="help_freezing_text"><b>Zmrazit</b> skryje pracovní aplikaci a zcela zablokuje její aktivitu na pozadí při zachování dat. Chcete-li ji znovu použít, vyberte <b>Rozmrazit</b> nebo <b>Rozmrazit a spustit</b>.\n\n<b>Pozastavit</b> pozastaví pracovní aplikaci a ztiší oznámení, přičemž její ikona zůstane viditelná (zašedlá).\n\n<b>Automatické zmrazení</b> zmrazí označené aplikace po uzamčení obrazovky, pokud byly otevřeny z Work Alcove nebo ze zástupce <b>Rozmrazit a spustit</b>. Zapněte v Nastavení funkci <b>Sledování aplikací</b> pro rychlé oznámení umožňující zmrazit aktivní aplikaci nebo odebrat její sledovaná oprávnění.</string>
     <string name="help_files_title">Soubory mezi profily</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Soukromí a zabezpečení</string>
     <string name="help_privacy_text"><b>Dohled nad oprávněními</b> umožňuje vynuceně odepřít globální oprávnění (Telefon, SMS, Poloha, Úložiště) pracovním aplikacím nebo je hromadně odebrat všem uživatelským aplikacím.\n\n<b>Zabezpečení ADB</b> a <b>Blokovat přenos souborů přes USB</b> omezují ladění a přístup přes USB tam, kde jsou podporovány, a <b>Bezpečnostní ověření</b> vyžaduje PIN nebo biometrii zařízení před vypnutím ochran.\n\nPomocí <b>Filtrovat aplikace</b> v nabídce zobrazíte, které aplikace požadují <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> nebo používají Scoped Storage.</string>
     <string name="help_calendar_title">Osobní kalendáře</string>
-    <string name="help_calendar_text">Chcete-li v pracovní kopii Kalendáře Google vidět osobní kalendáře, nainstalujte Kalendář do obou profilů. Na kartě <b>Pracovní profil</b> v Work Alcove klepněte na Kalendář a povolte <b>Povolit požadavky propojených aplikací</b>.\n\nOtevřete Kalendář s ikonou kufříku a přejděte do <b>Nastavení → Osobní kalendáře</b>. Vyberte <b>Propojit tyto aplikace</b> a postupujte podle pokynů Androidu. Tato možnost závisí na aplikaci Kalendář a vašem účtu.</string>
+    <string name="help_calendar_text">Chcete-li v pracovní kopii Kalendáře Google vidět osobní kalendáře, nainstalujte Kalendář do obou profilů. Otevřete Work Alcove → <b>Nastavení → Propojené pracovní a osobní aplikace</b> (nebo klepněte na Kalendář na kartě <b>Pracovní</b> a zapněte <b>Povolit požadavky propojených aplikací</b>) a zaškrtněte Kalendář.\n\nPoté otevřete Kalendář s ikonou kufříku a přejděte do <b>Nastavení → Osobní kalendáře</b>. Vyberte <b>Propojit tyto aplikace</b> a postupujte podle pokynů Androidu. Tato možnost závisí na aplikaci Kalendář a vašem účtu.</string>
     <string name="setup_wizard_ready_text">Po klepnutí na \"Další\" vás Android vyzve k nastavení pracovního profilu.\n\nPokud Android během nastavení zmíní <b>správce IT</b>, myslí tím Work Alcove. Vy rozhodujete, jak profil používat, a Work Alcove jej spravuje vaším jménem.</string>
     <string name="setup_wizard_please_wait">Čekejte prosím…</string>
     <string name="setup_wizard_please_wait_text">Pokoušíme se inicializovat pracovní profil a nastavit Work Alcove ve vašem zařízení.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Instaluji…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Hlavní</string>
-    <string name="fragment_profile_work">Pracovní profil</string>
+    <string name="fragment_profile_main">Osobní</string>
+    <string name="fragment_profile_work">Pracovní</string>
     <string name="list_item_disabled">[Zamraženo] %s</string>
     <string name="batch_operation">Hromadná operace</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Naklonovat do pracovního profilu</string>
-    <string name="clone_to_main_profile">Naklonovat do hlavního profilu</string>
+    <string name="clone_to_main_profile">Naklonovat do osobního profilu</string>
     <string name="uninstall_app">Odinstalovat</string>
     <string name="freeze_app">Zmrazit</string>
     <string name="freeze_app_action">Zmrazit (skrýt a zastavit)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Vytvořit zástupce Rozmrazit a/nebo spustit</string>
     <string name="unfreeze_and_launch">Rozmrazit a spustit</string>
     <string name="auto_freeze">Automatické zmrazení</string>
-    <string name="allow_cross_profile_widgets">Povolit widgety v hlavním profilu</string>
+    <string name="allow_cross_profile_widgets">Povolit widgety v osobním profilu</string>
     <string name="allow_cross_profile_interaction">Povolit požadavky propojených aplikací</string>
     <string name="manage_app_restrictions">Spravovat omezení aplikace</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Zapnuto</string>
     <string name="managed_restrictions_disabled">Vypnuto</string>
     <string name="settings_block_contacts_searching">Blokovat vyhledávání kontaktů</string>
-    <string name="settings_block_contacts_searching_desc">Odepřít přístup z hlavního profilu ke kontaktům uvnitř pracovního profilu.</string>
+    <string name="settings_block_contacts_searching_desc">Odepřít přístup z osobního profilu ke kontaktům uvnitř pracovního profilu.</string>
     <string name="settings_payment_stub">Zástupná platební služba</string>
-    <string name="settings_payment_stub_desc">Povolí v hlavním profilu falešnou platební službu NFC, aby se v Nastavení – NFC zpřístupnila možnost \"bezkontaktní platby\" a umožnila vám vybrat platební aplikaci v pracovním profilu. Tím se obejde chyba systému Android, která znemožňuje výběr platební aplikace v pracovním profilu, pokud není žádná dostupná v hlavním profilu.</string>
+    <string name="settings_payment_stub_desc">Zaregistruje v osobním profilu službu \"Zástupná platební služba (NEPOUŽÍVAT)\", abyste mohli vybrat aplikaci pro bezkontaktní platby z pracovního profilu, když v osobním profilu není žádná nastavena.</string>
     <string name="settings_services">Služby</string>
     <string name="settings_auto_freeze_service">Služba automatického zmrazení</string>
     <string name="settings_auto_freeze_service_desc">Po vypnutí obrazovky zmrazí aplikace označené pro automatické zmrazení, které jste otevřeli z Work Alcove nebo ze zástupce Rozmrazit a spustit.</string>
@@ -294,11 +294,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Zmrazit a rozmrazit pracovní aplikace</string>
-    <string name="perm_api_freeze_desc">Umožňuje této aplikaci zmrazovat a rozmrazovat aplikace ve vašem profilu Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Umožňuje této aplikaci zmrazovat a rozmrazovat aplikace ve vašem pracovním profilu.</string>
     <string name="perm_api_launch_label">Spouštět pracovní aplikace</string>
-    <string name="perm_api_launch_desc">Umožňuje této aplikaci rozmrazovat a spouštět aplikace ve vašem profilu Work Alcove.</string>
+    <string name="perm_api_launch_desc">Umožňuje této aplikaci rozmrazovat a spouštět aplikace ve vašem pracovním profilu.</string>
     <string name="perm_api_suspend_label">Pozastavit a obnovit pracovní aplikace</string>
-    <string name="perm_api_suspend_desc">Umožňuje této aplikaci pozastavovat nebo obnovovat aplikace ve vašem profilu Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Umožňuje této aplikaci pozastavovat nebo obnovovat aplikace ve vašem pracovním profilu.</string>
     <string name="setup_wizard_existing_profile">Nalezen existující pracovní profil</string>
     <string name="setup_wizard_existing_profile_text">Toto zařízení již má pracovní profil spravovaný jinou aplikací. Android povoluje vždy pouze jeden pracovní profil.\n\nNejprve použijte Průvodce migrací k vyhledání pracovních aplikací a zálohování souborů a poté otevřete Nastavení systému Android a odeberte existující pracovní profil. Po jeho odebrání se sem vraťte a pokračujte v nastavení.</string>
     <string name="setup_wizard_open_settings">Otevřít Nastavení</string>

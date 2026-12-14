@@ -19,7 +19,7 @@
     <string name="help_title">Gweres</string>
     <string name="help_topics">Oll an destennow</string>
     <string name="help_work_apps_title">Klona appys</string>
-    <string name="help_work_apps_text">War an dab <b>Chif</b>, tapi appen ha dewis <b>Klona dhe brofil ober</b>. Ygor an gopi ober dhyworth an dab <b>Profil ober</b> po hwil rag y arwodh sagh-skrifow y\'th lanchyer.\n\nAn gopi ober a\'n jeves hy data appen ha\'y omgelmi hy honan. Set hi gans an akont a vynnydh usya y\'n profil na.</string>
+    <string name="help_work_apps_text">War an dab <b>Personel</b>, tapi appen ha dewis <b>Klona dhe brofil ober</b>. Ygor an gopi ober dhyworth an dab <b>Ober</b> po hwil rag y arwodh sagh-skrifow y\'th lanchyer.\n\nAn gopi ober a\'n jeves hy data appen ha\'y omgelmi hy honan. Set hi gans an akont a vynnydh usya y\'n profil na.</string>
     <string name="help_freezing_title">Rewi hag astel appys</string>
     <string name="help_freezing_text"><b>Rewi</b> a gudh appen ober hag a let hy gwrians war-dhelergh yn tien, ow kwitha hy data. Dewis <b>Disrewi</b> po <b>Disrewi ha dalleth</b> rag hy usya arta.\n\n<b>Astel</b> a bowes appen ober hag a gosk nothow tra ma whra gwitha hy arwodh hewel (loosys).\n\n<b>Rewi awtomatik</b> a rew appys merkys wosa an skrin dhe alhwedha pan vons ygerys dhyworth Work Alcove po keslamm <b>Disrewi ha dalleth</b>. Enabi <b>Golyer Appys</b> yn Settyansow rag noth skav dhe rewi appen vyw po dhe hedhya hy chummyasyow gorwolys.</string>
     <string name="help_files_title">Restrennow ynter profilyow</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Privetter ha sekerder</string>
     <string name="help_privacy_text"><b>Gorwolyans kummyasyow</b> a as dhis nertha nagha kummyasyow ollvysel (Pellgowsell, SMS, Tyller, Gwithva) rag appys ober po aga hedhya yn bagas rag oll appys usyer.\n\n<b>ADB Seker</b> ha <b>Lettya treusperthi restrennow USB</b> a let difres ha hedhas USB le mayth yw skoodhys, hag <b>Afydhyans sekerder</b> a wovyn PIN po biometrek dha dhevis kyns disawtya difresyansow.\n\nUsya <b>Sidhla appys</b> y\'n rol rag gweles py appys a wovyn <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, po a wra devnydh a Gwithva Skopyes.</string>
     <string name="help_calendar_title">Kalenderyow personel</string>
-    <string name="help_calendar_text">Rag gweles kalenderyow personel y\'n gopi ober a Google Kalender, instalea Kalender y\'n dhew brofil. Yn tab <b>Profil ober</b> a Work Alcove, tapi Kalender hag enabi <b>Alouwa Govynnow Appys Junyes</b>.\n\nYgor an Kalender gans arwodh sagh-skrifow ha ke dhe <b>Settyansow → Kalenderyow personel</b>. Dewis <b>Junnya an appys ma</b> ha sewya kedhlow Android. An dewis a gresyn war dha appen Kalender ha\'th akont.</string>
+    <string name="help_calendar_text">Rag gweles kalenderyow personel y\'n gopi ober a Google Kalender, instalea Kalender y\'n dhew brofil. Ygor Work Alcove → <b>Settyansow → Appow ober &amp; personel junys</b> (po tapi Kalender yn tab <b>Ober</b> hag enabi <b>Alouwa govynnow appys junyes</b>) ha merkya Kalender.\n\nEna ygor an Kalender gans arwodh sagh-skrifow ha ke dhe <b>Settyansow → Kalenderyow personel</b>. Dewis <b>Junnya an appys ma</b> ha sewya kedhlow Android. An dewis a gresyn war dha appen Kalender ha\'th akont.</string>
     <string name="setup_wizard_ready_text">Pan dapi \"Nessa\", Android a wovyn dhis settya profil ober.\n\nMar kampoll Android <b>menystrer IT</b> dres an settya, y styrya Work Alcove. Ty a dhewis fatel usya an profil, ha Work Alcove a\'y venyster yn dha hanow.</string>
     <string name="setup_wizard_please_wait">Gortowgh mar pleg…</string>
     <string name="setup_wizard_please_wait_text">Ni a assay dalleth Profil Ober ha settya Work Alcove war dha dhevis.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Owth instalea…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Chif</string>
-    <string name="fragment_profile_work">Profil ober</string>
+    <string name="fragment_profile_main">Personel</string>
+    <string name="fragment_profile_work">Ober</string>
     <string name="list_item_disabled">[Rewys] %s</string>
     <string name="batch_operation">Gwrians bagas</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Klona dhe brofil ober</string>
-    <string name="clone_to_main_profile">Klona dhe chif-profil</string>
+    <string name="clone_to_main_profile">Klona dhe brofil personel</string>
     <string name="uninstall_app">Distalea</string>
     <string name="freeze_app">Rewi</string>
     <string name="freeze_app_action">Rewi (kudha ha hedhi)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Gul keslamm disrewi ha/po dalleth</string>
     <string name="unfreeze_and_launch">Disrewi ha dalleth</string>
     <string name="auto_freeze">Rewi awtomatik</string>
-    <string name="allow_cross_profile_widgets">Alouwa wigettys yn chif-profil</string>
+    <string name="allow_cross_profile_widgets">Alouwa wigettys yn profil personel</string>
     <string name="allow_cross_profile_interaction">Alouwa govynnow appys junyes</string>
     <string name="manage_app_restrictions">Menystra lettow appen</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Enabys</string>
     <string name="managed_restrictions_disabled">Disabys</string>
     <string name="settings_block_contacts_searching">Lettya hwilas kestavow</string>
-    <string name="settings_block_contacts_searching_desc">Nagha hedhas dhyworth an chif-profil dhe gestavow a-ji dhe\'n profil ober.</string>
+    <string name="settings_block_contacts_searching_desc">Nagha hedhas dhyworth an profil personel dhe gestavow a-ji dhe\'n profil ober.</string>
     <string name="settings_payment_stub">Styb Gonys Pe</string>
-    <string name="settings_payment_stub_desc">Enabi gonys pe NFC fals y\'n chif-profil, may fo an dewis \"pe heb kestav\" yn-dann Settyansow - NFC enabys rag alouwa dhis dewis appen pe a-ji dhe\'n profil ober. Hemma a wra dro dhe wall Android a wra anposybyl dewis appen pe y\'n profil ober mar nyns eus onan kavadow y\'n chif-profil.</string>
+    <string name="settings_payment_stub_desc">A rekord \"Styb Gonys Pe (NA WREWGH USYA)\" y\'n profil personel may hyllydh dewis appen pe heb kestav dhyworth an profil ober pan nag eus onan settyes y\'n profil personel.</string>
     <string name="settings_services">Gonyow</string>
     <string name="settings_auto_freeze_service">Gonys Rewi Awtomatik</string>
     <string name="settings_auto_freeze_service_desc">Wosa an skrin dhe duedha, rewi appys merkys Rewi Awtomatik a ygerys dhyworth Work Alcove po keslamm Disrewi ha dalleth.</string>
@@ -296,11 +296,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Rewi ha disrewi appys ober</string>
-    <string name="perm_api_freeze_desc">A as dhe\'n appen ma rewi ha disrewi appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="perm_api_freeze_desc">A as dhe\'n appen ma rewi ha disrewi appys a-ji dhe\'th profil ober.</string>
     <string name="perm_api_launch_label">Dalleth appys ober</string>
-    <string name="perm_api_launch_desc">A as dhe\'n appen ma disrewi ha dalleth appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="perm_api_launch_desc">A as dhe\'n appen ma disrewi ha dalleth appys a-ji dhe\'th profil ober.</string>
     <string name="perm_api_suspend_label">Astel ha disastel appys ober</string>
-    <string name="perm_api_suspend_desc">A as dhe\'n appen ma powes po dalleth arta appys a-ji dhe\'th profil Work Alcove.</string>
+    <string name="perm_api_suspend_desc">A as dhe\'n appen ma powes po dalleth arta appys a-ji dhe\'th profil ober.</string>
     <string name="setup_wizard_existing_profile">Profil ober yw kavys seulabrys</string>
     <string name="setup_wizard_existing_profile_text">An devis ma a’n jeves seulabrys profil ober menystrys gans app aral. Android a alow saw unn profil ober yn unn prys.\n\nDevnydhya an gwereser tremena kyns rag skannya dha appow ober ha gwitha restrennow, ena ygeri Settyansow Android rag remuvya an profil ober yw kavys. Devedh omma arta pan vo remuvys rag pesya an settyans.</string>
     <string name="setup_wizard_open_settings">Ygeri Settyansow</string>

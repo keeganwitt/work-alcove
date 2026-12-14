@@ -19,7 +19,7 @@
     <string name="help_title">도움말</string>
     <string name="help_topics">모든 주제</string>
     <string name="help_work_apps_title">앱 복제하기</string>
-    <string name="help_work_apps_text"><b>개인</b> 탭에서 앱을 탭하고 <b>직장 프로필로 복제</b>를 선택하세요. 복제된 직장용 앱은 <b>직장 프로필</b> 탭에서 열거나 런처에서 서류 가방 배지가 표시된 아이콘을 찾아 실행할 수 있습니다.\n\n직장용 앱은 별도의 앱 데이터와 로그인 상태를 가집니다. 해당 프로필에서 사용할 계정으로 설정하세요.</string>
+    <string name="help_work_apps_text"><b>개인</b> 탭에서 앱을 탭하고 <b>직장 프로필로 복제</b>를 선택하세요. 복제된 직장용 앱은 <b>직장</b> 탭에서 열거나 런처에서 서류 가방 배지가 표시된 아이콘을 찾아 실행할 수 있습니다.\n\n직장용 앱은 별도의 앱 데이터와 로그인 상태를 가집니다. 해당 프로필에서 사용할 계정으로 설정하세요.</string>
     <string name="help_freezing_title">앱 동결 및 일시 중지</string>
     <string name="help_freezing_text"><b>동결</b>은 앱 데이터를 유지한 채 직장 앱을 숨기고 백그라운드 활동을 완전히 차단합니다. 다시 사용하려면 <b>동결 해제</b> 또는 <b>동결 해제 후 실행</b>을 선택하세요.\n\n<b>일시 중지</b>는 아이콘을 회색으로 표시한 상태로 유지하면서 직장 앱을 멈추고 알림을 끕니다.\n\n<b>자동 동결</b>은 Work Alcove 또는 <b>동결 해제 후 실행</b> 바로 가기로 연 표시된 앱을 화면이 잠긴 후 자동으로 동결합니다. 설정에서 <b>앱 워처</b>를 켜면 실행 중인 앱을 동결하거나 감독 대상 권한을 회수할 수 있는 빠른 알림을 받을 수 있습니다.</string>
     <string name="help_files_title">프로필 간 파일 전송</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">개인정보 보호 및 보안</string>
     <string name="help_privacy_text"><b>권한 감독</b>을 사용하면 직장 앱의 전역 권한(전화, SMS, 위치, 저장소)을 강제 거부하거나 모든 사용자 앱에서 일괄 회수할 수 있습니다.\n\n<b>ADB 보안</b>과 <b>USB 파일 전송 차단</b>은 지원되는 기기에서 디버깅과 USB 접근을 제한하며, <b>보안 확인</b>은 보호 기능을 끄기 전에 기기 PIN 또는 생체 인식을 요구합니다.\n\n메뉴의 <b>앱 필터링</b>을 사용하면 <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>를 요청하거나 범위 지정 저장소(Scoped Storage)를 사용하는 앱을 확인할 수 있습니다.</string>
     <string name="help_calendar_title">개인 캘린더</string>
-    <string name="help_calendar_text">직장용 Google 캘린더에서 개인 캘린더를 보려면 두 프로필 모두에 캘린더를 설치하세요. Work Alcove의 <b>직장 프로필</b> 탭에서 캘린더를 탭하고 <b>연결된 앱 요청 허용</b>을 켭니다.\n\n서류 가방 배지가 붙은 캘린더를 열고 <b>설정 → 개인 캘린더</b>로 이동한 뒤 <b>이 앱 연결</b>을 선택하고 Android 안내를 따르세요. 이 옵션은 캘린더 앱과 계정에 따라 다릅니다.</string>
+    <string name="help_calendar_text">직장용 Google 캘린더에서 개인 캘린더를 보려면 두 프로필 모두에 캘린더를 설치하세요. Work Alcove → <b>설정 → 연결된 직장 및 개인 앱</b>을 열고(또는 <b>직장</b> 탭에서 캘린더를 탭하고 <b>연결된 앱 요청 허용</b>을 켜고) 캘린더를 선택합니다.\n\n그런 다음 서류 가방 배지가 붙은 캘린더를 열고 <b>설정 → 개인 캘린더</b>로 이동한 뒤 <b>이 앱 연결</b>을 선택하고 Android 안내를 따르세요. 이 옵션은 캘린더 앱과 계정에 따라 다릅니다.</string>
     <string name="setup_wizard_ready_text">\"다음\"을 누르면 Android가 직장 프로필 설정을 안내합니다.\n\n설정 중 Android가 <b>IT 관리자</b>를 언급하면 이는 Work Alcove를 의미합니다. 프로필 사용 방식은 사용자가 결정하며, Work Alcove는 사용자를 대신해 프로필을 관리합니다.</string>
     <string name="setup_wizard_please_wait">잠시만 기다려 주세요…</string>
     <string name="setup_wizard_please_wait_text">직장 프로필을 초기화하고 기기에 Work Alcove를 설정하고 있습니다.</string>
@@ -49,7 +49,7 @@
 
     <!-- Main UI -->
     <string name="fragment_profile_main">개인</string>
-    <string name="fragment_profile_work">직장 프로필</string>
+    <string name="fragment_profile_work">직장</string>
     <string name="list_item_disabled">[동결됨] %s</string>
     <string name="batch_operation">일괄 작업</string>
 
@@ -108,7 +108,7 @@
     <string name="settings_block_contacts_searching">연락처 검색 차단</string>
     <string name="settings_block_contacts_searching_desc">개인 프로필에서 직장 프로필 내 연락처에 접근하지 못하도록 차단합니다.</string>
     <string name="settings_payment_stub">모의 결제 서비스</string>
-    <string name="settings_payment_stub_desc">개인 프로필에 가짜 NFC 결제 서비스를 활성화하여, 설정 - NFC의 \"비접촉 결제\" 옵션을 켜고 직장 프로필 내 결제 앱을 선택할 수 있게 합니다. 개인 프로필에 결제 앱이 없을 때 직장 프로필의 결제 앱을 선택할 수 없는 Android 버그를 우회합니다.</string>
+    <string name="settings_payment_stub_desc">개인 프로필에 비접촉 결제 앱이 설정되어 있지 않을 때 직장 프로필의 비접촉 결제 앱을 선택할 수 있도록 개인 프로필에 \"모의 결제 서비스 (사용하지 마세요)\"를 등록합니다.</string>
     <string name="settings_services">서비스</string>
     <string name="settings_auto_freeze_service">자동 동결 서비스</string>
     <string name="settings_auto_freeze_service_desc">화면이 꺼진 후 Work Alcove 또는 동결 해제 후 실행 바로 가기로 연 자동 동결 표시 앱을 동결합니다.</string>
@@ -291,11 +291,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">직장 앱 동결 및 동결 해제</string>
-    <string name="perm_api_freeze_desc">이 앱이 Work Alcove 프로필 내의 앱을 동결하고 동결 해제하도록 허용합니다.</string>
+    <string name="perm_api_freeze_desc">이 앱이 직장 프로필 내의 앱을 동결하고 동결 해제하도록 허용합니다.</string>
     <string name="perm_api_launch_label">직장 앱 실행</string>
-    <string name="perm_api_launch_desc">이 앱이 Work Alcove 프로필 내의 앱을 동결 해제하고 실행하도록 허용합니다.</string>
+    <string name="perm_api_launch_desc">이 앱이 직장 프로필 내의 앱을 동결 해제하고 실행하도록 허용합니다.</string>
     <string name="perm_api_suspend_label">직장 앱 일시 중지 및 해제</string>
-    <string name="perm_api_suspend_desc">이 앱이 Work Alcove 프로필 내의 앱을 일시 중지하거나 다시 시작하도록 허용합니다.</string>
+    <string name="perm_api_suspend_desc">이 앱이 직장 프로필 내의 앱을 일시 중지하거나 다시 시작하도록 허용합니다.</string>
     <string name="setup_wizard_existing_profile">기존 직장 프로필 발견</string>
     <string name="setup_wizard_existing_profile_text">이 기기에는 이미 다른 앱에서 관리하는 직장 프로필이 있습니다. Android에서는 한 번에 하나의 직장 프로필만 허용됩니다.\n\n먼저 마이그레이션 도우미를 사용하여 직장 앱을 스캔하고 파일을 백업한 다음 Android 설정을 열어 기존 직장 프로필을 제거하세요. 제거한 후 여기로 돌아와 설정을 계속하세요.</string>
     <string name="setup_wizard_open_settings">설정 열기</string>

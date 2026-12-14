@@ -19,7 +19,7 @@
     <string name="help_title">ヘルプ</string>
     <string name="help_topics">すべてのトピック</string>
     <string name="help_work_apps_title">アプリの複製</string>
-    <string name="help_work_apps_text"><b>メイン</b>タブでアプリをタップし、<b>仕事用プロファイルに複製</b>を選択します。仕事用コピーは<b>仕事用プロファイル</b>タブから開くか、ランチャー上のブリーフケースバッジ付きアイコンから起動してください。\n\n仕事用コピーは独自のアプリデータとログイン状態を持ちます。そのプロファイルで使いたいアカウントで設定してください。</string>
+    <string name="help_work_apps_text"><b>個人用</b>タブでアプリをタップし、<b>仕事用プロファイルに複製</b>を選択します。仕事用コピーは<b>仕事用</b>タブから開くか、ランチャー上のブリーフケースバッジ付きアイコンから起動してください。\n\n仕事用コピーは独自のアプリデータとログイン状態を持ちます。そのプロファイルで使いたいアカウントで設定してください。</string>
     <string name="help_freezing_title">アプリの凍結と一時停止</string>
     <string name="help_freezing_text"><b>凍結</b>は、アプリデータを保持したまま仕事用アプリを非表示にし、バックグラウンド動作を完全に停止します。再び使うときは<b>凍結解除</b>または<b>凍結解除して起動</b>を選択してください。\n\n<b>一時停止</b>は、アイコンをグレー表示のまま残して仕事用アプリを一時停止し、通知をミュートします。\n\n<b>自動凍結</b>は、Work Alcove または<b>凍結解除して起動</b>ショートカットから開いたマーク済みアプリを、画面ロック後に自動で凍結します。「設定」で<b>アプリウォッチャー</b>を有効にすると、実行中のアプリを凍結したり監視対象の権限を取り消したりできるクイック通知が表示されます。</string>
     <string name="help_files_title">プロファイル間のファイル操作</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">プライバシーとセキュリティ</string>
     <string name="help_privacy_text"><b>権限の監視</b>を使うと、仕事用アプリのグローバル権限（電話、SMS、位置情報、ストレージ）を強制拒否したり、すべてのユーザーアプリから一括で取り消したりできます。\n\n<b>ADB セキュア</b>と<b>USB ファイル転送をブロック</b>は対応端末でデバッグと USB アクセスを制限し、<b>セキュリティ確認</b>は保護機能をオフにする前に端末の PIN や生体認証を要求します。\n\nメニューの<b>アプリを絞り込み</b>を使うと、<b>QUERY_ALL_PACKAGES</b> や <b>MANAGE_EXTERNAL_STORAGE</b> を要求するアプリ、または Scoped Storage を使用しているアプリを確認できます。</string>
     <string name="help_calendar_title">個人用カレンダー</string>
-    <string name="help_calendar_text">仕事用コピーの Google カレンダーで個人用カレンダーを表示するには、両方のプロファイルにカレンダーをインストールしてください。Work Alcove の<b>仕事用プロファイル</b>タブでカレンダーをタップし、<b>連携アプリのリクエストを許可</b>を有効にします。\n\nブリーフケースバッジ付きのカレンダーを開き、<b>設定 → 個人用カレンダー</b>へ進み、<b>これらのアプリを接続</b>を選んで Android の指示に従ってください。この項目が表示されるかどうかは、カレンダーアプリとアカウントによって異なります。</string>
+    <string name="help_calendar_text">仕事用コピーの Google カレンダーで個人用カレンダーを表示するには、両方のプロファイルにカレンダーをインストールしてください。Work Alcove → <b>設定 → 連携された仕事用アプリと個人用アプリ</b> を開き（または<b>仕事用</b>タブでカレンダーをタップして<b>連携アプリのリクエストを許可</b>を有効にし）、カレンダーにチェックを入れます。\n\nその後、ブリーフケースバッジ付きのカレンダーを開き、<b>設定 → 個人用カレンダー</b>へ進み、<b>これらのアプリを接続</b>を選んで Android の指示に従ってください。この項目が表示されるかどうかは、カレンダーアプリとアカウントによって異なります。</string>
     <string name="setup_wizard_ready_text">「次へ」をタップすると、Android が仕事用プロファイルのセットアップ画面を表示します。\n\nセットアップ中に Android が <b>IT 管理者</b> に言及した場合、それは Work Alcove を指します。プロファイルの使い方はあなたが決め、Work Alcove があなたに代わって管理を行います。</string>
     <string name="setup_wizard_please_wait">お待ちください…</string>
     <string name="setup_wizard_please_wait_text">仕事用プロファイルを初期化し、端末に Work Alcove をセットアップしています。</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">インストール中…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">メイン</string>
-    <string name="fragment_profile_work">仕事用プロファイル</string>
+    <string name="fragment_profile_main">個人用</string>
+    <string name="fragment_profile_work">仕事用</string>
     <string name="list_item_disabled">[凍結中] %s</string>
     <string name="batch_operation">一括操作</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">仕事用プロファイルに複製</string>
-    <string name="clone_to_main_profile">メインプロファイルに複製</string>
+    <string name="clone_to_main_profile">個人用プロファイルに複製</string>
     <string name="uninstall_app">アンインストール</string>
     <string name="freeze_app">凍結</string>
     <string name="freeze_app_action">凍結（非表示にして停止）</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">凍結解除・起動ショートカットを作成</string>
     <string name="unfreeze_and_launch">凍結解除して起動</string>
     <string name="auto_freeze">自動凍結</string>
-    <string name="allow_cross_profile_widgets">メインプロファイルでのウィジェットを許可</string>
+    <string name="allow_cross_profile_widgets">個人用プロファイルでのウィジェットを許可</string>
     <string name="allow_cross_profile_interaction">連携アプリのリクエストを許可</string>
     <string name="manage_app_restrictions">アプリの制限を管理</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">オン</string>
     <string name="managed_restrictions_disabled">オフ</string>
     <string name="settings_block_contacts_searching">連絡先の検索をブロック</string>
-    <string name="settings_block_contacts_searching_desc">メインプロファイルから仕事用プロファイル内の連絡先へのアクセスを拒否します。</string>
+    <string name="settings_block_contacts_searching_desc">個人用プロファイルから仕事用プロファイル内の連絡先へのアクセスを拒否します。</string>
     <string name="settings_payment_stub">決済サービススタブ</string>
-    <string name="settings_payment_stub_desc">メインプロファイルにダミーの NFC 決済サービスを有効化し、「設定 - NFC」の「非接触型決済」オプションを有効にして仕事用プロファイル内の決済アプリを選択できるようにします。これは、メインプロファイルに決済アプリがない場合に仕事用プロファイルの決済アプリを選択できない Android のバグを回避します。</string>
+    <string name="settings_payment_stub_desc">個人用プロファイルに「決済サービススタブ（使用しないでください）」を登録し、個人用プロファイルに非接触型決済アプリが設定されていない場合でも仕事用プロファイルの決済アプリを選択できるようにします。</string>
     <string name="settings_services">サービス</string>
     <string name="settings_auto_freeze_service">自動凍結サービス</string>
     <string name="settings_auto_freeze_service_desc">画面消灯後、Work Alcove または「凍結解除して起動」ショートカットから開いた自動凍結マーク付きアプリを凍結します。</string>
@@ -291,11 +291,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">仕事用アプリの凍結と凍結解除</string>
-    <string name="perm_api_freeze_desc">このアプリが Work Alcove プロファイル内のアプリを凍結および凍結解除することを許可します。</string>
+    <string name="perm_api_freeze_desc">このアプリが仕事用プロファイル内のアプリを凍結および凍結解除することを許可します。</string>
     <string name="perm_api_launch_label">仕事用アプリの起動</string>
-    <string name="perm_api_launch_desc">このアプリが Work Alcove プロファイル内のアプリを凍結解除して起動することを許可します。</string>
+    <string name="perm_api_launch_desc">このアプリが仕事用プロファイル内のアプリを凍結解除して起動することを許可します。</string>
     <string name="perm_api_suspend_label">仕事用アプリの一時停止と解除</string>
-    <string name="perm_api_suspend_desc">このアプリが Work Alcove プロファイル内のアプリを一時停止または再開することを許可します。</string>
+    <string name="perm_api_suspend_desc">このアプリが仕事用プロファイル内のアプリを一時停止または再開することを許可します。</string>
     <string name="setup_wizard_existing_profile">既存の仕事用プロファイルが見つかりました</string>
     <string name="setup_wizard_existing_profile_text">このデバイスには、すでに別のアプリで管理されている仕事用プロファイルがあります。Android では一度に 1 つの仕事用プロファイルしか利用できません。\n\nまず移行アシスタントを使って仕事用アプリのスキャンとファイルのバックアップを行い、その後 Android の設定を開いて既存の仕事用プロファイルを削除してください。削除後にここへ戻ってセットアップを続行してください。</string>
     <string name="setup_wizard_open_settings">設定を開く</string>

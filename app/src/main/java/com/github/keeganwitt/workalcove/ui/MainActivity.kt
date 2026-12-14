@@ -216,6 +216,7 @@ class MainActivity : AppCompatActivity() {
         // Find all the views
         mPager = findViewById(R.id.main_pager)
         val nav = findViewById<BottomNavigationView>(R.id.main_bottom_navigation)
+        updateWorkTabTitle()
 
         // Initialize the ViewPager and the tab
         // All the remaining work will be done in the fragments
@@ -311,8 +312,16 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun updateWorkTabTitle() {
+        val nav = findViewById<BottomNavigationView>(R.id.main_bottom_navigation) ?: return
+        val customName = SettingsManager.instance.workProfileName?.trim().orEmpty()
+        nav.menu.findItem(R.id.bottom_navigation_work)?.title =
+            customName.ifEmpty { getString(R.string.fragment_profile_work) }
+    }
+
     override fun onResume() {
         super.onResume()
+        updateWorkTabTitle()
         if (mServiceMain != null && mServiceWork != null && !servicesAlive()) {
             // First, ensure that the services are killed before we restart
             // Otherwise, the system will reuse the services and the new activity

@@ -19,7 +19,7 @@
     <string name="help_title">Hilfe</string>
     <string name="help_topics">Alle Themen</string>
     <string name="help_work_apps_title">Apps klonen</string>
-    <string name="help_work_apps_text">Tippen Sie auf dem Tab <b>Haupt</b> auf eine App und wählen Sie <b>In Arbeitsprofil klonen</b>. Öffnen Sie die Arbeitskopie über den Tab <b>Arbeitsprofil</b> oder achten Sie in Ihrem Launcher auf das Aktentaschen-Symbol.\n\nDie Arbeitskopie hat eigene App-Daten und eine eigene Anmeldung. Richten Sie sie mit dem Konto ein, das Sie in diesem Profil verwenden möchten.</string>
+    <string name="help_work_apps_text">Tippen Sie auf dem Tab <b>Persönlich</b> auf eine App und wählen Sie <b>In Arbeitsprofil klonen</b>. Öffnen Sie die Arbeitskopie über den Tab <b>Arbeit</b> oder achten Sie in Ihrem Launcher auf das Aktentaschen-Symbol.\n\nDie Arbeitskopie hat eigene App-Daten und eine eigene Anmeldung. Richten Sie sie mit dem Konto ein, das Sie in diesem Profil verwenden möchten.</string>
     <string name="help_freezing_title">Apps einfrieren &amp; aussetzen</string>
     <string name="help_freezing_text"><b>Einfrieren</b> blendet eine Arbeits-App aus und blockiert deren Hintergrundaktivität vollständig, während ihre Daten erhalten bleiben. Wählen Sie <b>Auftauen</b> oder <b>Auftauen und starten</b>, um sie wieder zu verwenden.\n\n<b>Aussetzen</b> pausiert eine Arbeits-App und schaltet Benachrichtigungen stumm, während ihr Symbol (ausgegraut) sichtbar bleibt.\n\n<b>Auto-Einfrieren</b> friert markierte Apps nach dem Sperren des Bildschirms ein, wenn sie über Work Alcove oder eine Verknüpfung für <b>Auftauen und starten</b> geöffnet wurden. Aktivieren Sie <b>App-Wächter</b> in den Einstellungen für eine schnelle Benachrichtigung zum Einfrieren einer aktiven App oder zum Entziehen überwachter Berechtigungen.</string>
     <string name="help_files_title">Dateien zwischen Profilen</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Datenschutz &amp; Sicherheit</string>
     <string name="help_privacy_text"><b>Berechtigungsüberwachung</b> ermöglicht es Ihnen, globale Berechtigungen (Telefon, SMS, Standort, Speicher) für Arbeits-Apps zwangsweise zu verweigern oder sie für alle Benutzer-Apps per Stapelverarbeitung zu entziehen.\n\n<b>ADB Secure</b> und <b>USB-Dateiübertragung blockieren</b> schränken Debugging und USB-Zugriff ein, sofern unterstützt, und <b>Sicherheitsbestätigung</b> erfordert Ihre Geräte-PIN oder Biometrie, bevor Schutzmaßnahmen deaktiviert werden.\n\nVerwenden Sie <b>Apps filtern</b> im Menü, um zu sehen, welche Apps <b>QUERY_ALL_PACKAGES</b> oder <b>MANAGE_EXTERNAL_STORAGE</b> anfordern oder Scoped Storage verwenden.</string>
     <string name="help_calendar_title">Persönliche Kalender</string>
-    <string name="help_calendar_text">Um persönliche Kalender in der Arbeitskopie von Google Kalender zu sehen, installieren Sie Kalender in beiden Profilen. Tippen Sie in Work Alcove auf dem Tab <b>Arbeitsprofil</b> auf Kalender und aktivieren Sie <b>Anfragen verbundener Apps zulassen</b>.\n\nÖffnen Sie den Kalender mit dem Aktentaschen-Symbol und gehen Sie zu <b>Einstellungen → Persönliche Kalender</b>. Wählen Sie <b>Diese Apps verbinden</b> und folgen Sie den Android-Anweisungen. Die Option hängt von Ihrer Kalender-App und Ihrem Konto ab.</string>
+    <string name="help_calendar_text">Um persönliche Kalender in der Arbeitskopie von Google Kalender zu sehen, installieren Sie Kalender in beiden Profilen. Öffnen Sie Work Alcove → <b>Einstellungen → Verbundene Arbeits- &amp; persönliche Apps</b> (oder tippen Sie auf dem Tab <b>Arbeit</b> auf Kalender und aktivieren Sie <b>Anfragen verbundener Apps zulassen</b>) und markieren Sie Kalender.\n\nÖffnen Sie dann den Kalender mit dem Aktentaschen-Symbol und gehen Sie zu <b>Einstellungen → Persönliche Kalender</b>. Wählen Sie <b>Diese Apps verbinden</b> und folgen Sie den Android-Anweisungen. Die Option hängt von Ihrer Kalender-App und Ihrem Konto ab.</string>
     <string name="setup_wizard_ready_text">Wenn Sie auf „Weiter“ tippen, fordert Android Sie auf, ein Arbeitsprofil einzurichten.\n\nWenn Android während der Einrichtung einen <b>IT-Administrator</b> erwähnt, ist damit Work Alcove gemeint. Sie entscheiden, wie das Profil genutzt wird, und Work Alcove verwaltet es in Ihrem Auftrag.</string>
     <string name="setup_wizard_please_wait">Bitte warten…</string>
     <string name="setup_wizard_please_wait_text">Wir versuchen, das Arbeitsprofil zu initialisieren und Work Alcove auf Ihrem Gerät einzurichten.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Wird installiert…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Haupt</string>
-    <string name="fragment_profile_work">Arbeitsprofil</string>
+    <string name="fragment_profile_main">Persönlich</string>
+    <string name="fragment_profile_work">Arbeit</string>
     <string name="list_item_disabled">[Eingefroren] %s</string>
     <string name="batch_operation">Stapelverarbeitung</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">In Arbeitsprofil klonen</string>
-    <string name="clone_to_main_profile">In Hauptprofil klonen</string>
+    <string name="clone_to_main_profile">In persönliches Profil klonen</string>
     <string name="uninstall_app">Deinstallieren</string>
     <string name="freeze_app">Einfrieren</string>
     <string name="freeze_app_action">Einfrieren (ausblenden und stoppen)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Verknüpfung für Auftauen und/oder Starten erstellen</string>
     <string name="unfreeze_and_launch">Auftauen und starten</string>
     <string name="auto_freeze">Auto-Einfrieren</string>
-    <string name="allow_cross_profile_widgets">Widgets im Hauptprofil zulassen</string>
+    <string name="allow_cross_profile_widgets">Widgets im persönlichen Profil zulassen</string>
     <string name="allow_cross_profile_interaction">Anfragen verbundener Apps zulassen</string>
     <string name="manage_app_restrictions">App-Einschränkungen verwalten</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Ein</string>
     <string name="managed_restrictions_disabled">Aus</string>
     <string name="settings_block_contacts_searching">Kontaktsuche blockieren</string>
-    <string name="settings_block_contacts_searching_desc">Zugriff vom Hauptprofil auf Kontakte im Arbeitsprofil verweigern.</string>
+    <string name="settings_block_contacts_searching_desc">Zugriff vom persönlichen Profil auf Kontakte im Arbeitsprofil verweigern.</string>
     <string name="settings_payment_stub">Zahlungsdienst-Platzhalter</string>
-    <string name="settings_payment_stub_desc">Aktiviert einen Dummy-NFC-Zahlungsdienst im Hauptprofil, sodass die Option \"Kontaktloses Bezahlen\" unter Einstellungen – NFC verfügbar wird und Sie eine Zahlungs-App im Arbeitsprofil auswählen können. Dies umgeht einen Android-Fehler, der die Auswahl einer Zahlungs-App im Arbeitsprofil verhindert, wenn im Hauptprofil keine verfügbar ist.</string>
+    <string name="settings_payment_stub_desc">Registriert \"Zahlungsdienst-Platzhalter (NICHT VERWENDEN)\" im persönlichen Profil, damit Sie eine App für kontaktloses Bezahlen aus dem Arbeitsprofil auswählen können, wenn im persönlichen Profil keine eingerichtet ist.</string>
     <string name="settings_services">Dienste</string>
     <string name="settings_auto_freeze_service">Auto-Einfrieren-Dienst</string>
     <string name="settings_auto_freeze_service_desc">Friert nach dem Ausschalten des Bildschirms als Auto-Einfrieren markierte Apps ein, die über Work Alcove oder eine Verknüpfung für Auftauen und starten geöffnet wurden.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Arbeits-Apps einfrieren und auftauen</string>
-    <string name="perm_api_freeze_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil einzufrieren und aufzutauen.</string>
+    <string name="perm_api_freeze_desc">Ermöglicht dieser App, Apps in Ihrem Arbeitsprofil einzufrieren und aufzutauen.</string>
     <string name="perm_api_launch_label">Arbeits-Apps starten</string>
-    <string name="perm_api_launch_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil aufzutauen und zu starten.</string>
+    <string name="perm_api_launch_desc">Ermöglicht dieser App, Apps in Ihrem Arbeitsprofil aufzutauen und zu starten.</string>
     <string name="perm_api_suspend_label">Arbeits-Apps aussetzen und wieder aktivieren</string>
-    <string name="perm_api_suspend_desc">Ermöglicht dieser App, Apps in Ihrem Work Alcove-Profil zu pausieren oder fortzusetzen.</string>
+    <string name="perm_api_suspend_desc">Ermöglicht dieser App, Apps in Ihrem Arbeitsprofil zu pausieren oder fortzusetzen.</string>
     <string name="setup_wizard_existing_profile">Vorhandenes Arbeitsprofil gefunden</string>
     <string name="setup_wizard_existing_profile_text">Auf diesem Gerät gibt es bereits ein Arbeitsprofil, das von einer anderen App verwaltet wird. Android erlaubt immer nur ein Arbeitsprofil gleichzeitig.\n\nVerwenden Sie zuerst den Migrationsassistenten, um Ihre Arbeits-Apps zu scannen und Dateien zu sichern, und öffnen Sie dann die Android-Einstellungen, um das vorhandene Arbeitsprofil zu entfernen. Kehren Sie danach hierher zurück, um die Einrichtung fortzusetzen.</string>
     <string name="setup_wizard_open_settings">Einstellungen öffnen</string>

@@ -19,7 +19,7 @@
     <string name="help_title">Bantuan</string>
     <string name="help_topics">Semua topik</string>
     <string name="help_work_apps_title">Menggandakan aplikasi</string>
-    <string name="help_work_apps_text">Di tab <b>Utama</b>, ketuk aplikasi lalu pilih <b>Gandakan ke profil kerja</b>. Buka salinan kerja dari tab <b>Profil kerja</b> atau cari lencana tas kerjanya di peluncur Anda.\n\nSalinan kerja memiliki data aplikasi dan akun masuknya sendiri. Siapkan dengan akun yang ingin Anda gunakan di profil tersebut.</string>
+    <string name="help_work_apps_text">Di tab <b>Pribadi</b>, ketuk aplikasi lalu pilih <b>Gandakan ke profil kerja</b>. Buka salinan kerja dari tab <b>Kerja</b> atau cari lencana tas kerjanya di peluncur Anda.\n\nSalinan kerja memiliki data aplikasi dan akun masuknya sendiri. Siapkan dengan akun yang ingin Anda gunakan di profil tersebut.</string>
     <string name="help_freezing_title">Membekukan &amp; menangguhkan aplikasi</string>
     <string name="help_freezing_text"><b>Bekukan</b> menyembunyikan aplikasi kerja dan memblokir sepenuhnya aktivitas latar belakangnya sambil tetap menyimpan datanya. Pilih <b>Cairkan</b> atau <b>Cairkan dan Luncurkan</b> untuk menggunakannya lagi.\n\n<b>Tangguhkan</b> menjeda aplikasi kerja dan membisukan notifikasinya sambil membiarkan ikonnya tetap terlihat (berwarna abu-abu).\n\n<b>Bekukan Otomatis</b> membekukan aplikasi yang ditandai setelah layar terkunci saat dibuka dari Work Alcove atau pintasan <b>Cairkan dan Luncurkan</b>. Aktifkan <b>Pemantau Aplikasi</b> di Setelan untuk notifikasi cepat guna membekukan aplikasi aktif atau mencabut izin yang diawasinya.</string>
     <string name="help_files_title">File antar profil</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Privasi &amp; keamanan</string>
     <string name="help_privacy_text"><b>Pengawasan izin</b> memungkinkan Anda memaksa tolak izin global (Telepon, SMS, Lokasi, Penyimpanan) untuk aplikasi kerja atau mencabutnya secara massal untuk semua aplikasi pengguna.\n\n<b>ADB Secure</b> dan <b>Blokir transfer file USB</b> membatasi debugging dan akses USB jika didukung, dan <b>Konfirmasi keamanan</b> memerlukan PIN perangkat atau biometrik Anda sebelum menonaktifkan perlindungan.\n\nGunakan <b>Filter aplikasi</b> di menu untuk melihat aplikasi mana yang meminta <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, atau menggunakan Scoped Storage.</string>
     <string name="help_calendar_title">Kalender pribadi</string>
-    <string name="help_calendar_text">Untuk melihat kalender pribadi di salinan kerja Google Kalender, instal Kalender di kedua profil. Di tab <b>Profil kerja</b> Work Alcove, ketuk Kalender lalu aktifkan <b>Izinkan Permintaan Aplikasi Terhubung</b>.\n\nBuka Kalender berlencana tas kerja lalu buka <b>Setelan → Kalender pribadi</b>. Pilih <b>Hubungkan aplikasi ini</b> dan ikuti perintah Android. Opsi ini bergantung pada aplikasi Kalender dan akun Anda.</string>
+    <string name="help_calendar_text">Untuk melihat kalender pribadi di salinan kerja Google Kalender, instal Kalender di kedua profil. Buka Work Alcove → <b>Setelan → Aplikasi kerja &amp; pribadi yang terhubung</b> (atau ketuk Kalender di tab <b>Kerja</b> lalu aktifkan <b>Izinkan Permintaan Aplikasi Terhubung</b>) dan centang Kalender.\n\nLalu buka Kalender berlencana tas kerja dan buka <b>Setelan → Kalender pribadi</b>. Pilih <b>Hubungkan aplikasi ini</b> dan ikuti perintah Android. Opsi ini bergantung pada aplikasi Kalender dan akun Anda.</string>
     <string name="setup_wizard_ready_text">Saat Anda mengetuk \"Berikutnya,\" Android akan meminta Anda menyiapkan profil kerja.\n\nJika Android menyebutkan <b>administrator TI</b> selama penyiapan, yang dimaksud adalah Work Alcove. Anda memutuskan cara menggunakan profil, dan Work Alcove mengelolanya atas nama Anda.</string>
     <string name="setup_wizard_please_wait">Harap tunggu…</string>
     <string name="setup_wizard_please_wait_text">Kami sedang mencoba menginisialisasi Profil Kerja dan menyiapkan Work Alcove di perangkat Anda.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Memasang…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Utama</string>
-    <string name="fragment_profile_work">Profil kerja</string>
+    <string name="fragment_profile_main">Pribadi</string>
+    <string name="fragment_profile_work">Kerja</string>
     <string name="list_item_disabled">[Dibekukan] %s</string>
     <string name="batch_operation">Operasi massal</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Gandakan ke profil kerja</string>
-    <string name="clone_to_main_profile">Gandakan ke Profil Utama</string>
+    <string name="clone_to_main_profile">Gandakan ke profil pribadi</string>
     <string name="uninstall_app">Copot pemasangan</string>
     <string name="freeze_app">Bekukan</string>
     <string name="freeze_app_action">Bekukan (sembunyikan dan hentikan)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Buat Pintasan Cairkan dan/atau Luncurkan</string>
     <string name="unfreeze_and_launch">Cairkan dan Luncurkan</string>
     <string name="auto_freeze">Bekukan Otomatis</string>
-    <string name="allow_cross_profile_widgets">Izinkan Widget di Profil Utama</string>
+    <string name="allow_cross_profile_widgets">Izinkan Widget di Profil Pribadi</string>
     <string name="allow_cross_profile_interaction">Izinkan Permintaan Aplikasi Terhubung</string>
     <string name="manage_app_restrictions">Kelola batasan aplikasi</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Aktif</string>
     <string name="managed_restrictions_disabled">Nonaktif</string>
     <string name="settings_block_contacts_searching">Blokir Pencarian Kontak</string>
-    <string name="settings_block_contacts_searching_desc">Tolak akses dari profil utama ke kontak di dalam profil kerja.</string>
+    <string name="settings_block_contacts_searching_desc">Tolak akses dari profil pribadi ke kontak di dalam profil kerja.</string>
     <string name="settings_payment_stub">Stub Layanan Pembayaran</string>
-    <string name="settings_payment_stub_desc">Aktifkan layanan pembayaran NFC palsu di profil utama, sehingga opsi \"pembayaran nirsentuh\" di bawah Setelan - NFC aktif agar Anda dapat memilih aplikasi pembayaran di dalam profil kerja. Ini mengatasi bug Android yang membuat aplikasi pembayaran di dalam profil kerja tidak dapat dipilih jika tidak ada yang tersedia di profil utama.</string>
+    <string name="settings_payment_stub_desc">Mendaftarkan \"Stub Layanan Pembayaran (JANGAN DIGUNAKAN)\" di profil pribadi agar Anda dapat memilih aplikasi pembayaran nirsentuh dari profil kerja saat tidak ada yang disiapkan di profil pribadi.</string>
     <string name="settings_services">Layanan</string>
     <string name="settings_auto_freeze_service">Layanan Bekukan Otomatis</string>
     <string name="settings_auto_freeze_service_desc">Setelah layar mati, bekukan aplikasi bertanda Bekukan Otomatis yang Anda buka dari Work Alcove atau pintasan Cairkan dan Luncurkan.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Bekukan dan cairkan aplikasi kerja</string>
-    <string name="perm_api_freeze_desc">Mengizinkan aplikasi ini membekukan dan mencairkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="perm_api_freeze_desc">Mengizinkan aplikasi ini membekukan dan mencairkan aplikasi di dalam profil kerja Anda.</string>
     <string name="perm_api_launch_label">Luncurkan aplikasi kerja</string>
-    <string name="perm_api_launch_desc">Mengizinkan aplikasi ini mencairkan dan meluncurkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="perm_api_launch_desc">Mengizinkan aplikasi ini mencairkan dan meluncurkan aplikasi di dalam profil kerja Anda.</string>
     <string name="perm_api_suspend_label">Tangguhkan dan batalkan penangguhan aplikasi kerja</string>
-    <string name="perm_api_suspend_desc">Mengizinkan aplikasi ini menjeda atau melanjutkan aplikasi di dalam profil Work Alcove Anda.</string>
+    <string name="perm_api_suspend_desc">Mengizinkan aplikasi ini menjeda atau melanjutkan aplikasi di dalam profil kerja Anda.</string>
     <string name="setup_wizard_existing_profile">Profil kerja yang ada ditemukan</string>
     <string name="setup_wizard_existing_profile_text">Perangkat ini sudah memiliki profil kerja yang dikelola oleh aplikasi lain. Android hanya mengizinkan satu profil kerja dalam satu waktu.\n\nGunakan asisten Migrasi untuk memindai aplikasi kerja dan mencadangkan file terlebih dahulu, lalu buka Setelan Android untuk menghapus profil kerja yang ada. Kembali ke sini setelah dihapus untuk melanjutkan penyiapan.</string>
     <string name="setup_wizard_open_settings">Buka Setelan</string>

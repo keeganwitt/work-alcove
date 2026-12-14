@@ -19,7 +19,7 @@
     <string name="help_title">ความช่วยเหลือ</string>
     <string name="help_topics">หัวข้อทั้งหมด</string>
     <string name="help_work_apps_title">การโคลนแอป</string>
-    <string name="help_work_apps_text">ในแท็บ <b>หลัก</b> ให้แตะที่แอปแล้วเลือก <b>โคลนไปยังโปรไฟล์งาน</b> เปิดสำเนาสำหรับงานได้จากแท็บ <b>โปรไฟล์งาน</b> หรือมองหาไอคอนที่มีตรากระเป๋าเอกสารในตัวเปิดแอปของคุณ\n\nสำเนาสำหรับงานจะมีข้อมูลแอปและการลงชื่อเข้าใช้แยกต่างหาก โปรดตั้งค่าด้วยบัญชีที่คุณต้องการใช้ในโปรไฟล์นั้น</string>
+    <string name="help_work_apps_text">ในแท็บ <b>ส่วนตัว</b> ให้แตะที่แอปแล้วเลือก <b>โคลนไปยังโปรไฟล์งาน</b> เปิดสำเนาสำหรับงานได้จากแท็บ <b>งาน</b> หรือมองหาไอคอนที่มีตรากระเป๋าเอกสารในตัวเปิดแอปของคุณ\n\nสำเนาสำหรับงานจะมีข้อมูลแอปและการลงชื่อเข้าใช้แยกต่างหาก โปรดตั้งค่าด้วยบัญชีที่คุณต้องการใช้ในโปรไฟล์นั้น</string>
     <string name="help_freezing_title">การแช่แข็งและพักการทำงานของแอป</string>
     <string name="help_freezing_text"><b>แช่แข็ง</b> จะซ่อนแอปงานและบล็อกการทำงานเบื้องหลังทั้งหมดโดยยังคงเก็บข้อมูลไว้ เลือก <b>เลิกแช่แข็ง</b> หรือ <b>เลิกแช่แข็งและเปิด</b> เพื่อใช้งานอีกครั้ง\n\n<b>พักการทำงาน</b> จะหยุดแอปงานชั่วคราวและปิดเสียงการแจ้งเตือน โดยยังแสดงไอคอนไว้ (เป็นสีเทา)\n\n<b>แช่แข็งอัตโนมัติ</b> จะแช่แข็งแอปที่ทำเครื่องหมายไว้หลังจากหน้าจอล็อก เมื่อเปิดจาก Work Alcove หรือทางลัด <b>เลิกแช่แข็งและเปิด</b> เปิดใช้งาน <b>App Watcher</b> ในการตั้งค่าเพื่อรับการแจ้งเตือนด่วนสำหรับแช่แข็งแอปที่กำลังทำงานหรือเพิกถอนสิทธิ์ที่อยู่ภายใต้การกำกับดูแล</string>
     <string name="help_files_title">ไฟล์ระหว่างโปรไฟล์</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">ความเป็นส่วนตัวและความปลอดภัย</string>
     <string name="help_privacy_text"><b>การกำกับดูแลสิทธิ์</b> ช่วยให้คุณบังคับปฏิเสธสิทธิ์ส่วนกลาง (โทรศัพท์, SMS, ตำแหน่ง, พื้นที่จัดเก็บข้อมูล) สำหรับแอปงาน หรือเพิกถอนแบบกลุ่มสำหรับแอปผู้ใช้ทั้งหมด\n\n<b>ADB Secure</b> และ <b>บล็อกการถ่ายโอนไฟล์ผ่าน USB</b> จะจำกัดการดีบักและการเข้าถึง USB ในอุปกรณ์ที่รองรับ และ <b>การยืนยันความปลอดภัย</b> จะขอ PIN ของอุปกรณ์หรือข้อมูลชีวมิติก่อนปิดการป้องกัน\n\nใช้ <b>กรองแอป</b> ในเมนูเพื่อดูว่าแอปใดขอสิทธิ์ <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> หรือใช้ Scoped Storage</string>
     <string name="help_calendar_title">ปฏิทินส่วนตัว</string>
-    <string name="help_calendar_text">หากต้องการดูปฏิทินส่วนตัวใน Google Calendar ฝั่งงาน ให้ติดตั้ง Calendar ทั้งสองโปรไฟล์ ในแท็บ <b>โปรไฟล์งาน</b> ของ Work Alcove ให้แตะ Calendar แล้วเปิด <b>อนุญาตคำขอจากแอปที่เชื่อมต่อ</b>\n\nเปิด Calendar ที่มีตรากระเป๋าเอกสารแล้วไปที่ <b>การตั้งค่า → ปฏิทินส่วนตัว</b> เลือก <b>เชื่อมต่อแอปเหล่านี้</b> แล้วทำตามขั้นตอนของ Android ตัวเลือกนี้ขึ้นอยู่กับแอป Calendar และบัญชีของคุณ</string>
+    <string name="help_calendar_text">หากต้องการดูปฏิทินส่วนตัวใน Google Calendar ฝั่งงาน ให้ติดตั้ง Calendar ทั้งสองโปรไฟล์ เปิด Work Alcove → <b>การตั้งค่า → แอปงานและแอปส่วนตัวที่เชื่อมต่อ</b> (หรือแตะ Calendar ในแท็บ <b>งาน</b> แล้วเปิด <b>อนุญาตคำขอจากแอปที่เชื่อมต่อ</b>) แล้วทำเครื่องหมายที่ Calendar\n\nจากนั้นเปิด Calendar ที่มีตรากระเป๋าเอกสารแล้วไปที่ <b>การตั้งค่า → ปฏิทินส่วนตัว</b> เลือก <b>เชื่อมต่อแอปเหล่านี้</b> แล้วทำตามขั้นตอนของ Android ตัวเลือกนี้ขึ้นอยู่กับแอป Calendar และบัญชีของคุณ</string>
     <string name="setup_wizard_ready_text">เมื่อคุณแตะ “ถัดไป” Android จะขอให้คุณตั้งค่าโปรไฟล์งาน\n\nหาก Android กล่าวถึง <b>ผู้ดูแลระบบ IT</b> ระหว่างการตั้งค่า นั่นหมายถึง Work Alcove คุณเป็นผู้ตัดสินใจว่าจะใช้โปรไฟล์อย่างไร และ Work Alcove จะจัดการให้ในนามของคุณ</string>
     <string name="setup_wizard_please_wait">โปรดรอสักครู่…</string>
     <string name="setup_wizard_please_wait_text">เรากำลังพยายามเริ่มต้นโปรไฟล์งานและตั้งค่า Work Alcove บนอุปกรณ์ของคุณ</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">กำลังติดตั้ง…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">หลัก</string>
-    <string name="fragment_profile_work">โปรไฟล์งาน</string>
+    <string name="fragment_profile_main">ส่วนตัว</string>
+    <string name="fragment_profile_work">งาน</string>
     <string name="list_item_disabled">[แช่แข็ง] %s</string>
     <string name="batch_operation">การทำงานแบบกลุ่ม</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">โคลนไปยังโปรไฟล์งาน</string>
-    <string name="clone_to_main_profile">โคลนไปยังโปรไฟล์หลัก</string>
+    <string name="clone_to_main_profile">โคลนไปยังโปรไฟล์ส่วนตัว</string>
     <string name="uninstall_app">ถอนการติดตั้ง</string>
     <string name="freeze_app">แช่แข็ง</string>
     <string name="freeze_app_action">แช่แข็ง (ซ่อนและหยุด)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">สร้างทางลัดเลิกแช่แข็งและ/หรือเปิด</string>
     <string name="unfreeze_and_launch">เลิกแช่แข็งและเปิด</string>
     <string name="auto_freeze">แช่แข็งอัตโนมัติ</string>
-    <string name="allow_cross_profile_widgets">อนุญาตวิดเจ็ตในโปรไฟล์หลัก</string>
+    <string name="allow_cross_profile_widgets">อนุญาตวิดเจ็ตในโปรไฟล์ส่วนตัว</string>
     <string name="allow_cross_profile_interaction">อนุญาตคำขอจากแอปที่เชื่อมต่อ</string>
     <string name="manage_app_restrictions">จัดการข้อจำกัดของแอป</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">เปิด</string>
     <string name="managed_restrictions_disabled">ปิด</string>
     <string name="settings_block_contacts_searching">บล็อกการค้นหารายชื่อติดต่อ</string>
-    <string name="settings_block_contacts_searching_desc">ปฏิเสธการเข้าถึงรายชื่อติดต่อภายในโปรไฟล์งานจากโปรไฟล์หลัก</string>
+    <string name="settings_block_contacts_searching_desc">ปฏิเสธการเข้าถึงรายชื่อติดต่อภายในโปรไฟล์งานจากโปรไฟล์ส่วนตัว</string>
     <string name="settings_payment_stub">บริการจำลองการชำระเงิน</string>
-    <string name="settings_payment_stub_desc">เปิดใช้งานบริการชำระเงิน NFC จำลองในโปรไฟล์หลัก เพื่อให้ตัวเลือก \"การชำระเงินแบบไม่ต้องสัมผัส\" ภายใต้ การตั้งค่า - NFC เปิดใช้งานได้ และให้คุณเลือกแอปชำระเงินภายในโปรไฟล์งานได้ วิธีนี้ช่วยแก้บั๊กของ Android ที่ทำให้ไม่สามารถเลือกแอปชำระเงินภายในโปรไฟล์งานได้หากไม่มีแอปชำระเงินในโปรไฟล์หลัก</string>
+    <string name="settings_payment_stub_desc">ลงทะเบียน \"บริการจำลองการชำระเงิน (ห้ามใช้งาน)\" ในโปรไฟล์ส่วนตัว เพื่อให้คุณสามารถเลือกแอปชำระเงินแบบไม่ต้องสัมผัสจากโปรไฟล์งานได้เมื่อยังไม่ได้ตั้งค่าไว้ในโปรไฟล์ส่วนตัว</string>
     <string name="settings_services">บริการ</string>
     <string name="settings_auto_freeze_service">บริการแช่แข็งอัตโนมัติ</string>
     <string name="settings_auto_freeze_service_desc">หลังจากปิดหน้าจอ ให้แช่แข็งแอปที่ทำเครื่องหมายแช่แข็งอัตโนมัติซึ่งคุณเปิดจาก Work Alcove หรือทางลัดเลิกแช่แข็งและเปิด</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">แช่แข็งและเลิกแช่แข็งแอปงาน</string>
-    <string name="perm_api_freeze_desc">อนุญาตให้แอปนี้แช่แข็งและเลิกแช่แข็งแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="perm_api_freeze_desc">อนุญาตให้แอปนี้แช่แข็งและเลิกแช่แข็งแอปภายในโปรไฟล์งานของคุณ</string>
     <string name="perm_api_launch_label">เปิดแอปงาน</string>
-    <string name="perm_api_launch_desc">อนุญาตให้แอปนี้เลิกแช่แข็งและเปิดแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="perm_api_launch_desc">อนุญาตให้แอปนี้เลิกแช่แข็งและเปิดแอปภายในโปรไฟล์งานของคุณ</string>
     <string name="perm_api_suspend_label">พักการทำงานและยกเลิกการพักการทำงานของแอปงาน</string>
-    <string name="perm_api_suspend_desc">อนุญาตให้แอปนี้หยุดชั่วคราวหรือใช้งานต่อแอปภายในโปรไฟล์ Work Alcove ของคุณ</string>
+    <string name="perm_api_suspend_desc">อนุญาตให้แอปนี้หยุดชั่วคราวหรือใช้งานต่อแอปภายในโปรไฟล์งานของคุณ</string>
     <string name="setup_wizard_existing_profile">พบโปรไฟล์งานที่มีอยู่แล้ว</string>
     <string name="setup_wizard_existing_profile_text">อุปกรณ์นี้มีโปรไฟล์งานที่จัดการโดยแอปอื่นอยู่แล้ว Android อนุญาตให้มีโปรไฟล์งานได้ครั้งละหนึ่งโปรไฟล์เท่านั้น\n\nใช้ผู้ช่วยการย้ายข้อมูลเพื่อสแกนแอปงานและสำรองไฟล์ก่อน จากนั้นเปิดการตั้งค่า Android เพื่อลบโปรไฟล์งานเดิม แล้วกลับมาที่นี่หลังจากลบเสร็จเพื่อดำเนินการตั้งค่าต่อ</string>
     <string name="setup_wizard_open_settings">เปิดการตั้งค่า</string>

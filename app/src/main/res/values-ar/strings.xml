@@ -19,7 +19,7 @@
     <string name="help_title">مساعدة</string>
     <string name="help_topics">جميع المواضيع</string>
     <string name="help_work_apps_title">استنساخ التطبيقات</string>
-    <string name="help_work_apps_text">في علامة تبويب <b>الرئيسية</b>، اضغط على تطبيق واختر <b>نسخ إلى ملف العمل</b>. افتح نسخة العمل من علامة تبويب <b>ملف العمل</b> أو ابحث عن شارة الحقيبة في مشغّل التطبيقات.\n\nتمتلك نسخة العمل بيانات تطبيق وتسجيل دخول خاصين بها. أعدّها بالحساب الذي تريد استخدامه في ذلك الملف.</string>
+    <string name="help_work_apps_text">في علامة تبويب <b>الشخصي</b>، اضغط على تطبيق واختر <b>نسخ إلى ملف العمل</b>. افتح نسخة العمل من علامة تبويب <b>العمل</b> أو ابحث عن شارة الحقيبة في مشغّل التطبيقات.\n\nتمتلك نسخة العمل بيانات تطبيق وتسجيل دخول خاصين بها. أعدّها بالحساب الذي تريد استخدامه في ذلك الملف.</string>
     <string name="help_freezing_title">تجميد التطبيقات وتعليقها</string>
     <string name="help_freezing_text">يخفي <b>التجميد</b> تطبيق العمل ويمنع نشاطه في الخلفية تمامًا مع الاحتفاظ ببياناته. اختر <b>إلغاء التجميد</b> أو <b>إلغاء التجميد والتشغيل</b> لاستخدامه مرة أخرى.\n\nيوقف <b>التعليق</b> تطبيق العمل مؤقتًا ويكتم إشعاراته مع إبقاء أيقونته مرئية (بلون باهت).\n\nيقوم <b>التجميد التلقائي</b> بتجميد التطبيقات المحددة بعد قفل الشاشة عند فتحها من Work Alcove أو من اختصار <b>إلغاء التجميد والتشغيل</b>. فعّل <b>مراقب التطبيقات</b> في الإعدادات للحصول على إشعار سريع لتجميد تطبيق نشط أو سحب أذوناته الخاضعة للإشراف.</string>
     <string name="help_files_title">الملفات بين الملفين الشخصيين</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">الخصوصية والأمان</string>
     <string name="help_privacy_text">يتيح لك <b>الإشراف على الأذونات</b> فرض رفض الأذونات العامة (الهاتف، الرسائل النصية، الموقع، التخزين) لتطبيقات العمل أو سحبها دفعة واحدة لجميع تطبيقات المستخدم.\n\nيقيّد كل من <b>تأمين ADB</b> و<b>حظر نقل الملفات عبر USB</b> تصحيح الأخطاء والوصول عبر USB حيثما كان مدعومًا، ويتطلب <b>التأكيد الأمني</b> رمز PIN الخاص بجهازك أو المصادقة الحيوية قبل إيقاف وسائل الحماية.\n\nاستخدم <b>تصفية التطبيقات</b> في القائمة لمعرفة التطبيقات التي تطلب <b>QUERY_ALL_PACKAGES</b> أو <b>MANAGE_EXTERNAL_STORAGE</b> أو تستخدم التخزين المحدود النطاق.</string>
     <string name="help_calendar_title">التقويمات الشخصية</string>
-    <string name="help_calendar_text">لرؤية التقويمات الشخصية في نسخة العمل من تقويم Google، ثبّت «التقويم» في كلا الملفين. في علامة تبويب <b>ملف العمل</b> داخل Work Alcove، اضغط على «التقويم» وفعّل <b>السماح بطلبات التطبيقات المتصلة</b>.\n\nافتح تطبيق «التقويم» الذي يحمل شارة الحقيبة وانتقل إلى <b>الإعدادات ← التقويمات الشخصية</b>. اختر <b>ربط هذه التطبيقات</b> واتبع تعليمات Android. يعتمد هذا الخيار على تطبيق التقويم وحسابك.</string>
+    <string name="help_calendar_text">لرؤية التقويمات الشخصية في نسخة العمل من تقويم Google، ثبّت «التقويم» في كلا الملفين. افتح Work Alcove ← <b>الإعدادات ← تطبيقات العمل والتطبيقات الشخصية المتصلة</b> (أو اضغط على «التقويم» في علامة تبويب <b>العمل</b> وفعّل <b>السماح بطلبات التطبيقات المتصلة</b>) ثم حدّد «التقويم».\n\nبعد ذلك افتح تطبيق «التقويم» الذي يحمل شارة الحقيبة وانتقل إلى <b>الإعدادات ← التقويمات الشخصية</b>. اختر <b>ربط هذه التطبيقات</b> واتبع تعليمات Android. يعتمد هذا الخيار على تطبيق التقويم وحسابك.</string>
     <string name="setup_wizard_ready_text">عندما تضغط على \"التالي\"، سيطلب منك Android إعداد ملف عمل.\n\nإذا ذكر Android <b>مسؤول تقنية المعلومات</b> أثناء الإعداد، فالمقصود هو Work Alcove. أنت تقرر كيفية استخدام الملف، ويتولى Work Alcove إدارته نيابةً عنك.</string>
     <string name="setup_wizard_please_wait">يرجى الانتظار…</string>
     <string name="setup_wizard_please_wait_text">نحاول تهيئة ملف العمل وإعداد Work Alcove على جهازك.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">جارٍ التثبيت…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">الرئيسية</string>
-    <string name="fragment_profile_work">ملف العمل</string>
+    <string name="fragment_profile_main">الشخصي</string>
+    <string name="fragment_profile_work">العمل</string>
     <string name="list_item_disabled">[مجمّد] %s</string>
     <string name="batch_operation">عملية جماعية</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">نسخ إلى ملف العمل</string>
-    <string name="clone_to_main_profile">نسخ إلى الملف الرئيسي</string>
+    <string name="clone_to_main_profile">نسخ إلى الملف الشخصي</string>
     <string name="uninstall_app">إلغاء التثبيت</string>
     <string name="freeze_app">تجميد</string>
     <string name="freeze_app_action">تجميد (إخفاء وإيقاف)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">إنشاء اختصار إلغاء التجميد و/أو التشغيل</string>
     <string name="unfreeze_and_launch">إلغاء التجميد والتشغيل</string>
     <string name="auto_freeze">تجميد تلقائي</string>
-    <string name="allow_cross_profile_widgets">السماح بالأدوات في الملف الرئيسي</string>
+    <string name="allow_cross_profile_widgets">السماح بالأدوات في الملف الشخصي</string>
     <string name="allow_cross_profile_interaction">السماح بطلبات التطبيقات المتصلة</string>
     <string name="manage_app_restrictions">إدارة قيود التطبيق</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">مفعّل</string>
     <string name="managed_restrictions_disabled">معطّل</string>
     <string name="settings_block_contacts_searching">حظر البحث عن جهات الاتصال</string>
-    <string name="settings_block_contacts_searching_desc">منع الوصول من الملف الرئيسي إلى جهات الاتصال داخل ملف العمل.</string>
+    <string name="settings_block_contacts_searching_desc">منع الوصول من الملف الشخصي إلى جهات الاتصال داخل ملف العمل.</string>
     <string name="settings_payment_stub">خدمة الدفع الوهمية</string>
-    <string name="settings_payment_stub_desc">فعّل خدمة دفع NFC وهمية في الملف الرئيسي، ليصبح خيار \"الدفع بدون تلامس\" ضمن الإعدادات - NFC مفعّلًا مما يتيح لك اختيار تطبيق دفع داخل ملف العمل. يعالج هذا خللًا في Android يمنع اختيار تطبيق دفع داخل ملف العمل إذا لم يتوفر أي تطبيق دفع في الملف الرئيسي.</string>
+    <string name="settings_payment_stub_desc">يسجّل \"خدمة دفع وهمية (لا تستخدمها)\" في الملف الشخصي حتى تتمكن من اختيار تطبيق دفع بدون تلامس من ملف العمل عندما لا يكون هناك تطبيق مُعدّ في الملف الشخصي.</string>
     <string name="settings_services">الخدمات</string>
     <string name="settings_auto_freeze_service">خدمة التجميد التلقائي</string>
     <string name="settings_auto_freeze_service_desc">بعد إيقاف تشغيل الشاشة، جمّد التطبيقات المحددة للتجميد التلقائي التي فتحتها من Work Alcove أو من اختصار إلغاء التجميد والتشغيل.</string>
@@ -296,11 +296,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">تجميد وإلغاء تجميد تطبيقات العمل</string>
-    <string name="perm_api_freeze_desc">يسمح لهذا التطبيق بتجميد التطبيقات وإلغاء تجميدها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="perm_api_freeze_desc">يسمح لهذا التطبيق بتجميد التطبيقات وإلغاء تجميدها داخل ملف العمل الخاص بك.</string>
     <string name="perm_api_launch_label">تشغيل تطبيقات العمل</string>
-    <string name="perm_api_launch_desc">يسمح لهذا التطبيق بإلغاء تجميد التطبيقات وتشغيلها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="perm_api_launch_desc">يسمح لهذا التطبيق بإلغاء تجميد التطبيقات وتشغيلها داخل ملف العمل الخاص بك.</string>
     <string name="perm_api_suspend_label">تعليق وإلغاء تعليق تطبيقات العمل</string>
-    <string name="perm_api_suspend_desc">يسمح لهذا التطبيق بإيقاف التطبيقات مؤقتًا أو استئنافها داخل ملف Work Alcove الخاص بك.</string>
+    <string name="perm_api_suspend_desc">يسمح لهذا التطبيق بإيقاف التطبيقات مؤقتًا أو استئنافها داخل ملف العمل الخاص بك.</string>
     <string name="setup_wizard_existing_profile">تم العثور على ملف عمل موجود</string>
     <string name="setup_wizard_existing_profile_text">يحتوي هذا الجهاز بالفعل على ملف عمل يُدار بواسطة تطبيق آخر. يسمح Android بملف عمل واحد فقط في كل مرة.\n\nاستخدم مساعد الترحيل لفحص تطبيقات العمل ونسخ الملفات احتياطيًا أولاً، ثم افتح إعدادات Android لإزالة ملف العمل الحالي. عُد إلى هنا بعد إزالته لمتابعة الإعداد.</string>
     <string name="setup_wizard_open_settings">فتح الإعدادات</string>
