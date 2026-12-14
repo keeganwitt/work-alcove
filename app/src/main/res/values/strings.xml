@@ -117,7 +117,7 @@
     <string name="settings_cross_profile_widgets">Cross-profile widgets</string>
     <string name="settings_cross_profile_widgets_none">None allowed (show work app widgets on your home screen)</string>
     <string name="settings_payment_stub">Payment Service Stub</string>
-    <string name="settings_payment_stub_desc">Enable a fake NFC payment service in the personal profile, so that the \"contactless payments\" option under \"Settings → NFC\" becomes enabled to allow you to choose a payment app inside the work profile when you don\'t have one set up in the personal profile.</string>
+    <string name="settings_payment_stub_desc">Registers \"Payment Service Stub (DO NOT USE)\" in the personal profile so you can choose a contactless payment app from the work profile when none is set up in the personal profile.</string>
     <string name="settings_services">Services</string>
     <string name="settings_auto_freeze_service">Auto Freeze Service</string>
     <string name="settings_auto_freeze_service_desc">After the screen turns off, freeze apps marked Auto Freeze that you opened from Work Alcove or an Unfreeze and Launch shortcut.</string>
