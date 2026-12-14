@@ -41,12 +41,12 @@
     <string name="service_auto_freeze_desc">Work Alcove va desactivar les aplicaciones llanzaes dende «Activar y llanzar» la próxima vegada que se bloquie la pantalla.</string>
     <string name="service_auto_freeze_now">Desactivar agora</string>
     <string name="app_installing">Instalando…</string>
-    <string name="fragment_profile_main">Perfil principal</string>
-    <string name="fragment_profile_work">Perfil aisláu</string>
+    <string name="fragment_profile_main">Personal</string>
+    <string name="fragment_profile_work">Trabayu</string>
     <string name="list_item_disabled">[Desactivóse] %s</string>
     <string name="batch_operation">Operación per llotes</string>
     <string name="clone_to_work_profile">Clonar al perfil aisláu</string>
-    <string name="clone_to_main_profile">Clonar al perfil principal</string>
+    <string name="clone_to_main_profile">Clonar al perfil personal</string>
     <string name="uninstall_app">Desinstalar</string>
     <string name="freeze_app">Desactivar</string>
     <string name="unfreeze_app">Activar</string>
@@ -54,7 +54,7 @@
     <string name="create_unfreeze_shortcut">Crear l\'atayu d\'activar y/o llanzar</string>
     <string name="unfreeze_and_launch">Activar y llanzar</string>
     <string name="auto_freeze">Desactivación automática</string>
-    <string name="allow_cross_profile_widgets">Widgets nel perfil principal</string>
+    <string name="allow_cross_profile_widgets">Permitir widgets nel perfil personal</string>
     <string name="search">Buscar</string>
     <string name="freeze_all">Desactivación per llotes</string>
     <string name="create_freeze_all_shortcut">Crear l\'atayu de desactivación per llotes</string>
@@ -69,7 +69,7 @@
     <string name="settings_cross_profile_file_chooser">Pasera de ficheros</string>
     <string name="settings_cross_profile_file_chooser_desc">Al activar la opción, vas ser a restolar/ver/escoyer/copiar ficheros en Work Alcove dende\'l perfil principal y viceversa. NAMÁS pente la interfaz de Documentos (col nome de Ficheros o Documentos nel llanzador), o pente aplicaciones con sofitu pa la interfaz de Documentos qu\'acceden temporalmente a los ficheros qu\'escueyas nesa interfaz, ensin dexar de tar nel aislamientu del sistema de ficheros.</string>
     <string name="settings_block_contacts_searching">Bloquiar la busca de contautos</string>
-    <string name="settings_block_contacts_searching_desc">Niega l\'accesu dende\'l perfil principal a los contautos del perfil de trabayu.</string>
+    <string name="settings_block_contacts_searching_desc">Niega l\'accesu dende\'l perfil personal a los contautos del perfil de trabayu.</string>
     <string name="settings_services">Servicios</string>
     <string name="settings_auto_freeze_service">Serviciu de desactivación automática</string>
     <string name="settings_auto_freeze_service_desc">Al bloquiar la pantalla, desactiva automáticamente les aplicaciones llanzaes dende l\'atayu «Desactivar y llanzar».</string>
@@ -104,7 +104,7 @@
     <string name="help_title">Ayuda</string>
     <string name="help_topics">Tolos temes</string>
     <string name="help_work_apps_title">Clonación d\'aplicaciones</string>
-    <string name="help_work_apps_text">Na pestaña <b>Principal</b>, toca una aplicación y escueye <b>Clonar al perfil de trabayu</b>. Abre la copia de trabayu dende la pestaña <b>Perfil de trabayu</b> o busca la so insignia de maletín nel to llanzador.\n\nLa copia de trabayu tien los sos propios datos y aniciu de sesión. Configúrala cola cuenta que quieras usar nesi perfil.</string>
+    <string name="help_work_apps_text">Na pestaña <b>Personal</b>, toca una aplicación y escueye <b>Clonar al perfil aisláu</b>. Abre la copia de trabayu dende la pestaña <b>Trabayu</b> o busca la so insignia de maletín nel to llanzador.\n\nLa copia de trabayu tien los sos propios datos y aniciu de sesión. Configúrala cola cuenta que quieras usar nesi perfil.</string>
     <string name="help_freezing_title">Desactivación y suspensión d\'aplicaciones</string>
     <string name="help_freezing_text"><b>Conxelar</b> anubre una aplicación de trabayu y bloquia dafechu la so actividá en segundu planu calteniendo los sos datos. Escueye <b>Desconxelar</b> o <b>Desconxelar y abrir</b> pa usala otra vegada.\n\n<b>Suspender</b> pausa una aplicación de trabayu y silencia les notificaciones dexando visible’l so iconu (en gris).\n\n<b>Autoconxelar</b> conxela les aplicaciones marcaes dempués de bloquiar la pantalla cuando s’abren dende Work Alcove o un atayu de <b>Desconxelar y abrir</b>. Activa <b>App Watcher</b> n’Axustes pa tener una notificación rápida pa conxelar una aplicación activa o revocar los sos permisos supervisaos.</string>
     <string name="help_files_title">Ficheros ente perfiles</string>
@@ -112,7 +112,7 @@
     <string name="help_privacy_title">Privacidá y seguridá</string>
     <string name="help_privacy_text"><b>Supervisión de permisos</b> permítete denegar forzosamente permisos globales (Teléfonu, SMS, Allugamientu, Almacenamientu) pa aplicaciones de trabayu o revocalos en llote pa toles aplicaciones d’usuariu.\n\n<b>ADB seguru</b> y <b>Bloquiar tresferencia de ficheros por USB</b> restrinxen la depuración y l’accesu USB onde seya compatible, y <b>Confirmación de seguridá</b> rique’l PIN o la biometría del dispositivu enantes de desactivar les proteiciones.\n\nUsa <b>Peñerar aplicaciones</b> nel menú pa ver qué aplicaciones soliciten <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> o usen Almacenamientu acutáu.</string>
     <string name="help_calendar_title">Calendarios personales</string>
-    <string name="help_calendar_text">Pa ver los calendarios personales na copia de trabayu de Google Calendar, instala Calendariu en dambos perfiles. Abre Work Alcove → <b>Axustes → Aplicaciones de trabayu y personales coneutaes</b> (o toca Calendariu na pestaña <b>Perfil de trabayu</b> y activa <b>Permitir solicitúes d’aplicaciones coneutaes</b>) y marca Calendariu.\n\nDempués abre’l Calendariu cola insignia de maletín y ve a <b>Axustes → Calendarios personales</b>. Escueye <b>Coneutar estes aplicaciones</b> y sigui les indicaciones d’Android. La opción depende de la to aplicación de Calendariu y cuenta.</string>
+    <string name="help_calendar_text">Pa ver los calendarios personales na copia de trabayu de Google Calendar, instala Calendariu en dambos perfiles. Abre Work Alcove → <b>Axustes → Aplicaciones de trabayu y personales coneutaes</b> (o toca Calendariu na pestaña <b>Trabayu</b> y activa <b>Permitir solicitúes d’aplicaciones coneutaes</b>) y marca Calendariu.\n\nDempués abre’l Calendariu cola insignia de maletín y ve a <b>Axustes → Calendarios personales</b>. Escueye <b>Coneutar estes aplicaciones</b> y sigui les indicaciones d’Android. La opción depende de la to aplicación de Calendariu y cuenta.</string>
     <string name="setup_wizard_existing_profile">Atopóse un perfil de trabayu esistente</string>
     <string name="setup_wizard_existing_profile_text">Esti preséu yá tien un perfil de trabayu xestionáu por otra aplicación. Android namás permite un perfil de trabayu al mesmu tiempu.\n\nUsa primero l\'asistente de migración pa escanear les aplicaciones de trabayu y facer copia de seguridá de los ficheros, y dempués abri los Axustes d\'Android pa desaniciar el perfil de trabayu esistente. Volvi equí cuando tea desaniciáu pa siguir cola configuración.</string>
     <string name="setup_wizard_open_settings">Abrir Axustes</string>
@@ -148,7 +148,7 @@
     <string name="settings_cross_profile_widgets">Widgets ente perfiles</string>
     <string name="settings_cross_profile_widgets_none">Nengunu permitíu (amosa widgets d\'aplicaciones de trabayu na pantalla d\'aniciu)</string>
     <string name="settings_payment_stub">Serviciu de pagos simuláu</string>
-    <string name="settings_payment_stub_desc">Activa un serviciu de pagos NFC falsu nel perfil principal, de mou que la opción «pagos ensin contautu» n\'Axustes - NFC s\'active y te permita escoyer una aplicación de pagos dientro del perfil de trabayu. Esto arredia un fallu d\'Android que torga escoyer una aplicación de pagos nel perfil de trabayu si nun hai nenguna disponible nel perfil principal.</string>
+    <string name="settings_payment_stub_desc">Rexistra \"Serviciu de pagos simuláu (NUN USAR)\" nel perfil personal pa que puedas escoyer una aplicación de pagos ensin contautu del perfil de trabayu cuando nun hai nenguna configurada nel perfil personal.</string>
     <string name="work_profile_connection_failed">Work Alcove nun pudo coneutase col perfil de trabayu. Si les aplicaciones de trabayu tán en pausa, actívales y volvi intentalo.</string>
     <string name="work_profile_connection_retry">Reintentar</string>
     <string name="app_operation_cancelled">La operación de l\'aplicación encaboxóse o nun pudo aniciase. Volvi intentalo, por favor.</string>
@@ -281,11 +281,11 @@
     <string name="destroy_work_profile_confirm_message">Esta aición nun se pue desfacer. ¿Siguir cola destrucción del perfil de trabayu?</string>
     <string name="destroy_work_profile_action">Destruyir</string>
     <string name="perm_api_freeze_label">Desactivar y activar aplicaciones de trabayu</string>
-    <string name="perm_api_freeze_desc">Permite a esta aplicación desactivar y activar aplicaciones dientro del to perfil de Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Permite a esta aplicación desactivar y activar aplicaciones dientro del to perfil de trabayu.</string>
     <string name="perm_api_launch_label">Llanzar aplicaciones de trabayu</string>
-    <string name="perm_api_launch_desc">Permite a esta aplicación activar y llanzar aplicaciones dientro del to perfil de Work Alcove.</string>
+    <string name="perm_api_launch_desc">Permite a esta aplicación activar y llanzar aplicaciones dientro del to perfil de trabayu.</string>
     <string name="perm_api_suspend_label">Suspender y quitar suspensión a aplicaciones de trabayu</string>
-    <string name="perm_api_suspend_desc">Permite a esta aplicación pausar o retomar aplicaciones dientro del to perfil de Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Permite a esta aplicación pausar o retomar aplicaciones dientro del to perfil de trabayu.</string>
     <string name="settings_appearance">Aspeutu</string>
     <string name="settings_theme_mode">Tema</string>
     <string name="settings_theme_mode_system">Predetermináu del sistema</string>

@@ -19,7 +19,7 @@
     <string name="help_title">مدد</string>
     <string name="help_topics">تمام موضوعات</string>
     <string name="help_work_apps_title">ایپس کلون کرنا</string>
-    <string name="help_work_apps_text"><b>مرکزی</b> ٹیب پر، کسی ایپ کو تھپتھپائیں اور <b>ورک پروفائل میں کلون کریں</b> منتخب کریں۔ ورک کاپی کو <b>ورک پروفائل</b> ٹیب سے کھولیں یا اپنے لانچر میں اس کے بریف کیس بیج کو تلاش کریں۔\n\nورک کاپی کا اپنا الگ ایپ ڈیٹا اور سائن ان ہوتا ہے۔ اسے اس اکاؤنٹ کے ساتھ سیٹ اپ کریں جسے آپ اس پروفائل میں استعمال کرنا چاہتے ہیں۔</string>
+    <string name="help_work_apps_text"><b>ذاتی</b> ٹیب پر، کسی ایپ کو تھپتھپائیں اور <b>ورک پروفائل میں کلون کریں</b> منتخب کریں۔ ورک کاپی کو <b>ورک</b> ٹیب سے کھولیں یا اپنے لانچر میں اس کے بریف کیس بیج کو تلاش کریں۔\n\nورک کاپی کا اپنا الگ ایپ ڈیٹا اور سائن ان ہوتا ہے۔ اسے اس اکاؤنٹ کے ساتھ سیٹ اپ کریں جسے آپ اس پروفائل میں استعمال کرنا چاہتے ہیں۔</string>
     <string name="help_freezing_title">ایپس کو فریز اور معطل کرنا</string>
     <string name="help_freezing_text"><b>فریز</b> ورک ایپ کو چھپا دیتا ہے اور اس کا ڈیٹا محفوظ رکھتے ہوئے اس کی پس منظر سرگرمی کو مکمل طور پر روک دیتا ہے۔ اسے دوبارہ استعمال کرنے کے لیے <b>ان فریز کریں</b> یا <b>ان فریز کریں اور لانچ کریں</b> منتخب کریں۔\n\n<b>معطل کریں</b> ورک ایپ کو عارضی طور پر روکتا ہے اور اس کی اطلاعات کو خاموش کر دیتا ہے جبکہ اس کا آئیکن (سرمئی رنگ میں) نظر آتا رہتا ہے۔\n\n<b>خودکار فریز</b> نشان زد ایپس کو اسکرین لاک ہونے کے بعد فریز کر دیتا ہے جب انہیں Work Alcove یا <b>ان فریز کریں اور لانچ کریں</b> شارٹ کٹ سے کھولا گیا ہو۔ فعال ایپ کو فریز کرنے یا اس کی زیر نگرانی اجازتیں منسوخ کرنے کی فوری اطلاع کے لیے ترتیبات میں <b>ایپ واچر</b> کو فعال کریں۔</string>
     <string name="help_files_title">پروفائلز کے درمیان فائلیں</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">رازداری اور سیکیورٹی</string>
     <string name="help_privacy_text"><b>اجازت کی نگرانی</b> آپ کو ورک ایپس کے لیے عالمی اجازتوں (فون، SMS، مقام، اسٹوریج) کو زبردستی مسترد کرنے یا تمام صارف ایپس کے لیے ایک ساتھ منسوخ کرنے کی سہولت دیتی ہے۔\n\n<b>ADB سیکیور</b> اور <b>USB فائل ٹرانسفر بلاک کریں</b> جہاں معاونت ہو وہاں ڈیبگنگ اور USB رسائی کو محدود کرتے ہیں، اور <b>سیکیورٹی تصدیق</b> تحفظات بند کرنے سے پہلے آپ کے آلے کا PIN یا بائیومیٹرکس مانگتی ہے۔\n\nیہ دیکھنے کے لیے مینو میں <b>ایپس فلٹر کریں</b> استعمال کریں کہ کون سی ایپس <b>QUERY_ALL_PACKAGES</b>، <b>MANAGE_EXTERNAL_STORAGE</b> مانگتی ہیں یا Scoped Storage استعمال کرتی ہیں۔</string>
     <string name="help_calendar_title">ذاتی کیلنڈرز</string>
-    <string name="help_calendar_text">Google کیلنڈر کی ورک کاپی میں ذاتی کیلنڈرز دیکھنے کے لیے، دونوں پروفائلز میں کیلنڈر انسٹال کریں۔ Work Alcove کے <b>ورک پروفائل</b> ٹیب میں، کیلنڈر کو تھپتھپائیں اور <b>منسلک ایپ کی درخواستوں کی اجازت دیں</b> کو فعال کریں۔\n\nبریف کیس بیج والا کیلنڈر کھولیں اور <b>ترتیبات ← ذاتی کیلنڈرز</b> پر جائیں۔ <b>ان ایپس کو جوڑیں</b> منتخب کریں اور Android کی ہدایات پر عمل کریں۔ یہ اختیار آپ کی کیلنڈر ایپ اور اکاؤنٹ پر منحصر ہے۔</string>
+    <string name="help_calendar_text">Google کیلنڈر کی ورک کاپی میں ذاتی کیلنڈرز دیکھنے کے لیے، دونوں پروفائلز میں کیلنڈر انسٹال کریں۔ Work Alcove ← <b>ترتیبات ← منسلک ورک اور ذاتی ایپس</b> کھولیں (یا <b>ورک</b> ٹیب میں کیلنڈر کو تھپتھپائیں اور <b>منسلک ایپ کی درخواستوں کی اجازت دیں</b> کو فعال کریں) اور کیلنڈر کو منتخب کریں۔\n\nپھر بریف کیس بیج والا کیلنڈر کھولیں اور <b>ترتیبات ← ذاتی کیلنڈرز</b> پر جائیں۔ <b>ان ایپس کو جوڑیں</b> منتخب کریں اور Android کی ہدایات پر عمل کریں۔ یہ اختیار آپ کی کیلنڈر ایپ اور اکاؤنٹ پر منحصر ہے۔</string>
     <string name="setup_wizard_ready_text">جب آپ \"اگلا\" پر تھپتھپائیں گے، تو Android آپ سے ورک پروفائل سیٹ اپ کرنے کو کہے گا۔\n\nاگر سیٹ اپ کے دوران Android کسی <b>IT منتظم</b> کا ذکر کرے، تو اس سے مراد Work Alcove ہے۔ آپ طے کرتے ہیں کہ پروفائل کیسے استعمال کرنی ہے، اور Work Alcove آپ کی طرف سے اس کا انتظام کرتا ہے۔</string>
     <string name="setup_wizard_please_wait">براہ کرم انتظار کریں…</string>
     <string name="setup_wizard_please_wait_text">ہم آپ کے آلے پر ورک پروفائل شروع کرنے اور Work Alcove سیٹ اپ کرنے کی کوشش کر رہے ہیں۔</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">انسٹال ہو رہا ہے…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">مرکزی</string>
-    <string name="fragment_profile_work">ورک پروفائل</string>
+    <string name="fragment_profile_main">ذاتی</string>
+    <string name="fragment_profile_work">ورک</string>
     <string name="list_item_disabled">[منجمد] %s</string>
     <string name="batch_operation">بیچ آپریشن</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">ورک پروفائل میں کلون کریں</string>
-    <string name="clone_to_main_profile">مرکزی پروفائل میں کلون کریں</string>
+    <string name="clone_to_main_profile">ذاتی پروفائل میں کلون کریں</string>
     <string name="uninstall_app">اَن انسٹال کریں</string>
     <string name="freeze_app">فریز کریں</string>
     <string name="freeze_app_action">فریز کریں (چھپائیں اور روکیں)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">ان فریز اور/یا لانچ شارٹ کٹ بنائیں</string>
     <string name="unfreeze_and_launch">ان فریز کریں اور لانچ کریں</string>
     <string name="auto_freeze">خودکار فریز</string>
-    <string name="allow_cross_profile_widgets">مرکزی پروفائل میں ویجٹس کی اجازت دیں</string>
+    <string name="allow_cross_profile_widgets">ذاتی پروفائل میں ویجٹس کی اجازت دیں</string>
     <string name="allow_cross_profile_interaction">منسلک ایپ کی درخواستوں کی اجازت دیں</string>
     <string name="manage_app_restrictions">ایپ کی پابندیوں کا نظم کریں</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">آن</string>
     <string name="managed_restrictions_disabled">آف</string>
     <string name="settings_block_contacts_searching">رابطوں کی تلاش بلاک کریں</string>
-    <string name="settings_block_contacts_searching_desc">مرکزی پروفائل سے ورک پروفائل کے اندر موجود رابطوں تک رسائی مسترد کریں۔</string>
+    <string name="settings_block_contacts_searching_desc">ذاتی پروفائل سے ورک پروفائل کے اندر موجود رابطوں تک رسائی مسترد کریں۔</string>
     <string name="settings_payment_stub">پیمنٹ سروس سٹب</string>
-    <string name="settings_payment_stub_desc">مرکزی پروفائل میں ایک جعلی NFC پیمنٹ سروس فعال کریں، تاکہ ترتیبات - NFC کے تحت \"کانٹیکٹ لیس ادائیگیاں\" کا اختیار فعال ہو جائے اور آپ ورک پروفائل کے اندر کوئی ادائیگی ایپ منتخب کر سکیں۔ یہ Android کے اس بگ کا حل ہے جس کی وجہ سے مرکزی پروفائل میں کوئی ادائیگی ایپ نہ ہونے پر ورک پروفائل میں ادائیگی ایپ منتخب کرنا ناممکن ہو جاتا ہے۔</string>
+    <string name="settings_payment_stub_desc">ذاتی پروفائل میں \"پیمنٹ سروس سٹب (استعمال نہ کریں)\" رجسٹر کرتا ہے تاکہ ذاتی پروفائل میں کوئی ادائیگی ایپ سیٹ اپ نہ ہونے پر آپ ورک پروفائل سے کانٹیکٹ لیس ادائیگی ایپ منتخب کر سکیں۔</string>
     <string name="settings_services">سروسز</string>
     <string name="settings_auto_freeze_service">خودکار فریز سروس</string>
     <string name="settings_auto_freeze_service_desc">اسکرین بند ہونے کے بعد، خودکار فریز کے لیے نشان زد ان ایپس کو فریز کریں جنہیں آپ نے Work Alcove یا ان فریز اور لانچ شارٹ کٹ سے کھولا تھا۔</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">ورک ایپس کو فریز اور ان فریز کریں</string>
-    <string name="perm_api_freeze_desc">اس ایپ کو آپ کی Work Alcove پروفائل کے اندر ایپس کو فریز اور ان فریز کرنے کی اجازت دیتا ہے۔</string>
+    <string name="perm_api_freeze_desc">اس ایپ کو آپ کی ورک پروفائل کے اندر ایپس کو فریز اور ان فریز کرنے کی اجازت دیتا ہے۔</string>
     <string name="perm_api_launch_label">ورک ایپس لانچ کریں</string>
-    <string name="perm_api_launch_desc">اس ایپ کو آپ کی Work Alcove پروفائل کے اندر ایپس کو ان فریز اور لانچ کرنے کی اجازت دیتا ہے۔</string>
+    <string name="perm_api_launch_desc">اس ایپ کو آپ کی ورک پروفائل کے اندر ایپس کو ان فریز اور لانچ کرنے کی اجازت دیتا ہے۔</string>
     <string name="perm_api_suspend_label">ورک ایپس کو معطل اور بحال کریں</string>
-    <string name="perm_api_suspend_desc">اس ایپ کو آپ کی Work Alcove پروفائل کے اندر ایپس کو عارضی طور پر روکنے یا دوبارہ شروع کرنے کی اجازت دیتا ہے۔</string>
+    <string name="perm_api_suspend_desc">اس ایپ کو آپ کی ورک پروفائل کے اندر ایپس کو عارضی طور پر روکنے یا دوبارہ شروع کرنے کی اجازت دیتا ہے۔</string>
     <string name="setup_wizard_existing_profile">موجودہ ورک پروفائل مل گئی</string>
     <string name="setup_wizard_existing_profile_text">اس آلے پر پہلے سے ہی کسی اور ایپ کے زیرِ انتظام ورک پروفائل موجود ہے۔ Android ایک وقت میں صرف ایک ورک پروفائل کی اجازت دیتا ہے۔\n\nپہلے اپنی ورک ایپس اسکین کرنے اور فائلوں کا بیک اپ لینے کے لیے مائیگریشن اسسٹنٹ استعمال کریں، پھر موجودہ ورک پروفائل ہٹانے کے لیے Android سیٹنگز کھولیں۔ ہٹانے کے بعد سیٹ اپ جاری رکھنے کے لیے یہاں واپس آئیں۔</string>
     <string name="setup_wizard_open_settings">سیٹنگز کھولیں</string>

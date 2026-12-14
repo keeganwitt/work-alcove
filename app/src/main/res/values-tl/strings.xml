@@ -19,7 +19,7 @@
     <string name="help_title">Tulong</string>
     <string name="help_topics">Lahat ng paksa</string>
     <string name="help_work_apps_title">Pag-clone ng mga app</string>
-    <string name="help_work_apps_text">Sa tab na <b>Pangunahin</b>, mag-tap ng app at piliin ang <b>I-clone sa profile sa trabaho</b>. Buksan ang kopyang pang-trabaho mula sa tab na <b>Profile sa trabaho</b> o hanapin ang badge na briefcase nito sa iyong launcher.\n\nAng kopyang pang-trabaho ay may sariling data ng app at pag-sign in. I-setup ito gamit ang account na gusto mong gamitin sa profile na iyon.</string>
+    <string name="help_work_apps_text">Sa tab na <b>Personal</b>, mag-tap ng app at piliin ang <b>I-clone sa profile sa trabaho</b>. Buksan ang kopyang pang-trabaho mula sa tab na <b>Trabaho</b> o hanapin ang badge na briefcase nito sa iyong launcher.\n\nAng kopyang pang-trabaho ay may sariling data ng app at pag-sign in. I-setup ito gamit ang account na gusto mong gamitin sa profile na iyon.</string>
     <string name="help_freezing_title">Pag-freeze &amp; pag-suspend ng mga app</string>
     <string name="help_freezing_text">Itinatago ng <b>I-freeze</b> ang isang app sa trabaho at ganap na hinaharangan ang aktibidad nito sa background habang pinapanatili ang data nito. Piliin ang <b>I-unfreeze</b> o <b>I-unfreeze at Ilunsad</b> upang magamit itong muli.\n\nPinapahinto ng <b>I-suspend</b> ang isang app sa trabaho at pinapatahimik ang mga notification nito habang nananatiling nakikita ang icon nito (naka-grey out).\n\nFini-freeze ng <b>Awtomatikong I-freeze</b> ang mga minarkahang app pagkatapos mag-lock ng screen kapag binuksan mula sa Work Alcove o sa shortcut na <b>I-unfreeze at Ilunsad</b>. I-enable ang <b>App Watcher</b> sa Mga Setting para sa mabilisang notification upang i-freeze ang aktibong app o bawiin ang mga pinangangasiwaang pahintulot nito.</string>
     <string name="help_files_title">Mga file sa pagitan ng mga profile</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Privacy &amp; seguridad</string>
     <string name="help_privacy_text">Hinahayaan ka ng <b>Pangangasiwa ng pahintulot</b> na sapilitang tanggihan ang mga pangkalahatang pahintulot (Telepono, SMS, Lokasyon, Storage) para sa mga app sa trabaho o sabay-sabay na bawiin ang mga ito para sa lahat ng app ng user.\n\nNililimitahan ng <b>ADB Secure</b> at <b>Harangan ang paglilipat ng file sa USB</b> ang debugging at access sa USB kung sinusuportahan, at nangangailangan ang <b>Kumpirmasyon sa seguridad</b> ng PIN o biometrics ng iyong device bago i-off ang mga proteksyon.\n\nGamitin ang <b>I-filter ang mga app</b> sa menu upang makita kung aling mga app ang humihingi ng <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b>, o gumagamit ng Scoped Storage.</string>
     <string name="help_calendar_title">Mga personal na kalendaryo</string>
-    <string name="help_calendar_text">Upang makita ang mga personal na kalendaryo sa kopyang pang-trabaho ng Google Calendar, i-install ang Calendar sa parehong profile. Sa tab na <b>Profile sa trabaho</b> ng Work Alcove, i-tap ang Calendar at i-enable ang <b>Payagan ang mga Kahilingan ng Konektadong App</b>.\n\nBuksan ang Calendar na may badge na briefcase at pumunta sa <b>Mga Setting → Mga personal na kalendaryo</b>. Piliin ang <b>Ikonekta ang mga app na ito</b> at sundin ang mga prompt ng Android. Nakadepende ang opsyon sa iyong Calendar app at account.</string>
+    <string name="help_calendar_text">Upang makita ang mga personal na kalendaryo sa kopyang pang-trabaho ng Google Calendar, i-install ang Calendar sa parehong profile. Buksan ang Work Alcove → <b>Mga Setting → Mga konektadong work at personal na app</b> (o i-tap ang Calendar sa tab na <b>Trabaho</b> at i-enable ang <b>Payagan ang mga Kahilingan ng Konektadong App</b>) at lagyan ng check ang Calendar.\n\nPagkatapos, buksan ang Calendar na may badge na briefcase at pumunta sa <b>Mga Setting → Mga personal na kalendaryo</b>. Piliin ang <b>Ikonekta ang mga app na ito</b> at sundin ang mga prompt ng Android. Nakadepende ang opsyon sa iyong Calendar app at account.</string>
     <string name="setup_wizard_ready_text">Kapag na-tap mo ang \"Susunod,\" hihilingin sa iyo ng Android na mag-setup ng profile sa trabaho.\n\nKung binanggit ng Android ang isang <b>IT administrator</b> habang nagse-setup, ang ibig sabihin nito ay ang Work Alcove. Ikaw ang magpapasya kung paano gagamitin ang profile, at pinamamahalaan ito ng Work Alcove para sa iyo.</string>
     <string name="setup_wizard_please_wait">Pakihintay…</string>
     <string name="setup_wizard_please_wait_text">Sinusubukan naming simulan ang Profile sa Trabaho at i-setup ang Work Alcove sa iyong device.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Nag-i-install…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Pangunahin</string>
-    <string name="fragment_profile_work">Profile sa trabaho</string>
+    <string name="fragment_profile_main">Personal</string>
+    <string name="fragment_profile_work">Trabaho</string>
     <string name="list_item_disabled">[Naka-freeze] %s</string>
     <string name="batch_operation">Sabayang operasyon</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">I-clone sa profile sa trabaho</string>
-    <string name="clone_to_main_profile">I-clone sa Pangunahing Profile</string>
+    <string name="clone_to_main_profile">I-clone sa personal na profile</string>
     <string name="uninstall_app">I-uninstall</string>
     <string name="freeze_app">I-freeze</string>
     <string name="freeze_app_action">I-freeze (itago at ihinto)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Gumawa ng Shortcut sa Pag-unfreeze at/o Paglunsad</string>
     <string name="unfreeze_and_launch">I-unfreeze at Ilunsad</string>
     <string name="auto_freeze">Awtomatikong I-freeze</string>
-    <string name="allow_cross_profile_widgets">Payagan ang mga Widget sa Pangunahing Profile</string>
+    <string name="allow_cross_profile_widgets">Payagan ang mga Widget sa Personal na Profile</string>
     <string name="allow_cross_profile_interaction">Payagan ang mga Kahilingan ng Konektadong App</string>
     <string name="manage_app_restrictions">Pamahalaan ang mga paghihigpit ng app</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Naka-on</string>
     <string name="managed_restrictions_disabled">Naka-off</string>
     <string name="settings_block_contacts_searching">Harangan ang Paghahanap ng mga Contact</string>
-    <string name="settings_block_contacts_searching_desc">Tanggihan ang access mula sa pangunahing profile patungo sa mga contact sa loob ng profile sa trabaho.</string>
+    <string name="settings_block_contacts_searching_desc">Tanggihan ang access mula sa personal na profile patungo sa mga contact sa loob ng profile sa trabaho.</string>
     <string name="settings_payment_stub">Stub ng Serbisyo ng Pagbabayad</string>
-    <string name="settings_payment_stub_desc">Mag-enable ng pekeng serbisyo ng pagbabayad ng NFC sa pangunahing profile, upang ma-enable ang opsyong \"contactless payments\" sa ilalim ng Mga Setting - NFC at mapayagan kang pumili ng app sa pagbabayad sa loob ng profile sa trabaho. Nilulutas nito ang isang bug sa Android na pumipigil sa pagpili ng app sa pagbabayad sa loob ng profile sa trabaho kung walang available sa pangunahing profile.</string>
+    <string name="settings_payment_stub_desc">Inirerehistro ang \"Stub ng Serbisyo ng Pagbabayad (HUWAG GAMITIN)\" sa personal na profile upang makapili ka ng contactless payment app mula sa profile sa trabaho kapag walang naka-setup sa personal na profile.</string>
     <string name="settings_services">Mga Serbisyo</string>
     <string name="settings_auto_freeze_service">Serbisyo ng Awtomatikong Pag-freeze</string>
     <string name="settings_auto_freeze_service_desc">Pagkatapos mag-off ang screen, i-freeze ang mga app na minarkahang Awtomatikong I-freeze na binuksan mo mula sa Work Alcove o sa shortcut na I-unfreeze at Ilunsad.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">I-freeze at i-unfreeze ang mga app sa trabaho</string>
-    <string name="perm_api_freeze_desc">Pinapayagan ang app na ito na i-freeze at i-unfreeze ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="perm_api_freeze_desc">Pinapayagan ang app na ito na i-freeze at i-unfreeze ang mga app sa loob ng iyong profile sa trabaho.</string>
     <string name="perm_api_launch_label">Ilunsad ang mga app sa trabaho</string>
-    <string name="perm_api_launch_desc">Pinapayagan ang app na ito na i-unfreeze at ilunsad ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="perm_api_launch_desc">Pinapayagan ang app na ito na i-unfreeze at ilunsad ang mga app sa loob ng iyong profile sa trabaho.</string>
     <string name="perm_api_suspend_label">I-suspend at i-unsuspend ang mga app sa trabaho</string>
-    <string name="perm_api_suspend_desc">Pinapayagan ang app na ito na i-pause o ipagpatuloy ang mga app sa loob ng iyong Work Alcove profile.</string>
+    <string name="perm_api_suspend_desc">Pinapayagan ang app na ito na i-pause o ipagpatuloy ang mga app sa loob ng iyong profile sa trabaho.</string>
     <string name="setup_wizard_existing_profile">May nakitang umiiral na work profile</string>
     <string name="setup_wizard_existing_profile_text">Mayroon nang work profile ang device na ito na pinamamahalaan ng ibang app. Isang work profile lang ang pinapayagan ng Android nang sabay.\n\nGamitin muna ang Migration assistant para i-scan ang iyong mga work app at i-back up ang mga file, pagkatapos ay buksan ang Android Settings para alisin ang umiiral na work profile. Bumalik dito kapag naalis na ito para ipagpatuloy ang setup.</string>
     <string name="setup_wizard_open_settings">Buksan ang Settings</string>

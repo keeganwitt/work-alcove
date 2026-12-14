@@ -19,7 +19,7 @@
     <string name="help_title">Yardım</string>
     <string name="help_topics">Tüm konular</string>
     <string name="help_work_apps_title">Uygulamaları klonlama</string>
-    <string name="help_work_apps_text"><b>Ana</b> sekmesinde bir uygulamaya dokunun ve <b>İş profiline klonla</b>\'yı seçin. İş kopyasını <b>İş profili</b> sekmesinden açın veya başlatıcınızda evrak çantası rozetine sahip simgeyi arayın.\n\nİş kopyasının kendi uygulama verileri ve oturum açma bilgileri vardır. Bu profilde kullanmak istediğiniz hesapla kurun.</string>
+    <string name="help_work_apps_text"><b>Kişisel</b> sekmesinde bir uygulamaya dokunun ve <b>İş profiline klonla</b>\'yı seçin. İş kopyasını <b>İş</b> sekmesinden açın veya başlatıcınızda evrak çantası rozetine sahip simgeyi arayın.\n\nİş kopyasının kendi uygulama verileri ve oturum açma bilgileri vardır. Bu profilde kullanmak istediğiniz hesapla kurun.</string>
     <string name="help_freezing_title">Uygulamaları dondurma &amp; askıya alma</string>
     <string name="help_freezing_text"><b>Dondur</b>, bir iş uygulamasını gizler ve verilerini koruyarak arka plan etkinliğini tamamen engeller. Tekrar kullanmak için <b>Aktifleştir</b> veya <b>Aktifleştir ve Çalıştır</b>\'ı seçin.\n\n<b>Askıya al</b>, bir iş uygulamasını duraklatır ve simgesini görünür (soluk) bırakırken bildirimlerini susturur.\n\n<b>Otomatik Dondur</b>, Work Alcove\'dan veya <b>Aktifleştir ve Çalıştır</b> kısayolundan açılan işaretli uygulamaları ekran kilitlendikten sonra dondurur. Etkin bir uygulamayı dondurmak veya denetlenen izinlerini geri almak üzere hızlı bir bildirim için Ayarlar\'da <b>Uygulama İzleyici</b>\'yi etkinleştirin.</string>
     <string name="help_files_title">Profiller arası dosyalar</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Gizlilik &amp; güvenlik</string>
     <string name="help_privacy_text"><b>İzin denetimi</b>, iş uygulamaları için genel izinleri (Telefon, SMS, Konum, Depolama) zorla reddetmenize veya tüm kullanıcı uygulamaları için toplu olarak geri almanıza olanak tanır.\n\n<b>ADB Güvenli</b> ve <b>USB dosya aktarımını engelle</b>, desteklenen cihazlarda hata ayıklamayı ve USB erişimini kısıtlar; <b>Güvenlik onayı</b> ise korumaları kapatmadan önce cihaz PIN\'inizi veya biyometrik doğrulamayı gerektirir.\n\nHangi uygulamaların <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> istediğini veya Scoped Storage kullandığını görmek için menüdeki <b>Uygulamaları filtrele</b>\'yi kullanın.</string>
     <string name="help_calendar_title">Kişisel takvimler</string>
-    <string name="help_calendar_text">Google Takvim\'in iş kopyasında kişisel takvimleri görmek için Takvim\'i her iki profile de yükleyin. Work Alcove\'ın <b>İş profili</b> sekmesinde Takvim\'e dokunun ve <b>Bağlı Uygulama İsteklerine İzin Ver</b>\'i etkinleştirin.\n\nEvrak çantası rozetli Takvim\'i açın ve <b>Ayarlar → Kişisel takvimler</b>\'e gidin. <b>Bu uygulamaları bağla</b>\'yı seçin ve Android\'in istemlerini izleyin. Bu seçenek Takvim uygulamanıza ve hesabınıza bağlıdır.</string>
+    <string name="help_calendar_text">Google Takvim\'in iş kopyasında kişisel takvimleri görmek için Takvim\'i her iki profile de yükleyin. Work Alcove → <b>Ayarlar → Bağlı iş ve kişisel uygulamalar</b>\'ı açın (veya <b>İş</b> sekmesinde Takvim\'e dokunup <b>Bağlı Uygulama İsteklerine İzin Ver</b>\'i etkinleştirin) ve Takvim\'i işaretleyin.\n\nArdından evrak çantası rozetli Takvim\'i açın ve <b>Ayarlar → Kişisel takvimler</b>\'e gidin. <b>Bu uygulamaları bağla</b>\'yı seçin ve Android\'in istemlerini izleyin. Bu seçenek Takvim uygulamanıza ve hesabınıza bağlıdır.</string>
     <string name="setup_wizard_ready_text">\"İleri\"ye dokunduğunuzda Android sizden bir iş profili kurmanızı isteyecektir.\n\nKurulum sırasında Android bir <b>BT yöneticisinden</b> bahsederse bu Work Alcove anlamına gelir. Profilin nasıl kullanılacağına siz karar verirsiniz ve Work Alcove bunu sizin adınıza yönetir.</string>
     <string name="setup_wizard_please_wait">Lütfen bekleyin…</string>
     <string name="setup_wizard_please_wait_text">Cihazınızda İş Profili başlatılmaya ve Work Alcove kurulmaya çalışılıyor.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Yükleniyor…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Ana</string>
-    <string name="fragment_profile_work">İş profili</string>
+    <string name="fragment_profile_main">Kişisel</string>
+    <string name="fragment_profile_work">İş</string>
     <string name="list_item_disabled">[Dondurulmuş] %s</string>
     <string name="batch_operation">Toplu işlem</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">İş profiline klonla</string>
-    <string name="clone_to_main_profile">Ana Profile Klonla</string>
+    <string name="clone_to_main_profile">Kişisel profile klonla</string>
     <string name="uninstall_app">Kaldır</string>
     <string name="freeze_app">Dondur</string>
     <string name="freeze_app_action">Dondur (gizle ve durdur)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Aktifleştir ve/veya Çalıştır Kısayolu Oluştur</string>
     <string name="unfreeze_and_launch">Aktifleştir ve Çalıştır</string>
     <string name="auto_freeze">Otomatik Dondur</string>
-    <string name="allow_cross_profile_widgets">Ana Profilde Widget\'lara İzin Ver</string>
+    <string name="allow_cross_profile_widgets">Kişisel Profilde Widget\'lara İzin Ver</string>
     <string name="allow_cross_profile_interaction">Bağlı Uygulama İsteklerine İzin Ver</string>
     <string name="manage_app_restrictions">Uygulama kısıtlamalarını yönet</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Açık</string>
     <string name="managed_restrictions_disabled">Kapalı</string>
     <string name="settings_block_contacts_searching">Kişi Aramasını Engelle</string>
-    <string name="settings_block_contacts_searching_desc">Ana profilden iş profilindeki kişilere erişimi reddet.</string>
+    <string name="settings_block_contacts_searching_desc">Kişisel profilden iş profilindeki kişilere erişimi reddet.</string>
     <string name="settings_payment_stub">Ödeme Hizmeti Taslağı</string>
-    <string name="settings_payment_stub_desc">Ana profilde sahte bir NFC ödeme hizmeti etkinleştirir; böylece Ayarlar - NFC altındaki \"temassız ödemeler\" seçeneği etkinleşir ve iş profili içinden bir ödeme uygulaması seçmenize olanak tanır. Bu, ana profilde hiç ödeme uygulaması yoksa iş profili içindeki bir ödeme uygulamasının seçilememesine yol açan bir Android hatasını aşar.</string>
+    <string name="settings_payment_stub_desc">Kişisel profilde hiç ödeme uygulaması kurulmadığında iş profilinden bir temassız ödeme uygulaması seçebilmeniz için kişisel profilde \"Ödeme Hizmeti Taslağı (KULLANMAYIN)\" hizmetini kaydeder.</string>
     <string name="settings_services">Hizmetler</string>
     <string name="settings_auto_freeze_service">Otomatik Dondurma Hizmeti</string>
     <string name="settings_auto_freeze_service_desc">Ekran kapandıktan sonra, Work Alcove\'dan veya Aktifleştir ve Çalıştır kısayolundan açtığınız Otomatik Dondur işaretli uygulamaları dondurun.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">İş uygulamalarını dondur ve aktifleştir</string>
-    <string name="perm_api_freeze_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları dondurmasına ve aktifleştirmesine izin verir.</string>
+    <string name="perm_api_freeze_desc">Bu uygulamanın iş profilinizdeki uygulamaları dondurmasına ve aktifleştirmesine izin verir.</string>
     <string name="perm_api_launch_label">İş uygulamalarını çalıştır</string>
-    <string name="perm_api_launch_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları aktifleştirmesine ve çalıştırmasına izin verir.</string>
+    <string name="perm_api_launch_desc">Bu uygulamanın iş profilinizdeki uygulamaları aktifleştirmesine ve çalıştırmasına izin verir.</string>
     <string name="perm_api_suspend_label">İş uygulamalarını askıya al ve askıdan çıkar</string>
-    <string name="perm_api_suspend_desc">Bu uygulamanın Work Alcove profilinizdeki uygulamaları duraklatmasına veya sürdürmesine izin verir.</string>
+    <string name="perm_api_suspend_desc">Bu uygulamanın iş profilinizdeki uygulamaları duraklatmasına veya sürdürmesine izin verir.</string>
     <string name="setup_wizard_existing_profile">Mevcut iş profili bulundu</string>
     <string name="setup_wizard_existing_profile_text">Bu cihazda başka bir uygulama tarafından yönetilen bir iş profili zaten var. Android aynı anda yalnızca bir iş profiline izin verir.\n\nÖnce iş uygulamalarınızı taramak ve dosyaları yedeklemek için Geçiş yardımcısını kullanın, ardından mevcut iş profilini kaldırmak için Android Ayarları’nı açın. Kaldırıldıktan sonra kuruluma devam etmek için buraya dönün.</string>
     <string name="setup_wizard_open_settings">Ayarları Aç</string>

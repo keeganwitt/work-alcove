@@ -19,7 +19,7 @@
     <string name="help_title">עזרה</string>
     <string name="help_topics">כל הנושאים</string>
     <string name="help_work_apps_title">שכפול אפליקציות</string>
-    <string name="help_work_apps_text">בלשונית <b>ראשי</b>, הקש על אפליקציה ובחר <b>שכפל לפרופיל העבודה</b>. פתח את עותק העבודה מלשונית <b>פרופיל עבודה</b> או חפש את סמל המזוודה שלו במפעיל האפליקציות.\n\nלעותק העבודה יש נתוני אפליקציה והתחברות משלו. הגדר אותו עם החשבון שברצונך להשתמש בו בפרופיל זה.</string>
+    <string name="help_work_apps_text">בלשונית <b>אישי</b>, הקש על אפליקציה ובחר <b>שכפל לפרופיל העבודה</b>. פתח את עותק העבודה מלשונית <b>עבודה</b> או חפש את סמל המזוודה שלו במפעיל האפליקציות.\n\nלעותק העבודה יש נתוני אפליקציה והתחברות משלו. הגדר אותו עם החשבון שברצונך להשתמש בו בפרופיל זה.</string>
     <string name="help_freezing_title">הקפאה והשעיה של אפליקציות</string>
     <string name="help_freezing_text"><b>הקפאה</b> מסתירה אפליקציית עבודה וחוסמת לחלוטין את פעילות הרקע שלה תוך שמירה על נתוניה. בחר <b>בטל הקפאה</b> או <b>בטל הקפאה והפעל</b> כדי להשתמש בה שוב.\n\n<b>השעיה</b> משהה אפליקציית עבודה ומשתיקה את ההתראות שלה תוך השארת הסמל גלוי (מאופר).\n\n<b>הקפאה אוטומטית</b> מקפיאה אפליקציות מסומנות לאחר נעילת המסך כשהן נפתחות מ-Work Alcove או מקיצור הדרך <b>בטל הקפאה והפעל</b>. הפעל את <b>מנטר האפליקציות</b> בהגדרות לקבלת התראה מהירה להקפאת אפליקציה פעילה או לשלילת הרשאותיה המפוקחות.</string>
     <string name="help_files_title">קבצים בין פרופילים</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">פרטיות ואבטחה</string>
     <string name="help_privacy_text"><b>פיקוח על הרשאות</b> מאפשר לך לכפות שלילת הרשאות גלובליות (טלפון, SMS, מיקום, אחסון) עבור אפליקציות עבודה או לשלול אותן באצווה עבור כל אפליקציות המשתמש.\n\n<b>אבטחת ADB</b> ו<b>חסימת העברת קבצים ב-USB</b> מגבילות ניפוי שגיאות וגישת USB היכן שנתמך, ו<b>אישור אבטחה</b> דורש את קוד ה-PIN של המכשיר או זיהוי ביומטרי לפני כיבוי הגנות.\n\nהשתמש ב<b>סינון אפליקציות</b> בתפריט כדי לראות אילו אפליקציות מבקשות <b>QUERY_ALL_PACKAGES</b>,‏ <b>MANAGE_EXTERNAL_STORAGE</b> או משתמשות באחסון תחום.</string>
     <string name="help_calendar_title">יומנים אישיים</string>
-    <string name="help_calendar_text">כדי לראות יומנים אישיים בעותק העבודה של יומן Google, התקן את יומן בשני הפרופילים. בלשונית <b>פרופיל עבודה</b> ב-Work Alcove, הקש על יומן והפעל את <b>אפשר בקשות מאפליקציות מחוברות</b>.\n\nפתח את אפליקציית היומן עם סמל המזוודה ועבור אל <b>הגדרות ← יומנים אישיים</b>. בחר <b>חבר אפליקציות אלה</b> ופעל לפי הנחיות Android. האפשרות תלויה באפליקציית היומן ובחשבון שלך.</string>
+    <string name="help_calendar_text">כדי לראות יומנים אישיים בעותק העבודה של יומן Google, התקן את יומן בשני הפרופילים. פתח את Work Alcove ← <b>הגדרות ← אפליקציות עבודה ואפליקציות אישיות מחוברות</b> (או הקש על יומן בלשונית <b>עבודה</b> והפעל את <b>אפשר בקשות מאפליקציות מחוברות</b>) וסמן את יומן.\n\nלאחר מכן פתח את אפליקציית היומן עם סמל המזוודה ועבור אל <b>הגדרות ← יומנים אישיים</b>. בחר <b>חבר אפליקציות אלה</b> ופעל לפי הנחיות Android. האפשרות תלויה באפליקציית היומן ובחשבון שלך.</string>
     <string name="setup_wizard_ready_text">כאשר תקיש על \"הבא\", מערכת Android תבקש ממך להגדיר פרופיל עבודה.\n\nאם Android מזכירה <b>מנהל IT</b> במהלך ההגדרה, הכוונה היא ל-Work Alcove. אתה מחליט כיצד להשתמש בפרופיל, ו-Work Alcove מנהלת אותו בשמך.</string>
     <string name="setup_wizard_please_wait">נא להמתין…</string>
     <string name="setup_wizard_please_wait_text">אנו מנסים לאתחל את פרופיל העבודה ולהגדיר את Work Alcove במכשיר שלך.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">מתקין…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">ראשי</string>
-    <string name="fragment_profile_work">פרופיל עבודה</string>
+    <string name="fragment_profile_main">אישי</string>
+    <string name="fragment_profile_work">עבודה</string>
     <string name="list_item_disabled">[מוקפא] %s</string>
     <string name="batch_operation">פעולת אצווה</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">שכפל לפרופיל העבודה</string>
-    <string name="clone_to_main_profile">שכפל לפרופיל הראשי</string>
+    <string name="clone_to_main_profile">שכפל לפרופיל האישי</string>
     <string name="uninstall_app">הסר התקנה</string>
     <string name="freeze_app">הקפא</string>
     <string name="freeze_app_action">הקפא (הסתר ועצור)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">צור קיצור דרך לביטול הקפאה ו/או הפעלה</string>
     <string name="unfreeze_and_launch">בטל הקפאה והפעל</string>
     <string name="auto_freeze">הקפאה אוטומטית</string>
-    <string name="allow_cross_profile_widgets">אפשר ווידג\'טים בפרופיל הראשי</string>
+    <string name="allow_cross_profile_widgets">אפשר ווידג\'טים בפרופיל האישי</string>
     <string name="allow_cross_profile_interaction">אפשר בקשות מאפליקציות מחוברות</string>
     <string name="manage_app_restrictions">נהל הגבלות אפליקציה</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">מופעל</string>
     <string name="managed_restrictions_disabled">כבוי</string>
     <string name="settings_block_contacts_searching">חסום חיפוש אנשי קשר</string>
-    <string name="settings_block_contacts_searching_desc">מנע גישה מהפרופיל הראשי לאנשי קשר בתוך פרופיל העבודה.</string>
+    <string name="settings_block_contacts_searching_desc">מנע גישה מהפרופיל האישי לאנשי קשר בתוך פרופיל העבודה.</string>
     <string name="settings_payment_stub">שירות תשלום מדומה</string>
-    <string name="settings_payment_stub_desc">מפעיל שירות תשלום NFC מדומה בפרופיל הראשי, כך שהאפשרות \"תשלומים ללא מגע\" תחת הגדרות - NFC תהפוך לזמינה ותאפשר לך לבחור אפליקציית תשלום בתוך פרופיל העבודה. זה עוקף באג ב-Android שמונע בחירת אפליקציית תשלום בפרופיל העבודה אם אין אף אחת בפרופיל הראשי.</string>
+    <string name="settings_payment_stub_desc">רושם את \"שירות תשלום מדומה (אין להשתמש)\" בפרופיל האישי כדי שתוכל לבחור אפליקציית תשלום ללא מגע מפרופיל העבודה כאשר אין אפליקציה כזו מוגדרת בפרופיל האישי.</string>
     <string name="settings_services">שירותים</string>
     <string name="settings_auto_freeze_service">שירות הקפאה אוטומטית</string>
     <string name="settings_auto_freeze_service_desc">לאחר כיבוי המסך, הקפא אפליקציות המסומנות להקפאה אוטומטית שפתחת מ-Work Alcove או מקיצור הדרך בטל הקפאה והפעל.</string>
@@ -294,11 +294,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">הקפאה וביטול הקפאה של אפליקציות עבודה</string>
-    <string name="perm_api_freeze_desc">מאפשר לאפליקציה זו להקפיא ולבטל הקפאה של אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="perm_api_freeze_desc">מאפשר לאפליקציה זו להקפיא ולבטל הקפאה של אפליקציות בתוך פרופיל העבודה שלך.</string>
     <string name="perm_api_launch_label">הפעלת אפליקציות עבודה</string>
-    <string name="perm_api_launch_desc">מאפשר לאפליקציה זו לבטל הקפאה ולהפעיל אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="perm_api_launch_desc">מאפשר לאפליקציה זו לבטל הקפאה ולהפעיל אפליקציות בתוך פרופיל העבודה שלך.</string>
     <string name="perm_api_suspend_label">השעיה וביטול השעיה של אפליקציות עבודה</string>
-    <string name="perm_api_suspend_desc">מאפשר לאפליקציה זו להשהות או לחדש אפליקציות בתוך פרופיל Work Alcove שלך.</string>
+    <string name="perm_api_suspend_desc">מאפשר לאפליקציה זו להשהות או לחדש אפליקציות בתוך פרופיל העבודה שלך.</string>
     <string name="setup_wizard_existing_profile">נמצא פרופיל עבודה קיים</string>
     <string name="setup_wizard_existing_profile_text">במכשיר זה כבר קיים פרופיל עבודה המנוהל על ידי אפליקציה אחרת. Android מאפשרת פרופיל עבודה אחד בלבד בכל פעם.\n\nהשתמש תחילה באשף ההעברה כדי לסרוק את אפליקציות העבודה ולגבות קבצים, ולאחר מכן פתח את הגדרות Android כדי להסיר את פרופיל העבודה הקיים. חזור לכאן לאחר ההסרה כדי להמשיך בהגדרה.</string>
     <string name="setup_wizard_open_settings">פתח הגדרות</string>

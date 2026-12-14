@@ -19,7 +19,7 @@
     <string name="help_title">說明</string>
     <string name="help_topics">所有主題</string>
     <string name="help_work_apps_title">複製應用程式</string>
-    <string name="help_work_apps_text">在<b>主設定檔</b>分頁中點選應用程式，並選擇<b>複製到工作設定檔</b>。您可從<b>工作設定檔</b>分頁開啟工作版應用程式，或在啟動器中尋找帶有公事包標記的圖示。\n\n工作版應用程式擁有獨立的資料與登入狀態，請使用您想在該設定檔中使用的帳號進行設定。</string>
+    <string name="help_work_apps_text">在<b>個人</b>分頁中點選應用程式，並選擇<b>複製到工作設定檔</b>。您可從<b>工作</b>分頁開啟工作版應用程式，或在啟動器中尋找帶有公事包標記的圖示。\n\n工作版應用程式擁有獨立的資料與登入狀態，請使用您想在該設定檔中使用的帳號進行設定。</string>
     <string name="help_freezing_title">凍結與暫停應用程式</string>
     <string name="help_freezing_text"><b>凍結</b>會隱藏工作應用程式並完全阻斷其背景活動，同時保留應用程式資料。若要再次使用，請選擇<b>解除凍結</b>或<b>解除凍結並啟動</b>。\n\n<b>暫停</b>會暫停工作應用程式並將其通知靜音，同時保留圖示顯示（呈灰階）。\n\n<b>自動凍結</b>會在您從 Work Alcove 或<b>解除凍結並啟動</b>捷徑開啟已標記的應用程式後，於螢幕鎖定時自動凍結它們。在設定中啟用<b>應用程式監看器</b>，即可透過快速通知凍結使用中的應用程式或撤銷其受監管的權限。</string>
     <string name="help_files_title">在設定檔之間傳輸檔案</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">隱私與安全性</string>
     <string name="help_privacy_text"><b>權限監管</b>可讓您為工作應用程式強制拒絕全域權限（電話、簡訊、位置、儲存空間），或為所有使用者應用程式批次撤銷這些權限。\n\n<b>ADB 安全模式</b>與<b>封鎖 USB 檔案傳輸</b>可在裝置支援時限制偵錯與 USB 存取；<b>安全確認</b>則要求在關閉防護前驗證裝置 PIN 碼或生物辨識。\n\n使用選單中的<b>篩選應用程式</b>可檢視哪些應用程式要求 <b>QUERY_ALL_PACKAGES</b>、<b>MANAGE_EXTERNAL_STORAGE</b>，或使用分區儲存空間。</string>
     <string name="help_calendar_title">個人日曆</string>
-    <string name="help_calendar_text">若要在工作版 Google 日曆中檢視個人日曆，請在兩個設定檔中都安裝「日曆」。在 Work Alcove 的<b>工作設定檔</b>分頁中點選「日曆」並啟用<b>允許已連結的應用程式要求</b>。\n\n開啟帶有公事包標記的「日曆」，前往<b>設定 → 個人日曆</b>，選擇<b>連結這些應用程式</b>並依 Android 提示操作。此選項視您的日曆應用程式與帳號而定。</string>
+    <string name="help_calendar_text">若要在工作版 Google 日曆中檢視個人日曆，請在兩個設定檔中都安裝「日曆」。開啟 Work Alcove → <b>設定 → 已連結的工作與個人應用程式</b>（或在<b>工作</b>分頁中點選「日曆」並啟用<b>允許已連結的應用程式要求</b>），然後勾選「日曆」。\n\n接著開啟帶有公事包標記的「日曆」，前往<b>設定 → 個人日曆</b>，選擇<b>連結這些應用程式</b>並依 Android 提示操作。此選項視您的日曆應用程式與帳號而定。</string>
     <string name="setup_wizard_ready_text">點選「下一步」後，Android 會要求您設定工作設定檔。\n\n若 Android 在設定期間提到 <b>IT 管理員</b>，指的就是 Work Alcove。工作設定檔的用途由您決定，Work Alcove 僅代表您管理它。</string>
     <string name="setup_wizard_please_wait">請稍候…</string>
     <string name="setup_wizard_please_wait_text">正在嘗試初始化工作設定檔並在您的裝置上設定 Work Alcove。</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">正在安裝…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">主設定檔</string>
-    <string name="fragment_profile_work">工作設定檔</string>
+    <string name="fragment_profile_main">個人</string>
+    <string name="fragment_profile_work">工作</string>
     <string name="list_item_disabled">[已凍結] %s</string>
     <string name="batch_operation">批次操作</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">複製到工作設定檔</string>
-    <string name="clone_to_main_profile">複製到主設定檔</string>
+    <string name="clone_to_main_profile">複製到個人設定檔</string>
     <string name="uninstall_app">解除安裝</string>
     <string name="freeze_app">凍結</string>
     <string name="freeze_app_action">凍結（隱藏並停止）</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">建立解除凍結／啟動捷徑</string>
     <string name="unfreeze_and_launch">解除凍結並啟動</string>
     <string name="auto_freeze">自動凍結</string>
-    <string name="allow_cross_profile_widgets">允許在主設定檔使用小工具</string>
+    <string name="allow_cross_profile_widgets">允許在個人設定檔使用小工具</string>
     <string name="allow_cross_profile_interaction">允許已連結的應用程式要求</string>
     <string name="manage_app_restrictions">管理應用程式受控限制</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">開啟</string>
     <string name="managed_restrictions_disabled">關閉</string>
     <string name="settings_block_contacts_searching">封鎖搜尋聯絡人</string>
-    <string name="settings_block_contacts_searching_desc">拒絕從主設定檔存取工作設定檔內的聯絡人。</string>
+    <string name="settings_block_contacts_searching_desc">拒絕從個人設定檔存取工作設定檔內的聯絡人。</string>
     <string name="settings_payment_stub">模擬付款服務</string>
-    <string name="settings_payment_stub_desc">在主設定檔中啟用一個假的 NFC 付款服務，使「設定 - NFC」下的「感應式付款」選項得以啟用，讓您能夠選擇工作設定檔內的付款應用程式。此舉可繞過主設定檔中沒有付款應用程式時無法選擇工作設定檔付款應用程式的 Android 系統錯誤。</string>
+    <string name="settings_payment_stub_desc">在個人設定檔中註冊\"模擬付款服務（請勿使用）\"，讓您在個人設定檔尚未設定感應式付款應用程式時，仍能選擇工作設定檔中的感應式付款應用程式。</string>
     <string name="settings_services">服務</string>
     <string name="settings_auto_freeze_service">自動凍結服務</string>
     <string name="settings_auto_freeze_service_desc">螢幕關閉後，自動凍結從 Work Alcove 或「解除凍結並啟動」捷徑開啟且已標記為自動凍結的應用程式。</string>
@@ -291,11 +291,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">凍結與解除凍結工作應用程式</string>
-    <string name="perm_api_freeze_desc">允許此應用程式凍結與解除凍結您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="perm_api_freeze_desc">允許此應用程式凍結與解除凍結您工作設定檔內的應用程式。</string>
     <string name="perm_api_launch_label">啟動工作應用程式</string>
-    <string name="perm_api_launch_desc">允許此應用程式解除凍結並啟動您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="perm_api_launch_desc">允許此應用程式解除凍結並啟動您工作設定檔內的應用程式。</string>
     <string name="perm_api_suspend_label">暫停與取消暫停工作應用程式</string>
-    <string name="perm_api_suspend_desc">允許此應用程式暫停或恢復您 Work Alcove 設定檔內的應用程式。</string>
+    <string name="perm_api_suspend_desc">允許此應用程式暫停或恢復您工作設定檔內的應用程式。</string>
     <string name="setup_wizard_existing_profile">找到現有的工作設定檔</string>
     <string name="setup_wizard_existing_profile_text">此裝置已有由其他應用程式管理的工作設定檔。Android 一次僅允許一個工作設定檔。\n\n請先使用遷移助理掃描工作應用程式並備份檔案，然後開啟 Android 設定以移除現有的工作設定檔。移除後返回此處繼續設定。</string>
     <string name="setup_wizard_open_settings">開啟設定</string>

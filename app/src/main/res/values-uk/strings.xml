@@ -19,7 +19,7 @@
     <string name="help_title">Довідка</string>
     <string name="help_topics">Усі теми</string>
     <string name="help_work_apps_title">Клонування додатків</string>
-    <string name="help_work_apps_text">На вкладці <b>Основний</b> торкніться додатка й виберіть <b>Клонувати в робочий профіль</b>. Відкрийте робочу копію з вкладки <b>Робочий профіль</b> або знайдіть її значок із портфелем у лаунчері.\n\nРобоча копія має власні дані й обліковий запис. Налаштуйте її з тим обліковим записом, який хочете використовувати в цьому профілі.</string>
+    <string name="help_work_apps_text">На вкладці <b>Особистий</b> торкніться додатка й виберіть <b>Клонувати в робочий профіль</b>. Відкрийте робочу копію з вкладки <b>Робочий</b> або знайдіть її значок із портфелем у лаунчері.\n\nРобоча копія має власні дані й обліковий запис. Налаштуйте її з тим обліковим записом, який хочете використовувати в цьому профілі.</string>
     <string name="help_freezing_title">Заморожування та призупинення додатків</string>
     <string name="help_freezing_text"><b>Заморозити</b> — приховує робочий додаток і повністю блокує його фонову активність, зберігаючи дані. Виберіть <b>Розморозити</b> або <b>Розморозити й запустити</b>, щоб скористатися ним знову.\n\n<b>Призупинити</b> — ставить робочий додаток на паузу та вимикає сповіщення, залишаючи його значок видимим (сірим).\n\n<b>Автозаморожування</b> заморожує позначені додатки після блокування екрана, якщо їх відкрили з Work Alcove або ярликом <b>Розморозити й запустити</b>. Увімкніть <b>Контроль додатків</b> у Налаштуваннях, щоб отримувати швидке сповіщення для заморожування активного додатка або відкликання його контрольованих дозволів.</string>
     <string name="help_files_title">Файли між профілями</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Приватність і безпека</string>
     <string name="help_privacy_text"><b>Контроль дозволів</b> дозволяє примусово забороняти глобальні дозволи (Телефон, SMS, Розташування, Пам\'ять) для робочих додатків або масово відкликати їх для всіх користувацьких додатків.\n\n<b>ADB Secure</b> та <b>Блокувати передачу файлів через USB</b> обмежують налагодження й доступ через USB там, де це підтримується, а <b>Підтвердження безпеки</b> вимагає PIN-код або біометрію пристрою перед вимкненням захисту.\n\nВикористовуйте <b>Фільтр додатків</b> у меню, щоб побачити, які додатки запитують <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> або використовують ізольоване сховище (Scoped Storage).</string>
     <string name="help_calendar_title">Особисті календарі</string>
-    <string name="help_calendar_text">Щоб бачити особисті календарі в робочій копії Google Календаря, установіть Календар в обидва профілі. На вкладці <b>Робочий профіль</b> у Work Alcove торкніться Календаря й увімкніть <b>Дозволити запити пов\'язаних додатків</b>.\n\nВідкрийте Календар зі значком портфеля та перейдіть до <b>Налаштування → Особисті календарі</b>. Виберіть <b>Зв\'язати ці додатки</b> й дотримуйтесь підказок Android. Наявність опції залежить від додатка Календаря та облікового запису.</string>
+    <string name="help_calendar_text">Щоб бачити особисті календарі в робочій копії Google Календаря, установіть Календар в обидва профілі. Відкрийте Work Alcove → <b>Налаштування → Пов’язані робочі й особисті застосунки</b> (або торкніться Календаря на вкладці <b>Робочий</b> і ввімкніть <b>Дозволити запити пов\'язаних додатків</b>) та позначте Календар.\n\nПотім відкрийте Календар зі значком портфеля та перейдіть до <b>Налаштування → Особисті календарі</b>. Виберіть <b>Зв\'язати ці додатки</b> й дотримуйтесь підказок Android. Наявність опції залежить від додатка Календаря та облікового запису.</string>
     <string name="setup_wizard_ready_text">Коли ви натиснете \"Далі\", Android попросить вас налаштувати робочий профіль.\n\nЯкщо під час налаштування Android згадає <b>ІТ-адміністратора</b>, це означає Work Alcove. Ви самі вирішуєте, як використовувати профіль, а Work Alcove керує ним від вашого імені.</string>
     <string name="setup_wizard_please_wait">Зачекайте…</string>
     <string name="setup_wizard_please_wait_text">Ми намагаємося ініціалізувати робочий профіль та налаштувати Work Alcove на вашому пристрої.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Встановлення…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Основний</string>
-    <string name="fragment_profile_work">Робочий профіль</string>
+    <string name="fragment_profile_main">Особистий</string>
+    <string name="fragment_profile_work">Робочий</string>
     <string name="list_item_disabled">[Заморожено] %s</string>
     <string name="batch_operation">Групова операція</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Клонувати в робочий профіль</string>
-    <string name="clone_to_main_profile">Клонувати в основний профіль</string>
+    <string name="clone_to_main_profile">Клонувати в особистий профіль</string>
     <string name="uninstall_app">Видалити</string>
     <string name="freeze_app">Заморозити</string>
     <string name="freeze_app_action">Заморозити (приховати й зупинити)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Створити ярлик розморожування та/або запуску</string>
     <string name="unfreeze_and_launch">Розморозити й запустити</string>
     <string name="auto_freeze">Автозаморожування</string>
-    <string name="allow_cross_profile_widgets">Дозволити віджети в основному профілі</string>
+    <string name="allow_cross_profile_widgets">Дозволити віджети в особистому профілі</string>
     <string name="allow_cross_profile_interaction">Дозволити запити пов\'язаних додатків</string>
     <string name="manage_app_restrictions">Керувати обмеженнями додатка</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Увімк.</string>
     <string name="managed_restrictions_disabled">Вимк.</string>
     <string name="settings_block_contacts_searching">Блокувати пошук контактів</string>
-    <string name="settings_block_contacts_searching_desc">Заборонити доступ з основного профілю до контактів усередині робочого профілю.</string>
+    <string name="settings_block_contacts_searching_desc">Заборонити доступ з особистого профілю до контактів усередині робочого профілю.</string>
     <string name="settings_payment_stub">Заглушка платіжного сервісу</string>
-    <string name="settings_payment_stub_desc">Увімкнути фіктивний платіжний сервіс NFC в основному профілі, щоб у Налаштуваннях — NFC стала активною опція \"безконтактна оплата\" і ви могли вибрати платіжний додаток у робочому профілі. Це обходить помилку Android, через яку неможливо вибрати платіжний додаток у робочому профілі, якщо в основному профілі немає жодного.</string>
+    <string name="settings_payment_stub_desc">Реєструє \"Заглушка платіжного сервісу (НЕ ВИКОРИСТОВУВАТИ)\" в особистому профілі, щоб ви могли вибрати додаток для безконтактної оплати з робочого профілю, коли в особистому профілі жодного не налаштовано.</string>
     <string name="settings_services">Служби</string>
     <string name="settings_auto_freeze_service">Служба автозаморожування</string>
     <string name="settings_auto_freeze_service_desc">Після вимкнення екрана заморожувати додатки з позначкою \"Автозаморожування\", відкриті з Work Alcove або через ярлик \"Розморозити й запустити\".</string>
@@ -294,11 +294,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Заморожування й розморожування робочих додатків</string>
-    <string name="perm_api_freeze_desc">Дозволяє цьому додатку заморожувати й розморожувати додатки всередині вашого профілю Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Дозволяє цьому додатку заморожувати й розморожувати додатки всередині вашого робочого профілю.</string>
     <string name="perm_api_launch_label">Запуск робочих додатків</string>
-    <string name="perm_api_launch_desc">Дозволяє цьому додатку розморожувати й запускати додатки всередині вашого профілю Work Alcove.</string>
+    <string name="perm_api_launch_desc">Дозволяє цьому додатку розморожувати й запускати додатки всередині вашого робочого профілю.</string>
     <string name="perm_api_suspend_label">Призупинення й відновлення робочих додатків</string>
-    <string name="perm_api_suspend_desc">Дозволяє цьому додатку призупиняти або відновлювати додатки всередині вашого профілю Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Дозволяє цьому додатку призупиняти або відновлювати додатки всередині вашого робочого профілю.</string>
     <string name="setup_wizard_existing_profile">Знайдено наявний робочий профіль</string>
     <string name="setup_wizard_existing_profile_text">На цьому пристрої вже є робочий профіль, керований іншим застосунком. Android дозволяє лише один робочий профіль одночасно.\n\nСпочатку скористайтеся помічником міграції, щоб просканувати робочі застосунки та створити резервну копію файлів, а потім відкрийте Налаштування Android, щоб видалити наявний робочий профіль. Поверніться сюди після видалення, щоб продовжити налаштування.</string>
     <string name="setup_wizard_open_settings">Відкрити Налаштування</string>

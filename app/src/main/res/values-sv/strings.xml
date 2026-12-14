@@ -3,7 +3,7 @@
     <string name="service_auto_freeze_now">Frys Nu</string>
     <string name="app_installing">Installerar…</string>
     <string name="settings_dont_freeze_foreground">Hoppa över förgrundsappar</string>
-    <string name="settings_block_contacts_searching_desc">Neka åtkomst från primära profilen till kontakter i arbetsprofilen.</string>
+    <string name="settings_block_contacts_searching_desc">Neka åtkomst från personlig profil till kontakter i arbetsprofilen.</string>
     <string name="show_all_warning">Att manipulera appar som är dolda från listan kan orsaka krascher och flera möjliga oväntade beteenden. Den här funktionen kan dock vara användbar när leverantörsanpassade ROM:er inte aktiverar alla nödvändiga systemappar i arbetsprofilen som standard. Om du väljer att fortsätta gör du det på egen hand.</string>
     <string name="setup_wizard_welcome">Välkommen till Work Alcove</string>
     <string name="settings_block_contacts_searching">Blockera kontaktsökning</string>
@@ -23,9 +23,9 @@
     <string name="unsupported_launcher">Det går inte att lägga till genvägar till din launcher. Kontakta utvecklaren för mer information.</string>
     <string name="launch_app_fail">Det går inte att starta appen %s eftersom den har inte något GUI.</string>
     <string name="miui_cannot_clone">Att klona icke-systemappar till en annan profil är för närvarande inte möjligt på MIUI. Vänligen klona ditt systems appbutik (t.ex. <b>Play Butik, FDroid</b>) till den andra profilen och installera sedan appar därifrån.</string>
-    <string name="fragment_profile_main">Primär</string>
+    <string name="fragment_profile_main">Privat</string>
     <string name="continue_anyway">Fortsätt ändå</string>
-    <string name="fragment_profile_work">Work Alcove</string>
+    <string name="fragment_profile_work">Jobb</string>
     <string name="uninstall_fail_system_app">Det går inte att avinstallera systemappar i en profil som Work Alcove inte har kontroll över.</string>
     <string name="device_admin_desc">App-isoleringstjänst</string>
     <string name="notifications_important">Viktigt om Work Alcove</string>
@@ -37,14 +37,14 @@
 \n
 \nVi föreslår att du läser igenom alla följande sidor noggrant.</string>
     <string name="batch_operation">Batch operation</string>
-    <string name="clone_to_main_profile">Klona till Primär Profil</string>
+    <string name="clone_to_main_profile">Klona till personlig profil</string>
     <string name="uninstall_app">Avinstallera</string>
     <string name="freeze_app">Frysa</string>
     <string name="unfreeze_app">Tina upp</string>
     <string name="launch">Starta</string>
     <string name="create_unfreeze_shortcut">Skapa \"Tina upp och/eller Starta\"-genväg</string>
     <string name="unfreeze_and_launch">Tina upp och Starta</string>
-    <string name="allow_cross_profile_widgets">Tillåt widgetar i primära profilen</string>
+    <string name="allow_cross_profile_widgets">Tillåt widgetar i personlig profil</string>
     <string name="search">Sök</string>
     <string name="auto_freeze">Frysa automatiskt</string>
     <string name="freeze_all">Batchfrysa</string>
@@ -106,7 +106,7 @@
     <string name="help_title">Hjälp</string>
     <string name="help_topics">Alla ämnen</string>
     <string name="help_work_apps_title">Klona appar</string>
-    <string name="help_work_apps_text">På fliken <b>Huvudprofil</b> trycker du på en app och väljer <b>Klona till jobbprofil</b>. Öppna jobbkopian från fliken <b>Jobbprofil</b> eller leta efter dess portföljsymbol på hemskärmen.\n\nJobbkopian har egna appdata och egen inloggning. Konfigurera den med kontot du vill använda i den profilen.</string>
+    <string name="help_work_apps_text">På fliken <b>Privat</b> trycker du på en app och väljer <b>Klona till Work Alcove (arbetsprofil)</b>. Öppna jobbkopian från fliken <b>Jobb</b> eller leta efter dess portföljsymbol på hemskärmen.\n\nJobbkopian har egna appdata och egen inloggning. Konfigurera den med kontot du vill använda i den profilen.</string>
     <string name="help_freezing_title">Frysa och pausa appar</string>
     <string name="help_freezing_text"><b>Frys</b> döljer en jobbapp och blockerar helt dess bakgrundsaktivitet samtidigt som data bevaras. Välj <b>Tina</b> eller <b>Tina och starta</b> för att använda den igen.\n\n<b>Pausa</b> sätter en jobbapp i pausläge och tystar aviseringar medan ikonen förblir synlig (nedtonad).\n\n<b>Autofrys</b> fryser markerade appar efter att skärmen låses när de öppnats från Work Alcove eller en genväg för <b>Tina och starta</b>. Aktivera <b>App Watcher</b> i Inställningar för en snabb avisering för att frysa en aktiv app eller återkalla dess övervakade behörigheter.</string>
     <string name="help_files_title">Filer mellan profiler</string>
@@ -114,7 +114,7 @@
     <string name="help_privacy_title">Integritet och säkerhet</string>
     <string name="help_privacy_text"><b>Behörighetsövervakning</b> låter dig tvinga fram nekande av globala behörigheter (Telefon, SMS, Plats, Lagring) för jobbappar eller återkalla dem i grupp för alla användarappar.\n\n<b>Säker ADB</b> och <b>Blockera USB-filöverföring</b> begränsar felsökning och USB-åtkomst där det stöds, och <b>Säkerhetsbekräftelse</b> kräver enhetens PIN-kod eller biometri innan skydd stängs av.\n\nAnvänd <b>Filtrera appar</b> i menyn för att se vilka appar som begär <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> eller använder begränsad lagring.</string>
     <string name="help_calendar_title">Personliga kalendrar</string>
-    <string name="help_calendar_text">För att se personliga kalendrar i jobbkopian av Google Kalender installerar du Kalender i båda profilerna. Öppna Work Alcove → <b>Inställningar → Anslutna jobb- och personliga appar</b> (eller tryck på Kalender på fliken <b>Jobbprofil</b> och aktivera <b>Tillåt begäranden från anslutna appar</b>) och markera Kalender.\n\nÖppna sedan Kalender med portföljsymbolen och gå till <b>Inställningar → Personliga kalendrar</b>. Välj <b>Anslut dessa appar</b> och följ Androids anvisningar. Alternativet beror på din kalenderapp och ditt konto.</string>
+    <string name="help_calendar_text">För att se personliga kalendrar i jobbkopian av Google Kalender installerar du Kalender i båda profilerna. Öppna Work Alcove → <b>Inställningar → Anslutna arbets- och privatappar</b> (eller tryck på Kalender på fliken <b>Jobb</b> och aktivera <b>Tillåt förfrågningar från anslutna appar</b>) och markera Kalender.\n\nÖppna sedan Kalender med portföljsymbolen och gå till <b>Inställningar → Personliga kalendrar</b>. Välj <b>Anslut dessa appar</b> och följ Androids anvisningar. Alternativet beror på din kalenderapp och ditt konto.</string>
     <string name="setup_wizard_existing_profile">Befintlig arbetsprofil hittades</string>
     <string name="setup_wizard_existing_profile_text">Den här enheten har redan en arbetsprofil som hanteras av en annan app. Android tillåter bara en arbetsprofil åt gången.\n\nAnvänd migreringsassistenten för att först skanna dina arbetsappar och säkerhetskopiera filer, och öppna sedan Inställningar i Android för att ta bort den befintliga arbetsprofilen. Återvänd hit när den har tagits bort för att fortsätta konfigurationen.</string>
     <string name="setup_wizard_open_settings">Öppna Inställningar</string>
@@ -150,7 +150,7 @@
     <string name="settings_cross_profile_widgets">Widgetar mellan profiler</string>
     <string name="settings_cross_profile_widgets_none">Inga tillåtna (visa widgetar från arbetsappar på din startskärm)</string>
     <string name="settings_payment_stub">Platshållare för betaltjänst</string>
-    <string name="settings_payment_stub_desc">Aktivera en falsk NFC-betaltjänst i huvudprofilen så att alternativet "kontaktlösa betalningar" under Inställningar - NFC aktiveras och låter dig välja en betalapp i arbetsprofilen. Detta kringgår en bugg i Android som gör det omöjligt att välja en betalapp i arbetsprofilen om ingen finns tillgänglig i huvudprofilen.</string>
+    <string name="settings_payment_stub_desc">Registrerar \"Platshållare för betaltjänst (ANVÄND INTE)\" i den personliga profilen så att du kan välja en app för kontaktlös betalning från arbetsprofilen när ingen har konfigurerats i den personliga profilen.</string>
     <string name="work_profile_connection_failed">Work Alcove kunde inte ansluta till arbetsprofilen. Om arbetsappar är pausade, aktivera dem och försök igen.</string>
     <string name="work_profile_connection_retry">Försök igen</string>
     <string name="app_operation_cancelled">Appåtgärden avbröts eller kunde inte startas. Försök igen.</string>
@@ -283,11 +283,11 @@
     <string name="destroy_work_profile_confirm_message">Den här åtgärden kan inte ångras. Vill du fortsätta med att radera arbetsprofilen?</string>
     <string name="destroy_work_profile_action">Radera</string>
     <string name="perm_api_freeze_label">Frysa och tina upp arbetsappar</string>
-    <string name="perm_api_freeze_desc">Tillåter att den här appen fryser och tinar upp appar i din Work Alcove-profil.</string>
+    <string name="perm_api_freeze_desc">Tillåter att den här appen fryser och tinar upp appar i din arbetsprofil.</string>
     <string name="perm_api_launch_label">Starta arbetsappar</string>
-    <string name="perm_api_launch_desc">Tillåter att den här appen tinar upp och startar appar i din Work Alcove-profil.</string>
+    <string name="perm_api_launch_desc">Tillåter att den här appen tinar upp och startar appar i din arbetsprofil.</string>
     <string name="perm_api_suspend_label">Pausa och återuppta arbetsappar</string>
-    <string name="perm_api_suspend_desc">Tillåter att den här appen pausar eller återupptar appar i din Work Alcove-profil.</string>
+    <string name="perm_api_suspend_desc">Tillåter att den här appen pausar eller återupptar appar i din arbetsprofil.</string>
     <string name="settings_appearance">Utseende</string>
     <string name="settings_theme_mode">Tema</string>
     <string name="settings_theme_mode_system">Systemstandard</string>

@@ -19,7 +19,7 @@
     <string name="help_title">Aide</string>
     <string name="help_topics">Tous les sujets</string>
     <string name="help_work_apps_title">Clonage d\'applications</string>
-    <string name="help_work_apps_text">Dans l\'onglet <b>Principal</b>, appuyez sur une application et choisissez <b>Cloner vers le profil professionnel</b>. Ouvrez la copie professionnelle depuis l\'onglet <b>Profil professionnel</b> ou repérez son badge porte-documents dans votre lanceur.\n\nLa copie professionnelle possède ses propres données d\'application et sa propre connexion. Configurez-la avec le compte que vous souhaitez utiliser dans ce profil.</string>
+    <string name="help_work_apps_text">Dans l\'onglet <b>Personnel</b>, appuyez sur une application et choisissez <b>Cloner vers le profil professionnel</b>. Ouvrez la copie professionnelle depuis l\'onglet <b>Professionnel</b> ou repérez son badge porte-documents dans votre lanceur.\n\nLa copie professionnelle possède ses propres données d\'application et sa propre connexion. Configurez-la avec le compte que vous souhaitez utiliser dans ce profil.</string>
     <string name="help_freezing_title">Gel &amp; suspension d\'applications</string>
     <string name="help_freezing_text"><b>Geler</b> masque une application professionnelle et bloque complètement son activité en arrière-plan tout en conservant ses données. Choisissez <b>Dégeler</b> ou <b>Dégeler et lancer</b> pour l\'utiliser à nouveau.\n\n<b>Suspendre</b> met en pause une application professionnelle et coupe ses notifications tout en laissant son icône visible (grisée).\n\n<b>Gel automatique</b> gèle les applications marquées après le verrouillage de l\'écran lorsqu\'elles ont été ouvertes depuis Work Alcove ou un raccourci <b>Dégeler et lancer</b>. Activez <b>Moniteur d\'applications</b> dans les Paramètres pour disposer d\'une notification rapide permettant de geler une application active ou de révoquer ses autorisations supervisées.</string>
     <string name="help_files_title">Fichiers entre profils</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Confidentialité &amp; sécurité</string>
     <string name="help_privacy_text"><b>Supervision des autorisations</b> vous permet de refuser de force les autorisations globales (Téléphone, SMS, Localisation, Stockage) pour les applications professionnelles ou de les révoquer par lots pour toutes les applications utilisateur.\n\n<b>ADB Secure</b> et <b>Bloquer le transfert de fichiers USB</b> restreignent le débogage et l\'accès USB lorsque cela est pris en charge, et <b>Confirmation de sécurité</b> exige le code PIN ou la biométrie de votre appareil avant de désactiver des protections.\n\nUtilisez <b>Filtrer les applications</b> dans le menu pour voir quelles applications demandent <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> ou utilisent le stockage cloisonné (Scoped Storage).</string>
     <string name="help_calendar_title">Agendas personnels</string>
-    <string name="help_calendar_text">Pour afficher vos agendas personnels dans la copie professionnelle de Google Agenda, installez Agenda dans les deux profils. Dans l\'onglet <b>Profil professionnel</b> de Work Alcove, appuyez sur Agenda et activez <b>Autoriser les requêtes d\'applications connectées</b>.\n\nOuvrez l\'application Agenda portant le badge porte-documents et allez dans <b>Paramètres → Agendas personnels</b>. Choisissez <b>Connecter ces applications</b> et suivez les invites d\'Android. L\'option dépend de votre application Agenda et de votre compte.</string>
+    <string name="help_calendar_text">Pour afficher vos agendas personnels dans la copie professionnelle de Google Agenda, installez Agenda dans les deux profils. Ouvrez Work Alcove → <b>Paramètres → Applications professionnelles et personnelles connectées</b> (ou appuyez sur Agenda dans l\'onglet <b>Professionnel</b> et activez <b>Autoriser les requêtes d\'applications connectées</b>) et cochez Agenda.\n\nOuvrez ensuite l\'application Agenda portant le badge porte-documents et allez dans <b>Paramètres → Agendas personnels</b>. Choisissez <b>Connecter ces applications</b> et suivez les invites d\'Android. L\'option dépend de votre application Agenda et de votre compte.</string>
     <string name="setup_wizard_ready_text">Lorsque vous appuierez sur « Suivant », Android vous demandera de configurer un profil professionnel.\n\nSi Android mentionne un <b>administrateur informatique</b> pendant la configuration, il s\'agit de Work Alcove. Vous décidez comment utiliser le profil, et Work Alcove le gère en votre nom.</string>
     <string name="setup_wizard_please_wait">Veuillez patienter…</string>
     <string name="setup_wizard_please_wait_text">Nous tentons d\'initialiser le profil professionnel et de configurer Work Alcove sur votre appareil.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Installation…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Principal</string>
-    <string name="fragment_profile_work">Profil professionnel</string>
+    <string name="fragment_profile_main">Personnel</string>
+    <string name="fragment_profile_work">Professionnel</string>
     <string name="list_item_disabled">[Gelée] %s</string>
     <string name="batch_operation">Opération par lots</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Cloner vers le profil professionnel</string>
-    <string name="clone_to_main_profile">Cloner vers le profil principal</string>
+    <string name="clone_to_main_profile">Cloner vers le profil personnel</string>
     <string name="uninstall_app">Désinstaller</string>
     <string name="freeze_app">Geler</string>
     <string name="freeze_app_action">Geler (masquer et arrêter)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Créer un raccourci de dégel et/ou de lancement</string>
     <string name="unfreeze_and_launch">Dégeler et lancer</string>
     <string name="auto_freeze">Gel automatique</string>
-    <string name="allow_cross_profile_widgets">Autoriser les widgets dans le profil principal</string>
+    <string name="allow_cross_profile_widgets">Autoriser les widgets dans le profil personnel</string>
     <string name="allow_cross_profile_interaction">Autoriser les requêtes d\'applications connectées</string>
     <string name="manage_app_restrictions">Gérer les restrictions de l\'application</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Activé</string>
     <string name="managed_restrictions_disabled">Désactivé</string>
     <string name="settings_block_contacts_searching">Bloquer la recherche de contacts</string>
-    <string name="settings_block_contacts_searching_desc">Refuser l\'accès depuis le profil principal aux contacts du profil professionnel.</string>
+    <string name="settings_block_contacts_searching_desc">Refuser l\'accès depuis le profil personnel aux contacts du profil professionnel.</string>
     <string name="settings_payment_stub">Simulateur de service de paiement</string>
-    <string name="settings_payment_stub_desc">Active un faux service de paiement NFC dans le profil principal afin que l\'option \"Paiements sans contact\" sous Paramètres – NFC soit activée et vous permette de choisir une application de paiement dans le profil professionnel. Cela contourne un bogue Android qui empêche de sélectionner une application de paiement dans le profil professionnel si aucune n\'est disponible dans le profil principal.</string>
+    <string name="settings_payment_stub_desc">Enregistre \"Simulateur de service de paiement (NE PAS UTILISER)\" dans le profil personnel afin que vous puissiez choisir une application de paiement sans contact depuis le profil professionnel lorsqu\'aucune n\'est configurée dans le profil personnel.</string>
     <string name="settings_services">Services</string>
     <string name="settings_auto_freeze_service">Service de gel automatique</string>
     <string name="settings_auto_freeze_service_desc">Après l\'extinction de l\'écran, geler les applications marquées Gel automatique que vous avez ouvertes depuis Work Alcove ou un raccourci Dégeler et lancer.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Geler et dégeler des applications professionnelles</string>
-    <string name="perm_api_freeze_desc">Permet à cette application de geler et dégeler des applications dans votre profil Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Permet à cette application de geler et dégeler des applications dans votre profil professionnel.</string>
     <string name="perm_api_launch_label">Lancer des applications professionnelles</string>
-    <string name="perm_api_launch_desc">Permet à cette application de dégeler et lancer des applications dans votre profil Work Alcove.</string>
+    <string name="perm_api_launch_desc">Permet à cette application de dégeler et lancer des applications dans votre profil professionnel.</string>
     <string name="perm_api_suspend_label">Suspendre et réactiver des applications professionnelles</string>
-    <string name="perm_api_suspend_desc">Permet à cette application de mettre en pause ou reprendre des applications dans votre profil Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Permet à cette application de mettre en pause ou reprendre des applications dans votre profil professionnel.</string>
     <string name="setup_wizard_existing_profile">Profil professionnel existant détecté</string>
     <string name="setup_wizard_existing_profile_text">Cet appareil dispose déjà d’un profil professionnel géré par une autre application. Android n’autorise qu’un seul profil professionnel à la fois.\n\nUtilisez d’abord l’assistant de migration pour analyser vos applications professionnelles et sauvegarder vos fichiers, puis ouvrez les paramètres Android pour supprimer le profil professionnel existant. Revenez ici une fois supprimé pour poursuivre la configuration.</string>
     <string name="setup_wizard_open_settings">Ouvrir les paramètres</string>

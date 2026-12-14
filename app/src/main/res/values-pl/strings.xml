@@ -19,7 +19,7 @@
     <string name="help_title">Pomoc</string>
     <string name="help_topics">Wszystkie tematy</string>
     <string name="help_work_apps_title">Klonowanie aplikacji</string>
-    <string name="help_work_apps_text">Na karcie <b>Główny</b> dotknij aplikacji i wybierz <b>Sklonuj do profilu służbowego</b>. Otwórz kopię służbową z karty <b>Profil służbowy</b> lub poszukaj w launcherze ikony ze znaczkiem teczki.\n\nKopia służbowa ma własne dane aplikacji i logowanie. Skonfiguruj ją z kontem, którego chcesz używać w tym profilu.</string>
+    <string name="help_work_apps_text">Na karcie <b>Osobisty</b> dotknij aplikacji i wybierz <b>Sklonuj do profilu służbowego</b>. Otwórz kopię służbową z karty <b>Służbowy</b> lub poszukaj w launcherze ikony ze znaczkiem teczki.\n\nKopia służbowa ma własne dane aplikacji i logowanie. Skonfiguruj ją z kontem, którego chcesz używać w tym profilu.</string>
     <string name="help_freezing_title">Zamrażanie i wstrzymywanie aplikacji</string>
     <string name="help_freezing_text"><b>Zamrożenie</b> ukrywa aplikację służbową i całkowicie blokuje jej działanie w tle, zachowując jej dane. Wybierz <b>Odmróź</b> lub <b>Odmróź i uruchom</b>, aby użyć jej ponownie.\n\n<b>Wstrzymanie</b> zatrzymuje aplikację służbową i wycisza jej powiadomienia, pozostawiając jej ikonę widoczną (wyszarzoną).\n\n<b>Automatyczne zamrażanie</b> zamraża oznaczone aplikacje po zablokowaniu ekranu, jeśli zostały otwarte z Work Alcove lub skrótem <b>Odmróź i uruchom</b>. Włącz <b>Monitor aplikacji</b> w Ustawieniach, aby otrzymywać szybkie powiadomienie do zamrożenia aktywnej aplikacji lub cofnięcia jej nadzorowanych uprawnień.</string>
     <string name="help_files_title">Pliki między profilami</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Prywatność i bezpieczeństwo</string>
     <string name="help_privacy_text"><b>Nadzór uprawnień</b> pozwala wymusić odmowę globalnych uprawnień (Telefon, SMS, Lokalizacja, Pamięć) dla aplikacji służbowych lub masowo je cofnąć dla wszystkich aplikacji użytkownika.\n\n<b>ADB Secure</b> oraz <b>Blokuj przesyłanie plików przez USB</b> ograniczają debugowanie i dostęp USB tam, gdzie jest to obsługiwane, a <b>Potwierdzenie zabezpieczeń</b> wymaga kodu PIN lub biometrii urządzenia przed wyłączeniem ochrony.\n\nUżyj <b>Filtruj aplikacje</b> w menu, aby sprawdzić, które aplikacje żądają uprawnień <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> lub korzystają z pamięci izolowanej (Scoped Storage).</string>
     <string name="help_calendar_title">Kalendarze osobiste</string>
-    <string name="help_calendar_text">Aby wyświetlać kalendarze osobiste w służbowej kopii Kalendarza Google, zainstaluj Kalendarz w obu profilach. Na karcie <b>Profil służbowy</b> w Work Alcove dotknij Kalendarza i włącz <b>Zezwalaj na żądania połączonych aplikacji</b>.\n\nOtwórz Kalendarz ze znaczkiem teczki i przejdź do <b>Ustawienia → Kalendarze osobiste</b>. Wybierz <b>Połącz te aplikacje</b> i postępuj zgodnie z instrukcjami Androida. Dostępność opcji zależy od aplikacji Kalendarz i konta.</string>
+    <string name="help_calendar_text">Aby wyświetlać kalendarze osobiste w służbowej kopii Kalendarza Google, zainstaluj Kalendarz w obu profilach. Otwórz Work Alcove → <b>Ustawienia → Połączone aplikacje służbowe i osobiste</b> (lub dotknij Kalendarza na karcie <b>Służbowy</b> i włącz <b>Zezwalaj na żądania połączonych aplikacji</b>) i zaznacz Kalendarz.\n\nNastępnie otwórz Kalendarz ze znaczkiem teczki i przejdź do <b>Ustawienia → Kalendarze osobiste</b>. Wybierz <b>Połącz te aplikacje</b> i postępuj zgodnie z instrukcjami Androida. Dostępność opcji zależy od aplikacji Kalendarz i konta.</string>
     <string name="setup_wizard_ready_text">Po naciśnięciu \"Dalej\" Android poprosi Cię o skonfigurowanie profilu służbowego.\n\nJeśli podczas konfiguracji Android wspomni o <b>administratorze IT</b>, oznacza to Work Alcove. To Ty decydujesz, jak używać profilu, a Work Alcove zarządza nim w Twoim imieniu.</string>
     <string name="setup_wizard_please_wait">Proszę czekać…</string>
     <string name="setup_wizard_please_wait_text">Próbujemy zainicjować profil służbowy i skonfigurować Work Alcove na Twoim urządzeniu.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Instalowanie…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Główny</string>
-    <string name="fragment_profile_work">Profil służbowy</string>
+    <string name="fragment_profile_main">Osobisty</string>
+    <string name="fragment_profile_work">Służbowy</string>
     <string name="list_item_disabled">[Zamrożone] %s</string>
     <string name="batch_operation">Operacja masowa</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Sklonuj do profilu służbowego</string>
-    <string name="clone_to_main_profile">Sklonuj do profilu głównego</string>
+    <string name="clone_to_main_profile">Sklonuj do profilu osobistego</string>
     <string name="uninstall_app">Odinstaluj</string>
     <string name="freeze_app">Zamróź</string>
     <string name="freeze_app_action">Zamróź (ukryj i zatrzymaj)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Utwórz skrót odmrożenia i/lub uruchomienia</string>
     <string name="unfreeze_and_launch">Odmróź i uruchom</string>
     <string name="auto_freeze">Automatyczne zamrażanie</string>
-    <string name="allow_cross_profile_widgets">Zezwalaj na widżety w profilu głównym</string>
+    <string name="allow_cross_profile_widgets">Zezwalaj na widżety w profilu osobistym</string>
     <string name="allow_cross_profile_interaction">Zezwalaj na żądania połączonych aplikacji</string>
     <string name="manage_app_restrictions">Zarządzaj ograniczeniami aplikacji</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Wł.</string>
     <string name="managed_restrictions_disabled">Wył.</string>
     <string name="settings_block_contacts_searching">Blokuj wyszukiwanie kontaktów</string>
-    <string name="settings_block_contacts_searching_desc">Zablokuj dostęp z profilu głównego do kontaktów w profilu służbowym.</string>
+    <string name="settings_block_contacts_searching_desc">Zablokuj dostęp z profilu osobistego do kontaktów w profilu służbowym.</string>
     <string name="settings_payment_stub">Atrapa usługi płatniczej</string>
-    <string name="settings_payment_stub_desc">Włącz fałszywą usługę płatności NFC w profilu głównym, aby opcja \"płatności zbliżeniowe\" w Ustawieniach - NFC stała się aktywna i umożliwiła wybór aplikacji płatniczej w profilu służbowym. Obejście błędu Androida uniemożliwiającego wybór aplikacji płatniczej w profilu służbowym, gdy żadna nie jest dostępna w profilu głównym.</string>
+    <string name="settings_payment_stub_desc">Rejestruje \"Atrapa usługi płatniczej (NIE UŻYWAĆ)\" w profilu osobistym, aby można było wybrać aplikację do płatności zbliżeniowych z profilu służbowego, gdy żadna nie jest skonfigurowana w profilu osobistym.</string>
     <string name="settings_services">Usługi</string>
     <string name="settings_auto_freeze_service">Usługa automatycznego zamrażania</string>
     <string name="settings_auto_freeze_service_desc">Po wyłączeniu ekranu zamrażaj aplikacje oznaczone jako Automatyczne zamrażanie, które zostały otwarte z Work Alcove lub skrótu Odmróź i uruchom.</string>
@@ -294,11 +294,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Zamrażanie i odmrażanie aplikacji służbowych</string>
-    <string name="perm_api_freeze_desc">Pozwala tej aplikacji zamrażać i odmrażać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
+    <string name="perm_api_freeze_desc">Pozwala tej aplikacji zamrażać i odmrażać aplikacje wewnątrz Twojego profilu służbowego.</string>
     <string name="perm_api_launch_label">Uruchamianie aplikacji służbowych</string>
-    <string name="perm_api_launch_desc">Pozwala tej aplikacji odmrażać i uruchamiać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
+    <string name="perm_api_launch_desc">Pozwala tej aplikacji odmrażać i uruchamiać aplikacje wewnątrz Twojego profilu służbowego.</string>
     <string name="perm_api_suspend_label">Wstrzymywanie i wznawianie aplikacji służbowych</string>
-    <string name="perm_api_suspend_desc">Pozwala tej aplikacji wstrzymywać lub wznawiać aplikacje wewnątrz Twojego profilu Work Alcove.</string>
+    <string name="perm_api_suspend_desc">Pozwala tej aplikacji wstrzymywać lub wznawiać aplikacje wewnątrz Twojego profilu służbowego.</string>
     <string name="setup_wizard_existing_profile">Znaleziono istniejący profil służbowy</string>
     <string name="setup_wizard_existing_profile_text">To urządzenie ma już profil służbowy zarządzany przez inną aplikację. Android pozwala tylko na jeden profil służbowy naraz.\n\nNajpierw użyj asystenta migracji, aby zeskanować aplikacje służbowe i wykonać kopię zapasową plików, a następnie otwórz Ustawienia systemu Android, aby usunąć istniejący profil służbowy. Wróć tutaj po jego usunięciu, aby kontynuować konfigurację.</string>
     <string name="setup_wizard_open_settings">Otwórz Ustawienia</string>

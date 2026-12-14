@@ -19,7 +19,7 @@
     <string name="help_title">Trợ giúp</string>
     <string name="help_topics">Tất cả chủ đề</string>
     <string name="help_work_apps_title">Nhân bản ứng dụng</string>
-    <string name="help_work_apps_text">Trên thẻ <b>Chính</b>, nhấn vào một ứng dụng và chọn <b>Nhân bản sang hồ sơ công việc</b>. Mở bản sao công việc từ thẻ <b>Hồ sơ công việc</b> hoặc tìm biểu tượng có huy hiệu cặp tài liệu trong trình khởi chạy của bạn.\n\nBản sao công việc có dữ liệu ứng dụng và đăng nhập riêng. Hãy thiết lập nó với tài khoản bạn muốn dùng trong hồ sơ đó.</string>
+    <string name="help_work_apps_text">Trên thẻ <b>Cá nhân</b>, nhấn vào một ứng dụng và chọn <b>Nhân bản sang hồ sơ công việc</b>. Mở bản sao công việc từ thẻ <b>Công việc</b> hoặc tìm biểu tượng có huy hiệu cặp tài liệu trong trình khởi chạy của bạn.\n\nBản sao công việc có dữ liệu ứng dụng và đăng nhập riêng. Hãy thiết lập nó với tài khoản bạn muốn dùng trong hồ sơ đó.</string>
     <string name="help_freezing_title">Đóng băng &amp; tạm dừng ứng dụng</string>
     <string name="help_freezing_text"><b>Đóng băng</b> sẽ ẩn ứng dụng công việc và chặn hoàn toàn hoạt động nền của nó nhưng vẫn giữ lại dữ liệu. Chọn <b>Hủy đóng băng</b> hoặc <b>Hủy đóng băng và Chạy</b> để sử dụng lại.\n\n<b>Tạm dừng</b> sẽ tạm ngưng ứng dụng công việc và tắt thông báo trong khi vẫn để biểu tượng hiển thị (chuyển màu xám).\n\n<b>Tự động đóng băng</b> sẽ đóng băng các ứng dụng đã đánh dấu sau khi khóa màn hình khi được mở từ Work Alcove hoặc lối tắt <b>Hủy đóng băng và Chạy</b>. Bật <b>App Watcher</b> trong Cài đặt để có thông báo nhanh giúp đóng băng ứng dụng đang hoạt động hoặc thu hồi các quyền được giám sát của nó.</string>
     <string name="help_files_title">Tệp giữa các hồ sơ</string>
@@ -27,7 +27,7 @@
     <string name="help_privacy_title">Quyền riêng tư &amp; bảo mật</string>
     <string name="help_privacy_text"><b>Giám sát quyền</b> cho phép bạn ép từ chối các quyền toàn cục (Điện thoại, SMS, Vị trí, Bộ nhớ) đối với ứng dụng công việc hoặc thu hồi hàng loạt cho tất cả ứng dụng người dùng.\n\n<b>ADB Secure</b> và <b>Chặn truyền tệp qua USB</b> hạn chế tính năng gỡ lỗi và truy cập USB ở nơi được hỗ trợ, còn <b>Xác nhận bảo mật</b> yêu cầu mã PIN thiết bị hoặc sinh trắc học trước khi tắt các lớp bảo vệ.\n\nDùng <b>Lọc ứng dụng</b> trong menu để xem ứng dụng nào yêu cầu <b>QUERY_ALL_PACKAGES</b>, <b>MANAGE_EXTERNAL_STORAGE</b> hoặc sử dụng Scoped Storage.</string>
     <string name="help_calendar_title">Lịch cá nhân</string>
-    <string name="help_calendar_text">Để xem lịch cá nhân trong bản sao công việc của Google Lịch, hãy cài đặt Lịch ở cả hai hồ sơ. Trong thẻ <b>Hồ sơ công việc</b> của Work Alcove, nhấn vào Lịch và bật <b>Cho phép yêu cầu từ ứng dụng được kết nối</b>.\n\nMở ứng dụng Lịch có huy hiệu cặp tài liệu rồi vào <b>Cài đặt → Lịch cá nhân</b>. Chọn <b>Kết nối các ứng dụng này</b> và làm theo lời nhắc của Android. Tùy chọn này phụ thuộc vào ứng dụng Lịch và tài khoản của bạn.</string>
+    <string name="help_calendar_text">Để xem lịch cá nhân trong bản sao công việc của Google Lịch, hãy cài đặt Lịch ở cả hai hồ sơ. Mở Work Alcove → <b>Cài đặt → Ứng dụng công việc &amp; cá nhân được kết nối</b> (hoặc nhấn vào Lịch trong thẻ <b>Công việc</b> và bật <b>Cho phép yêu cầu từ ứng dụng được kết nối</b>) rồi đánh dấu chọn Lịch.\n\nSau đó, mở ứng dụng Lịch có huy hiệu cặp tài liệu rồi vào <b>Cài đặt → Lịch cá nhân</b>. Chọn <b>Kết nối các ứng dụng này</b> và làm theo lời nhắc của Android. Tùy chọn này phụ thuộc vào ứng dụng Lịch và tài khoản của bạn.</string>
     <string name="setup_wizard_ready_text">Khi bạn nhấn “Tiếp”, Android sẽ yêu cầu bạn thiết lập một hồ sơ công việc.\n\nNếu Android nhắc đến <b>Quản trị viên CNTT</b> trong khi thiết lập, điều đó có nghĩa là Work Alcove. Bạn quyết định cách sử dụng hồ sơ và Work Alcove sẽ thay mặt bạn quản lý nó.</string>
     <string name="setup_wizard_please_wait">Vui lòng đợi…</string>
     <string name="setup_wizard_please_wait_text">Chúng tôi đang cố gắng khởi tạo Hồ sơ công việc và thiết lập Work Alcove trên thiết bị của bạn.</string>
@@ -48,14 +48,14 @@
     <string name="app_installing">Đang cài đặt…</string>
 
     <!-- Main UI -->
-    <string name="fragment_profile_main">Chính</string>
-    <string name="fragment_profile_work">Hồ sơ công việc</string>
+    <string name="fragment_profile_main">Cá nhân</string>
+    <string name="fragment_profile_work">Công việc</string>
     <string name="list_item_disabled">[Đã đóng băng] %s</string>
     <string name="batch_operation">Thao tác hàng loạt</string>
 
     <!-- App Context Menu -->
     <string name="clone_to_work_profile">Nhân bản sang hồ sơ công việc</string>
-    <string name="clone_to_main_profile">Nhân bản sang Hồ sơ chính</string>
+    <string name="clone_to_main_profile">Nhân bản sang hồ sơ cá nhân</string>
     <string name="uninstall_app">Gỡ cài đặt</string>
     <string name="freeze_app">Đóng băng</string>
     <string name="freeze_app_action">Đóng băng (ẩn và dừng)</string>
@@ -64,7 +64,7 @@
     <string name="create_unfreeze_shortcut">Tạo lối tắt Hủy đóng băng và/hoặc Chạy</string>
     <string name="unfreeze_and_launch">Hủy đóng băng và Chạy</string>
     <string name="auto_freeze">Tự động đóng băng</string>
-    <string name="allow_cross_profile_widgets">Cho phép tiện ích trong Hồ sơ chính</string>
+    <string name="allow_cross_profile_widgets">Cho phép tiện ích trong Hồ sơ cá nhân</string>
     <string name="allow_cross_profile_interaction">Cho phép yêu cầu từ ứng dụng được kết nối</string>
     <string name="manage_app_restrictions">Quản lý hạn chế ứng dụng</string>
 
@@ -106,9 +106,9 @@
     <string name="managed_restrictions_enabled">Bật</string>
     <string name="managed_restrictions_disabled">Tắt</string>
     <string name="settings_block_contacts_searching">Chặn tìm kiếm danh bạ</string>
-    <string name="settings_block_contacts_searching_desc">Từ chối quyền truy cập từ hồ sơ chính tới danh bạ bên trong hồ sơ công việc.</string>
+    <string name="settings_block_contacts_searching_desc">Từ chối quyền truy cập từ hồ sơ cá nhân tới danh bạ bên trong hồ sơ công việc.</string>
     <string name="settings_payment_stub">Dịch vụ thanh toán giả lập</string>
-    <string name="settings_payment_stub_desc">Bật một dịch vụ thanh toán NFC giả lập trong hồ sơ chính, để tùy chọn \"thanh toán không tiếp xúc\" trong Cài đặt - NFC được kích hoạt nhằm cho phép bạn chọn ứng dụng thanh toán bên trong hồ sơ công việc. Điều này khắc phục lỗi của Android khiến bạn không thể chọn ứng dụng thanh toán trong hồ sơ công việc nếu hồ sơ chính không có ứng dụng nào.</string>
+    <string name="settings_payment_stub_desc">Đăng ký \"Dịch vụ thanh toán giả lập (KHÔNG SỬ DỤNG)\" trong hồ sơ cá nhân để bạn có thể chọn ứng dụng thanh toán không tiếp xúc từ hồ sơ công việc khi chưa có ứng dụng nào được thiết lập trong hồ sơ cá nhân.</string>
     <string name="settings_services">Dịch vụ</string>
     <string name="settings_auto_freeze_service">Dịch vụ Tự động đóng băng</string>
     <string name="settings_auto_freeze_service_desc">Sau khi màn hình tắt, đóng băng các ứng dụng được đánh dấu Tự động đóng băng mà bạn đã mở từ Work Alcove hoặc lối tắt Hủy đóng băng và Chạy.</string>
@@ -292,11 +292,11 @@
 
     <!-- Open Third-Party DPC API permissions -->
     <string name="perm_api_freeze_label">Đóng băng và hủy đóng băng ứng dụng công việc</string>
-    <string name="perm_api_freeze_desc">Cho phép ứng dụng này đóng băng và hủy đóng băng các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="perm_api_freeze_desc">Cho phép ứng dụng này đóng băng và hủy đóng băng các ứng dụng bên trong hồ sơ công việc của bạn.</string>
     <string name="perm_api_launch_label">Chạy ứng dụng công việc</string>
-    <string name="perm_api_launch_desc">Cho phép ứng dụng này hủy đóng băng và chạy các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="perm_api_launch_desc">Cho phép ứng dụng này hủy đóng băng và chạy các ứng dụng bên trong hồ sơ công việc của bạn.</string>
     <string name="perm_api_suspend_label">Tạm dừng và bỏ tạm dừng ứng dụng công việc</string>
-    <string name="perm_api_suspend_desc">Cho phép ứng dụng này tạm dừng hoặc tiếp tục các ứng dụng bên trong hồ sơ Work Alcove của bạn.</string>
+    <string name="perm_api_suspend_desc">Cho phép ứng dụng này tạm dừng hoặc tiếp tục các ứng dụng bên trong hồ sơ công việc của bạn.</string>
     <string name="setup_wizard_existing_profile">Đã tìm thấy hồ sơ công việc hiện có</string>
     <string name="setup_wizard_existing_profile_text">Thiết bị này đã có hồ sơ công việc do một ứng dụng khác quản lý. Android chỉ cho phép một hồ sơ công việc tại một thời điểm.\n\nHãy dùng Trợ lý di chuyển để quét các ứng dụng công việc và sao lưu tệp trước, sau đó mở Cài đặt Android để xóa hồ sơ công việc hiện có. Quay lại đây sau khi xóa xong để tiếp tục thiết lập.</string>
     <string name="setup_wizard_open_settings">Mở Cài đặt</string>
