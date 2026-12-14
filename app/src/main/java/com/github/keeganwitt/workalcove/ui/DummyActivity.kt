@@ -343,7 +343,7 @@ class DummyActivity : AppCompatActivity() {
         StrictMode.setVmPolicy(VmPolicy.Builder().build())
 
         try {
-            actionInstallPackageQ(uri, intent.getStringArrayExtra("splitApks"))
+            actionInstallPackageQ(uri, intent.getStringArrayExtra("split_apks"))
         } catch (e: IOException) {
             throw RuntimeException(e)
         } finally {

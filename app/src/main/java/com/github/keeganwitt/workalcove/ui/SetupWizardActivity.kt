@@ -532,11 +532,13 @@ class SetupWizardActivity : AppCompatActivity() {
             copyDiagnostics.setOnClickListener { ignored: View? ->
                 val clipboard =
                     requireContext().getSystemService(CLIPBOARD_SERVICE) as ClipboardManager
-                clipboard.primaryClip =
+                @Suppress("UsePropertyAccessSyntax")
+                clipboard.setPrimaryClip(
                     ClipData.newPlainText(
                         "Work Alcove provisioning diagnostics",
                         mActivity!!.provisioningDiagnostics,
-                    )
+                    ),
+                )
                 Toast
                     .makeText(
                         requireContext(),

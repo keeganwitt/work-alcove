@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="work_alcove_icon_background">#173642</color>
     <string name="migration_title">Migrate a work profile</string>
     <string name="migration_use_personal">Open Work Alcove in your personal profile to save files there.</string>
     <string name="migration_intro">Switch from Shelter, Island, Insular, or another manager. Use each app’s own export or sync before removing your old profile—sign-ins and private app data cannot be copied automatically.</string>

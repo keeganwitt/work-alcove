@@ -23,12 +23,12 @@ class FeatureParityTest {
             WorkAlcoveApi.parsePackagesFromUri("packages", "com.example.one, com.example.two , "),
         )
         assertEquals(
-            WorkAlcoveApi.parsePackagesFromUri("http", "com.example.app"),
             emptyList<String>(),
+            WorkAlcoveApi.parsePackagesFromUri("http", "com.example.app"),
         )
         assertEquals(
-            WorkAlcoveApi.parsePackagesFromUri("package", "   "),
             emptyList<String>(),
+            WorkAlcoveApi.parsePackagesFromUri("package", "   "),
         )
     }
 
