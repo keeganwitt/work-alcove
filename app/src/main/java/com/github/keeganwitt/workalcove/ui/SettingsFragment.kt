@@ -429,7 +429,7 @@ class SettingsFragment :
 
     private fun updateProfileNameSummary() {
         val name = mManager.workProfileName?.trim().orEmpty()
-        mPrefRenameProfile?.summary = name.ifEmpty { getString(R.string.app_name) }
+        mPrefRenameProfile?.summary = name.ifEmpty { getString(R.string.fragment_profile_work) }
     }
 
     private fun updateImageCaptureSummary() {
@@ -633,7 +633,7 @@ class SettingsFragment :
         val input =
             EditText(requireContext()).apply {
                 setText(mManager.workProfileName.orEmpty())
-                hint = getString(R.string.app_name)
+                hint = getString(R.string.fragment_profile_work)
                 setSingleLine(true)
             }
         MaterialAlertDialogBuilder(requireContext())

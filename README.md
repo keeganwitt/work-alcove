@@ -8,7 +8,7 @@ Work Alcove is an open-source Android work-profile manager. It uses Android’s 
 
 ## Set up
 
-Open Work Alcove and choose **Set up work profile**. The app opens the profile manager directly on subsequent launches. The **Main** and **Work Alcove** tabs list the apps in each profile.
+Open Work Alcove and choose **Set up work profile**. The app opens the profile manager directly on subsequent launches. The **Personal** and **Work** tabs list the apps in each profile.
 
 If you already use a profile manager, open **Migrate a work profile** before removing the old profile. Record the apps you want to reinstall and export any files you need. Work Alcove verifies copies of selected files in its personal-profile storage and can restore them after setup. Save any app data separately using the app’s export or sync options.
 
@@ -17,10 +17,10 @@ If you already use a profile manager, open **Migrate a work profile** before rem
 - Clone compatible apps between profiles or install an APK in the work profile.
 - Copy selected files in either direction using File Shuttle in Android Files.
 - Freeze work apps, unfreeze and launch them, or schedule automatic freezing after the screen locks.
-- Allow specific work apps to request a cross-profile connection or provide widgets to the main profile.
+- Allow specific work apps to request a cross-profile connection or provide widgets to the personal profile.
 - Control cross-profile contacts searching and file picker access, and configure supported managed app restrictions.
 
-For Google Calendar, enable **Allow Connected App Requests** for Calendar in the **Work profile** tab. In the work copy of Google Calendar, go to **Settings → Personal calendars** and follow the connection prompts.
+For Google Calendar, enable **Allow Connected App Requests** for Calendar in the **Work** tab. In the work copy of Google Calendar, go to **Settings → Personal calendars** and follow the connection prompts.
 
 ## Build and attribution
 
