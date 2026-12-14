@@ -118,13 +118,10 @@
     <string name="settings_about">アプリについて</string>
     <string name="settings_version">バージョン</string>
     <string name="settings_source_code">ソースコード</string>
-    <string name="settings_translate">翻訳</string>
-    <string name="settings_bug_report">バグ報告 / イシュートラッカー</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove のセットアップが完了しました。Work Alcove を再起動しています。自動的に再起動しない場合は、ランチャーから再度起動してください。</string>
     <string name="work_profile_not_found">仕事用プロファイルが見つかりません。アプリを再起動してプロファイルを再構成してください。</string>
-    <string name="work_mode_disabled">Work Alcove の起動中に仕事モードを無効にしたようです。すでに再度有効にしている場合は、Work Alcove をもう一度起動してください。</string>
     <string name="work_profile_connection_failed">Work Alcove は仕事用プロファイルに接続できませんでした。仕事用アプリが一時停止されている場合は、オンにしてから再試行してください。</string>
     <string name="work_profile_connection_retry">再試行</string>
     <string name="clone_success">アプリ「%s」を複製しました</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">「自動凍結」リスト内のすべてのアプリを凍結しました。</string>
     <string name="request_usage_stats">この機能を使うには Work Alcove に<b>使用状況へのアクセス</b>権限が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>の Work Alcove アプリに権限を許可してください。許可しない場合、この機能は正常に動作しません。</string>
     <string name="launch_app_fail">GUI がないためアプリ %s を起動できません。</string>
-    <string name="request_storage_manager">ファイルシャトルには<b>すべてのファイル</b>へのアクセス権が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>（個人用 / 仕事用）の Work Alcove アプリに権限を許可してください。</string>
-    <string name="request_system_alert">ファイルシャトルを正常に動作させるには、Work Alcove に<b>他のアプリの上に重ねて表示</b>権限が必要です。「OK」を押した後に表示される画面で、<b>2つとも</b>（個人用 / 仕事用）の Work Alcove アプリに権限を許可してください。この権限はファイルシャトルサービスをバックグラウンドで開始するために使用されます。</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">MIUI では現在、非システムアプリを別プロファイルへ複製できません。システムのアプリストア（例: <b>Play ストア</b>）を別プロファイルに複製し、そこからアプリをインストールしてください。</string>
@@ -154,10 +149,6 @@
     <string name="widget_work_profile_checking">プロファイルを確認中…</string>
     <string name="widget_work_profile_open_button">開く</string>
     <string name="widget_work_profile_freeze_button">凍結</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="other">%1$d / %2$d 件選択中</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove へようこそ</string>

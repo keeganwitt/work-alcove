@@ -21,26 +21,24 @@ class UriForwardProxy : Parcelable {
     }
 
     constructor(context: Context, uri: Uri) {
-        val resolver = context.getContentResolver()
+        val resolver = context.contentResolver
         mOpener =
             object : IUriOpener.Stub() {
-                override fun openFile(mode: String): ParcelFileDescriptor? {
+                override fun openFile(mode: String): ParcelFileDescriptor? =
                     try {
-                        return resolver.openFileDescriptor(uri, mode)
+                        resolver.openFileDescriptor(uri, mode)
                     } catch (e: FileNotFoundException) {
-                        return null
+                        null
                     }
-                }
             }
     }
 
-    fun open(mode: String?): ParcelFileDescriptor? {
+    fun open(mode: String?): ParcelFileDescriptor? =
         try {
-            return mOpener.openFile(mode)
+            mOpener.openFile(mode)
         } catch (e: RemoteException) {
-            return null
+            null
         }
-    }
 
     override fun writeToParcel(
         dest: Parcel,
@@ -55,7 +53,7 @@ class UriForwardProxy : Parcelable {
         @JvmField
         val CREATOR: Creator<UriForwardProxy> =
             object : Creator<UriForwardProxy> {
-                override fun newArray(size: Int): Array<UriForwardProxy?> = arrayOfNulls<UriForwardProxy>(0)
+                override fun newArray(size: Int): Array<UriForwardProxy?> = arrayOfNulls(0)
 
                 override fun createFromParcel(source: Parcel): UriForwardProxy {
                     val arr = arrayOfNulls<IBinder>(1)

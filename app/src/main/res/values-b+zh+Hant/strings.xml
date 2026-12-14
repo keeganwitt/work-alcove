@@ -118,13 +118,10 @@
     <string name="settings_about">關於</string>
     <string name="settings_version">版本</string>
     <string name="settings_source_code">原始碼</string>
-    <string name="settings_translate">翻譯</string>
-    <string name="settings_bug_report">錯誤回報 / 問題追蹤</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove 設定完成，正在重新啟動 Work Alcove。如果沒有自動啟動，請從啟動器手動開啟。</string>
     <string name="work_profile_not_found">找不到工作設定檔。請重新啟動應用程式以重新佈建設定檔。</string>
-    <string name="work_mode_disabled">您在啟動 Work Alcove 期間似乎關閉了工作模式。若您現在已重新開啟，請再次啟動 Work Alcove。</string>
     <string name="work_profile_connection_failed">Work Alcove 無法連線至工作設定檔。如果工作應用程式已暫停，請先開啟後再試一次。</string>
     <string name="work_profile_connection_retry">重試</string>
     <string name="clone_success">已成功複製應用程式\"%s\"</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"自動凍結\"清單中的所有應用程式均已成功凍結。</string>
     <string name="request_usage_stats">Work Alcove 需要<b>使用量資料存取權</b>才能執行此操作。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b> Work Alcove 應用程式都開啟此權限，否則此功能將無法正常運作。</string>
     <string name="launch_app_fail">無法啟動應用程式 %s，因為它沒有圖形介面。</string>
-    <string name="request_storage_manager">檔案穿梭需要<b>所有檔案存取權限</b>。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b>（個人 / 工作）Work Alcove 應用程式都開啟此權限。</string>
-    <string name="request_system_alert">檔案穿梭需要<b>顯示在其他應用程式上層</b>權限才能正常運作。按下\"確定\"後，請在顯示的對話方塊中為<b>兩個</b>（個人 / 工作）Work Alcove 應用程式都開啟此權限。此權限用於在背景啟動檔案穿梭服務。</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">目前無法在 MIUI 上將非系統應用程式複製到其他設定檔。請先將系統應用程式商店（例如 <b>Play 商店</b>）複製到另一個設定檔，再從該處安裝應用程式。</string>
@@ -154,10 +149,6 @@
     <string name="widget_work_profile_checking">正在檢查設定檔…</string>
     <string name="widget_work_profile_open_button">開啟</string>
     <string name="widget_work_profile_freeze_button">凍結</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="other">已選取 %1$d / %2$d 項</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">歡迎使用 Work Alcove</string>

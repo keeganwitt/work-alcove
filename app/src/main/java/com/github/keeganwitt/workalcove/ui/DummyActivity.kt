@@ -26,10 +26,10 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
-import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.BuildConfig
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
+import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.services.AppWatcherNotification
 import com.github.keeganwitt.workalcove.services.FreezeService
 import com.github.keeganwitt.workalcove.services.IAppInstallCallback
@@ -43,7 +43,6 @@ import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
 import java.io.File
 import java.io.IOException
-import java.util.Arrays
 import java.util.Date
 import java.util.UUID
 import java.util.concurrent.atomic.AtomicInteger
@@ -72,16 +71,16 @@ class DummyActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
 
         mPolicyManager = getSystemService<DevicePolicyManager?>(DevicePolicyManager::class.java)
-        mIsProfileOwner = mPolicyManager!!.isProfileOwnerApp(getPackageName())
+        mIsProfileOwner = mPolicyManager!!.isProfileOwnerApp(packageName)
         if (mIsProfileOwner) {
             // If we are the profile owner, we enforce all our policies
             // so that we can make sure those are updated with our app
             Utility.enforceWorkProfilePolicies(this)
             Utility.enforceUserRestrictions(this)
             SettingsManager.instance.applyAll()
-            if (FINALIZE_PROVISION != getIntent().getAction() && !sHasSuppressedWorkLauncherComponents) {
+            if (FINALIZE_PROVISION != intent.action && !sHasSuppressedWorkLauncherComponents) {
                 sHasSuppressedWorkLauncherComponents = true
-                Utility.hideMainActivityInManagedProfile(getApplicationContext())
+                Utility.hideMainActivityInManagedProfile(applicationContext)
             }
         }
 
@@ -100,7 +99,7 @@ class DummyActivity : AppCompatActivity() {
             // ONLY the first received one should be stored and trusted.
             if (!AuthenticationUtility.checkIntent(intent)) {
                 // If check failed and not in allowed-without-signature list
-                if (!ACTIONS_ALLOWED_WITHOUT_SIGNATURE.contains(intent.getAction())) {
+                if (!ACTIONS_ALLOWED_WITHOUT_SIGNATURE.contains(intent.action)) {
                     // Unauthenticated! Just exit IMMEDIATELY
                     finish()
                     return
@@ -108,7 +107,7 @@ class DummyActivity : AppCompatActivity() {
             }
         }
 
-        if (START_SERVICE == intent.getAction()) {
+        if (START_SERVICE == intent.action) {
             startingWorkService = true
             if (mIsProfileOwner && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                 !sHasRequestedPermission && ContextCompat.checkSelfPermission(
@@ -121,36 +120,36 @@ class DummyActivity : AppCompatActivity() {
             } else {
                 actionStartService()
             }
-        } else if (TRY_START_SERVICE == intent.getAction()) {
+        } else if (TRY_START_SERVICE == intent.action) {
             setResult(RESULT_OK)
             finish()
-        } else if (INSTALL_PACKAGE == intent.getAction()) {
+        } else if (INSTALL_PACKAGE == intent.action) {
             captureInstallCallback(intent)
             actionInstallPackage()
-        } else if (UNINSTALL_PACKAGE == intent.getAction()) {
+        } else if (UNINSTALL_PACKAGE == intent.action) {
             captureInstallCallback(intent)
             actionUninstallPackage()
-        } else if (FINALIZE_PROVISION == intent.getAction()) {
+        } else if (FINALIZE_PROVISION == intent.action) {
             actionFinalizeProvision()
-        } else if (UNFREEZE_AND_LAUNCH == intent.getAction() || PUBLIC_UNFREEZE_AND_LAUNCH == intent.getAction()) {
+        } else if (UNFREEZE_AND_LAUNCH == intent.action || PUBLIC_UNFREEZE_AND_LAUNCH == intent.action) {
             actionUnfreezeAndLaunch()
-        } else if (PUBLIC_FREEZE_ALL == intent.getAction()) {
+        } else if (PUBLIC_FREEZE_ALL == intent.action) {
             actionPublicFreezeAll()
-        } else if (FREEZE_ALL_IN_LIST == intent.getAction()) {
+        } else if (FREEZE_ALL_IN_LIST == intent.action) {
             actionFreezeAllInList()
-        } else if (START_FILE_SHUTTLE == intent.getAction() || START_FILE_SHUTTLE_2 == intent.getAction()) {
+        } else if (START_FILE_SHUTTLE == intent.action || START_FILE_SHUTTLE_2 == intent.action) {
             actionStartFileShuttle()
-        } else if (SYNCHRONIZE_PREFERENCE == intent.getAction()) {
+        } else if (SYNCHRONIZE_PREFERENCE == intent.action) {
             actionSynchronizePreference()
-        } else if (FREEZE_PACKAGES == intent.getAction()) {
+        } else if (FREEZE_PACKAGES == intent.action) {
             actionSetPackagesHidden(true)
-        } else if (UNFREEZE_PACKAGES == intent.getAction()) {
+        } else if (UNFREEZE_PACKAGES == intent.action) {
             actionSetPackagesHidden(false)
-        } else if (SUSPEND_PACKAGES == intent.getAction()) {
+        } else if (SUSPEND_PACKAGES == intent.action) {
             actionSetPackagesSuspended(true)
-        } else if (UNSUSPEND_PACKAGES == intent.getAction()) {
+        } else if (UNSUSPEND_PACKAGES == intent.action) {
             actionSetPackagesSuspended(false)
-        } else if (SYNC_SHORTCUT_LABELS == intent.getAction()) {
+        } else if (SYNC_SHORTCUT_LABELS == intent.action) {
             actionSyncShortcutLabels()
         } else {
             finish()
@@ -162,7 +161,7 @@ class DummyActivity : AppCompatActivity() {
 
         if (startingWorkService && START_SERVICE == intent.action) return
 
-        if (PACKAGEINSTALLER_CALLBACK == intent.getAction()) {
+        if (PACKAGEINSTALLER_CALLBACK == intent.action) {
             handlePackageInstallerCallback(intent)
             return
         }
@@ -195,7 +194,7 @@ class DummyActivity : AppCompatActivity() {
         val status =
             intent.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)
         if (status == PackageInstaller.STATUS_PENDING_USER_ACTION) {
-            val pendingUserAction: Intent? = getParcelableIntentExtra(intent, Intent.EXTRA_INTENT)
+            val pendingUserAction: Intent? = getParcelableIntentExtra(intent)
             if (pendingUserAction != null) {
                 try {
                     startActivity(pendingUserAction)
@@ -229,14 +228,14 @@ class DummyActivity : AppCompatActivity() {
             ContextCompat.RECEIVER_NOT_EXPORTED,
         )
         val callbackIntent = Intent(callbackAction)
-        callbackIntent.setPackage(getPackageName())
+        callbackIntent.setPackage(packageName)
         return PendingIntent
             .getBroadcast(
                 this,
                 sPendingIntentRequestCode.getAndIncrement(),
                 callbackIntent,
                 buildPendingIntentFlags(Build.VERSION.SDK_INT),
-            ).getIntentSender()
+            ).intentSender
     }
 
     private fun unregisterPackageInstallerReceiver() {
@@ -279,9 +278,9 @@ class DummyActivity : AppCompatActivity() {
             // Changing a component state can kill the process that is completing
             // managed-profile provisioning. Hide the launcher entry only after the
             // provisioning activity has returned control to Android.
-            val appContext = getApplicationContext()
+            val appContext = applicationContext
             Handler(Looper.getMainLooper()).postDelayed(
-                Runnable { Utility.hideMainActivityInManagedProfile(appContext) },
+                { Utility.hideMainActivityInManagedProfile(appContext) },
                 5000,
             )
         } else {
@@ -290,8 +289,8 @@ class DummyActivity : AppCompatActivity() {
                 .setBoolean(LocalStorageManager.PREF_HAS_SETUP, true)
             LocalStorageManager.instance
                 .setBoolean(LocalStorageManager.PREF_IS_SETTING_UP, false)
-            val intent: Intent = Intent(SetupWizardActivity.ACTION_PROFILE_PROVISIONED)
-            intent.setComponent(ComponentName(this, SetupWizardActivity::class.java))
+            val intent = Intent(SetupWizardActivity.ACTION_PROFILE_PROVISIONED)
+            intent.component = ComponentName(this, SetupWizardActivity::class.java)
             startActivity(intent)
             Toast.makeText(this, getString(R.string.provision_finished), Toast.LENGTH_LONG).show()
             finish()
@@ -301,7 +300,7 @@ class DummyActivity : AppCompatActivity() {
     private fun actionStartService() {
         // This needs to be foreground because this activity won't be able to hold
         // the ServiceConnection to it.
-        (getApplication() as WorkAlcoveApplication).bindWorkProfileService(
+        (application as WorkAlcoveApplication).bindWorkProfileService(
             object : ServiceConnection {
                 override fun onServiceConnected(
                     name: ComponentName?,
@@ -325,18 +324,18 @@ class DummyActivity : AppCompatActivity() {
 
     private fun actionInstallPackage() {
         var uri: Uri? = null
-        if (getIntent().hasExtra("package")) {
-            uri = Uri.fromParts("package", getIntent().getStringExtra("package"), null)
+        if (intent.hasExtra("package")) {
+            uri = Uri.fromParts("package", intent.getStringExtra("package"), null)
         }
         val policy = StrictMode.getVmPolicy()
-        if (getIntent().hasExtra("apk")) {
+        if (intent.hasExtra("apk")) {
             uri = Uri.fromFile(File(checkNotNull(intent.getStringExtra("apk"))))
-        } else if (getIntent().hasExtra("direct_install_apk")) {
+        } else if (intent.hasExtra("direct_install_apk")) {
             // Directly install an APK inside the profile
             // The APK will be an Uri from our own FileProviderProxy
             // which points to an opened Fd in another profile.
             // We must close the Fd when we finish.
-            uri = getParcelableUriExtra(getIntent(), "direct_install_apk")
+            uri = getDirectInstallApkUri(intent)
         }
 
         // A permissive VmPolicy must be set to work around
@@ -344,7 +343,7 @@ class DummyActivity : AppCompatActivity() {
         StrictMode.setVmPolicy(VmPolicy.Builder().build())
 
         try {
-            actionInstallPackageQ(uri, getIntent().getStringArrayExtra("split_apks"))
+            actionInstallPackageQ(uri, intent.getStringArrayExtra("splitApks"))
         } catch (e: IOException) {
             throw RuntimeException(e)
         } finally {
@@ -360,9 +359,9 @@ class DummyActivity : AppCompatActivity() {
     @Throws(IOException::class)
     private fun actionInstallPackageQ(
         uri: Uri?,
-        split_apks: Array<String>?,
+        splitApks: Array<String>?,
     ) {
-        val pi = getPackageManager().getPackageInstaller()
+        val pi = packageManager.packageInstaller
         val params =
             SessionParams(
                 SessionParams.MODE_FULL_INSTALL,
@@ -375,10 +374,10 @@ class DummyActivity : AppCompatActivity() {
         val session = pi.openSession(sessionId)
         doInstallPackageQ(
             uri,
-            split_apks,
+            splitApks,
             session,
             Runnable {
-                if (isFinishing() || isDestroyed()) {
+                if (isFinishing || isDestroyed) {
                     session.abandon()
                     return@Runnable
                 }
@@ -396,44 +395,42 @@ class DummyActivity : AppCompatActivity() {
         )
     }
 
-    // The background part of the installation process on Q (reading APKs etc)
+    // The background part of the installation process on Q (reading APKs etc.)
     // that must be executed on another thread
     // Put them in background to avoid stalling the UI thread
     private fun doInstallPackageQ(
         baseUri: Uri?,
-        split_apks: Array<String>?,
+        splitApks: Array<String>?,
         session: PackageInstaller.Session,
         callback: Runnable?,
     ) {
         val uris = ArrayList<Uri>()
         uris.add(baseUri!!)
-        if (split_apks != null && split_apks.size > 0) {
-            for (apk in split_apks) {
+        if (!splitApks.isNullOrEmpty()) {
+            for (apk in splitApks) {
                 uris.add(Uri.fromFile(File(apk)))
             }
         }
 
-        Thread(
-            Runnable {
-                for (uri in uris) {
-                    try {
-                        getContentResolver().openInputStream(uri).use { `is` ->
-                            session
-                                .openWrite(
-                                    UUID.randomUUID().toString(),
-                                    0,
-                                    `is`!!.available().toLong(),
-                                ).use { os ->
-                                    Utility.pipe(`is`, os)
-                                    session.fsync(os)
-                                }
-                        }
-                    } catch (e: IOException) {
+        Thread {
+            for (uri in uris) {
+                try {
+                    contentResolver.openInputStream(uri).use { `is` ->
+                        session
+                            .openWrite(
+                                UUID.randomUUID().toString(),
+                                0,
+                                `is`!!.available().toLong(),
+                            ).use { os ->
+                                Utility.pipe(`is`, os)
+                                session.fsync(os)
+                            }
                     }
+                } catch (e: IOException) {
                 }
-                runOnUiThread(callback)
-            },
-        ).start()
+            }
+            runOnUiThread(callback)
+        }.start()
     }
 
     private fun actionUninstallPackage() {
@@ -441,12 +438,12 @@ class DummyActivity : AppCompatActivity() {
     }
 
     private fun actionUninstallPackageQ() {
-        val pkg = getIntent().getStringExtra("package")
-        if (pkg == null || pkg.isEmpty()) {
+        val pkg = intent.getStringExtra("package")
+        if (pkg.isNullOrEmpty()) {
             appInstallFinished(RESULT_CANCELED)
             return
         }
-        val pi = getPackageManager().getPackageInstaller()
+        val pi = packageManager.packageInstaller
         try {
             pi.uninstall(pkg, createPackageInstallerCallbackIntentSender())
         } catch (e: SecurityException) {
@@ -464,7 +461,7 @@ class DummyActivity : AppCompatActivity() {
         FileProviderProxy.clearForwardProxy()
         dispatchInstallCallback(resultCode)
 
-        if (!isFinishing()) {
+        if (!isFinishing) {
             finish()
         }
     }
@@ -476,7 +473,7 @@ class DummyActivity : AppCompatActivity() {
         // so we just check if we are profile owner here
         if (!mIsProfileOwner) {
             // Forward it to work profile
-            val intent: Intent = Intent(UNFREEZE_AND_LAUNCH)
+            val intent = Intent(UNFREEZE_AND_LAUNCH)
             Utility.transferIntentToProfile(this, intent)
             val packageName = getIntent().getStringExtra("packageName")
             intent.putExtra("packageName", packageName)
@@ -519,10 +516,10 @@ class DummyActivity : AppCompatActivity() {
         }
 
         // If we have multiple linked apps to unfreeze before launching the main one
-        if (getIntent().hasExtra("linkedPackages")) {
-            val packages = getIntent().getStringArrayExtra("linkedPackages")
+        if (intent.hasExtra("linkedPackages")) {
+            val packages = intent.getStringArrayExtra("linkedPackages")
             val packagesShouldFreeze =
-                getIntent().getBooleanArrayExtra("linkedPackagesShouldFreeze")
+                intent.getBooleanArrayExtra("linkedPackagesShouldFreeze")
 
             for (i in packages!!.indices) {
                 // Unfreeze everything
@@ -539,7 +536,7 @@ class DummyActivity : AppCompatActivity() {
         }
 
         // Here is the main package to launch
-        val packageName = getIntent().getStringExtra("packageName")
+        val packageName = intent.getStringExtra("packageName")
 
         // Unfreeze the app first
         mPolicyManager!!.setApplicationHidden(
@@ -547,17 +544,18 @@ class DummyActivity : AppCompatActivity() {
             packageName,
             false,
         )
-        val unfrozenList = buildList {
-            packageName?.let { add(it) }
-            getIntent().getStringArrayExtra("linkedPackages")?.filterNotNull()?.let { addAll(it) }
-        }
+        val unfrozenList =
+            buildList {
+                packageName?.let { add(it) }
+                intent.getStringArrayExtra("linkedPackages")?.filterNotNull()?.let { addAll(it) }
+            }
         Utility.notifyShortcutLabelsChanged(this, unfrozenList, frozen = false)
 
         // Query the start intent
-        val launchIntent = getPackageManager().getLaunchIntentForPackage(packageName!!)
+        val launchIntent = packageManager.getLaunchIntentForPackage(packageName!!)
 
         if (launchIntent != null) {
-            if (getIntent().getBooleanExtra("shouldFreeze", false)) {
+            if (intent.getBooleanExtra("shouldFreeze", false)) {
                 registerAppToFreeze(packageName)
             }
             if (SettingsManager.instance.appWatcherEnabled) {
@@ -591,7 +589,7 @@ class DummyActivity : AppCompatActivity() {
         // so forward this to DummyActivity in work profile
         // after loading the full list to freeze
         if (!mIsProfileOwner) {
-            val intent: Intent = Intent(FREEZE_ALL_IN_LIST)
+            val intent = Intent(FREEZE_ALL_IN_LIST)
             Utility.transferIntentToProfile(this, intent)
             val list =
                 LocalStorageManager.instance
@@ -606,7 +604,7 @@ class DummyActivity : AppCompatActivity() {
 
     private fun actionFreezeAllInList() {
         if (mIsProfileOwner) {
-            val list = getIntent().getStringArrayExtra("list")
+            val list = intent.getStringArrayExtra("list")
             for (pkg in list!!) {
                 mPolicyManager!!.setApplicationHidden(
                     ComponentName(this, WorkAlcoveDeviceAdminReceiver::class.java),
@@ -643,7 +641,7 @@ class DummyActivity : AppCompatActivity() {
     }
 
     private fun doStartFileShuttle() {
-        (getApplication() as WorkAlcoveApplication).bindFileShuttleService(
+        (application as WorkAlcoveApplication).bindFileShuttleService(
             object : ServiceConnection {
                 override fun onServiceConnected(
                     name: ComponentName?,
@@ -652,7 +650,7 @@ class DummyActivity : AppCompatActivity() {
                     val shuttle = IFileShuttleService.Stub.asInterface(service)
                     val callback =
                         IFileShuttleServiceCallback.Stub.asInterface(
-                            getIntent().getBundleExtra("extra")!!.getBinder("callback"),
+                            intent.getBundleExtra("extra")!!.getBinder("callback"),
                         )
                     try {
                         callback.callback(shuttle)
@@ -672,7 +670,7 @@ class DummyActivity : AppCompatActivity() {
 
     private fun actionSetPackagesHidden(hidden: Boolean) {
         if (mIsProfileOwner) {
-            val packages = getIntent().getStringArrayExtra("packages").orEmpty()
+            val packages = intent.getStringArrayExtra("packages").orEmpty()
             val admin = ComponentName(this, WorkAlcoveDeviceAdminReceiver::class.java)
             for (pkg in packages) {
                 if (pkg.isNotBlank()) {
@@ -692,8 +690,8 @@ class DummyActivity : AppCompatActivity() {
 
     private fun actionSyncShortcutLabels() {
         if (!mIsProfileOwner) {
-            val packages = getIntent().getStringArrayExtra("packages").orEmpty()
-            val frozen = getIntent().getBooleanExtra("frozen", false)
+            val packages = intent.getStringArrayExtra("packages").orEmpty()
+            val frozen = intent.getBooleanExtra("frozen", false)
             if (packages.isNotEmpty()) {
                 Utility.updatePinnedShortcutLabels(this, packages.associateWith { frozen })
             }
@@ -703,7 +701,12 @@ class DummyActivity : AppCompatActivity() {
 
     private fun actionSetPackagesSuspended(suspended: Boolean) {
         if (mIsProfileOwner) {
-            val packages = getIntent().getStringArrayExtra("packages").orEmpty().filter { it.isNotBlank() }.toTypedArray()
+            val packages =
+                intent
+                    .getStringArrayExtra("packages")
+                    .orEmpty()
+                    .filter { it.isNotBlank() }
+                    .toTypedArray()
             if (packages.isNotEmpty()) {
                 val admin = ComponentName(this, WorkAlcoveDeviceAdminReceiver::class.java)
                 mPolicyManager!!.setPackagesSuspended(admin, packages, suspended)
@@ -714,16 +717,16 @@ class DummyActivity : AppCompatActivity() {
     }
 
     private fun actionSynchronizePreference() {
-        val name = getIntent().getStringExtra("name")
-        if (getIntent().hasExtra("boolean")) {
+        val name = intent.getStringExtra("name")
+        if (intent.hasExtra("boolean")) {
             LocalStorageManager.instance
-                .setBoolean(name, getIntent().getBooleanExtra("boolean", false))
-        } else if (getIntent().hasExtra("int")) {
+                .setBoolean(name, intent.getBooleanExtra("boolean", false))
+        } else if (intent.hasExtra("int")) {
             LocalStorageManager.instance
-                .setInt(name, getIntent().getIntExtra("int", Int.MIN_VALUE))
-        } else if (getIntent().hasExtra("string")) {
+                .setInt(name, intent.getIntExtra("int", Int.MIN_VALUE))
+        } else if (intent.hasExtra("string")) {
             LocalStorageManager.instance
-                .setString(name, getIntent().getStringExtra("string"))
+                .setString(name, intent.getStringExtra("string"))
         }
         SettingsManager.instance.applyAll()
         if (mIsProfileOwner) {
@@ -734,37 +737,37 @@ class DummyActivity : AppCompatActivity() {
     }
 
     companion object {
-        val FINALIZE_PROVISION: String = BuildConfig.APPLICATION_ID + ".action.FINALIZE_PROVISION"
-        val START_SERVICE: String = BuildConfig.APPLICATION_ID + ".action.START_SERVICE"
-        val TRY_START_SERVICE: String = BuildConfig.APPLICATION_ID + ".action.TRY_START_SERVICE"
-        val INSTALL_PACKAGE: String = BuildConfig.APPLICATION_ID + ".action.INSTALL_PACKAGE"
-        val UNINSTALL_PACKAGE: String = BuildConfig.APPLICATION_ID + ".action.UNINSTALL_PACKAGE"
-        val UNFREEZE_AND_LAUNCH: String = BuildConfig.APPLICATION_ID + ".action.UNFREEZE_AND_LAUNCH"
-        val PUBLIC_UNFREEZE_AND_LAUNCH: String =
+        const val FINALIZE_PROVISION: String = BuildConfig.APPLICATION_ID + ".action.FINALIZE_PROVISION"
+        const val START_SERVICE: String = BuildConfig.APPLICATION_ID + ".action.START_SERVICE"
+        const val TRY_START_SERVICE: String = BuildConfig.APPLICATION_ID + ".action.TRY_START_SERVICE"
+        const val INSTALL_PACKAGE: String = BuildConfig.APPLICATION_ID + ".action.INSTALL_PACKAGE"
+        const val UNINSTALL_PACKAGE: String = BuildConfig.APPLICATION_ID + ".action.UNINSTALL_PACKAGE"
+        const val UNFREEZE_AND_LAUNCH: String = BuildConfig.APPLICATION_ID + ".action.UNFREEZE_AND_LAUNCH"
+        const val PUBLIC_UNFREEZE_AND_LAUNCH: String =
             BuildConfig.APPLICATION_ID + ".action.PUBLIC_UNFREEZE_AND_LAUNCH"
-        val PUBLIC_FREEZE_ALL: String = BuildConfig.APPLICATION_ID + ".action.PUBLIC_FREEZE_ALL"
-        val FREEZE_ALL_IN_LIST: String = BuildConfig.APPLICATION_ID + ".action.FREEZE_ALL_IN_LIST"
+        const val PUBLIC_FREEZE_ALL: String = BuildConfig.APPLICATION_ID + ".action.PUBLIC_FREEZE_ALL"
+        const val FREEZE_ALL_IN_LIST: String = BuildConfig.APPLICATION_ID + ".action.FREEZE_ALL_IN_LIST"
 
         // If we use the same intent for parent -> profile and profile -> parent, the user will
         // be prompted with the action chooser with only one choice in it when the intent is
         // forwarded by Utility.transferIntentToProfile()
         // This is a bad experience, so we use two to avoid this.
-        val START_FILE_SHUTTLE: String = BuildConfig.APPLICATION_ID + ".action.START_FILE_SHUTTLE"
-        val START_FILE_SHUTTLE_2: String =
+        const val START_FILE_SHUTTLE: String = BuildConfig.APPLICATION_ID + ".action.START_FILE_SHUTTLE"
+        const val START_FILE_SHUTTLE_2: String =
             BuildConfig.APPLICATION_ID + ".action.START_FILE_SHUTTLE_2"
-        val SYNCHRONIZE_PREFERENCE: String =
+        const val SYNCHRONIZE_PREFERENCE: String =
             BuildConfig.APPLICATION_ID + ".action.SYNCHRONIZE_PREFERENCE"
-        val PACKAGEINSTALLER_CALLBACK: String =
+        const val PACKAGEINSTALLER_CALLBACK: String =
             BuildConfig.APPLICATION_ID + ".action.PACKAGEINSTALLER_CALLBACK"
-        val FREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.FREEZE_PACKAGES"
-        val UNFREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNFREEZE_PACKAGES"
-        val SUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.SUSPEND_PACKAGES"
-        val UNSUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNSUSPEND_PACKAGES"
-        val SYNC_SHORTCUT_LABELS: String = BuildConfig.APPLICATION_ID + ".action.SYNC_SHORTCUT_LABELS"
+        const val FREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.FREEZE_PACKAGES"
+        const val UNFREEZE_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNFREEZE_PACKAGES"
+        const val SUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.SUSPEND_PACKAGES"
+        const val UNSUSPEND_PACKAGES: String = BuildConfig.APPLICATION_ID + ".action.UNSUSPEND_PACKAGES"
+        const val SYNC_SHORTCUT_LABELS: String = BuildConfig.APPLICATION_ID + ".action.SYNC_SHORTCUT_LABELS"
 
         // Only these actions are allowed without a valid signature
         private val ACTIONS_ALLOWED_WITHOUT_SIGNATURE: MutableList<String?> =
-            Arrays.asList<String?>(
+            mutableListOf(
                 FINALIZE_PROVISION,
                 PUBLIC_FREEZE_ALL,
                 PUBLIC_UNFREEZE_AND_LAUNCH,
@@ -773,7 +776,7 @@ class DummyActivity : AppCompatActivity() {
         // Only these actions are allowed to be called from the same process (pre-registered)
         // without a valid signature
         private val ACTIONS_ALLOWED_WITHOUT_SIGNATURE_SAME_PROCESS: MutableList<String?> =
-            Arrays.asList<String?>(
+            mutableListOf(
                 INSTALL_PACKAGE,
                 UNINSTALL_PACKAGE,
                 UNFREEZE_AND_LAUNCH,
@@ -793,7 +796,7 @@ class DummyActivity : AppCompatActivity() {
         // from the same process. Each registration is allowed for at most 5 seconds.
         @Synchronized
         fun registerSameProcessRequest(intent: Intent) {
-            sLastSameProcessRequest = Date().getTime()
+            sLastSameProcessRequest = Date().time
             intent.putExtra("is_same_process", true)
         }
 
@@ -803,8 +806,8 @@ class DummyActivity : AppCompatActivity() {
             if (sLastSameProcessRequest == -1L) return false
 
             val ret =
-                Date().getTime() - sLastSameProcessRequest <= 5000 && // Timeout 5s
-                    ACTIONS_ALLOWED_WITHOUT_SIGNATURE_SAME_PROCESS.contains(intent.getAction())
+                Date().time - sLastSameProcessRequest <= 5000 && // Timeout 5s
+                    ACTIONS_ALLOWED_WITHOUT_SIGNATURE_SAME_PROCESS.contains(intent.action)
             if (ret) {
                 sLastSameProcessRequest = -1 // Revoke the registered request
             }
@@ -827,26 +830,18 @@ class DummyActivity : AppCompatActivity() {
                     or (if (sdkInt >= Build.VERSION_CODES.S) PendingIntent.FLAG_MUTABLE else 0)
             )
 
-        @Suppress("deprecation")
-        private fun getParcelableUriExtra(
-            intent: Intent,
-            key: String?,
-        ): Uri? {
+        private fun getDirectInstallApkUri(intent: Intent): Uri? {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                return intent.getParcelableExtra<Uri?>(key, Uri::class.java)
+                return intent.getParcelableExtra<Uri?>("direct_install_apk", Uri::class.java)
             }
-            return intent.getParcelableExtra<Uri?>(key)
+            return intent.getParcelableExtra<Uri?>("direct_install_apk")
         }
 
-        @Suppress("deprecation")
-        private fun getParcelableIntentExtra(
-            intent: Intent,
-            key: String?,
-        ): Intent? {
+        private fun getParcelableIntentExtra(intent: Intent): Intent? {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                return intent.getParcelableExtra<Intent?>(key, Intent::class.java)
+                return intent.getParcelableExtra<Intent?>(Intent.EXTRA_INTENT, Intent::class.java)
             }
-            return intent.getParcelableExtra<Intent?>(key)
+            return intent.getParcelableExtra<Intent?>(Intent.EXTRA_INTENT)
         }
     }
 }

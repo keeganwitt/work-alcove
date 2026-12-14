@@ -5,9 +5,9 @@ import android.content.pm.PackageInstaller
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.appcompat.app.AlertDialog
+import com.github.keeganwitt.workalcove.R
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.progressindicator.LinearProgressIndicator
-import com.github.keeganwitt.workalcove.R
 import kotlin.math.max
 import kotlin.math.min
 
@@ -29,10 +29,10 @@ class InstallationProgressListener(
                 .from(mActivity)
                 .inflate(
                     R.layout.progress_dialog,
-                    mActivity.getWindow().getDecorView() as ViewGroup,
+                    mActivity.window.decorView as ViewGroup,
                     false,
                 ) as ViewGroup
-        mProgress = layout.findViewById<LinearProgressIndicator>(R.id.progress)
+        mProgress = layout.findViewById(R.id.progress)
 
         mDialog =
             MaterialAlertDialogBuilder(mActivity)
@@ -64,7 +64,7 @@ class InstallationProgressListener(
         }
 
         val progressPercent = max(0, min(100, (progress * 100).toInt()))
-        mActivity.runOnUiThread(Runnable { mProgress.setProgressCompat(progressPercent, true) })
+        mActivity.runOnUiThread { mProgress.setProgressCompat(progressPercent, true) }
     }
 
     override fun onFinished(
@@ -75,13 +75,11 @@ class InstallationProgressListener(
             return
         }
 
-        mActivity.runOnUiThread(
-            Runnable {
-                if (mDialog.isShowing()) {
-                    mDialog.dismiss()
-                }
-            },
-        )
+        mActivity.runOnUiThread {
+            if (mDialog.isShowing) {
+                mDialog.dismiss()
+            }
+        }
         mPi.unregisterSessionCallback(this)
     }
 }

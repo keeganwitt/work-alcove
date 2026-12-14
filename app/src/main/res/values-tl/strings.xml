@@ -118,13 +118,10 @@
     <string name="settings_about">Tungkol sa</string>
     <string name="settings_version">Bersyon</string>
     <string name="settings_source_code">Source code</string>
-    <string name="settings_translate">Isalin</string>
-    <string name="settings_bug_report">Ulat ng Bug / Issue Tracker</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Kumpleto na ang pag-setup ng Work Alcove. Nire-restart na ngayon ang Work Alcove. Kung hindi awtomatikong nagsimula ang Work Alcove, maaari mo itong ilunsad muli mula sa iyong launcher.</string>
     <string name="work_profile_not_found">Hindi nahanap ang profile sa trabaho. Paki-restart ang app upang muling i-provision ang profile.</string>
-    <string name="work_mode_disabled">Mukhang na-disable mo ang Work Mode habang sinisimulan ang Work Alcove. Kung na-enable mo na ito ngayon, pakisimulan muli ang Work Alcove.</string>
     <string name="work_profile_connection_failed">Hindi makakonekta ang Work Alcove sa profile sa trabaho. Kung naka-pause ang mga app sa trabaho, i-on ang mga ito at subukang muli.</string>
     <string name="work_profile_connection_retry">Subukang muli</string>
     <string name="clone_success">Matagumpay na na-clone ang app na \"%s\"</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Matagumpay na na-freeze ang lahat ng app sa listahan ng \"Awtomatikong I-freeze\".</string>
     <string name="request_usage_stats">Kailangan ng Work Alcove ang pahintulot sa <b>Usage Stats</b> upang magawa ito. Paki-enable ang pahintulot para sa <b>PAREHONG</b> Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\". Ang hindi paggawa nito ay magdudulot na hindi gumana nang maayos ang feature na ito.</string>
     <string name="launch_app_fail">Hindi mailunsad ang app na %s dahil wala itong GUI.</string>
-    <string name="request_storage_manager">Kailangan ng Work Alcove ng access sa <b>Lahat ng File</b> para sa File Shuttle. Paki-enable ang pahintulot para sa <b>PAREHONG</b> (Personal / Trabaho) Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\".</string>
-    <string name="request_system_alert">Kailangan ng Work Alcove na <b>Gumuhit sa Ibabaw ng Ibang mga App</b> upang gumana nang maayos ang File Shuttle. Paki-enable ang pahintulot para sa <b>PAREHONG</b> (Personal / Trabaho) Work Alcove app na ipinapakita sa dialog pagkatapos mong pindutin ang \"Ok\". Ginagamit ang pahintulot na ito upang simulan ang mga serbisyo ng File Shuttle sa background.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Ang pag-clone ng mga non-system app sa ibang profile ay kasalukuyang hindi posible sa MIUI. Paki-clone ang app store ng iyong system (hal. <b>Play Store</b>) sa kabilang profile at pagkatapos ay mag-install ng mga app mula roon.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Sinusuri ang profile…</string>
     <string name="widget_work_profile_open_button">Buksan</string>
     <string name="widget_work_profile_freeze_button">I-freeze</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d ang napili</item>
-        <item quantity="other">%1$d / %2$d ang napili</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Maligayang pagdating sa Work Alcove</string>

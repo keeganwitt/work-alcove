@@ -114,11 +114,8 @@
     <string name="settings_about">பற்றி</string>
     <string name="settings_version">பதிப்பு</string>
     <string name="settings_source_code">மூலக் குறியீடு</string>
-    <string name="settings_translate">மொழிபெயர்</string>
-    <string name="settings_bug_report">பிழை அறிக்கை / சிக்கல் கண்காணிப்பு</string>
     <string name="provision_finished">Work Alcove அமைப்பு முடிந்தது. இப்போது Work Alcove மறுதொடக்கம் செய்யப்படுகிறது. Work Alcove தானாகத் தொடங்கவில்லை என்றால், உங்கள் லாஞ்சரிலிருந்து அதை மீண்டும் திறக்கலாம்.</string>
     <string name="work_profile_not_found">பணி சுயவிவரம் காணப்படவில்லை. சுயவிவரத்தை மீண்டும் அமைக்க செயலியை மறுதொடக்கம் செய்யவும்.</string>
-    <string name="work_mode_disabled">Work Alcove-ஐத் தொடங்கும்போது பணி பயன்முறையை முடக்கியுள்ளதாகத் தெரிகிறது. இப்போது அதை இயக்கியிருந்தால், Work Alcove-ஐ மீண்டும் தொடங்கவும்.</string>
     <string name="work_profile_connection_failed">Work Alcove-ஆல் பணி சுயவிவரத்துடன் இணைக்க முடியவில்லை. பணிச் செயலிகள் இடைநிறுத்தப்பட்டிருந்தால், அவற்றை இயக்கி மீண்டும் முயற்சிக்கவும்.</string>
     <string name="work_profile_connection_retry">மீண்டும் முயற்சி</string>
     <string name="clone_success">“%s” செயலி வெற்றிகரமாக நகலெடுக்கப்பட்டது</string>
@@ -132,8 +129,6 @@
     <string name="freeze_all_success">“தானியங்கி முடக்கம்” பட்டியலில் உள்ள அனைத்து செயலிகளும் வெற்றிகரமாக முடக்கப்பட்டன.</string>
     <string name="request_usage_stats">இதைச் செய்ய Work Alcove க்கு <b>பயன்பாட்டுப் புள்ளிவிவரங்கள்</b> அனுமதி தேவை. \"சரி\" என்பதை அழுத்திய பிறகு தோன்றும் உரையாடலில் உள்ள <b>இரண்டு</b> Work Alcove செயலிகளுக்கும் இந்த அனுமதியை இயக்கவும். அவ்வாறு செய்யாவிட்டால் இந்த அம்சம் சரியாக இயங்காது.</string>
     <string name="launch_app_fail">%s செயலிக்கு வரைகலை இடைமுகம் (GUI) இல்லாததால் அதை இயக்க முடியாது.</string>
-    <string name="request_storage_manager">File Shuttle க்கு Work Alcove க்கு <b>அனைத்துக் கோப்புகள்</b> அணுகல் தேவை. \"சரி\" என்பதை அழுத்திய பிறகு தோன்றும் உரையாடலில் உள்ள <b>இரண்டு</b> (தனிப்பட்ட / பணி) Work Alcove செயலிகளுக்கும் இந்த அனுமதியை இயக்கவும்.</string>
-    <string name="request_system_alert">File Shuttle சரியாக இயங்க Work Alcove க்கு <b>பிற செயலிகளின் மேல் காட்டு</b> அனுமதி தேவை. \"சரி\" என்பதை அழுத்திய பிறகு தோன்றும் உரையாடலில் உள்ள <b>இரண்டு</b> (தனிப்பட்ட / பணி) Work Alcove செயலிகளுக்கும் இந்த அனுமதியை இயக்கவும். இந்த அனுமதி பின்னணியில் File Shuttle சேவைகளைத் தொடங்கப் பயன்படுகிறது.</string>
     <string name="miui_cannot_clone">MIUI இல் கணினி அல்லாத செயலிகளை மற்றொரு சுயவிவரத்திற்கு நகலெடுப்பது தற்போது சாத்தியமில்லை. உங்கள் கணினியின் செயலி அங்காடியை (எ.கா. <b>Play Store</b>) மற்ற சுயவிவரத்திற்கு நகலெடுத்து அங்கிருந்து செயலிகளை நிறுவவும்.</string>
     <string name="continue_anyway">இருப்பினும் தொடரவும்</string>
     <string name="format_minutes">%d நிமி</string>

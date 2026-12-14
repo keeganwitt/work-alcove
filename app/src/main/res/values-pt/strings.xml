@@ -118,13 +118,10 @@
     <string name="settings_about">Acerca de</string>
     <string name="settings_version">Versão</string>
     <string name="settings_source_code">Código-fonte</string>
-    <string name="settings_translate">Traduzir</string>
-    <string name="settings_bug_report">Relatório de erros / Problemas</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Configuração do Work Alcove concluída. A reiniciar o Work Alcove. Se o Work Alcove não iniciar automaticamente, pode abri-lo novamente a partir do seu iniciador.</string>
     <string name="work_profile_not_found">Perfil de trabalho não encontrado. Reinicie a aplicação para voltar a aprovisionar o perfil.</string>
-    <string name="work_mode_disabled">Parece que desativou o Modo de trabalho ao iniciar o Work Alcove. Se já o ativou agora, inicie novamente o Work Alcove.</string>
     <string name="work_profile_connection_failed">O Work Alcove não conseguiu ligar ao perfil de trabalho. Se as aplicações de trabalho estiverem em pausa, ative-as e tente novamente.</string>
     <string name="work_profile_connection_retry">Tentar novamente</string>
     <string name="clone_success">Aplicação \"%s\" clonada com sucesso</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Todas as aplicações na lista \"Congelamento automático\" foram congeladas com sucesso.</string>
     <string name="request_usage_stats">O Work Alcove precisa da permissão <b>Estatísticas de utilização</b> para fazer isto. Ative a permissão para <b>AMBAS AS DUAS</b> aplicações Work Alcove apresentadas na caixa de diálogo depois de premir \"Ok\". Caso contrário, esta funcionalidade não irá funcionar corretamente.</string>
     <string name="launch_app_fail">Não é possível iniciar a aplicação %s porque não tem interface gráfica.</string>
-    <string name="request_storage_manager">O Work Alcove precisa de acesso a <b>Todos os ficheiros</b> para a Transferência de ficheiros. Ative a permissão para <b>AMBAS AS DUAS</b> (Pessoal / Trabalho) aplicações Work Alcove apresentadas na caixa de diálogo depois de premir \"Ok\".</string>
-    <string name="request_system_alert">O Work Alcove precisa da permissão <b>Apresentar sobre outras apps</b> para a Transferência de ficheiros funcionar corretamente. Ative a permissão para <b>AMBAS AS DUAS</b> (Pessoal / Trabalho) aplicações Work Alcove apresentadas na caixa de diálogo depois de premir \"Ok\". Esta permissão é utilizada para iniciar os serviços de Transferência de ficheiros em segundo plano.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Atualmente não é possível clonar aplicações que não sejam do sistema para outro perfil na MIUI. Clone a loja de aplicações do seu sistema (por ex., <b>Play Store</b>) para o outro perfil e instale as aplicações a partir daí.</string>
@@ -154,12 +149,6 @@
     <string name="widget_work_profile_checking">A verificar perfil…</string>
     <string name="widget_work_profile_open_button">Abrir</string>
     <string name="widget_work_profile_freeze_button">Congelar</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d selecionado</item>
-        <item quantity="many">%1$d / %2$d selecionados</item>
-        <item quantity="other">%1$d / %2$d selecionados</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Bem-vindo ao Work Alcove</string>

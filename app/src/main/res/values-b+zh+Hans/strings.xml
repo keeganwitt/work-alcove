@@ -118,13 +118,10 @@
     <string name="settings_about">关于</string>
     <string name="settings_version">版本</string>
     <string name="settings_source_code">源代码</string>
-    <string name="settings_translate">翻译</string>
-    <string name="settings_bug_report">问题反馈 / 缺陷追踪</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove 设置完成，正在重启 Work Alcove。如果未自动重启，请从桌面启动器重新打开它。</string>
     <string name="work_profile_not_found">未找到工作档案。请重启应用以重新配置工作档案。</string>
-    <string name="work_mode_disabled">您在启动 Work Alcove 期间似乎关闭了工作模式。如果您现已重新开启，请再次启动 Work Alcove。</string>
     <string name="work_profile_connection_failed">Work Alcove 无法连接到工作档案。如果工作应用已暂停，请先开启它们再重试。</string>
     <string name="work_profile_connection_retry">重试</string>
     <string name="clone_success">应用\"%s\"克隆成功</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"自动冻结\"列表中的所有应用均已成功冻结。</string>
     <string name="request_usage_stats">Work Alcove 需要<b>使用情况访问权限</b>来执行此操作。点击\"确定\"后，请在弹窗中为<b>两个</b> Work Alcove 应用都开启此权限，否则该功能将无法正常工作。</string>
     <string name="launch_app_fail">应用 %s 没有图形界面，无法启动。</string>
-    <string name="request_storage_manager">文件穿梭需要<b>所有文件访问权限</b>。点击\"确定\"后，请在弹窗中为<b>两个</b>（个人 / 工作）Work Alcove 应用都开启此权限。</string>
-    <string name="request_system_alert">文件穿梭需要<b>显示在其他应用的上层</b>权限才能正常运行。点击\"确定\"后，请在弹窗中为<b>两个</b>（个人 / 工作）Work Alcove 应用都开启此权限。此权限用于在后台启动文件穿梭服务。</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">目前无法在 MIUI 上将非系统应用克隆到其他配置文件。请先将系统应用商店（例如 <b>Play 商店</b>）克隆到另一配置文件中，然后从那里安装应用。</string>
@@ -154,10 +149,6 @@
     <string name="widget_work_profile_checking">正在检查档案…</string>
     <string name="widget_work_profile_open_button">打开</string>
     <string name="widget_work_profile_freeze_button">冻结</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="other">已选择 %1$d / %2$d 项</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">欢迎使用 Work Alcove</string>

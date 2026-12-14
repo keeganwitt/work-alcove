@@ -8,7 +8,6 @@ import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Intent
 import android.content.IntentFilter
-import android.content.RestrictionEntry
 import android.content.RestrictionsManager
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
@@ -24,10 +23,10 @@ import android.os.UserManager
 import android.provider.MediaStore
 import android.provider.Settings
 import androidx.core.app.ServiceCompat
-import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
 import com.github.keeganwitt.workalcove.core.CriticalPackages
+import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
 import com.github.keeganwitt.workalcove.util.FileProviderProxy
@@ -38,7 +37,7 @@ import com.github.keeganwitt.workalcove.util.Utility
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException
-import java.util.stream.Collectors
+import kotlin.system.exitProcess
 
 class WorkProfileService : Service() {
     private var mPolicyManager: DevicePolicyManager? = null
@@ -64,85 +63,83 @@ class WorkProfileService : Service() {
 
             override fun stopWorkProfileService(kill: Boolean) {
                 // dirty: just wait for some time and kill this service itself
-                Thread(
-                    Runnable {
-                        try {
-                            Thread.sleep(1)
-                        } catch (e: Exception) {
-                        }
-                        (getApplication() as WorkAlcoveApplication).unbindWorkProfileService()
-                        if (kill && !(mIsProfileOwner && FreezeService.hasPendingAppToFreeze())) {
-                            // Just kill the entire process if this signal is received and the process has nothing to do
-                            System.exit(0)
-                        }
-                    },
-                ).start()
+                Thread {
+                    try {
+                        Thread.sleep(1)
+                    } catch (e: Exception) {
+                    }
+                    (application as WorkAlcoveApplication).unbindWorkProfileService()
+                    if (kill && !(mIsProfileOwner && FreezeService.hasPendingAppToFreeze())) {
+                        // Just kill the entire process if this signal is received and the process has nothing to do
+                        exitProcess(0)
+                    }
+                }.start()
             }
 
             override fun getApps(
                 callback: IGetAppsCallback,
                 showAll: Boolean,
             ) {
-                Thread(
-                    Runnable {
-                        val pmFlags =
-                            PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.MATCH_UNINSTALLED_PACKAGES
-                        val packageManager = checkNotNull(mPackageManager)
-                        val list =
-                            getInstalledApplications(pmFlags)
-                                .asSequence()
-                                .filter { it.packageName != this@WorkProfileService.packageName }
-                                .filter { app ->
-                                    val isSystem = (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0
-                                    val isHidden = isHidden(app.packageName)
-                                    val isInstalled = (app.flags and ApplicationInfo.FLAG_INSTALLED) != 0
-                                    val canLaunch = packageManager.getLaunchIntentForPackage(app.packageName) != null
-                                    showAll || (!isSystem && isInstalled) || isHidden || canLaunch
-                                }.map { app ->
-                                    val perms = getRequestedPermissions(app.packageName)
-                                    val hasQueryAll =
-                                        Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
-                                            Manifest.permission.QUERY_ALL_PACKAGES in perms
-                                    val hasManageStorage =
-                                        Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
-                                            Manifest.permission.MANAGE_EXTERNAL_STORAGE in perms
-                                    ApplicationInfoWrapper(app)
-                                        .loadLabel(packageManager)
-                                        .setHidden(isHidden(app.packageName))
-                                        .setSuspended(isSuspended(app.packageName))
-                                        .setCapabilities(
-                                            queryAllPackages = hasQueryAll,
-                                            manageExternalStorage = hasManageStorage,
-                                            critical = CriticalPackages.isCritical(app.packageName),
-                                        )
-                                }
-                                // Sort hidden apps at the last
-                                .sortedWith(compareBy({ it.isHidden }, { it.label }))
-                                .toList()
-                        try {
-                            callback.callback(list)
-                        } catch (e: RemoteException) {
-                            // Do Nothing
-                        }
-                    },
-                ).start()
+                Thread {
+                    val packageManager = checkNotNull(mPackageManager)
+                    val list =
+                        getInstalledApplications()
+                            .asSequence()
+                            .filter { it.packageName != this@WorkProfileService.packageName }
+                            .filter { app ->
+                                val isSystem = (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0
+                                val isHidden = isHidden(app.packageName)
+                                val isInstalled =
+                                    (app.flags and ApplicationInfo.FLAG_INSTALLED) != 0
+                                val canLaunch =
+                                    packageManager.getLaunchIntentForPackage(app.packageName) != null
+                                showAll || (!isSystem && isInstalled) || isHidden || canLaunch
+                            }.map { app ->
+                                val perms = getRequestedPermissions(app.packageName)
+                                val hasQueryAll =
+                                    Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
+                                        Manifest.permission.QUERY_ALL_PACKAGES in perms
+                                val hasManageStorage =
+                                    Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
+                                        Manifest.permission.MANAGE_EXTERNAL_STORAGE in perms
+                                ApplicationInfoWrapper(app)
+                                    .loadLabel(packageManager)
+                                    .setHidden(isHidden(app.packageName))
+                                    .setSuspended(isSuspended(app.packageName))
+                                    .setCapabilities(
+                                        queryAllPackages = hasQueryAll,
+                                        manageExternalStorage = hasManageStorage,
+                                        critical = CriticalPackages.isCritical(app.packageName),
+                                    )
+                            }
+                            // Sort hidden apps at the last
+                            .sortedWith(compareBy({ it.isHidden }, { it.label }))
+                            .toList()
+                    try {
+                        callback.callback(list)
+                    } catch (e: RemoteException) {
+                        // Do Nothing
+                    }
+                }.start()
             }
 
             override fun loadIcon(
                 info: ApplicationInfoWrapper,
                 callback: ILoadIconCallback,
             ) {
-                Thread(
-                    Runnable {
-                        val icon =
-                            Utility.drawableToBitmap(checkNotNull(info.info).loadUnbadgedIcon(mPackageManager))
-                        try {
-                            callback.callback(icon)
-                        } catch (e: RemoteException) {
-                            // Do Nothing
-                        }
-                    },
-                ).start()
+                Thread {
+                    val icon =
+                        Utility.drawableToBitmap(
+                            checkNotNull(info.info).loadUnbadgedIcon(
+                                mPackageManager,
+                            ),
+                        )
+                    try {
+                        callback.callback(icon)
+                    } catch (e: RemoteException) {
+                        // Do Nothing
+                    }
+                }.start()
             }
 
             @Throws(RemoteException::class)
@@ -154,8 +151,8 @@ class WorkProfileService : Service() {
                     // Installing a non-system app requires firing up PackageInstaller
                     // Delegate this operation to DummyActivity because
                     // Only it can receive a result
-                    val intent: Intent = Intent(DummyActivity.INSTALL_PACKAGE)
-                    intent.setComponent(ComponentName(this@WorkProfileService, DummyActivity::class.java))
+                    val intent = Intent(DummyActivity.INSTALL_PACKAGE)
+                    intent.component = ComponentName(this@WorkProfileService, DummyActivity::class.java)
                     intent.putExtra("package", app.packageName)
                     intent.putExtra("apk", app.sourceDir)
                     intent.putExtra("split_apks", app.splitApks)
@@ -195,11 +192,11 @@ class WorkProfileService : Service() {
             ) {
                 // Directly install an APK through a given Fd
                 // instead of installing an existing one
-                val intent: Intent = Intent(DummyActivity.INSTALL_PACKAGE)
-                intent.setComponent(ComponentName(this@WorkProfileService, DummyActivity::class.java))
+                val intent = Intent(DummyActivity.INSTALL_PACKAGE)
+                intent.component = ComponentName(this@WorkProfileService, DummyActivity::class.java)
                 // Generate a content Uri pointing to the Fd
                 // DummyActivity is expected to release the Fd after finishing
-                val uri: Uri? = FileProviderProxy.setUriForwardProxy(uriForwarder, "apk")
+                val uri: Uri = FileProviderProxy.setUriForwardProxy(uriForwarder, "apk")
                 intent.putExtra("direct_install_apk", uri)
 
                 // Send the callback to the DummyActivity
@@ -218,8 +215,8 @@ class WorkProfileService : Service() {
             ) {
                 if (!app.isSystem) {
                     // Similarly, fire up DummyActivity to do uninstallation for us
-                    val intent: Intent = Intent(DummyActivity.UNINSTALL_PACKAGE)
-                    intent.setComponent(ComponentName(this@WorkProfileService, DummyActivity::class.java))
+                    val intent = Intent(DummyActivity.UNINSTALL_PACKAGE)
+                    intent.component = ComponentName(this@WorkProfileService, DummyActivity::class.java)
                     intent.putExtra("package", app.packageName)
 
                     // Send the callback to the DummyActivity
@@ -327,12 +324,8 @@ class WorkProfileService : Service() {
 
             override fun hasSystemAlertPermission(): Boolean = Utility.checkSystemAlertPermission(this@WorkProfileService)
 
-            override fun hasAllFileAccessPermission(): Boolean {
-                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
-                    return false
-                }
-                return Utility.checkAllFileAccessPermission()
-            }
+            override fun hasAllFileAccessPermission(): Boolean =
+                Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && Utility.checkAllFileAccessPermission()
 
             override fun hasInstallPackagesPermission(): Boolean = mPackageManager!!.canRequestPackageInstalls()
 
@@ -341,7 +334,6 @@ class WorkProfileService : Service() {
                 return mPolicyManager!!.getCrossProfileWidgetProviders(mAdminComponent)
             }
 
-            @Suppress("deprecation")
             override fun setCrossProfileWidgetProviderEnabled(
                 pkgName: String?,
                 enabled: Boolean,
@@ -356,10 +348,10 @@ class WorkProfileService : Service() {
                     }
                     return changed
                 }
-                if (enabled) {
-                    return mPolicyManager!!.addCrossProfileWidgetProvider(mAdminComponent, pkgName)
+                return if (enabled) {
+                    mPolicyManager!!.addCrossProfileWidgetProvider(mAdminComponent, pkgName)
                 } else {
-                    return mPolicyManager!!.removeCrossProfileWidgetProvider(mAdminComponent, pkgName)
+                    mPolicyManager!!.removeCrossProfileWidgetProvider(mAdminComponent, pkgName)
                 }
             }
 
@@ -370,10 +362,11 @@ class WorkProfileService : Service() {
             @Throws(RemoteException::class)
             override fun getCrossProfilePackages(): MutableList<String?> {
                 check(mIsProfileOwner) { "Cannot access cross-profile packages without being profile owner" }
-                check(
-                    Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
-                ) { "Cross-profile packages support is only available on Android 11 and later" }
-                return ArrayList<String?>(mPolicyManager!!.getCrossProfilePackages(mAdminComponent!!))
+                return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                    ArrayList(mPolicyManager!!.getCrossProfilePackages(mAdminComponent!!))
+                } else {
+                    throw IllegalStateException("Cross-profile packages support is only available on Android 11 and later")
+                }
             }
 
             @Throws(RemoteException::class)
@@ -382,16 +375,16 @@ class WorkProfileService : Service() {
                 check(
                     Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
                 ) { "Cross-profile packages support is only available on Android 11 and later" }
-                mPolicyManager!!.setCrossProfilePackages(mAdminComponent!!, HashSet<String?>(packages))
+                mPolicyManager!!.setCrossProfilePackages(mAdminComponent!!, HashSet(packages))
             }
 
             override fun getManagedApplicationRestrictions(packageName: String?): Bundle {
                 check(mIsProfileOwner) { "Application restrictions require profile owner access" }
 
                 val result = Bundle()
-                val configured: Bundle? =
+                val configured: Bundle =
                     mPolicyManager!!.getApplicationRestrictions(mAdminComponent, packageName)
-                result.putBundle("values", configured ?: Bundle())
+                result.putBundle("values", configured)
 
                 val schema = ArrayList<Bundle?>()
                 val entries =
@@ -400,16 +393,16 @@ class WorkProfileService : Service() {
                 if (entries != null) {
                     for (entry in entries) {
                         val item = Bundle()
-                        item.putString("key", entry.getKey())
-                        item.putString("title", entry.getTitle())
-                        item.putString("description", entry.getDescription())
-                        item.putInt("type", entry.getType())
-                        item.putBoolean("defaultBoolean", entry.getSelectedState())
-                        item.putInt("defaultInteger", entry.getIntValue())
-                        item.putString("defaultString", entry.getSelectedString())
-                        item.putStringArray("defaultStrings", entry.getAllSelectedStrings())
-                        item.putStringArray("choiceEntries", entry.getChoiceEntries())
-                        item.putStringArray("choiceValues", entry.getChoiceValues())
+                        item.putString("key", entry.key)
+                        item.putString("title", entry.title)
+                        item.putString("description", entry.description)
+                        item.putInt("type", entry.type)
+                        item.putBoolean("defaultBoolean", entry.selectedState)
+                        item.putInt("defaultInteger", entry.intValue)
+                        item.putString("defaultString", entry.selectedString)
+                        item.putStringArray("defaultStrings", entry.allSelectedStrings)
+                        item.putStringArray("choiceEntries", entry.choiceEntries)
+                        item.putStringArray("choiceValues", entry.choiceValues)
                         schema.add(item)
                     }
                 }
@@ -437,8 +430,7 @@ class WorkProfileService : Service() {
                 val deniedFlags = ArrayList<Boolean>()
                 val grantedFlags = ArrayList<Boolean>()
 
-                val pmFlags = PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.MATCH_UNINSTALLED_PACKAGES
-                for (app in getInstalledApplications(pmFlags)) {
+                for (app in getInstalledApplications()) {
                     if (app.packageName == this@WorkProfileService.packageName) continue
                     val requested = getRequestedPermissions(app.packageName)
                     if (targetPermission !in requested) continue
@@ -482,9 +474,8 @@ class WorkProfileService : Service() {
                 if (permission.isNullOrEmpty()) return 0
                 val dpm = checkNotNull(mPolicyManager)
                 val admin = checkNotNull(mAdminComponent)
-                val pmFlags = PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.MATCH_UNINSTALLED_PACKAGES
                 var count = 0
-                for (app in getInstalledApplications(pmFlags)) {
+                for (app in getInstalledApplications()) {
                     if (app.packageName == this@WorkProfileService.packageName) continue
                     if ((app.flags and ApplicationInfo.FLAG_SYSTEM) != 0) continue
                     if (permission !in getRequestedPermissions(app.packageName)) continue
@@ -512,7 +503,6 @@ class WorkProfileService : Service() {
                             PackageManager.ResolveInfoFlags.of(PackageManager.MATCH_DEFAULT_ONLY.toLong()),
                         )
                     } else {
-                        @Suppress("deprecation")
                         pm.queryIntentActivities(intent, PackageManager.MATCH_DEFAULT_ONLY)
                     }
                 val components = ArrayList<String>()
@@ -628,14 +618,14 @@ class WorkProfileService : Service() {
 
     override fun onCreate() {
         mPolicyManager = getSystemService(DevicePolicyManager::class.java)
-        mPackageManager = getPackageManager()
-        mIsProfileOwner = mPolicyManager!!.isProfileOwnerApp(getPackageName())
+        mPackageManager = packageManager
+        mIsProfileOwner = mPolicyManager!!.isProfileOwnerApp(packageName)
         mAdminComponent =
-            ComponentName(getApplicationContext(), WorkAlcoveDeviceAdminReceiver::class.java)
+            ComponentName(applicationContext, WorkAlcoveDeviceAdminReceiver::class.java)
     }
 
-    @Suppress("deprecation")
-    private fun getInstalledApplications(flags: Int): List<ApplicationInfo> {
+    private fun getInstalledApplications(): List<ApplicationInfo> {
+        val flags = PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.MATCH_UNINSTALLED_PACKAGES
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             return mPackageManager!!.getInstalledApplications(
                 PackageManager.ApplicationInfoFlags.of(
@@ -672,7 +662,7 @@ class WorkProfileService : Service() {
         }
     }
 
-    override fun onBind(intent: Intent): IBinder? {
+    override fun onBind(intent: Intent): IBinder {
         if (intent.getBooleanExtra("foreground", false)) {
             setForeground()
         }
@@ -691,14 +681,12 @@ class WorkProfileService : Service() {
     private fun isHidden(packageName: String?): Boolean =
         mIsProfileOwner && mPolicyManager!!.isApplicationHidden(mAdminComponent, packageName)
 
-    private fun isSuspended(packageName: String?): Boolean {
-        if (!mIsProfileOwner || packageName.isNullOrEmpty()) return false
-        return runCatching {
-            mPolicyManager!!.isPackageSuspended(mAdminComponent!!, packageName)
-        }.getOrDefault(false)
-    }
+    private fun isSuspended(packageName: String?): Boolean =
+        !(!mIsProfileOwner || packageName.isNullOrEmpty()) &&
+            runCatching {
+                mPolicyManager!!.isPackageSuspended(mAdminComponent!!, packageName)
+            }.getOrDefault(false)
 
-    @Suppress("deprecation")
     private fun getRequestedPermissions(packageName: String): Set<String> {
         val pm = mPackageManager ?: return emptySet()
         return runCatching {
@@ -744,7 +732,6 @@ class WorkProfileService : Service() {
                 false
             }
         }
-        @Suppress("deprecation")
         val dir = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "Work Alcove")
         if (!dir.exists() && !dir.mkdirs()) return false
         val target = File(dir, displayName)
@@ -753,7 +740,12 @@ class WorkProfileService : Service() {
     }
 
     private fun sanitizeDownloadName(name: String?): String {
-        val cleaned = name?.substringAfterLast('/')?.substringAfterLast('\\')?.trim().orEmpty()
+        val cleaned =
+            name
+                ?.substringAfterLast('/')
+                ?.substringAfterLast('\\')
+                ?.trim()
+                .orEmpty()
         return cleaned.ifEmpty { "file_${System.currentTimeMillis()}" }
     }
 

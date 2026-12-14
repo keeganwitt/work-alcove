@@ -60,7 +60,6 @@ class DpcApiActivity : ComponentActivity() {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 req.getParcelableExtra(WorkAlcoveApi.EXTRA_CALLER_ID, PendingIntent::class.java)
             } else {
-                @Suppress("deprecation")
                 req.getParcelableExtra(WorkAlcoveApi.EXTRA_CALLER_ID)
             }
         return callerPi?.creatorPackage

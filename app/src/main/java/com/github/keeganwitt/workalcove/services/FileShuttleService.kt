@@ -17,9 +17,9 @@ import android.provider.MediaStore
 import android.util.Log
 import android.util.Size
 import android.webkit.MimeTypeMap
-import com.github.keeganwitt.workalcove.util.CrossProfileDocumentsProvider
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
+import com.github.keeganwitt.workalcove.util.CrossProfileDocumentsProvider
 import com.github.keeganwitt.workalcove.util.Utility
 import java.io.File
 import java.io.FileOutputStream
@@ -46,7 +46,7 @@ class FileShuttleService : Service() {
                 val children = f.listFiles()
                 if (children != null) {
                     for (child in children) {
-                        ret.add(loadFileMeta(child.getPath()))
+                        ret.add(loadFileMeta(child.path))
                     }
                 }
                 return ret
@@ -59,12 +59,12 @@ class FileShuttleService : Service() {
                     if (f == sharedStorageRoot) {
                         getString(R.string.app_name)
                     } else {
-                        f.getName()
+                        f.name
                     }
                 var mime: String?
                 var flags: Int
 
-                if (f.isDirectory()) {
+                if (f.isDirectory) {
                     mime = DocumentsContract.Document.MIME_TYPE_DIR
                     flags = (
                         DocumentsContract.Document.FLAG_DIR_SUPPORTS_CREATE
@@ -73,7 +73,7 @@ class FileShuttleService : Service() {
                 } else {
                     mime =
                         MimeTypeMap.getSingleton().getMimeTypeFromExtension(
-                            Utility.getFileExtension(f.getAbsolutePath()),
+                            Utility.getFileExtension(f.absolutePath),
                         )
                     flags = DocumentsContract.Document.FLAG_SUPPORTS_DELETE
                     if (mime != null && (mime.startsWith("image/") || mime.startsWith("video/"))) {
@@ -84,7 +84,7 @@ class FileShuttleService : Service() {
                     }
                 }
                 return FileMeta(
-                    f.getAbsolutePath(),
+                    f.absolutePath,
                     displayName,
                     f.length(),
                     f.lastModified(),
@@ -112,14 +112,13 @@ class FileShuttleService : Service() {
                             f,
                             numericMode,
                             mHandler,
-                            ParcelFileDescriptor.OnCloseListener { e: IOException? ->
-                                val mime =
-                                    MimeTypeMap.getSingleton().getMimeTypeFromExtension(
-                                        Utility.getFileExtension(f.getAbsolutePath()),
-                                    )
-                                notifyMediaScannerIfNecessary(f, mime)
-                            },
-                        )
+                        ) { e: IOException? ->
+                            val mime =
+                                MimeTypeMap.getSingleton().getMimeTypeFromExtension(
+                                    Utility.getFileExtension(f.absolutePath),
+                                )
+                            notifyMediaScannerIfNecessary(f, mime)
+                        }
                     } else {
                         return ParcelFileDescriptor.open(f, numericMode)
                     }
@@ -141,14 +140,14 @@ class FileShuttleService : Service() {
                 if (mime == null) {
                     return null
                 }
-                if (mime.startsWith("image/")) {
+                return if (mime.startsWith("image/")) {
                     // Image thumbnail
-                    return loadImageThumbnail(fullPath, sizeHint)
+                    loadImageThumbnail(fullPath, sizeHint)
                 } else if (mime.startsWith("video/")) {
                     // Video thumbnail
-                    return loadVideoThumbnail(fullPath, sizeHint)
+                    loadVideoThumbnail(fullPath, sizeHint)
                 } else {
-                    return null
+                    null
                 }
             }
 
@@ -159,7 +158,7 @@ class FileShuttleService : Service() {
             ): String? {
                 resetSuicideTask()
                 val f: File?
-                var fullPath = path + "/" + displayName
+                var fullPath = "$path/$displayName"
                 val isDirectory =
                     DocumentsContract.Document.MIME_TYPE_DIR == mimeType
                 val shouldAppendExtension =
@@ -186,7 +185,7 @@ class FileShuttleService : Service() {
 
                 notifyMediaScannerIfNecessary(f, mimeType)
 
-                return f.getAbsolutePath()
+                return f.absolutePath
             }
 
             override fun deleteFile(path: String): String {
@@ -202,17 +201,17 @@ class FileShuttleService : Service() {
             ): Boolean {
                 val parentFile = File(resolvePath(parent))
                 val childFile = File(resolvePath(child))
-                var parentPath = parentFile.getAbsolutePath()
-                if (parentPath.get(parentPath.length - 1) != '/') {
+                var parentPath = parentFile.absolutePath
+                if (parentPath[parentPath.length - 1] != '/') {
                     parentPath += "/" // Make sure it ends with '/'
                 }
-                return parentFile.exists() && parentFile.isDirectory() &&
+                return parentFile.exists() && parentFile.isDirectory &&
                     childFile.exists() &&
-                    childFile.getAbsolutePath().startsWith(parentPath)
+                    childFile.absolutePath.startsWith(parentPath)
             }
         }
 
-    override fun onBind(intent: Intent?): IBinder? {
+    override fun onBind(intent: Intent?): IBinder {
         resetSuicideTask()
         return mStub
     }
@@ -222,16 +221,15 @@ class FileShuttleService : Service() {
         Log.d("FileShuttleService", "being destroyed")
     }
 
-    private fun resolvePath(path: String): String {
+    private fun resolvePath(path: String): String =
         if (path.startsWith(CrossProfileDocumentsProvider.DUMMY_ROOT)) {
-            return path.replaceFirst(
+            path.replaceFirst(
                 CrossProfileDocumentsProvider.DUMMY_ROOT.toRegex(),
                 checkNotNull(sharedStorageRoot).absolutePath,
             )
         } else {
-            return path
+            path
         }
-    }
 
     private fun resetSuicideTask() {
         mHandler.removeCallbacks(mSuicideTask)
@@ -240,7 +238,7 @@ class FileShuttleService : Service() {
 
     private fun suicide() {
         mHandler.removeCallbacks(mSuicideTask)
-        (getApplication() as WorkAlcoveApplication).unbindFileShuttleService()
+        (application as WorkAlcoveApplication).unbindFileShuttleService()
         stopSelf()
     }
 
@@ -248,21 +246,20 @@ class FileShuttleService : Service() {
         fullPath: String,
         sizeHint: Point,
     ): ParcelFileDescriptor? {
-        var bmp: Bitmap?
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            try {
-                bmp =
+        val bmp =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                try {
                     ThumbnailUtils.createImageThumbnail(
                         File(fullPath),
                         thumbnailSize(sizeHint),
                         null,
                     )
-            } catch (e: IOException) {
-                bmp = Utility.decodeSampledBitmap(fullPath, sizeHint.x, sizeHint.y)
+                } catch (e: IOException) {
+                    Utility.decodeSampledBitmap(fullPath, sizeHint.x, sizeHint.y)
+                }
+            } else {
+                Utility.decodeSampledBitmap(fullPath, sizeHint.x, sizeHint.y)
             }
-        } else {
-            bmp = Utility.decodeSampledBitmap(fullPath, sizeHint.x, sizeHint.y)
-        }
         return if (bmp == null) null else bitmapToFd(bmp)
     }
 
@@ -270,42 +267,26 @@ class FileShuttleService : Service() {
         fullPath: String,
         sizeHint: Point,
     ): ParcelFileDescriptor? {
-        var bmp: Bitmap?
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            try {
-                bmp =
+        val bmp =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                try {
                     ThumbnailUtils.createVideoThumbnail(
                         File(fullPath),
                         thumbnailSize(sizeHint),
                         null,
                     )
-            } catch (e: IOException) {
-                bmp = null
+                } catch (e: IOException) {
+                    null
+                }
+            } else {
+                createLegacyVideoThumbnail(fullPath)
             }
-        } else {
-            bmp = createLegacyVideoThumbnail(fullPath)
-        }
         return if (bmp == null) null else bitmapToFd(bmp)
     }
 
-    @Suppress("deprecation")
     private fun createLegacyVideoThumbnail(fullPath: String): Bitmap? {
         // The String overload is the available platform API on Android 7 through 9.
         return ThumbnailUtils.createVideoThumbnail(fullPath, MediaStore.Video.Thumbnails.MINI_KIND)
-    }
-
-    // Fallback method for thumbnail loading: just load from disk, but load a scaled down version
-    private fun loadBitmapThumbnail(
-        path: String?,
-        sizeHint: Point,
-    ): ParcelFileDescriptor? {
-        val bmp = Utility.decodeSampledBitmap(path, sizeHint.x, sizeHint.y)
-
-        if (bmp == null) {
-            return null
-        }
-
-        return bitmapToFd(bmp)
     }
 
     private fun bitmapToFd(bmp: Bitmap): ParcelFileDescriptor? {
@@ -319,19 +300,17 @@ class FileShuttleService : Service() {
 
         // Send the bitmap into the pipe in another thread, so that we can return the
         // reading fd to the Documents UI before we finish sending the Bitmap.
-        Thread(
-            Runnable {
-                try {
-                    FileOutputStream(pair[1]!!.getFileDescriptor()).use { os ->
-                        bmp.compress(Bitmap.CompressFormat.PNG, 100, os)
-                        os.flush()
-                    }
-                } catch (e: IOException) {
-                    // ...
+        Thread {
+            try {
+                FileOutputStream(pair[1]!!.fileDescriptor).use { os ->
+                    bmp.compress(Bitmap.CompressFormat.PNG, 100, os)
+                    os.flush()
                 }
-                bmp.recycle()
-            },
-        ).start()
+            } catch (e: IOException) {
+                // ...
+            }
+            bmp.recycle()
+        }.start()
 
         return pair[0]
     }
@@ -344,8 +323,8 @@ class FileShuttleService : Service() {
         if (mimeType != null && (mimeType.startsWith("image/") || mimeType.startsWith("video/"))) {
             MediaScannerConnection.scanFile(
                 this,
-                arrayOf<String>(f.getAbsolutePath()),
-                arrayOf<String>(mimeType),
+                arrayOf<String>(f.absolutePath),
+                arrayOf(mimeType),
                 null,
             )
         }
@@ -356,7 +335,6 @@ class FileShuttleService : Service() {
 
         private fun thumbnailSize(sizeHint: Point): Size = Size(max(1, sizeHint.x), max(1, sizeHint.y))
 
-        @get:Suppress("deprecation")
         private val sharedStorageRoot: File?
             get() = // Work Alcove's DocumentsProvider exposes shared storage paths and requires MANAGE_EXTERNAL_STORAGE.
                 Environment.getExternalStorageDirectory()

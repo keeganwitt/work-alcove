@@ -3,6 +3,7 @@ package com.github.keeganwitt.workalcove.util
 import android.net.Uri
 import android.os.ParcelFileDescriptor
 import androidx.core.content.FileProvider
+import androidx.core.net.toUri
 import com.github.keeganwitt.workalcove.BuildConfig
 import java.io.FileNotFoundException
 
@@ -16,18 +17,17 @@ class FileProviderProxy : FileProvider() {
     override fun openFile(
         uri: Uri,
         mode: String,
-    ): ParcelFileDescriptor? {
-        if (uri.getPath()!!.startsWith(FORWARD_PATH_PREFIX) && sProxy != null) {
+    ): ParcelFileDescriptor? =
+        if (uri.path!!.startsWith(FORWARD_PATH_PREFIX) && sProxy != null) {
             // If we are now in the FORWARD_PATH_PREFIX
             // We just forward the request to the UriForwardProxy
-            return sProxy!!.open(mode)
+            sProxy!!.open(mode)
         } else {
-            return super.openFile(uri, mode)
+            super.openFile(uri, mode)
         }
-    }
 
     companion object {
-        private val AUTHORITY_NAME = BuildConfig.APPLICATION_ID + ".files"
+        private const val AUTHORITY_NAME = BuildConfig.APPLICATION_ID + ".files"
         private const val FORWARD_PATH_PREFIX =
             "/forward/" // All content Uris pointing to this path indicates forwarded Fd.
         private var sProxy: UriForwardProxy? = null
@@ -37,9 +37,9 @@ class FileProviderProxy : FileProvider() {
         fun setUriForwardProxy(
             proxy: UriForwardProxy?,
             suffix: String?,
-        ): Uri? {
+        ): Uri {
             sProxy = proxy
-            return Uri.parse("content://" + AUTHORITY_NAME + FORWARD_PATH_PREFIX + "temp." + suffix)
+            return ("content://" + AUTHORITY_NAME + FORWARD_PATH_PREFIX + "temp." + suffix).toUri()
         }
 
         // Close and delete the current forwarder

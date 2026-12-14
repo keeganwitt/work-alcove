@@ -118,13 +118,10 @@
     <string name="settings_about">A-dro dhe</string>
     <string name="settings_version">Versyon</string>
     <string name="settings_source_code">Koden fenten</string>
-    <string name="settings_translate">Trelya</string>
-    <string name="settings_bug_report">Derivas gwall / Helyer kudynow</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Settyans Work Alcove kowlwrys. Ow tastalleth Work Alcove lemmyn. Mar ny dhalleth Work Alcove yn awtomatik, ty a yll y lanchya arta dhyworth dha lanchyer.</string>
     <string name="work_profile_not_found">Ny veu profil ober kefys. Dastalleth an appen mar pleg rag dassettya an profil.</string>
-    <string name="work_mode_disabled">Y haval bos ty re dhisabias Modh Ober hag ow talleth Work Alcove. Mar nyns yw enabys lemmyn, dalleth Work Alcove arta mar pleg.</string>
     <string name="work_profile_connection_failed">Ny allas Work Alcove junnya orth an profil ober. Mar pydh appys ober powesys, enabi anedha hag assaya arta.</string>
     <string name="work_profile_connection_retry">Assaya arta</string>
     <string name="clone_success">Appen \"%s\" klonys yn sewen</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Oll an appys y\'n rol \"Rewi awtomatik\" re beu rewys yn sewen.</string>
     <string name="request_usage_stats">Work Alcove a\'n jeves edhom a gummyas <b>Statystek Devnydh</b> rag gul hemma. Enabi an kummyas rag <b>AN DHEW</b> appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\". Fylli dhe wul hemma a wra lettya an nas ma dhe oberi yn ewn.</string>
     <string name="launch_app_fail">Ny yllir dalleth appen %s drefen na\'n jeves GUI.</string>
-    <string name="request_storage_manager">Work Alcove a\'n jeves edhom a hedhas dhe <b>Oll an Restrennow</b> rag Karyer Restrennow. Enabi an kummyas rag <b>AN DHEW</b> (Personel / Ober) appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove a\'n jeves edhom a <b>Diskwedhes dres appys erel</b> rag Karyer Restrennow dhe oberi yn ewn. Enabi an kummyas rag <b>AN DHEW</b> (Personel / Ober) appen Work Alcove diskwedhys y\'n dyalog wosa ty dhe waska \"Ok\". An kummyas ma yw usys rag dalleth gonyow Karyer Restrennow war-dhelergh.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Klona appys nag yns system dhe brofil aral nyns yw posybyl war MIUI lemmyn. Klona gwerthji appys dha system (p.e. <b>Play Store</b>) dhe\'n profil aral hag instalea appys alena.</string>
@@ -154,15 +149,6 @@
     <string name="widget_work_profile_checking">Ow checkya profil…</string>
     <string name="widget_work_profile_open_button">Ygeri</string>
     <string name="widget_work_profile_freeze_button">Rewi</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="zero">%1$d / %2$d dewisys</item>
-        <item quantity="one">%1$d / %2$d dewisys</item>
-        <item quantity="two">%1$d / %2$d dewisys</item>
-        <item quantity="few">%1$d / %2$d dewisys</item>
-        <item quantity="many">%1$d / %2$d dewisys</item>
-        <item quantity="other">%1$d / %2$d dewisys</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Dynnargh dhe Work Alcove</string>

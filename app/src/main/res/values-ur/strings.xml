@@ -118,13 +118,10 @@
     <string name="settings_about">تعارف</string>
     <string name="settings_version">ورژن</string>
     <string name="settings_source_code">سورس کوڈ</string>
-    <string name="settings_translate">ترجمہ</string>
-    <string name="settings_bug_report">بگ رپورٹ / ایشو ٹریکر</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove کا سیٹ اپ مکمل ہو گیا۔ اب Work Alcove دوبارہ شروع ہو رہا ہے۔ اگر Work Alcove خودکار طور پر شروع نہ ہو، تو آپ اسے اپنے لانچر سے دوبارہ چلا سکتے ہیں۔</string>
     <string name="work_profile_not_found">ورک پروفائل نہیں ملی۔ پروفائل کو دوبارہ تیار کرنے کے لیے براہ کرم ایپ کو دوبارہ شروع کریں۔</string>
-    <string name="work_mode_disabled">ایسا لگتا ہے کہ آپ نے Work Alcove شروع کرتے وقت ورک موڈ کو غیر فعال کر دیا تھا۔ اگر آپ نے اب اسے فعال کر دیا ہے، تو براہ کرم Work Alcove کو دوبارہ شروع کریں۔</string>
     <string name="work_profile_connection_failed">Work Alcove ورک پروفائل سے منسلک نہیں ہو سکا۔ اگر ورک ایپس موقوف ہیں، تو انہیں آن کریں اور دوبارہ کوشش کریں۔</string>
     <string name="work_profile_connection_retry">دوبارہ کوشش کریں</string>
     <string name="clone_success">ایپ \"%s\" کامیابی سے کلون ہو گئی</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"خودکار فریز\" فہرست کی تمام ایپس کامیابی سے فریز ہو گئیں۔</string>
     <string name="request_usage_stats">ایسا کرنے کے لیے Work Alcove کو <b>Usage Stats</b> کی اجازت درکار ہے۔ \"ٹھیک ہے\" دبانے کے بعد ڈائیلاگ میں دکھائی گئی <b>دونوں</b> Work Alcove ایپس کے لیے براہ کرم اجازت فعال کریں۔ ایسا نہ کرنے پر یہ خصوصیت درست طریقے سے کام نہیں کرے گی۔</string>
     <string name="launch_app_fail">ایپ %s کو لانچ نہیں کیا جا سکتا کیونکہ اس کا کوئی GUI نہیں ہے۔</string>
-    <string name="request_storage_manager">فائل شٹل کے لیے Work Alcove کو <b>تمام فائلوں</b> تک رسائی درکار ہے۔ \"ٹھیک ہے\" دبانے کے بعد ڈائیلاگ میں دکھائی گئی <b>دونوں</b> (ذاتی / ورک) Work Alcove ایپس کے لیے براہ کرم اجازت فعال کریں۔</string>
-    <string name="request_system_alert">فائل شٹل کے درست کام کرنے کے لیے Work Alcove کو <b>دوسری ایپس کے اوپر دکھانے</b> کی اجازت درکار ہے۔ \"ٹھیک ہے\" دبانے کے بعد ڈائیلاگ میں دکھائی گئی <b>دونوں</b> (ذاتی / ورک) Work Alcove ایپس کے لیے براہ کرم اجازت فعال کریں۔ یہ اجازت پس منظر میں فائل شٹل کی سروسز شروع کرنے کے لیے استعمال ہوتی ہے۔</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">MIUI پر فی الحال غیر سسٹم ایپس کو دوسری پروفائل میں کلون کرنا ممکن نہیں ہے۔ براہ کرم اپنے سسٹم کا ایپ اسٹور (مثلاً <b>Play Store</b>) دوسری پروفائل میں کلون کریں اور پھر وہاں سے ایپس انسٹال کریں۔</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">پروفائل کی جانچ ہو رہی ہے…</string>
     <string name="widget_work_profile_open_button">کھولیں</string>
     <string name="widget_work_profile_freeze_button">فریز</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d منتخب</item>
-        <item quantity="other">%1$d / %2$d منتخب</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove میں خوش آمدید</string>

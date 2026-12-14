@@ -3,7 +3,6 @@
     <string name="migration_title">迁移工作档案</string>
     <string name="migration_use_personal">请在您的个人配置文件中打开 Work Alcove，以便将文件保存至此处。</string>
     <string name="migration_intro">从 Shelter、Island、Insular 或其他管理工具切换。在移除旧工作资料前，请先使用各应用自带的导出或同步功能——登录状态和私有应用数据无法自动复制。</string>
-    <string name="migration_checklist">待重新安装的应用</string>
     <string name="migration_export_help">如果文件选择器中能看到旧工作档案的文件，请直接选取。否则，请先使用旧管理工具的文件穿梭或分享功能将文件复制到个人配置文件。Work Alcove 会在个人应用存储中保存并校验一份副本。在恢复文件之前，请勿卸载 Work Alcove。</string>
     <string name="migration_backup">选择要备份的文件</string>
     <string name="migration_copying">正在复制并校验文件…</string>

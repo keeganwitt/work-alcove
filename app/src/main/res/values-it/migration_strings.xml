@@ -3,7 +3,6 @@
     <string name="migration_title">Migra un profilo di lavoro</string>
     <string name="migration_use_personal">Apri Work Alcove nel tuo profilo personale per salvare i file lì.</string>
     <string name="migration_intro">Passa da Shelter, Island, Insular o un altro gestore. Usa la funzione di esportazione o sincronizzazione di ciascuna app prima di rimuovere il vecchio profilo: gli accessi e i dati privati delle app non possono essere copiati automaticamente.</string>
-    <string name="migration_checklist">App da reinstallare</string>
     <string name="migration_export_help">Scegli i file dal tuo vecchio profilo di lavoro se appaiono nel selettore. Altrimenti, usa l\'azione Navetta file o Condividi del tuo vecchio gestore per copiarli prima nel profilo personale. Work Alcove salva e verifica una copia nella sua memoria app personale. Mantieni Work Alcove installato finché non avrai ripristinato i tuoi file.</string>
     <string name="migration_backup">Seleziona file di cui eseguire il backup</string>
     <string name="migration_copying">Copia e verifica dei file in corso…</string>

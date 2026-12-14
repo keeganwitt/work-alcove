@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/welcome_scroll_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true">
@@ -16,7 +15,6 @@
         android:paddingBottom="24dp">
 
         <ImageView
-            android:id="@+id/welcome_logo"
             android:layout_width="56dp"
             android:layout_height="56dp"
             android:layout_gravity="start"
@@ -24,7 +22,6 @@
             android:src="@mipmap/ic_work_alcove" />
 
         <TextView
-            android:id="@+id/welcome_title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
@@ -34,7 +31,6 @@
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/welcome_subtitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"

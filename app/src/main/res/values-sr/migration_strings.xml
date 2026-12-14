@@ -10,7 +10,6 @@
     <string name="migration_step3_title">3. Подесите радни профил</string>
     <string name="migration_scanned_hint">Сачувано у Work Alcove-у. Означене апликације ће бити поново клониране у Кораку 4.</string>
     <string name="migration_scanned_system_label">Системске апликације (можда неће бити укључене у нови пословни профил)</string>
-    <string name="migration_checklist">Апликације за поновну инсталацију</string>
     <string name="migration_export_help">Изаберите датотеке из старог радног профила ако се појављују у бирачу. У супротном, користите Фајл шатл или радњу Дели у старом менаџеру да их прво копирате у лични профил. Work Alcove чува и проверава копију у свом складишту у личном профилу. Задржите Work Alcove инсталираним док не вратите своје датотеке.</string>
     <string name="migration_backup">Изабери датотеке за резервну копију</string>
     <string name="migration_copying">Копирање и провера датотека…</string>

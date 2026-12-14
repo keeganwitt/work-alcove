@@ -10,7 +10,6 @@
     <string name="migration_step3_title">3. Konfigurera arbetsprofil</string>
     <string name="migration_scanned_hint">Sparat i Work Alcove. Markerade appar klonas igen i steg 4.</string>
     <string name="migration_scanned_system_label">Systemappar (ingår eventuellt inte i en ny jobbprofil)</string>
-    <string name="migration_checklist">Appar att installera om</string>
     <string name="migration_export_help">Välj filer från din gamla arbetsprofil om de visas i väljaren. Annars använder du din gamla hanterares File Shuttle eller delningsåtgärd för att först kopiera dem till den personliga profilen. Work Alcove sparar och verifierar en kopia i sin personliga applagring. Behåll Work Alcove installerat tills du har återställt dina filer.</string>
     <string name="migration_backup">Välj filer att säkerhetskopiera</string>
     <string name="migration_copying">Kopierar och verifierar filer…</string>

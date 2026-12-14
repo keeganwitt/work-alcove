@@ -137,9 +137,9 @@ internal class MigrationFiles(
         val extension = requested.removePrefix(stem)
         for (index in 0..999) {
             val name = if (index == 0) requested else "$stem ($index)$extension"
-            when (stateOf(name)) {
-                ExistingFile.MISSING -> return name
-                ExistingFile.IDENTICAL -> return null
+            return when (stateOf(name)) {
+                ExistingFile.MISSING -> name
+                ExistingFile.IDENTICAL -> null
                 ExistingFile.DIFFERENT -> continue
             }
         }

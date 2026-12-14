@@ -118,13 +118,10 @@
     <string name="settings_about">সম্পর্কে</string>
     <string name="settings_version">সংস্করণ</string>
     <string name="settings_source_code">সোর্স কোড</string>
-    <string name="settings_translate">অনুবাদ করুন</string>
-    <string name="settings_bug_report">বাগ রিপোর্ট / ইস্যু ট্র্যাকার</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove সেটআপ সম্পন্ন হয়েছে। এখন Work Alcove পুনরায় চালু হচ্ছে। Work Alcove স্বয়ংক্রিয়ভাবে চালু না হলে, আপনি আপনার লঞ্চার থেকে আবার এটি চালু করতে পারেন।</string>
     <string name="work_profile_not_found">ওয়ার্ক প্রোফাইল পাওয়া যায়নি। প্রোফাইলটি পুনরায় প্রভিশন করতে অনুগ্রহ করে অ্যাপটি আবার চালু করুন।</string>
-    <string name="work_mode_disabled">মনে হচ্ছে Work Alcove চালু করার সময় আপনি ওয়ার্ক মোড বন্ধ রেখেছেন। আপনি যদি এখন এটি চালু করে থাকেন, অনুগ্রহ করে Work Alcove আবার চালু করুন।</string>
     <string name="work_profile_connection_failed">Work Alcove ওয়ার্ক প্রোফাইলের সাথে সংযোগ করতে পারেনি। ওয়ার্ক অ্যাপগুলো বিরতিতে থাকলে, সেগুলো চালু করে আবার চেষ্টা করুন।</string>
     <string name="work_profile_connection_retry">আবার চেষ্টা করুন</string>
     <string name="clone_success">\"%s\" অ্যাপ্লিকেশনটি সফলভাবে ক্লোন হয়েছে</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"অটো ফ্রিজ\" তালিকার সমস্ত অ্যাপ সফলভাবে ফ্রিজ করা হয়েছে।</string>
     <string name="request_usage_stats">এটি করতে Work Alcove-এর <b>ব্যবহারের পরিসংখ্যান</b> অনুমতি প্রয়োজন। আপনি \"ঠিক আছে\" চাপার পর ডায়ালগে দেখানো <b>উভয়</b> Work Alcove অ্যাপের জন্যই অনুমতিটি চালু করুন। এটি না করলে এই বৈশিষ্ট্যটি সঠিকভাবে কাজ করবে না।</string>
     <string name="launch_app_fail">%s অ্যাপটি চালু করা যাচ্ছে না কারণ এর কোনো GUI নেই।</string>
-    <string name="request_storage_manager">File Shuttle-এর জন্য Work Alcove-এর <b>সমস্ত ফাইল</b> অ্যাক্সেস প্রয়োজন। আপনি \"ঠিক আছে\" চাপার পর ডায়ালগে দেখানো <b>উভয়</b> (ব্যক্তিগত / ওয়ার্ক) Work Alcove অ্যাপের জন্যই অনুমতিটি চালু করুন।</string>
-    <string name="request_system_alert">File Shuttle সঠিকভাবে কাজ করার জন্য Work Alcove-এর <b>অন্যান্য অ্যাপের উপরে প্রদর্শন</b> অনুমতি প্রয়োজন। আপনি \"ঠিক আছে\" চাপার পর ডায়ালগে দেখানো <b>উভয়</b> (ব্যক্তিগত / ওয়ার্ক) Work Alcove অ্যাপের জন্যই অনুমতিটি চালু করুন। এই অনুমতিটি ব্যাকগ্রাউন্ডে File Shuttle পরিষেবা চালু করতে ব্যবহৃত হয়।</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">MIUI-তে অন্য প্রোফাইলে নন-সিস্টেম অ্যাপ ক্লোন করা বর্তমানে সম্ভব নয়। অনুগ্রহ করে আপনার সিস্টেমের অ্যাপ স্টোর (যেমন <b>Play Store</b>) অন্য প্রোফাইলে ক্লোন করুন এবং সেখান থেকে অ্যাপ ইনস্টল করুন।</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">প্রোফাইল যাচাই করা হচ্ছে…</string>
     <string name="widget_work_profile_open_button">খুলুন</string>
     <string name="widget_work_profile_freeze_button">ফ্রিজ</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d নির্বাচিত</item>
-        <item quantity="other">%1$d / %2$d নির্বাচিত</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove-এ স্বাগতম</string>

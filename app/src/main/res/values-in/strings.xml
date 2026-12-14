@@ -118,13 +118,10 @@
     <string name="settings_about">Tentang</string>
     <string name="settings_version">Versi</string>
     <string name="settings_source_code">Kode sumber</string>
-    <string name="settings_translate">Terjemahkan</string>
-    <string name="settings_bug_report">Laporan Bug / Pelacak Masalah</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Penyiapan Work Alcove selesai. Sekarang memulai ulang Work Alcove. Jika Work Alcove tidak berjalan otomatis, Anda dapat meluncurkannya lagi dari peluncur.</string>
     <string name="work_profile_not_found">Profil kerja tidak ditemukan. Harap mulai ulang aplikasi untuk menyediakan ulang profil.</string>
-    <string name="work_mode_disabled">Sepertinya Anda telah menonaktifkan Mode Kerja saat memulai Work Alcove. Jika Anda sudah mengaktifkannya sekarang, silakan mulai Work Alcove lagi.</string>
     <string name="work_profile_connection_failed">Work Alcove tidak dapat terhubung ke profil kerja. Jika aplikasi kerja dijeda, aktifkan lalu coba lagi.</string>
     <string name="work_profile_connection_retry">Coba lagi</string>
     <string name="clone_success">Aplikasi \"%s\" berhasil digandakan</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Semua aplikasi di daftar \"Bekukan Otomatis\" telah berhasil dibekukan.</string>
     <string name="request_usage_stats">Work Alcove memerlukan izin <b>Statistik Penggunaan</b> untuk melakukan ini. Harap aktifkan izin untuk <b>KEDUA</b> aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\". Jika tidak dilakukan, fitur ini tidak akan berfungsi dengan baik.</string>
     <string name="launch_app_fail">Tidak dapat meluncurkan aplikasi %s karena tidak memiliki GUI.</string>
-    <string name="request_storage_manager">Work Alcove memerlukan akses ke <b>Semua File</b> untuk File Shuttle. Harap aktifkan izin untuk <b>KEDUA</b> (Pribadi / Kerja) aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove memerlukan izin <b>Tampilkan di Atas Aplikasi Lain</b> agar File Shuttle berfungsi dengan benar. Harap aktifkan izin untuk <b>KEDUA</b> (Pribadi / Kerja) aplikasi Work Alcove yang ditampilkan di dialog setelah Anda menekan \"Ok\". Izin ini digunakan untuk memulai layanan File Shuttle di latar belakang.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Menggandakan aplikasi non-sistem ke profil lain saat ini tidak dimungkinkan di MIUI. Harap gandakan toko aplikasi sistem Anda (mis. <b>Play Store</b>) ke profil lain lalu instal aplikasi dari sana.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Memeriksa profil…</string>
     <string name="widget_work_profile_open_button">Buka</string>
     <string name="widget_work_profile_freeze_button">Bekukan</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d dipilih</item>
-        <item quantity="other">%1$d / %2$d dipilih</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Selamat datang di Work Alcove</string>

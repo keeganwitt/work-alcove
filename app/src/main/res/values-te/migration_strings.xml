@@ -10,7 +10,6 @@
     <string name="migration_step3_title">3. వర్క్ ప్రొఫైల్‌ను సెటప్ చేయండి</string>
     <string name="migration_scanned_hint">Work Alcove లో సేవ్ చేయబడింది. ఎంచుకున్న యాప్‌లు దశ 4 లో మళ్లీ క్లోన్ చేయబడతాయి.</string>
     <string name="migration_scanned_system_label">సిస్టమ్ యాప్‌లు (కొత్త వర్క్ ప్రొఫైల్‌లో చేర్చబడకపోవచ్చు)</string>
-    <string name="migration_checklist">మళ్లీ ఇన్‌స్టాల్ చేయాల్సిన యాప్‌లు</string>
     <string name="migration_export_help">పికర్‌లో కనిపిస్తే మీ పాత వర్క్ ప్రొఫైల్ నుండి ఫైల్‌లను ఎంచుకోండి. లేకపోతే, ముందుగా వాటిని వ్యక్తిగత ప్రొఫైల్‌కు కాపీ చేయడానికి మీ పాత మేనేజర్ యొక్క ఫైల్ షట్ల్ లేదా షేర్ చర్యను ఉపయోగించండి. Work Alcove దాని వ్యక్తిగత యాప్ స్టోరేజ్‌లో కాపీని సేవ్ చేసి ధృవీకరిస్తుంది. మీ ఫైల్‌లను పునరుద్ధరించే వరకు Work Alcove ఇన్‌స్టాల్ చేసి ఉంచండి.</string>
     <string name="migration_backup">బ్యాకప్ చేయడానికి ఫైల్‌లను ఎంచుకోండి</string>
     <string name="migration_copying">ఫైల్‌లను కాపీ చేసి ధృవీకరిస్తోంది…</string>

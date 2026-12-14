@@ -2,6 +2,7 @@ package com.github.keeganwitt.workalcove.util
 
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import java.util.regex.Pattern
 
 class LocalStorageManager private constructor(
@@ -11,7 +12,7 @@ class LocalStorageManager private constructor(
 
     // === Wrapper methods from SharedPreferences ===
     fun remove(pref: String?) {
-        mPrefs.edit().remove(pref).apply()
+        mPrefs.edit { remove(pref) }
     }
 
     fun getBoolean(pref: String?): Boolean = mPrefs.getBoolean(pref, false)
@@ -20,7 +21,7 @@ class LocalStorageManager private constructor(
         pref: String?,
         value: Boolean,
     ) {
-        mPrefs.edit().putBoolean(pref, value).apply()
+        mPrefs.edit { putBoolean(pref, value) }
     }
 
     fun getInt(pref: String?): Int = mPrefs.getInt(pref, Int.MIN_VALUE)
@@ -29,7 +30,7 @@ class LocalStorageManager private constructor(
         pref: String?,
         value: Int,
     ) {
-        mPrefs.edit().putInt(pref, value).apply()
+        mPrefs.edit { putInt(pref, value) }
     }
 
     fun getString(pref: String?): String? = mPrefs.getString(pref, null)
@@ -38,7 +39,7 @@ class LocalStorageManager private constructor(
         pref: String?,
         value: String?,
     ) {
-        mPrefs.edit().putString(pref, value).apply()
+        mPrefs.edit { putString(pref, value) }
     }
 
     fun getStringList(pref: String?): Array<String> = listDividerPattern.split(mPrefs.getString(pref, "").orEmpty())
@@ -47,7 +48,7 @@ class LocalStorageManager private constructor(
         pref: String?,
         list: Array<String>,
     ) {
-        mPrefs.edit().putString(pref, list.joinToString(LIST_DIVIDER)).apply()
+        mPrefs.edit { putString(pref, list.joinToString(LIST_DIVIDER)) }
     }
 
     fun stringListContains(
@@ -65,7 +66,7 @@ class LocalStorageManager private constructor(
         } else {
             str += LIST_DIVIDER + newItem
         }
-        mPrefs.edit().putString(pref, str).apply()
+        mPrefs.edit { putString(pref, str) }
     }
 
     fun removeFromStringList(

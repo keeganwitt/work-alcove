@@ -1,6 +1,5 @@
 package com.github.keeganwitt.workalcove.ui
 
-import android.app.admin.DevicePolicyManager
 import android.content.ComponentName
 import android.content.Context
 import android.content.DialogInterface
@@ -12,13 +11,11 @@ import android.os.Bundle
 import android.os.IBinder
 import android.os.RemoteException
 import android.provider.OpenableColumns
-import android.provider.Settings
 import android.text.Editable
 import android.text.TextWatcher
 import android.util.Log
 import android.view.Menu
 import android.view.MenuItem
-import android.view.View
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.ActivityResult
@@ -26,16 +23,11 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.MainThread
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.widget.Toolbar
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.viewpager2.adapter.FragmentStateAdapter
 import androidx.viewpager2.widget.ViewPager2
 import androidx.viewpager2.widget.ViewPager2.OnPageChangeCallback
-import com.google.android.material.bottomnavigation.BottomNavigationView
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.navigation.NavigationBarView
-import com.google.android.material.textfield.TextInputEditText
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.WorkAlcoveApplication
 import com.github.keeganwitt.workalcove.core.AppCapabilityFilter
@@ -47,6 +39,9 @@ import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.UriForwardProxy
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.bottomnavigation.BottomNavigationView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.textfield.TextInputEditText
 
 class MainActivity : AppCompatActivity() {
     private val mStartSetup = registerForActivityResult(SetupWizardActivity.SetupWizardContract(), ::setupWizardCb)
@@ -81,7 +76,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
         mUiViewModel = ViewModelProvider(this)[MainUiViewModel::class.java]
-        setSupportActionBar(findViewById<Toolbar>(R.id.main_toolbar))
+        setSupportActionBar(findViewById(R.id.main_toolbar))
 
         initSearch()
         mStorage = LocalStorageManager.instance
@@ -150,7 +145,7 @@ class MainActivity : AppCompatActivity() {
         // Bind to the service provided by this app in main user
         // The service in main profile doesn't need to be foreground
         // because this activity will hold a ServiceConnection to the service
-        (getApplication() as WorkAlcoveApplication).bindWorkProfileService(
+        (application as WorkAlcoveApplication).bindWorkProfileService(
             object : ServiceConnection {
                 override fun onServiceConnected(
                     name: ComponentName?,
@@ -222,15 +217,20 @@ class MainActivity : AppCompatActivity() {
         // All the remaining work will be done in the fragments
         mPager!!.setAdapter(
             object : FragmentStateAdapter(this) {
-                override fun createFragment(position: Int): Fragment {
-                    if (position == 0) {
-                        return AppListFragment.newInstance(checkNotNull(mServiceMain), false)
-                    } else if (position == 1) {
-                        return AppListFragment.newInstance(checkNotNull(mServiceWork), true)
-                    } else {
-                        throw RuntimeException("How did this happen?")
+                override fun createFragment(position: Int): Fragment =
+                    when (position) {
+                        0 -> {
+                            AppListFragment.newInstance(checkNotNull(mServiceMain), false)
+                        }
+
+                        1 -> {
+                            AppListFragment.newInstance(checkNotNull(mServiceWork), true)
+                        }
+
+                        else -> {
+                            throw RuntimeException("How did this happen?")
+                        }
                     }
-                }
 
                 override fun getItemCount(): Int = 2
             },
@@ -243,21 +243,19 @@ class MainActivity : AppCompatActivity() {
                             R.id.bottom_navigation_main,
                             R.id.bottom_navigation_work,
                         )
-                    nav.setSelectedItemId(menuIds[position])
+                    nav.selectedItemId = menuIds[position]
                 }
             },
         )
-        nav.setOnItemSelectedListener(
-            NavigationBarView.OnItemSelectedListener { item: MenuItem ->
-                val itemId = item.getItemId()
-                if (itemId == R.id.bottom_navigation_main) {
-                    mPager!!.setCurrentItem(0)
-                } else if (itemId == R.id.bottom_navigation_work) {
-                    mPager!!.setCurrentItem(1)
-                }
-                true
-            },
-        )
+        nav.setOnItemSelectedListener { item: MenuItem ->
+            val itemId = item.itemId
+            if (itemId == R.id.bottom_navigation_main) {
+                mPager!!.currentItem = 0
+            } else if (itemId == R.id.bottom_navigation_work) {
+                mPager!!.currentItem = 1
+            }
+            true
+        }
     }
 
     // Get the service on the other side
@@ -300,9 +298,9 @@ class MainActivity : AppCompatActivity() {
                         // fail to find the DummyActivity inside profile.
                         // Instead we try to use an empty intent with only the action
                         // and then extract the correct component name
-                        val dummyIntent = Intent(intent.getAction())
+                        val dummyIntent = Intent(intent.action)
                         Utility.transferIntentToProfileUnsigned(this@MainActivity, dummyIntent)
-                        intent.setComponent(dummyIntent.getComponent())
+                        intent.component = dummyIntent.component
                         this@MainActivity.startActivity(intent)
                     }
                 },
@@ -314,7 +312,10 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateWorkTabTitle() {
         val nav = findViewById<BottomNavigationView>(R.id.main_bottom_navigation) ?: return
-        val customName = SettingsManager.instance.workProfileName?.trim().orEmpty()
+        val customName =
+            SettingsManager.instance.workProfileName
+                ?.trim()
+                .orEmpty()
         nav.menu.findItem(R.id.bottom_navigation_work)?.title =
             customName.ifEmpty { getString(R.string.fragment_profile_work) }
     }
@@ -361,24 +362,24 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onCreateOptionsMenu(menu: Menu?): Boolean {
-        val inflater = getMenuInflater()
+        val inflater = menuInflater
         inflater.inflate(R.menu.main_activity_menu, menu)
         return true
     }
 
     override fun onContextMenuClosed(menu: Menu) {
         super.onContextMenuClosed(menu)
-        mUiViewModel!!.contextMenuClosed(mPager != null && mPager!!.getCurrentItem() == 1)
+        mUiViewModel!!.contextMenuClosed(mPager != null && mPager!!.currentItem == 1)
     }
 
     @MainThread
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
-        val itemId = item.getItemId()
+        val itemId = item.itemId
         if (itemId == R.id.main_menu_freeze_all) {
             // This is the same as clicking on the batch freeze shortcut
             // so we just forward the request to DummyActivity
-            val intent: Intent = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
-            intent.setComponent(ComponentName(this, DummyActivity::class.java))
+            val intent = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
+            intent.component = ComponentName(this, DummyActivity::class.java)
             startActivity(intent)
             return true
         }
@@ -391,9 +392,9 @@ class MainActivity : AppCompatActivity() {
             return true
         }
         if (itemId == R.id.main_menu_create_freeze_all_shortcut) {
-            val launchIntent: Intent = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
-            launchIntent.setComponent(ComponentName(this, DummyActivity::class.java))
-            launchIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            val launchIntent = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
+            launchIntent.component = ComponentName(this, DummyActivity::class.java)
+            launchIntent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
             Utility.createLauncherShortcut(
                 this,
                 launchIntent,
@@ -408,7 +409,7 @@ class MainActivity : AppCompatActivity() {
             if (!workCanInstall) {
                 Toast.makeText(this, R.string.install_unknown_apps_required, Toast.LENGTH_LONG).show()
             }
-            mSelectApk.launch(arrayOf<String>("application/vnd.android.package-archive"))
+            mSelectApk.launch(arrayOf("application/vnd.android.package-archive"))
             return true
         }
         if (itemId == R.id.main_menu_send_files_to_work) {
@@ -425,17 +426,16 @@ class MainActivity : AppCompatActivity() {
             return true
         }
         if (itemId == R.id.main_menu_show_all) {
-            if (!item.isChecked()) {
+            if (!item.isChecked) {
                 MaterialAlertDialogBuilder(this)
                     .setMessage(R.string.show_all_warning)
                     .setPositiveButton(
                         R.string.first_run_alert_continue,
-                        DialogInterface.OnClickListener { dialog: DialogInterface?, which: Int ->
-                            applyShowAllToggle(
-                                item,
-                            )
-                        },
-                    ).setNegativeButton(R.string.first_run_alert_cancel, null)
+                    ) { dialog: DialogInterface?, which: Int ->
+                        applyShowAllToggle(
+                            item,
+                        )
+                    }.setNegativeButton(R.string.first_run_alert_cancel, null)
                     .show()
             } else {
                 applyShowAllToggle(item)
@@ -461,9 +461,9 @@ class MainActivity : AppCompatActivity() {
 
     @MainThread
     private fun applyShowAllToggle(item: MenuItem) {
-        mShowAll = !item.isChecked()
-        item.setChecked(mShowAll)
-        mUiViewModel!!.refreshApps(mPager != null && mPager!!.getCurrentItem() == 1)
+        mShowAll = !item.isChecked
+        item.isChecked = mShowAll
+        mUiViewModel!!.refreshApps(mPager != null && mPager!!.currentItem == 1)
     }
 
     private fun showFilterDialog() {
@@ -528,26 +528,24 @@ class MainActivity : AppCompatActivity() {
 
     private fun onApkSelected(uri: Uri?) {
         if (uri == null) return
-        val proxy = UriForwardProxy(getApplicationContext(), uri)
+        val proxy = UriForwardProxy(applicationContext, uri)
 
         try {
             mServiceWork!!.installApk(
                 proxy,
                 object : IAppInstallCallback.Stub() {
                     override fun callback(result: Int) {
-                        runOnUiThread(
-                            Runnable {
-                                // The other side will have closed the Fd for us
-                                if (result == RESULT_OK) {
-                                    Toast
-                                        .makeText(
-                                            this@MainActivity,
-                                            R.string.install_app_to_profile_success,
-                                            Toast.LENGTH_LONG,
-                                        ).show()
-                                }
-                            },
-                        )
+                        runOnUiThread {
+                            // The other side will have closed the Fd for us
+                            if (result == RESULT_OK) {
+                                Toast
+                                    .makeText(
+                                        this@MainActivity,
+                                        R.string.install_app_to_profile_success,
+                                        Toast.LENGTH_LONG,
+                                    ).show()
+                            }
+                        }
                     }
                 },
             )

@@ -13,17 +13,18 @@ class DummyActivityTest {
     fun mapPackageInstallerStatusToResult_mapsSuccessToResultOk() {
         assertEquals(
             Activity.RESULT_OK,
-            DummyActivity.mapPackageInstallerStatusToResult(PackageInstaller.STATUS_SUCCESS)
+            DummyActivity.mapPackageInstallerStatusToResult(PackageInstaller.STATUS_SUCCESS),
         )
     }
 
     @Test
     fun mapPackageInstallerStatusToResult_mapsFailuresAndAbortsToCanceled() {
-        val failureStatuses = listOf(
-            PackageInstaller.STATUS_FAILURE,
-            PackageInstaller.STATUS_FAILURE_ABORTED,
-            PackageInstaller.STATUS_FAILURE_BLOCKED
-        )
+        val failureStatuses =
+            listOf(
+                PackageInstaller.STATUS_FAILURE,
+                PackageInstaller.STATUS_FAILURE_ABORTED,
+                PackageInstaller.STATUS_FAILURE_BLOCKED,
+            )
         for (status in failureStatuses) {
             assertEquals(Activity.RESULT_CANCELED, DummyActivity.mapPackageInstallerStatusToResult(status))
         }

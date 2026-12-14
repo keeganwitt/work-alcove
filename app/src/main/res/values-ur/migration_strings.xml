@@ -3,7 +3,6 @@
     <string name="migration_title">ورک پروفائل منتقل کریں</string>
     <string name="migration_use_personal">فائلیں وہاں محفوظ کرنے کے لیے اپنی ذاتی پروفائل میں Work Alcove کھولیں۔</string>
     <string name="migration_intro">Shelter، Island، Insular یا کسی اور مینیجر سے منتقل ہوں۔ اپنی پرانی پروفائل ہٹانے سے پہلے ہر ایپ کا اپنا ایکسپورٹ یا سنک استعمال کریں—سائن ان اور نجی ایپ ڈیٹا خودکار طور پر کاپی نہیں کیا جا سکتا۔</string>
-    <string name="migration_checklist">دوبارہ انسٹال کرنے والی ایپس</string>
     <string name="migration_export_help">اگر آپ کی پرانی ورک پروفائل کی فائلیں پکر میں نظر آئیں تو انہیں منتخب کریں۔ ورنہ، پہلے انہیں ذاتی پروفائل میں کاپی کرنے کے لیے اپنے پرانے مینیجر کا فائل شٹل یا شیئر عمل استعمال کریں۔ Work Alcove اپنی ذاتی ایپ اسٹوریج میں ایک کاپی محفوظ کر کے اس کی تصدیق کرتا ہے۔ فائلیں بحال کرنے تک Work Alcove کو انسٹال رکھیں۔</string>
     <string name="migration_backup">بیک اپ کے لیے فائلیں منتخب کریں</string>
     <string name="migration_copying">فائلیں کاپی اور تصدیق کی جا رہی ہیں…</string>

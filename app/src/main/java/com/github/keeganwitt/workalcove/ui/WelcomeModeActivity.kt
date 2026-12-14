@@ -7,10 +7,10 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.google.android.material.button.MaterialButton
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.button.MaterialButton
 
 class WelcomeModeActivity : AppCompatActivity() {
     private val setUpProfile =

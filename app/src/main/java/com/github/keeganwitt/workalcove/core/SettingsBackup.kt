@@ -49,7 +49,11 @@ object SettingsBackup {
             append("  \"dynamicShortcutLabels\": ").append(snapshot.dynamicShortcutLabels).append(",\n")
             append("  \"themeMode\": ").append(quote(ThemeMode.normalize(snapshot.themeMode))).append(",\n")
             append("  \"autoFreezePackages\": [")
-            val cleaned = snapshot.autoFreezePackages.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+            val cleaned =
+                snapshot.autoFreezePackages
+                    .map { it.trim() }
+                    .filter { it.isNotEmpty() }
+                    .distinct()
             cleaned.forEachIndexed { index, pkg ->
                 if (index > 0) append(", ")
                 append(quote(pkg))
@@ -97,13 +101,34 @@ object SettingsBackup {
             append('"')
             for (ch in value) {
                 when (ch) {
-                    '"' -> append("\\\"")
-                    '\\' -> append("\\\\")
-                    '\b' -> append("\\b")
-                    '\u000C' -> append("\\f")
-                    '\n' -> append("\\n")
-                    '\r' -> append("\\r")
-                    '\t' -> append("\\t")
+                    '"' -> {
+                        append("\\\"")
+                    }
+
+                    '\\' -> {
+                        append("\\\\")
+                    }
+
+                    '\b' -> {
+                        append("\\b")
+                    }
+
+                    '\u000C' -> {
+                        append("\\f")
+                    }
+
+                    '\n' -> {
+                        append("\\n")
+                    }
+
+                    '\r' -> {
+                        append("\\r")
+                    }
+
+                    '\t' -> {
+                        append("\\t")
+                    }
+
                     else -> {
                         if (ch.code < 0x20) {
                             append(String.format("\\u%04x", ch.code))
@@ -141,12 +166,18 @@ object SettingsBackup {
                 map[key] = parseValue()
                 skipWhitespace()
                 when (peek()) {
-                    ',' -> pos++
+                    ',' -> {
+                        pos++
+                    }
+
                     '}' -> {
                         pos++
                         break
                     }
-                    else -> throw IllegalArgumentException("Expected ',' or '}' at $pos")
+
+                    else -> {
+                        throw IllegalArgumentException("Expected ',' or '}' at $pos")
+                    }
                 }
             }
             skipWhitespace()
@@ -156,22 +187,36 @@ object SettingsBackup {
 
         private fun parseValue(): Any? =
             when (peek()) {
-                '"' -> parseString()
-                '[' -> parseArray()
+                '"' -> {
+                    parseString()
+                }
+
+                '[' -> {
+                    parseArray()
+                }
+
                 't' -> {
                     expectWord("true")
                     true
                 }
+
                 'f' -> {
                     expectWord("false")
                     false
                 }
+
                 'n' -> {
                     expectWord("null")
                     null
                 }
-                '-', in '0'..'9' -> parseLong()
-                else -> throw IllegalArgumentException("Unexpected token at $pos")
+
+                '-', in '0'..'9' -> {
+                    parseLong()
+                }
+
+                else -> {
+                    throw IllegalArgumentException("Unexpected token at $pos")
+                }
             }
 
         private fun parseArray(): List<Any?> {
@@ -187,12 +232,18 @@ object SettingsBackup {
                 list.add(parseValue())
                 skipWhitespace()
                 when (peek()) {
-                    ',' -> pos++
+                    ',' -> {
+                        pos++
+                    }
+
                     ']' -> {
                         pos++
                         return list
                     }
-                    else -> throw IllegalArgumentException("Expected ',' or ']' at $pos")
+
+                    else -> {
+                        throw IllegalArgumentException("Expected ',' or ']' at $pos")
+                    }
                 }
             }
         }
@@ -201,30 +252,62 @@ object SettingsBackup {
             expect('"')
             val sb = StringBuilder()
             while (pos < text.length) {
-                val ch = text[pos++]
-                when (ch) {
-                    '"' -> return sb.toString()
+                when (val ch = text[pos++]) {
+                    '"' -> {
+                        return sb.toString()
+                    }
+
                     '\\' -> {
                         if (pos >= text.length) throw IllegalArgumentException("Unterminated escape")
                         when (val esc = text[pos++]) {
-                            '"' -> sb.append('"')
-                            '\\' -> sb.append('\\')
-                            '/' -> sb.append('/')
-                            'b' -> sb.append('\b')
-                            'f' -> sb.append('\u000C')
-                            'n' -> sb.append('\n')
-                            'r' -> sb.append('\r')
-                            't' -> sb.append('\t')
+                            '"' -> {
+                                sb.append('"')
+                            }
+
+                            '\\' -> {
+                                sb.append('\\')
+                            }
+
+                            '/' -> {
+                                sb.append('/')
+                            }
+
+                            'b' -> {
+                                sb.append('\b')
+                            }
+
+                            'f' -> {
+                                sb.append('\u000C')
+                            }
+
+                            'n' -> {
+                                sb.append('\n')
+                            }
+
+                            'r' -> {
+                                sb.append('\r')
+                            }
+
+                            't' -> {
+                                sb.append('\t')
+                            }
+
                             'u' -> {
                                 if (pos + 4 > text.length) throw IllegalArgumentException("Invalid unicode escape")
                                 val hex = text.substring(pos, pos + 4)
                                 sb.append(hex.toInt(16).toChar())
                                 pos += 4
                             }
-                            else -> throw IllegalArgumentException("Invalid escape \\$esc")
+
+                            else -> {
+                                throw IllegalArgumentException("Invalid escape \\$esc")
+                            }
                         }
                     }
-                    else -> sb.append(ch)
+
+                    else -> {
+                        sb.append(ch)
+                    }
                 }
             }
             throw IllegalArgumentException("Unterminated string")

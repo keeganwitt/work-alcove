@@ -3,7 +3,6 @@
     <string name="migration_title">Di chuyển hồ sơ công việc</string>
     <string name="migration_use_personal">Mở Work Alcove trong hồ sơ cá nhân của bạn để lưu tệp tại đó.</string>
     <string name="migration_intro">Chuyển từ Shelter, Island, Insular hoặc trình quản lý khác. Hãy dùng tính năng xuất hoặc đồng bộ của từng ứng dụng trước khi xóa hồ sơ cũ—thông tin đăng nhập và dữ liệu ứng dụng riêng tư không thể tự động sao chép.</string>
-    <string name="migration_checklist">Ứng dụng cần cài đặt lại</string>
     <string name="migration_export_help">Chọn tệp từ hồ sơ công việc cũ nếu chúng xuất hiện trong trình chọn. Nếu không, hãy dùng File Shuttle hoặc thao tác Chia sẻ của trình quản lý cũ để sao chép chúng sang hồ sơ cá nhân trước. Work Alcove sẽ lưu và xác minh một bản sao trong bộ nhớ ứng dụng cá nhân của mình. Hãy giữ Work Alcove được cài đặt cho đến khi bạn khôi phục xong tệp.</string>
     <string name="migration_backup">Chọn tệp để sao lưu</string>
     <string name="migration_copying">Đang sao chép và xác minh tệp…</string>

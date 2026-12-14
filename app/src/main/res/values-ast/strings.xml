@@ -79,9 +79,6 @@
     <string name="settings_about">Tocante a</string>
     <string name="settings_version">Versión</string>
     <string name="settings_source_code">Códigu fonte</string>
-    <string name="settings_translate">Traducción</string>
-    <string name="settings_bug_report">Rastrexador de fallos</string>
-    <string name="work_mode_disabled">Paez que desactivesti\'l perfil de trabayu mentanto s\'aniciaba Work Alcove. Si actives el perfil agora, volvi aniciar Work Alcove.</string>
     <string name="clone_success">L\'aplicación «%s» clonóse con ésitu</string>
     <string name="uninstall_success">L\'aplicación «%s» desinstalóse con ésitu</string>
     <string name="freeze_success">L\'aplicación «%s» desactivóse con ésitu</string>
@@ -92,8 +89,6 @@
     <string name="freeze_all_success">Toles aplicaciones de la llista «Desactivación automática» desactiváronse con ésitu.</string>
     <string name="request_usage_stats">Work Alcove precisa\'l permisu <b>Estadístiques d\'usu</b> pa facer esto. Activa\'l permisu pa les instancies de Work Alcove <b>DE LOS DOS PERFILES</b> nel diálogu qu\'apaez dempués de primir «D\'acuerdu». Si nun lo faes, carauterística nun va funcionar afayadizamente.</string>
     <string name="launch_app_fail">Nun pue llanzase l\'aplicación %s porque nun tien nenguna interfaz gráfica.</string>
-    <string name="request_storage_manager">Work Alcove tien d\'acceder a <b>Tolos ficheros</b> pa la pasera de ficheros. Activa\'l permisu pa les instancies de Work Alcove <b>DE LOS DOS PERFILES</b> nel diálogu qu\'apaez dempués de primir «D\'acuerdu».</string>
-    <string name="request_system_alert">Work Alcove tien de <b>superponese a otres aplicaciones</b> pa que la pasera de ficheros funcione correutamente. Activa\'l permisu pa les instancies de Work Alcove <b>DE LOS DOS PERFILES</b> nel diálogu qu\'apaez dempués de primir «D\'acuerdu». Esti permisu úsase p\'aniciar los servicios de la pasera de ficheros en segundu planu.</string>
     <string name="miui_cannot_clone">Anguaño, en MIUI, nun ye posible la clonación de les aplicaciones que nun son del sistema a otru perfil. Clona la tienda d\'aplicaciones del sistema al perfil aisláu y dempués instala les aplicaciones dende ehí, por favor.</string>
     <string name="continue_anyway">Siguir de toes toes</string>
     <string name="setup_wizard_permissions_text">Work Alcove conviértese nel <b>xestor de perfil</b> pal perfil de trabayu que crea. Eso da-y control dientro del perfil de trabayu ensin afeutar al to perfil personal.\n\nLes funciones opcionales como File Shuttle o Saltar aplicaciones en primer planu namái piden permisos adicionales cuando les actives.</string>

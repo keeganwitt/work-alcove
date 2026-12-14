@@ -118,13 +118,10 @@
     <string name="settings_about">Over</string>
     <string name="settings_version">Versie</string>
     <string name="settings_source_code">Broncode</string>
-    <string name="settings_translate">Vertalen</string>
-    <string name="settings_bug_report">Foutrapport / Probleemtracker</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Instellen van Work Alcove voltooid. Work Alcove wordt nu opnieuw opgestart. Als Work Alcove niet automatisch start, kun je het opnieuw starten vanuit je launcher.</string>
     <string name="work_profile_not_found">Werkprofiel niet gevonden. Start de app opnieuw om het profiel opnieuw in te richten.</string>
-    <string name="work_mode_disabled">Het lijkt erop dat je de werkmodus hebt uitgeschakeld tijdens het starten van Work Alcove. Als je deze nu weer hebt ingeschakeld, start Work Alcove dan opnieuw.</string>
     <string name="work_profile_connection_failed">Work Alcove kon geen verbinding maken met het werkprofiel. Als werk-apps zijn gepauzeerd, schakel ze dan in en probeer het opnieuw.</string>
     <string name="work_profile_connection_retry">Opnieuw proberen</string>
     <string name="clone_success">App \"%s\" succesvol gekloond</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Alle apps in de lijst \"Automatisch bevriezen\" zijn succesvol bevroren.</string>
     <string name="request_usage_stats">Work Alcove heeft hiervoor de machtiging <b>Gebruiksstatistieken</b> nodig. Schakel de machtiging in voor <b>BEIDE</b> Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt. Als je dit niet doet, werkt deze functie niet goed.</string>
     <string name="launch_app_fail">Kan app %s niet starten omdat deze geen gebruikersinterface heeft.</string>
-    <string name="request_storage_manager">Work Alcove heeft toegang tot <b>Alle bestanden</b> nodig voor Bestandsshuttle. Schakel de machtiging in voor <b>BEIDE</b> (Persoonlijk / Werk) Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt.</string>
-    <string name="request_system_alert">Work Alcove heeft de machtiging <b>Weergeven over andere apps</b> nodig om Bestandsshuttle goed te laten werken. Schakel de machtiging in voor <b>BEIDE</b> (Persoonlijk / Werk) Work Alcove-apps die in het dialoogvenster worden getoond nadat je op \"Ok\" hebt gedrukt. Deze machtiging wordt gebruikt om Bestandsshuttle-services op de achtergrond te starten.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Het klonen van niet-systeem-apps naar een ander profiel is momenteel niet mogelijk op MIUI. Kloon je systeem-appwinkel (bijv. <b>Play Store</b>) naar het andere profiel en installeer apps vanaf daar.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Profiel controleren…</string>
     <string name="widget_work_profile_open_button">Openen</string>
     <string name="widget_work_profile_freeze_button">Bevriezen</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d geselecteerd</item>
-        <item quantity="other">%1$d / %2$d geselecteerd</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Welkom bij Work Alcove</string>

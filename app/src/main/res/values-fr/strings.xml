@@ -118,13 +118,10 @@
     <string name="settings_about">À propos</string>
     <string name="settings_version">Version</string>
     <string name="settings_source_code">Code source</string>
-    <string name="settings_translate">Traduire</string>
-    <string name="settings_bug_report">Rapport de bogue / Suivi des problèmes</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Configuration de Work Alcove terminée. Redémarrage de Work Alcove. Si Work Alcove ne redémarre pas automatiquement, vous pouvez le relancer depuis votre lanceur d\'applications.</string>
     <string name="work_profile_not_found">Profil professionnel introuvable. Veuillez redémarrer l\'application pour réapprovisionner le profil.</string>
-    <string name="work_mode_disabled">Il semble que vous ayez désactivé le mode professionnel pendant le démarrage de Work Alcove. Si vous l\'avez réactivé maintenant, veuillez relancer Work Alcove.</string>
     <string name="work_profile_connection_failed">Work Alcove n\'a pas pu se connecter au profil professionnel. Si les applications professionnelles sont en pause, activez-les et réessayez.</string>
     <string name="work_profile_connection_retry">Réessayer</string>
     <string name="clone_success">Application \"%s\" clonée avec succès</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Toutes les applications de la liste \"Gel automatique\" ont été gelées avec succès.</string>
     <string name="request_usage_stats">Work Alcove a besoin de l\'autorisation <b>Statistiques d\'utilisation</b> pour cela. Veuillez activer l\'autorisation pour <b>LES DEUX</b> applications Work Alcove affichées dans la boîte de dialogue après avoir appuyé sur \"Ok\". Dans le cas contraire, cette fonctionnalité ne fonctionnera pas correctement.</string>
     <string name="launch_app_fail">Impossible de lancer l\'application %s car elle ne dispose pas d\'interface graphique.</string>
-    <string name="request_storage_manager">Work Alcove a besoin d\'accéder à <b>Tous les fichiers</b> pour la Navette de fichiers. Veuillez activer l\'autorisation pour <b>LES DEUX</b> applications Work Alcove (Personnel / Travail) affichées dans la boîte de dialogue après avoir appuyé sur \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove a besoin de l\'autorisation <b>Afficher par-dessus d\'autres applications</b> pour que la Navette de fichiers fonctionne correctement. Veuillez activer l\'autorisation pour <b>LES DEUX</b> applications Work Alcove (Personnel / Travail) affichées dans la boîte de dialogue après avoir appuyé sur \"Ok\". Cette autorisation sert à démarrer les services de la Navette de fichiers en arrière-plan.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Le clonage d\'applications non système vers un autre profil n\'est actuellement pas possible sur MIUI. Veuillez cloner la boutique d\'applications de votre système (par ex. <b>Play Store</b>) dans l\'autre profil, puis installer les applications depuis celle-ci.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Vérification du profil…</string>
     <string name="widget_work_profile_open_button">Ouvrir</string>
     <string name="widget_work_profile_freeze_button">Geler</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d sélectionné</item>
-        <item quantity="other">%1$d / %2$d sélectionnés</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Bienvenue dans Work Alcove</string>

@@ -3,7 +3,6 @@
     <string name="migration_title">Ilipat ang profile sa trabaho</string>
     <string name="migration_use_personal">Buksan ang Work Alcove sa iyong personal na profile upang mag-save ng mga file roon.</string>
     <string name="migration_intro">Lumipat mula sa Shelter, Island, Insular, o ibang manager. Gamitin ang sariling export o sync ng bawat app bago alisin ang lumang profile mo—hindi awtomatikong makokopya ang mga sign-in at pribadong data ng app.</string>
-    <string name="migration_checklist">Mga app na i-install muli</string>
     <string name="migration_export_help">Pumili ng mga file mula sa iyong lumang profile sa trabaho kung lumalabas ang mga ito sa tagapili. Kung hindi, gamitin muna ang File Shuttle o aksyong Ibahagi ng iyong lumang manager upang kopyahin ang mga ito sa personal na profile. Nagse-save at nagve-verify ang Work Alcove ng kopya sa personal na storage ng app nito. Panatilihing naka-install ang Work Alcove hanggang sa maibalik mo ang iyong mga file.</string>
     <string name="migration_backup">Pumili ng mga file na iba-back up</string>
     <string name="migration_copying">Kinokopya at vine-verify ang mga file…</string>

@@ -118,13 +118,10 @@
     <string name="settings_about">Про додаток</string>
     <string name="settings_version">Версія</string>
     <string name="settings_source_code">Вихідний код</string>
-    <string name="settings_translate">Перекласти</string>
-    <string name="settings_bug_report">Повідомити про помилку / Відстеження проблем</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Налаштування Work Alcove завершено. Перезапуск Work Alcove. Якщо Work Alcove не запуститься автоматично, відкрийте його знову з лаунчера.</string>
     <string name="work_profile_not_found">Робочий профіль не знайдено. Перезапустіть додаток, щоб повторно налаштувати профіль.</string>
-    <string name="work_mode_disabled">Схоже, ви вимкнули робочий режим під час запуску Work Alcove. Якщо зараз ви його ввімкнули, запустіть Work Alcove знову.</string>
     <string name="work_profile_connection_failed">Work Alcove не зміг підключитися до робочого профілю. Якщо робочі додатки призупинені, увімкніть їх і спробуйте ще раз.</string>
     <string name="work_profile_connection_retry">Повторити</string>
     <string name="clone_success">Додаток \"%s\" успішно клоновано</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Усі додатки зі списку \"Автозаморожування\" успішно заморожено.</string>
     <string name="request_usage_stats">Для цього Work Alcove потрібен дозвіл <b>Статистика використання</b>. Надайте цей дозвіл <b>ОБОМ</b> додаткам Work Alcove, показаним у діалозі після натискання \"OK\". Інакше ця функція не працюватиме належним чином.</string>
     <string name="launch_app_fail">Неможливо запустити додаток %s, оскільки він не має графічного інтерфейсу.</string>
-    <string name="request_storage_manager">Work Alcove потрібен доступ до <b>Усіх файлів</b> для Перенесення файлів. Надайте цей дозвіл <b>ОБОМ</b> (Особистому / Робочому) додаткам Work Alcove, показаним у діалозі після натискання \"OK\".</string>
-    <string name="request_system_alert">Work Alcove потрібен дозвіл <b>Показ поверх інших додатків</b> для належної роботи Перенесення файлів. Надайте цей дозвіл <b>ОБОМ</b> (Особистому / Робочому) додаткам Work Alcove, показаним у діалозі після натискання \"OK\". Цей дозвіл використовується для запуску служб Перенесення файлів у фоні.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Клонування несистемних додатків до іншого профілю наразі неможливе на MIUI. Клонуйте системний магазин додатків (наприклад, <b>Play Маркет</b>) до іншого профілю та встановлюйте додатки звідти.</string>
@@ -154,13 +149,6 @@
     <string name="widget_work_profile_checking">Перевірка профілю…</string>
     <string name="widget_work_profile_open_button">Відкрити</string>
     <string name="widget_work_profile_freeze_button">Заморозити</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">Вибрано %1$d / %2$d</item>
-        <item quantity="few">Вибрано %1$d / %2$d</item>
-        <item quantity="many">Вибрано %1$d / %2$d</item>
-        <item quantity="other">Вибрано %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Ласкаво просимо до Work Alcove</string>

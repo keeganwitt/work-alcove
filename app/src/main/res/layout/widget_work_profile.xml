@@ -12,7 +12,6 @@
     android:paddingBottom="10dp">
 
     <ImageView
-        android:id="@+id/work_profile_widget_icon"
         android:layout_width="28dp"
         android:layout_height="28dp"
         android:contentDescription="@null"
@@ -27,7 +26,6 @@
         android:paddingEnd="8dp">
 
         <TextView
-            android:id="@+id/work_profile_widget_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:ellipsize="end"

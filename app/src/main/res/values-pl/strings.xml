@@ -118,13 +118,10 @@
     <string name="settings_about">O aplikacji</string>
     <string name="settings_version">Wersja</string>
     <string name="settings_source_code">Kod źródłowy</string>
-    <string name="settings_translate">Przetłumacz</string>
-    <string name="settings_bug_report">Zgłaszanie błędów / Issue Tracker</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Konfiguracja Work Alcove zakończona. Ponowne uruchamianie Work Alcove. Jeśli Work Alcove nie uruchomi się automatycznie, otwórz go ponownie z launchera.</string>
     <string name="work_profile_not_found">Nie znaleziono profilu służbowego. Uruchom aplikację ponownie, aby skonfigurować profil na nowo.</string>
-    <string name="work_mode_disabled">Wygląda na to, że tryb służbowy został wyłączony podczas uruchamiania Work Alcove. Jeśli jest już włączony, uruchom Work Alcove ponownie.</string>
     <string name="work_profile_connection_failed">Work Alcove nie mógł połączyć się z profilem służbowym. Jeśli aplikacje służbowe są wstrzymane, włącz je i spróbuj ponownie.</string>
     <string name="work_profile_connection_retry">Ponów</string>
     <string name="clone_success">Aplikacja \"%s\" została pomyślnie sklonowana</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Wszystkie aplikacje z listy \"Automatyczne zamrażanie\" zostały pomyślnie zamrożone.</string>
     <string name="request_usage_stats">Work Alcove wymaga uprawnienia <b>Dostęp do danych o użyciu</b>, aby to zrobić. Przyznaj to uprawnienie <b>OBU</b> aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\". W przeciwnym razie funkcja nie będzie działać poprawnie.</string>
     <string name="launch_app_fail">Nie można uruchomić aplikacji %s, ponieważ nie posiada ona interfejsu graficznego.</string>
-    <string name="request_storage_manager">Work Alcove wymaga dostępu do <b>Wszystkich plików</b> dla Mostka plików. Przyznaj to uprawnienie <b>OBU</b> (Osobistej / Służbowej) aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\".</string>
-    <string name="request_system_alert">Work Alcove wymaga uprawnienia <b>Wyświetlanie nad innymi aplikacjami</b> do poprawnego działania Mostka plików. Przyznaj to uprawnienie <b>OBU</b> (Osobistej / Służbowej) aplikacjom Work Alcove widocznym na ekranie po naciśnięciu \"OK\". Uprawnienie to służy do uruchamiania usług Mostka plików w tle.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Klonowanie aplikacji innych niż systemowe do innego profilu nie jest obecnie możliwe na MIUI. Sklonuj systemowy sklep z aplikacjami (np. <b>Sklep Play</b>) do drugiego profilu i zainstaluj aplikacje z niego.</string>
@@ -154,13 +149,6 @@
     <string name="widget_work_profile_checking">Sprawdzanie profilu…</string>
     <string name="widget_work_profile_open_button">Otwórz</string>
     <string name="widget_work_profile_freeze_button">Zamróź</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">Wybrano %1$d / %2$d</item>
-        <item quantity="few">Wybrano %1$d / %2$d</item>
-        <item quantity="many">Wybrano %1$d / %2$d</item>
-        <item quantity="other">Wybrano %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Witaj w Work Alcove</string>

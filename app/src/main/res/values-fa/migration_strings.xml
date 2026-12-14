@@ -3,7 +3,6 @@
     <string name="migration_title">انتقال پروفایل کاری</string>
     <string name="migration_use_personal">برای ذخیره فایل‌ها در پروفایل شخصی، Work Alcove را در پروفایل شخصی باز کنید.</string>
     <string name="migration_intro">از Shelter، Island، Insular یا مدیر دیگری مهاجرت کنید. پیش از حذف نمایه قدیمی خود از قابلیت خروجی‌گیری یا همگام‌سازی خود هر برنامه استفاده کنید—ورودها و داده‌های خصوصی برنامه‌ها به‌طور خودکار کپی نمی‌شوند.</string>
-    <string name="migration_checklist">برنامه‌ها برای نصب مجدد</string>
     <string name="migration_export_help">اگر فایل‌های پروفایل کاری قدیمی شما در انتخابگر نمایان شدند، آن‌ها را انتخاب کنید. در غیر این صورت، ابتدا از شاتل فایل یا گزینه اشتراک‌گذاری مدیر قدیمی خود برای کپی آن‌ها به پروفایل شخصی استفاده کنید. Work Alcove یک نسخه را در حافظه برنامه شخصی خود ذخیره و راستی‌آزمایی می‌کند. تا زمان بازیابی فایل‌ها، Work Alcove را نصب‌شده نگه دارید.</string>
     <string name="migration_backup">انتخاب فایل‌ها برای پشتیبان‌گیری</string>
     <string name="migration_copying">در حال کپی و راستی‌آزمایی فایل‌ها…</string>

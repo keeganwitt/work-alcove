@@ -3,7 +3,6 @@
     <string name="migration_title">वर्क प्रोफ़ाइल माइग्रेट करें</string>
     <string name="migration_use_personal">वहाँ फ़ाइलें सहेजने के लिए अपनी व्यक्तिगत प्रोफ़ाइल में Work Alcove खोलें।</string>
     <string name="migration_intro">Shelter, Island, Insular या किसी अन्य प्रबंधक से स्विच करें। अपनी पुरानी प्रोफ़ाइल हटाने से पहले प्रत्येक ऐप के अपने एक्सपोर्ट या सिंक का उपयोग करें—साइन-इन और निजी ऐप डेटा स्वचालित रूप से कॉपी नहीं किए जा सकते।</string>
-    <string name="migration_checklist">पुनः इंस्टॉल करने के लिए ऐप्स</string>
     <string name="migration_export_help">यदि फ़ाइलें पिकर में दिखाई दें तो अपनी पुरानी वर्क प्रोफ़ाइल से चुनें। अन्यथा, पहले उन्हें व्यक्तिगत प्रोफ़ाइल में कॉपी करने के लिए अपने पुराने प्रबंधक के File Shuttle या शेयर विकल्प का उपयोग करें। Work Alcove अपने व्यक्तिगत ऐप स्टोरेज में एक कॉपी सहेजता और सत्यापित करता है। अपनी फ़ाइलें पुनर्स्थापित करने तक Work Alcove को इंस्टॉल रखें।</string>
     <string name="migration_backup">बैकअप के लिए फ़ाइलें चुनें</string>
     <string name="migration_copying">फ़ाइलें कॉपी और सत्यापित की जा रही हैं…</string>
