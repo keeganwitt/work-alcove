@@ -191,15 +191,12 @@
     <string name="filter_all_apps">جميع التطبيقات</string>
     <string name="filter_frozen">مجمّدة</string>
     <string name="filter_suspended">معلّقة</string>
+    <string name="filter_cloned">مستنسخة</string>
+    <string name="filter_not_cloned">غير مستنسخة</string>
     <string name="filter_query_all_packages">يرى التطبيقات الأخرى (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">الوصول إلى جميع الملفات (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">التخزين المحدود النطاق (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">مستنسخ</string>
-    <string name="app_badge_work_only">للعمل فقط</string>
-    <string name="app_badge_critical">حرج</string>
-    <string name="app_badge_query_all">كل التطبيقات</string>
-    <string name="app_badge_all_files">كل الملفات</string>
     <string name="critical_component_warning_title">مكوّن نظام حرج</string>
     <string name="critical_component_warning_message">هذه الحزمة حرجة لنظام Android أو للتطبيقات الأخرى داخل ملف العمل. قد يؤدي تجميدها أو تعليقها إلى عدم استقرار النظام. هل تريد المتابعة على أي حال؟</string>
     <string name="critical_component_recovery_title">مكوّنات حرجة معطّلة</string>

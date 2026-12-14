@@ -184,15 +184,12 @@
     <string name="filter_all_apps">Све апликације</string>
     <string name="filter_frozen">Замрзнуте</string>
     <string name="filter_suspended">Суспендоване</string>
+    <string name="filter_cloned">Клониране</string>
+    <string name="filter_not_cloned">Нису клониране</string>
     <string name="filter_query_all_packages">Може да види друге апликације (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Приступ свим датотекама (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Ограничено складиште (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Клонирано</string>
-    <string name="app_badge_work_only">Само радни</string>
-    <string name="app_badge_critical">Критично</string>
-    <string name="app_badge_query_all">Све апликације</string>
-    <string name="app_badge_all_files">Све датотеке</string>
     <string name="critical_component_warning_title">Критична системска компонента</string>
     <string name="critical_component_warning_message">Овај пакет је критичан за Android или друге апликације у радном профилу. Његово замрзавање или суспендовање може изазвати нестабилност. Желите ли ипак да наставите?</string>
     <string name="critical_component_recovery_title">Онемогућене критичне компоненте</string>

@@ -187,15 +187,12 @@
     <string name="filter_all_apps">แอปทั้งหมด</string>
     <string name="filter_frozen">แช่แข็ง</string>
     <string name="filter_suspended">พักการทำงาน</string>
+    <string name="filter_cloned">โคลนแล้ว</string>
+    <string name="filter_not_cloned">ยังไม่ได้โคลน</string>
     <string name="filter_query_all_packages">เห็นแอปอื่นได้ (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">เข้าถึงไฟล์ทั้งหมด (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">โคลนแล้ว</string>
-    <string name="app_badge_work_only">เฉพาะงาน</string>
-    <string name="app_badge_critical">สำคัญ</string>
-    <string name="app_badge_query_all">แอปทั้งหมด</string>
-    <string name="app_badge_all_files">ไฟล์ทั้งหมด</string>
     <string name="critical_component_warning_title">องค์ประกอบระบบสำคัญ</string>
     <string name="critical_component_warning_message">แพ็กเกจนี้มีความสำคัญต่อ Android หรือแอปอื่นภายในโปรไฟล์งาน การแช่แข็งหรือพักการทำงานอาจทำให้ระบบไม่เสถียร ดำเนินการต่อหรือไม่?</string>
     <string name="critical_component_recovery_title">องค์ประกอบสำคัญถูกปิดใช้งาน</string>

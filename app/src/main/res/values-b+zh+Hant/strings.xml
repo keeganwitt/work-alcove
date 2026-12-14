@@ -186,15 +186,12 @@
     <string name="filter_all_apps">所有應用程式</string>
     <string name="filter_frozen">已凍結</string>
     <string name="filter_suspended">已暫停</string>
+    <string name="filter_cloned">已複製</string>
+    <string name="filter_not_cloned">未複製</string>
     <string name="filter_query_all_packages">可檢視其他應用程式 (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">所有檔案存取權限 (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">分區儲存空間 (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">已複製</string>
-    <string name="app_badge_work_only">僅限工作</string>
-    <string name="app_badge_critical">關鍵元件</string>
-    <string name="app_badge_query_all">所有應用程式</string>
-    <string name="app_badge_all_files">所有檔案</string>
     <string name="critical_component_warning_title">關鍵系統元件</string>
     <string name="critical_component_warning_message">此套件對工作設定檔內的 Android 系統或其他應用程式至關重要。凍結或暫停它可能會造成系統不穩定。仍要繼續嗎？</string>
     <string name="critical_component_recovery_title">已停用的關鍵元件</string>

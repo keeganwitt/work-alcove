@@ -186,15 +186,12 @@
     <string name="filter_all_apps">すべてのアプリ</string>
     <string name="filter_frozen">凍結中</string>
     <string name="filter_suspended">一時停止中</string>
+    <string name="filter_cloned">複製済み</string>
+    <string name="filter_not_cloned">未複製</string>
     <string name="filter_query_all_packages">他アプリを参照可能 (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">全ファイルアクセス (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">複製済み</string>
-    <string name="app_badge_work_only">仕事用のみ</string>
-    <string name="app_badge_critical">重要</string>
-    <string name="app_badge_query_all">全アプリ</string>
-    <string name="app_badge_all_files">全ファイル</string>
     <string name="critical_component_warning_title">重要なシステムコンポーネント</string>
     <string name="critical_component_warning_message">このパッケージは、仕事用プロファイル内の Android や他のアプリにとって不可欠です。凍結または一時停止すると不安定になる可能性があります。このまま続行しますか？</string>
     <string name="critical_component_recovery_title">無効化された重要コンポーネント</string>

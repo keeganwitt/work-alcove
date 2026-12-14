@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Semua aplikasi</string>
     <string name="filter_frozen">Dibekukan</string>
     <string name="filter_suspended">Ditangguhkan</string>
+    <string name="filter_cloned">Digandakan</string>
+    <string name="filter_not_cloned">Tidak digandakan</string>
     <string name="filter_query_all_packages">Dapat melihat aplikasi lain (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Akses semua file (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Digandakan</string>
-    <string name="app_badge_work_only">Khusus kerja</string>
-    <string name="app_badge_critical">Kritis</string>
-    <string name="app_badge_query_all">Semua aplikasi</string>
-    <string name="app_badge_all_files">Semua file</string>
     <string name="critical_component_warning_title">Komponen sistem kritis</string>
     <string name="critical_component_warning_message">Paket ini sangat penting bagi Android atau aplikasi lain di dalam profil kerja. Membekukan atau menangguhkannya dapat menyebabkan ketidakstabilan. Tetap lanjutkan?</string>
     <string name="critical_component_recovery_title">Komponen kritis dinonaktifkan</string>

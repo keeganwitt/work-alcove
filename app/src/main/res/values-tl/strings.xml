@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Lahat ng app</string>
     <string name="filter_frozen">Naka-freeze</string>
     <string name="filter_suspended">Naka-suspend</string>
+    <string name="filter_cloned">Na-clone</string>
+    <string name="filter_not_cloned">Hindi na-clone</string>
     <string name="filter_query_all_packages">Nakikita ang ibang mga app (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Access sa lahat ng file (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Na-clone</string>
-    <string name="app_badge_work_only">Trabaho lang</string>
-    <string name="app_badge_critical">Kritikal</string>
-    <string name="app_badge_query_all">Lahat ng app</string>
-    <string name="app_badge_all_files">Lahat ng file</string>
     <string name="critical_component_warning_title">Kritikal na bahagi ng system</string>
     <string name="critical_component_warning_message">Kritikal ang package na ito para sa Android o sa ibang mga app sa loob ng profile sa trabaho. Ang pag-freeze o pag-suspend nito ay maaaring magdulot ng kawalang-tatag. Magpatuloy pa rin?</string>
     <string name="critical_component_recovery_title">Mga naka-disable na kritikal na bahagi</string>

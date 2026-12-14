@@ -166,15 +166,12 @@
     <string name="filter_all_apps">அனைத்து செயலிகள்</string>
     <string name="filter_frozen">முடக்கப்பட்டவை</string>
     <string name="filter_suspended">இடைநிறுத்தப்பட்டவை</string>
+    <string name="filter_cloned">நகலெடுக்கப்பட்டவை</string>
+    <string name="filter_not_cloned">நகலெடுக்கப்படாதவை</string>
     <string name="filter_query_all_packages">பிற செயலிகளைப் பார்க்கக்கூடியவை (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">அனைத்துக் கோப்புகளுக்கும் அணுகல் (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">நகலெடுக்கப்பட்டது</string>
-    <string name="app_badge_work_only">பணி மட்டும்</string>
-    <string name="app_badge_critical">முக்கியம்</string>
-    <string name="app_badge_query_all">அனைத்து செயலிகள்</string>
-    <string name="app_badge_all_files">அனைத்துக் கோப்புகள்</string>
     <string name="critical_component_warning_title">முக்கிய கணினி கூறு</string>
     <string name="critical_component_warning_message">இந்தத் தொகுப்பு Android அல்லது பணி சுயவிவரத்திற்குள் உள்ள பிற செயலிகளுக்கு முக்கியமானது. இதை முடக்குவது அல்லது இடைநிறுத்துவது நிலையற்ற தன்மையை ஏற்படுத்தலாம். இருப்பினும் தொடரவா?</string>
     <string name="critical_component_recovery_title">முடக்கப்பட்ட முக்கிய கூறுகள்</string>

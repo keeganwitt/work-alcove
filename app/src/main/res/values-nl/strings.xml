@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Alle apps</string>
     <string name="filter_frozen">Bevroren</string>
     <string name="filter_suspended">Onderbroken</string>
+    <string name="filter_cloned">Gekloond</string>
+    <string name="filter_not_cloned">Niet gekloond</string>
     <string name="filter_query_all_packages">Kan andere apps zien (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Toegang tot alle bestanden (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Gekloond</string>
-    <string name="app_badge_work_only">Alleen werk</string>
-    <string name="app_badge_critical">Kritiek</string>
-    <string name="app_badge_query_all">Alle apps</string>
-    <string name="app_badge_all_files">Alle bestanden</string>
     <string name="critical_component_warning_title">Kritiek systeemonderdeel</string>
     <string name="critical_component_warning_message">Dit pakket is essentieel voor Android of voor andere apps binnen het werkprofiel. Bevriezen of onderbreken kan instabiliteit veroorzaken. Toch doorgaan?</string>
     <string name="critical_component_recovery_title">Uitgeschakelde kritieke onderdelen</string>

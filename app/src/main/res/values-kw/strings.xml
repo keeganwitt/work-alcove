@@ -191,15 +191,12 @@
     <string name="filter_all_apps">Oll an appys</string>
     <string name="filter_frozen">Rewys</string>
     <string name="filter_suspended">Astellys</string>
+    <string name="filter_cloned">Klonys</string>
+    <string name="filter_not_cloned">Na glonys</string>
     <string name="filter_query_all_packages">A yll gweles appys erel (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Hedhas dhe oll an restrennow (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Gwithva Skopyes (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Klonys</string>
-    <string name="app_badge_work_only">Ober yn unnik</string>
-    <string name="app_badge_critical">Poesek dres eghen</string>
-    <string name="app_badge_query_all">Oll an appys</string>
-    <string name="app_badge_all_files">Oll an restrennow</string>
     <string name="critical_component_warning_title">Darn system poesek dres eghen</string>
     <string name="critical_component_warning_message">An pakett ma yw poesek dres eghen rag Android po rag appys erel a-ji dhe\'n profil ober. Y rewi po y astel a yll kawsya disfaderezh. Pesya yn neb kas?</string>
     <string name="critical_component_recovery_title">Darnow poesek disabys</string>

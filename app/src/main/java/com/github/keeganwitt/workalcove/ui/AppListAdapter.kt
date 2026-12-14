@@ -35,6 +35,7 @@ internal class AppListAdapter(
         private val mIcon: ImageView
         private val mTitle: TextView
         private val mPackage: TextView
+        private val mBadges: TextView
 
         // This text view shows the order of all selected items
         private val mSelectOrder: TextView
@@ -45,6 +46,7 @@ internal class AppListAdapter(
             mIcon = view.findViewById<ImageView>(R.id.list_app_icon)
             mTitle = view.findViewById<TextView>(R.id.list_app_title)
             mPackage = view.findViewById<TextView>(R.id.list_app_package)
+            mBadges = view.findViewById<TextView>(R.id.list_app_badges)
             mSelectOrder = view.findViewById<TextView>(R.id.list_app_select_order)
             view.setOnClickListener(View.OnClickListener { v: View? -> onClick() })
             if (mAllowMultiSelect) {
@@ -188,34 +190,14 @@ internal class AppListAdapter(
 
                 val info = mList.get(mIndex)
                 val ctx = itemView.context
-                val badges =
-                    buildList {
-                        if (info.targetSdkVersion > 0) {
-                            add(ctx.getString(R.string.app_badge_api, info.targetSdkVersion))
-                        }
-                        if (mOtherProfilePackages.isNotEmpty()) {
-                            if (info.packageName in mOtherProfilePackages) {
-                                add(ctx.getString(R.string.app_badge_cloned))
-                            } else if (mIsRemoteProfile) {
-                                add(ctx.getString(R.string.app_badge_work_only))
-                            }
-                        }
-                        if (info.isCritical) {
-                            add(ctx.getString(R.string.app_badge_critical))
-                        }
-                        if (info.hasQueryAllPackages) {
-                            add(ctx.getString(R.string.app_badge_query_all))
-                        }
-                        if (info.hasManageExternalStorage) {
-                            add(ctx.getString(R.string.app_badge_all_files))
-                        }
-                    }
-                mPackage.text =
-                    if (badges.isEmpty()) {
-                        info.packageName
-                    } else {
-                        "${info.packageName} · ${badges.joinToString(" · ")}"
-                    }
+                mPackage.text = info.packageName
+                if (info.packageName in mOtherProfilePackages) {
+                    mBadges.visibility = View.VISIBLE
+                    mBadges.text = ctx.getString(R.string.app_badge_cloned)
+                } else {
+                    mBadges.visibility = View.GONE
+                    mBadges.text = null
+                }
 
                 if (info.isHidden) {
                     val label = String.format(mLabelDisabled!!, info.label)
@@ -287,7 +269,6 @@ internal class AppListAdapter(
     private var mSearchQuery: String? = null
     private var mCapabilityFilter: AppCapabilityFilter = AppCapabilityFilter.ALL
     private var mOtherProfilePackages: Set<String> = emptySet()
-    private var mIsRemoteProfile: Boolean = false
     private var mLabelDisabled: String? = null
     private val mIconCache: MutableMap<String?, Bitmap?> = HashMap<String?, Bitmap?>()
     private var mContextMenuHandler: ContextMenuHandler? = null
@@ -360,14 +341,16 @@ internal class AppListAdapter(
         }
     }
 
-    fun setOtherProfilePackages(
-        packages: Set<String>,
-        isRemoteProfile: Boolean,
-    ) {
-        if (mOtherProfilePackages != packages || mIsRemoteProfile != isRemoteProfile) {
+    fun setOtherProfilePackages(packages: Set<String>) {
+        if (mOtherProfilePackages != packages) {
             mOtherProfilePackages = packages
-            mIsRemoteProfile = isRemoteProfile
-            notifyItemRangeChanged(0, mList.size)
+            if (mCapabilityFilter == AppCapabilityFilter.CLONED ||
+                mCapabilityFilter == AppCapabilityFilter.NOT_CLONED
+            ) {
+                notifyChange()
+            } else {
+                notifyItemRangeChanged(0, mList.size)
+            }
         }
     }
 
@@ -377,7 +360,7 @@ internal class AppListAdapter(
         val newList: MutableList<ApplicationInfoWrapper> =
             mOrigList
                 .filter { app ->
-                    mCapabilityFilter.matches(app) &&
+                    mCapabilityFilter.matches(app, mOtherProfilePackages) &&
                         (
                             mSearchQuery == null ||
                                 app.packageName.lowercase().contains(mSearchQuery!!) ||
@@ -421,6 +404,8 @@ internal class AppListAdapter(
     }
 
     override fun getItemCount(): Int = mList.size
+
+    fun getItem(position: Int): ApplicationInfoWrapper? = mList.getOrNull(position)
 
     override fun onCreateViewHolder(
         viewGroup: ViewGroup,

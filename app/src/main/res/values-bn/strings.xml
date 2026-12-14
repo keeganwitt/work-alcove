@@ -187,15 +187,12 @@
     <string name="filter_all_apps">সকল অ্যাপ</string>
     <string name="filter_frozen">ফ্রিজ করা</string>
     <string name="filter_suspended">স্থগিত</string>
+    <string name="filter_cloned">ক্লোন করা</string>
+    <string name="filter_not_cloned">ক্লোন করা নয়</string>
     <string name="filter_query_all_packages">অন্যান্য অ্যাপ দেখতে পারে (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">সমস্ত ফাইলের অ্যাক্সেস (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">স্কোপড স্টোরেজ (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">ক্লোন করা</string>
-    <string name="app_badge_work_only">শুধু ওয়ার্ক</string>
-    <string name="app_badge_critical">গুরুত্বপূর্ণ</string>
-    <string name="app_badge_query_all">সকল অ্যাপ</string>
-    <string name="app_badge_all_files">সমস্ত ফাইল</string>
     <string name="critical_component_warning_title">গুরুত্বপূর্ণ সিস্টেম উপাদান</string>
     <string name="critical_component_warning_message">এই প্যাকেজটি Android বা ওয়ার্ক প্রোফাইলের ভেতরের অন্যান্য অ্যাপের জন্য অত্যন্ত গুরুত্বপূর্ণ। এটি ফ্রিজ বা স্থগিত করলে অস্থিরতা দেখা দিতে পারে। তবুও এগিয়ে যাবেন?</string>
     <string name="critical_component_recovery_title">নিষ্ক্রিয় গুরুত্বপূর্ণ উপাদান</string>

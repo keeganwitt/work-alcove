@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Барлық қолданбалар</string>
     <string name="filter_frozen">Мұздатылған</string>
     <string name="filter_suspended">Тоқтатыла тұрған</string>
+    <string name="filter_cloned">Клондалған</string>
+    <string name="filter_not_cloned">Клондалмаған</string>
     <string name="filter_query_all_packages">Басқа қолданбаларды көре алады (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Барлық файлдарға қатынас (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Клондалған</string>
-    <string name="app_badge_work_only">Тек жұмыс</string>
-    <string name="app_badge_critical">Маңызды</string>
-    <string name="app_badge_query_all">Барлық қолданба</string>
-    <string name="app_badge_all_files">Барлық файл</string>
     <string name="critical_component_warning_title">Маңызды жүйелік құрамдас</string>
     <string name="critical_component_warning_message">Бұл бума Android немесе жұмыс профилі ішіндегі басқа қолданбалар үшін маңызды. Оны мұздату немесе тоқтата тұру тұрақсыздыққа әкелуі мүмкін. Бәрібір жалғастыру керек пе?</string>
     <string name="critical_component_recovery_title">Өшірілген маңызды құрамдастар</string>

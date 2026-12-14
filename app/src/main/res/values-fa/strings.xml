@@ -187,15 +187,12 @@
     <string name="filter_all_apps">همه برنامه‌ها</string>
     <string name="filter_frozen">منجمد</string>
     <string name="filter_suspended">معلق</string>
+    <string name="filter_cloned">همسان‌سازی‌شده</string>
+    <string name="filter_not_cloned">همسان‌سازی‌نشده</string>
     <string name="filter_query_all_packages">مشاهده سایر برنامه‌ها (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">دسترسی به همه فایل‌ها (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">حافظه محدودشده (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">همسان‌سازی‌شده</string>
-    <string name="app_badge_work_only">فقط کاری</string>
-    <string name="app_badge_critical">حیاتی</string>
-    <string name="app_badge_query_all">همه برنامه‌ها</string>
-    <string name="app_badge_all_files">همه فایل‌ها</string>
     <string name="critical_component_warning_title">جزء حیاتی سیستم</string>
     <string name="critical_component_warning_message">این بسته برای اندروید یا سایر برنامه‌های داخل پروفایل کاری حیاتی است. انجماد یا تعلیق آن می‌تواند باعث ناپایداری شود. به هر حال ادامه می‌دهید؟</string>
     <string name="critical_component_recovery_title">اجزای حیاتی غیرفعال‌شده</string>

@@ -184,15 +184,12 @@
     <string name="filter_all_apps">Alla appar</string>
     <string name="filter_frozen">Frusna</string>
     <string name="filter_suspended">Pausade</string>
+    <string name="filter_cloned">Klonade</string>
+    <string name="filter_not_cloned">Ej klonade</string>
     <string name="filter_query_all_packages">Kan se andra appar (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Åtkomst till alla filer (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Klonad</string>
-    <string name="app_badge_work_only">Endast arbete</string>
-    <string name="app_badge_critical">Kritisk</string>
-    <string name="app_badge_query_all">Alla appar</string>
-    <string name="app_badge_all_files">Alla filer</string>
     <string name="critical_component_warning_title">Kritisk systemkomponent</string>
     <string name="critical_component_warning_message">Det här paketet är kritiskt för Android eller andra appar i arbetsprofilen. Att frysa eller pausa det kan orsaka instabilitet. Fortsätt ändå?</string>
     <string name="critical_component_recovery_title">Inaktiverade kritiska komponenter</string>

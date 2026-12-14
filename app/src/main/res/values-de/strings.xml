@@ -187,15 +187,12 @@
     <string name="filter_all_apps">Alle Apps</string>
     <string name="filter_frozen">Eingefroren</string>
     <string name="filter_suspended">Ausgesetzt</string>
+    <string name="filter_cloned">Geklont</string>
+    <string name="filter_not_cloned">Nicht geklont</string>
     <string name="filter_query_all_packages">Kann andere Apps sehen (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Zugriff auf alle Dateien (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Scoped Storage (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Geklont</string>
-    <string name="app_badge_work_only">Nur Arbeit</string>
-    <string name="app_badge_critical">Kritisch</string>
-    <string name="app_badge_query_all">Alle Apps</string>
-    <string name="app_badge_all_files">Alle Dateien</string>
     <string name="critical_component_warning_title">Kritische Systemkomponente</string>
     <string name="critical_component_warning_message">Dieses Paket ist für Android oder andere Apps im Arbeitsprofil kritisch. Das Einfrieren oder Aussetzen kann zu Instabilität führen. Trotzdem fortfahren?</string>
     <string name="critical_component_recovery_title">Deaktivierte kritische Komponenten</string>

@@ -189,15 +189,12 @@
     <string name="filter_all_apps">Wszystkie aplikacje</string>
     <string name="filter_frozen">Zamrożone</string>
     <string name="filter_suspended">Wstrzymane</string>
+    <string name="filter_cloned">Sklonowane</string>
+    <string name="filter_not_cloned">Niesklonowane</string>
     <string name="filter_query_all_packages">Widzi inne aplikacje (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">Dostęp do wszystkich plików (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">Pamięć izolowana (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">Sklonowana</string>
-    <string name="app_badge_work_only">Tylko służbowa</string>
-    <string name="app_badge_critical">Krytyczna</string>
-    <string name="app_badge_query_all">Wszystkie aplikacje</string>
-    <string name="app_badge_all_files">Wszystkie pliki</string>
     <string name="critical_component_warning_title">Krytyczny komponent systemu</string>
     <string name="critical_component_warning_message">Ten pakiet jest krytyczny dla Androida lub innych aplikacji w profilu służbowym. Zamrożenie lub wstrzymanie go może powodować niestabilność. Kontynuować mimo to?</string>
     <string name="critical_component_recovery_title">Wyłączone krytyczne komponenty</string>

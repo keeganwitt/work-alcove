@@ -187,15 +187,12 @@
     <string name="filter_all_apps">تمام ایپس</string>
     <string name="filter_frozen">منجمد</string>
     <string name="filter_suspended">معطل</string>
+    <string name="filter_cloned">کلون شدہ</string>
+    <string name="filter_not_cloned">کلون نہ شدہ</string>
     <string name="filter_query_all_packages">دوسری ایپس دیکھ سکتی ہے (QUERY_ALL_PACKAGES)</string>
     <string name="filter_manage_external_storage">تمام فائلوں تک رسائی (MANAGE_EXTERNAL_STORAGE)</string>
     <string name="filter_scoped_storage">اسکوپڈ اسٹوریج (Android 11+)</string>
-    <string name="app_badge_api">API %d</string>
     <string name="app_badge_cloned">کلون شدہ</string>
-    <string name="app_badge_work_only">صرف ورک</string>
-    <string name="app_badge_critical">اہم</string>
-    <string name="app_badge_query_all">تمام ایپس</string>
-    <string name="app_badge_all_files">تمام فائلیں</string>
     <string name="critical_component_warning_title">اہم سسٹم جزو</string>
     <string name="critical_component_warning_message">یہ پیکیج Android یا ورک پروفائل کے اندر موجود دیگر ایپس کے لیے نہایت اہم ہے۔ اسے فریز یا معطل کرنے سے عدم استحکام پیدا ہو سکتا ہے۔ پھر بھی جاری رکھیں؟</string>
     <string name="critical_component_recovery_title">غیر فعال کردہ اہم اجزاء</string>
