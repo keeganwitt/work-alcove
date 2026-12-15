@@ -10,7 +10,6 @@
     <string name="migration_step3_title">3. Configurar el perfil de trabayu</string>
     <string name="migration_scanned_hint">Guardáu en Work Alcove. Les aplicaciones marcaes van volver clonase nel Pasu 4.</string>
     <string name="migration_scanned_system_label">Aplicaciones del sistema (pueden nun incluyise nun perfil de trabayu nuevu)</string>
-    <string name="migration_checklist">Aplicaciones pa reinstalar</string>
     <string name="migration_export_help">Escueyi ficheros del perfil de trabayu vieyu si apaecen nel seleutor. Si non, usa la pasera de ficheros o l\'aición Compartir del xestor vieyu pa copialos primero al perfil personal. Work Alcove guarda y verifica una copia nel so almacenamientu d\'aplicación personal. Caltién instaláu Work Alcove hasta que restaures los ficheros.</string>
     <string name="migration_backup">Escoyer ficheros pa copia de seguridá</string>
     <string name="migration_copying">Copiando y verificando ficheros…</string>

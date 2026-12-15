@@ -118,13 +118,10 @@
     <string name="settings_about">정보</string>
     <string name="settings_version">버전</string>
     <string name="settings_source_code">소스 코드</string>
-    <string name="settings_translate">번역</string>
-    <string name="settings_bug_report">버그 제보 / 이슈 트래커</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove 설정이 완료되었습니다. Work Alcove를 다시 시작하는 중입니다. 자동으로 시작되지 않으면 런처에서 다시 실행하세요.</string>
     <string name="work_profile_not_found">직장 프로필을 찾을 수 없습니다. 프로필을 다시 구성하려면 앱을 재시작하세요.</string>
-    <string name="work_mode_disabled">Work Alcove를 시작하는 동안 직장 모드를 끈 것 같습니다. 지금 다시 켰다면 Work Alcove를 다시 실행하세요.</string>
     <string name="work_profile_connection_failed">Work Alcove가 직장 프로필에 연결할 수 없습니다. 직장 앱이 일시 중지되어 있다면 켠 후 다시 시도하세요.</string>
     <string name="work_profile_connection_retry">다시 시도</string>
     <string name="clone_success">\"%s\" 앱을 복제했습니다</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"자동 동결\" 목록의 모든 앱을 동결했습니다.</string>
     <string name="request_usage_stats">이 작업을 수행하려면 Work Alcove에 <b>사용 정보 접근</b> 권한이 필요합니다. \"확인\"을 누른 뒤 대화 상자에 표시되는 <b>두 개의</b> Work Alcove 앱 모두에 권한을 허용해 주세요. 그렇지 않으면 이 기능이 제대로 작동하지 않습니다.</string>
     <string name="launch_app_fail">GUI가 없어 %s 앱을 실행할 수 없습니다.</string>
-    <string name="request_storage_manager">파일 셔틀을 사용하려면 Work Alcove에 <b>모든 파일</b> 접근 권한이 필요합니다. \"확인\"을 누른 뒤 대화 상자에 표시되는 <b>두 개의</b> (개인 / 직장) Work Alcove 앱 모두에 권한을 허용해 주세요.</string>
-    <string name="request_system_alert">파일 셔틀이 정상 작동하려면 Work Alcove에 <b>다른 앱 위에 표시</b> 권한이 필요합니다. \"확인\"을 누른 뒤 대화 상자에 표시되는 <b>두 개의</b> (개인 / 직장) Work Alcove 앱 모두에 권한을 허용해 주세요. 이 권한은 백그라운드에서 파일 셔틀 서비스를 시작하는 데 사용됩니다.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">현재 MIUI에서는 비시스템 앱을 다른 프로필로 복제할 수 없습니다. 시스템 앱 스토어(예: <b>Play 스토어</b>)를 다른 프로필로 복제한 다음 거기서 앱을 설치하세요.</string>
@@ -154,10 +149,6 @@
     <string name="widget_work_profile_checking">프로필 확인 중…</string>
     <string name="widget_work_profile_open_button">열기</string>
     <string name="widget_work_profile_freeze_button">동결</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="other">%1$d / %2$d 선택됨</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove에 오신 것을 환영합니다</string>

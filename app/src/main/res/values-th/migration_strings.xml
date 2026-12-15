@@ -3,7 +3,6 @@
     <string name="migration_title">ย้ายโปรไฟล์งาน</string>
     <string name="migration_use_personal">เปิด Work Alcove ในโปรไฟล์ส่วนตัวของคุณเพื่อบันทึกไฟล์ไว้ที่นั่น</string>
     <string name="migration_intro">ย้ายจาก Shelter, Island, Insular หรือตัวจัดการอื่น ใช้ฟังก์ชันส่งออกหรือซิงค์ของแต่ละแอปก่อนลบโปรไฟล์เดิม—ข้อมูลการลงชื่อเข้าใช้และข้อมูลส่วนตัวของแอปไม่สามารถคัดลอกโดยอัตโนมัติได้</string>
-    <string name="migration_checklist">แอปที่ต้องติดตั้งใหม่</string>
     <string name="migration_export_help">เลือกไฟล์จากโปรไฟล์งานเก่าของคุณหากปรากฏในตัวเลือกไฟล์ มิฉะนั้น ให้ใช้ File Shuttle หรือคำสั่งแชร์ของตัวจัดการเดิมเพื่อคัดลอกไปยังโปรไฟล์ส่วนตัวก่อน Work Alcove จะบันทึกและตรวจสอบสำเนาไว้ในพื้นที่จัดเก็บแอปส่วนตัว โปรดติดตั้ง Work Alcove ไว้จนกว่าคุณจะกู้คืนไฟล์เสร็จ</string>
     <string name="migration_backup">เลือกไฟล์เพื่อสำรองข้อมูล</string>
     <string name="migration_copying">กำลังคัดลอกและตรวจสอบไฟล์…</string>

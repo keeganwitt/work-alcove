@@ -34,25 +34,23 @@ import android.os.ext.SdkExtensions
 import android.provider.MediaStore
 import android.provider.Settings
 import android.widget.Toast
-import androidx.activity.result.contract.ActivityResultContract
 import androidx.annotation.RequiresApi
-import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
+import androidx.core.content.edit
+import androidx.core.graphics.createBitmap
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.ShortcutLabelFormatter
+import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 import com.github.keeganwitt.workalcove.ui.WelcomeModeActivity
 import com.github.keeganwitt.workalcove.widgets.WorkProfileWidgetProvider
 import java.io.BufferedReader
-import java.io.FileDescriptor
 import java.io.IOException
 import java.io.InputStream
 import java.io.InputStreamReader
 import java.io.OutputStream
-import java.util.Arrays
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
-import kotlin.Array
 import kotlin.ByteArray
 import kotlin.Exception
 import kotlin.IllegalStateException
@@ -68,7 +66,7 @@ object Utility {
     fun isProfileOwner(context: Context): Boolean =
         context
             .getSystemService<DevicePolicyManager?>(DevicePolicyManager::class.java)!!
-            .isProfileOwnerApp(context.getPackageName())
+            .isProfileOwnerApp(context.packageName)
 
     // Affiliate an Intent to another profile (i.e. the Work profile that we manage)
     // This method cares nothing about if the other profile even exists.
@@ -88,20 +86,19 @@ object Utility {
         context: Context,
         intent: Intent,
     ) {
-        val pm = context.getPackageManager()
+        val pm = context.packageManager
         val info = pm.queryIntentActivities(intent, 0)
         val i =
             info
                 .stream()
-                .filter { r: ResolveInfo? -> r!!.activityInfo.packageName != context.getPackageName() }
+                .filter { r: ResolveInfo? -> r!!.activityInfo.packageName != context.packageName }
                 .findFirst()
-        if (i.isPresent()) {
-            intent.setComponent(
+        if (i.isPresent) {
+            intent.component =
                 ComponentName(
                     i.get().activityInfo.packageName,
                     i.get().activityInfo.name,
-                ),
-            )
+                )
         } else {
             throw IllegalStateException("Cannot find an intent in other profile")
         }
@@ -113,7 +110,7 @@ object Utility {
     // setup process might be finished before the synchronous part
     fun isWorkProfileAvailable(context: Context): Boolean {
         val storage: LocalStorageManager = LocalStorageManager.instance
-        val intent: Intent = Intent(DummyActivity.TRY_START_SERVICE)
+        val intent = Intent(DummyActivity.TRY_START_SERVICE)
         try {
             // DO NOT sign this request, because this won't be actually sent to work profile
             // If this is signed, and is the first request to be signed,
@@ -130,9 +127,9 @@ object Utility {
 
     // Enforce policies and configurations in the work profile
     fun enforceWorkProfilePolicies(context: Context) {
-        val manager = context.getSystemService<DevicePolicyManager>(DevicePolicyManager::class.java)
+        val manager = context.getSystemService(DevicePolicyManager::class.java)
         val adminComponent =
-            ComponentName(context.getApplicationContext(), WorkAlcoveDeviceAdminReceiver::class.java)
+            ComponentName(context.applicationContext, WorkAlcoveDeviceAdminReceiver::class.java)
 
         // Clear everything first to ensure our policies are set properly
         manager.clearCrossProfileIntentFilters(adminComponent)
@@ -312,20 +309,22 @@ object Utility {
         val blockContacts: Boolean =
             SettingsManager.instance.blockContactsSearchingEnabled
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            manager.setManagedProfileContactsAccessPolicy(
+            manager.managedProfileContactsAccessPolicy =
                 PackagePolicy(
                     if (blockContacts) {
                         PackagePolicy.PACKAGE_POLICY_ALLOWLIST
                     } else {
                         PackagePolicy.PACKAGE_POLICY_BLOCKLIST
                     },
-                ),
-            )
+                )
         } else {
             manager.setCrossProfileContactsSearchDisabled(adminComponent, blockContacts)
         }
 
-        val customProfileName = SettingsManager.instance.workProfileName?.trim().orEmpty()
+        val customProfileName =
+            SettingsManager.instance.workProfileName
+                ?.trim()
+                .orEmpty()
         if (customProfileName.isNotEmpty()) {
             manager.setProfileName(adminComponent, customProfileName)
         }
@@ -351,7 +350,10 @@ object Utility {
         manager: DevicePolicyManager,
         adminComponent: ComponentName,
     ) {
-        val flattened = SettingsManager.instance.imageCaptureProvider?.trim().orEmpty()
+        val flattened =
+            SettingsManager.instance.imageCaptureProvider
+                ?.trim()
+                .orEmpty()
         val component = if (flattened.isNotEmpty()) ComponentName.unflattenFromString(flattened) else null
         if (component != null) {
             val filter = IntentFilter(MediaStore.ACTION_IMAGE_CAPTURE)
@@ -362,8 +364,8 @@ object Utility {
 
     /** Hide all launcher and main-profile UI components inside the managed work profile.  */
     fun hideMainActivityInManagedProfile(context: Context) {
-        val pm = context.getPackageManager()
-        val appContext = context.getApplicationContext()
+        val pm = context.packageManager
+        val appContext = context.applicationContext
         val componentsToDisable =
             arrayOf(
                 WelcomeModeActivity::class.java.name,
@@ -383,9 +385,9 @@ object Utility {
     }
 
     fun enforceUserRestrictions(context: Context) {
-        val manager = context.getSystemService<DevicePolicyManager>(DevicePolicyManager::class.java)
+        val manager = context.getSystemService(DevicePolicyManager::class.java)
         val adminComponent =
-            ComponentName(context.getApplicationContext(), WorkAlcoveDeviceAdminReceiver::class.java)
+            ComponentName(context.applicationContext, WorkAlcoveDeviceAdminReceiver::class.java)
         manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_INSTALL_APPS)
         manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES)
         manager.clearUserRestriction(adminComponent, UserManager.DISALLOW_UNINSTALL_APPS)
@@ -424,8 +426,7 @@ object Utility {
         }.getOrNull()
     }
 
-    fun hasOtherWorkProfile(context: Context): Boolean =
-        getManagedProfileUserHandle(context) != null && !isWorkProfileAvailable(context)
+    fun hasOtherWorkProfile(context: Context): Boolean = getManagedProfileUserHandle(context) != null && !isWorkProfileAvailable(context)
 
     fun isWorkProfilePaused(context: Context): Boolean {
         val users = context.getSystemService(UserManager::class.java) ?: return false
@@ -455,9 +456,9 @@ object Utility {
                 val proc =
                     Runtime.getRuntime().exec("getprop ro.miui.ui.version.name")
                 val reader =
-                    BufferedReader(InputStreamReader(proc.getInputStream()))
+                    BufferedReader(InputStreamReader(proc.inputStream))
                 val line = reader.readLine().trim { it <= ' ' }
-                return !line.isEmpty()
+                return line.isNotEmpty()
             } catch (e: Exception) {
                 return false
             }
@@ -466,17 +467,17 @@ object Utility {
     // From <https://stackoverflow.com/questions/3035692/how-to-convert-a-drawable-to-a-bitmap>
     fun drawableToBitmap(drawable: Drawable): Bitmap? {
         if (drawable is BitmapDrawable) {
-            return drawable.getBitmap()
+            return drawable.bitmap
         }
 
-        var width = drawable.getIntrinsicWidth()
+        var width = drawable.intrinsicWidth
         width = if (width > 0) width else 1
-        var height = drawable.getIntrinsicHeight()
+        var height = drawable.intrinsicHeight
         height = if (height > 0) height else 1
 
-        val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+        val bitmap = createBitmap(width, height)
         val canvas = Canvas(bitmap)
-        drawable.setBounds(0, 0, canvas.getWidth(), canvas.getHeight())
+        drawable.setBounds(0, 0, canvas.width, canvas.height)
         drawable.draw(canvas)
 
         return bitmap
@@ -518,11 +519,11 @@ object Utility {
         id: String?,
         label: String,
     ) {
-        val appContext = context.getApplicationContext()
+        val appContext = context.applicationContext
         val shortcutManager =
             appContext.getSystemService<ShortcutManager?>(ShortcutManager::class.java)
 
-        if (shortcutManager != null && shortcutManager.isRequestPinShortcutSupported()) {
+        if (shortcutManager != null && shortcutManager.isRequestPinShortcutSupported) {
             val info =
                 ShortcutInfo
                     .Builder(appContext, id)
@@ -531,32 +532,28 @@ object Utility {
                     .setShortLabel(label)
                     .setLongLabel(label)
                     .build()
-            SHORTCUT_EXECUTOR.execute(
-                Runnable {
-                    val addIntent = shortcutManager.createShortcutResultIntent(info)
-                    shortcutManager.requestPinShortcut(
-                        info,
-                        PendingIntent
-                            .getBroadcast(
-                                appContext,
-                                0,
-                                addIntent,
-                                PendingIntent.FLAG_IMMUTABLE,
-                            ).getIntentSender(),
-                    )
-                },
-            )
-        } else {
-            Handler(Looper.getMainLooper()).post(
-                Runnable {
-                    Toast
-                        .makeText(
+            SHORTCUT_EXECUTOR.execute {
+                val addIntent = shortcutManager.createShortcutResultIntent(info)
+                shortcutManager.requestPinShortcut(
+                    info,
+                    PendingIntent
+                        .getBroadcast(
                             appContext,
-                            appContext.getString(R.string.unsupported_launcher),
-                            Toast.LENGTH_LONG,
-                        ).show()
-                },
-            )
+                            0,
+                            addIntent,
+                            PendingIntent.FLAG_IMMUTABLE,
+                        ).intentSender,
+                )
+            }
+        } else {
+            Handler(Looper.getMainLooper()).post {
+                Toast
+                    .makeText(
+                        appContext,
+                        appContext.getString(R.string.unsupported_launcher),
+                        Toast.LENGTH_LONG,
+                    ).show()
+            }
         }
     }
 
@@ -569,9 +566,9 @@ object Utility {
     ) {
         context
             .getSharedPreferences(PREF_SHORTCUT_BASE_LABELS, Context.MODE_PRIVATE)
-            .edit()
-            .putString(shortcutId, baseLabel)
-            .apply()
+            .edit {
+                putString(shortcutId, baseLabel)
+            }
     }
 
     fun updatePinnedShortcutLabels(
@@ -672,31 +669,13 @@ object Utility {
         return BitmapFactory.decodeFile(filePath, options)
     }
 
-    fun decodeSampledBitmap(
-        fd: FileDescriptor?,
-        reqWidth: Int,
-        reqHeight: Int,
-    ): Bitmap? {
-        // First decode with inJustDecodeBounds=true to check dimensions
-        val options = BitmapFactory.Options()
-        options.inJustDecodeBounds = true
-        BitmapFactory.decodeFileDescriptor(fd, null, options)
-
-        // Calculate inSampleSize
-        options.inSampleSize = calculateInSampleSize(options, reqWidth, reqHeight)
-
-        // Decode bitmap with inSampleSize set
-        options.inJustDecodeBounds = false
-        return BitmapFactory.decodeFileDescriptor(fd, null, options)
-    }
-
     // Get file's extension name
     fun getFileExtension(filePath: String): String? {
         val index = filePath.lastIndexOf(".")
-        if (index > 0) {
-            return filePath.substring(index + 1)
+        return if (index > 0) {
+            filePath.substring(index + 1)
         } else {
-            return null
+            null
         }
     }
 
@@ -716,8 +695,8 @@ object Utility {
         context: Context,
         name: String,
     ): Boolean {
-        val appops = context.getSystemService<AppOpsManager>(AppOpsManager::class.java)
-        val mode = appops.checkOpNoThrow(name, Process.myUid(), context.getPackageName())
+        val appops = context.getSystemService(AppOpsManager::class.java)
+        val mode = appops.checkOpNoThrow(name, Process.myUid(), context.packageName)
         return mode == AppOpsManager.MODE_ALLOWED
     }
 
@@ -736,81 +715,40 @@ object Utility {
 
     // Utilities to build notifications for cross-version compatibility
     private const val NOTIFICATION_CHANNEL_ID = "WorkAlcoveService"
-    private const val NOTIFICATION_CHANNEL_IMPORTANT = "WorkAlcoveService-Important"
 
     fun buildNotification(
         context: Context,
-        ticker: String?,
-        title: String?,
-        desc: String?,
-        icon: Int,
-    ): Notification = buildNotification(context, false, ticker, title, desc, icon)
-
-    fun buildNotification(
-        context: Context,
-        important: Boolean,
         ticker: String?,
         title: String?,
         desc: String?,
         icon: Int,
     ): Notification {
-        val id = if (important) NOTIFICATION_CHANNEL_IMPORTANT else NOTIFICATION_CHANNEL_ID
         // Android O and later: Notification Channel
-        val nm = context.getSystemService<NotificationManager>(NotificationManager::class.java)
-        if (nm.getNotificationChannel(id) == null) {
+        val nm = context.getSystemService(NotificationManager::class.java)
+        if (nm.getNotificationChannel(NOTIFICATION_CHANNEL_ID) == null) {
             val chan =
                 NotificationChannel(
-                    id,
-                    if (important) {
-                        context.getString(R.string.notifications_important)
-                    } else {
-                        context.getString(R.string.app_name)
-                    },
-                    if (important) {
-                        NotificationManager.IMPORTANCE_HIGH
-                    } else {
-                        NotificationManager.IMPORTANCE_MIN
-                    },
+                    NOTIFICATION_CHANNEL_ID,
+                    context.getString(R.string.app_name),
+                    NotificationManager.IMPORTANCE_MIN,
                 )
             nm.createNotificationChannel(chan)
         }
 
         // Disable everything: do not disturb the user
-        val chan = nm.getNotificationChannel(id)
-        if (!important) {
-            chan.enableVibration(false)
-            chan.enableLights(false)
-            chan.setImportance(NotificationManager.IMPORTANCE_MIN)
-        } else {
-            chan.enableVibration(true)
-            chan.setImportance(NotificationManager.IMPORTANCE_HIGH)
-        }
+        val chan = nm.getNotificationChannel(NOTIFICATION_CHANNEL_ID)
+        chan.enableVibration(false)
+        chan.enableLights(false)
+        chan.importance = NotificationManager.IMPORTANCE_MIN
         nm.createNotificationChannel(chan)
 
         // Create foreground notification to keep the service alive
         return Notification
-            .Builder(context, id)
+            .Builder(context, NOTIFICATION_CHANNEL_ID)
             .setTicker(ticker)
             .setContentTitle(title)
             .setContentText(desc)
             .setSmallIcon(icon)
             .build()
-    }
-
-    // A wrapper over arbitrary ActivityResultContract that provides
-    // hardcoded input parameters and do not accept input with launch()
-    class ActivityResultContractInputWrapper<I, O, T : ActivityResultContract<I?, O?>?>(
-        private val mInner: T?,
-        private val mInput: I?,
-    ) : ActivityResultContract<Void?, O?>() {
-        override fun createIntent(
-            context: Context,
-            input: Void?,
-        ): Intent = mInner!!.createIntent(context, mInput)
-
-        override fun parseResult(
-            resultCode: Int,
-            intent: Intent?,
-        ): O? = mInner!!.parseResult(resultCode, intent)
     }
 }

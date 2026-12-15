@@ -118,13 +118,10 @@
     <string name="settings_about">Hakkında</string>
     <string name="settings_version">Sürüm</string>
     <string name="settings_source_code">Kaynak kodu</string>
-    <string name="settings_translate">Çevir</string>
-    <string name="settings_bug_report">Hata Bildirimi / Sorun Takibi</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove kurulumu tamamlandı. Work Alcove şimdi yeniden başlatılıyor. Work Alcove otomatik olarak başlamazsa başlatıcınızdan tekrar açabilirsiniz.</string>
     <string name="work_profile_not_found">İş profili bulunamadı. Profili yeniden sağlamak için lütfen uygulamayı yeniden başlatın.</string>
-    <string name="work_mode_disabled">Görünüşe göre Work Alcove\'ı başlatırken İş Modu\'nu devre dışı bıraktınız. Şimdi etkinleştirdiyseniz lütfen Work Alcove\'ı tekrar başlatın.</string>
     <string name="work_profile_connection_failed">Work Alcove iş profiline bağlanamadı. İş uygulamaları duraklatılmışsa açın ve tekrar deneyin.</string>
     <string name="work_profile_connection_retry">Tekrar dene</string>
     <string name="clone_success">\"%s\" uygulaması başarıyla klonlandı</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"Otomatik Dondur\" listesindeki tüm uygulamalar başarıyla donduruldu.</string>
     <string name="request_usage_stats">Bunu yapmak için Work Alcove\'ın <b>Kullanım İstatistikleri</b> iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> Work Alcove uygulaması için de izni etkinleştirin. Aksi takdirde bu özellik düzgün çalışmaz.</string>
     <string name="launch_app_fail">Grafik arayüzü olmadığı için %s uygulaması başlatılamıyor.</string>
-    <string name="request_storage_manager">Work Alcove\'ın Dosya Köprüsü için <b>Tüm Dosyalara</b> erişim iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> (Kişisel / İş) Work Alcove uygulaması için de izni etkinleştirin.</string>
-    <string name="request_system_alert">Dosya Köprüsü\'nün düzgün çalışması için Work Alcove\'ın <b>Diğer Uygulamaların Üzerinde Göster</b> iznine ihtiyacı var. \"Tamam\"a bastıktan sonra iletişim kutusunda gösterilen <b>HER İKİ</b> (Kişisel / İş) Work Alcove uygulaması için de izni etkinleştirin. Bu izin Dosya Köprüsü hizmetlerini arka planda başlatmak için kullanılır.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">MIUI üzerinde sistem dışı uygulamaları başka bir profile klonlamak şu anda mümkün değildir. Lütfen sistem uygulama mağazanızı (örn. <b>Play Store</b>) diğer profile klonlayın ve uygulamaları oradan yükleyin.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Profil denetleniyor…</string>
     <string name="widget_work_profile_open_button">Aç</string>
     <string name="widget_work_profile_freeze_button">Dondur</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d seçildi</item>
-        <item quantity="other">%1$d / %2$d seçildi</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove\'a hoş geldiniz</string>

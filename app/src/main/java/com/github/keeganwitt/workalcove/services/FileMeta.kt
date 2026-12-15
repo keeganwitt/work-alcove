@@ -28,7 +28,7 @@ class FileMeta : Parcelable {
         this.flags = flags
     }
 
-    protected constructor(source: Parcel) {
+    private constructor(source: Parcel) {
         this.documentId = source.readString()
         this.displayName = source.readString()
         this.size = source.readLong()
@@ -57,7 +57,7 @@ class FileMeta : Parcelable {
             object : Creator<FileMeta> {
                 override fun createFromParcel(source: Parcel): FileMeta = FileMeta(source)
 
-                override fun newArray(size: Int): Array<FileMeta?> = arrayOfNulls<FileMeta>(size)
+                override fun newArray(size: Int): Array<FileMeta?> = arrayOfNulls(size)
             }
     }
 }

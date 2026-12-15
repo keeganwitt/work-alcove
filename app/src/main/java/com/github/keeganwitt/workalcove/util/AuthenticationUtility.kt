@@ -18,7 +18,6 @@ import kotlin.NumberFormatException
 import kotlin.RuntimeException
 import kotlin.collections.dropLastWhile
 import kotlin.collections.indices
-import kotlin.collections.remove
 import kotlin.collections.toTypedArray
 
 // Opening access to actions across the profile boundary poses a security risk.
@@ -41,7 +40,7 @@ object AuthenticationUtility {
             try {
                 val keyGen = KeyGenerator.getInstance("HmacSHA256")
                 keyGen.init(256)
-                key = bytesToHex(keyGen.generateKey().getEncoded())
+                key = bytesToHex(keyGen.generateKey().encoded)
             } catch (e: NoSuchAlgorithmException) {
                 throw RuntimeException("WTF?")
             }
@@ -54,13 +53,13 @@ object AuthenticationUtility {
             // If this is the first time, we just send the key to the other side
             intent.putExtra("auth_key", key)
         } else {
-            val timestamp = Date().getTime()
+            val timestamp = Date().time
             val nonce = UUID.randomUUID().toString()
             intent.putExtra("timestamp", timestamp)
             intent.putExtra("nonce", nonce)
             intent.putExtra(
                 "signature",
-                AuthenticationUtility.sign(key!!, intent.getAction(), timestamp, nonce),
+                sign(key!!, intent.action, timestamp, nonce),
             )
         }
     }
@@ -85,7 +84,7 @@ object AuthenticationUtility {
                 return false
             }
         } else {
-            val timestamp = Date().getTime()
+            val timestamp = Date().time
             val intentTimestamp = intent.getLongExtra("timestamp", 0)
             val age = timestamp - intentTimestamp
             if (age < 0 || age > 30 * 1000) return false
@@ -94,7 +93,7 @@ object AuthenticationUtility {
             if (nonce == null || nonce.length > 128) return false
 
             val expected =
-                AuthenticationUtility.sign(key!!, intent.getAction(), intentTimestamp, nonce)
+                sign(key!!, intent.action, intentTimestamp, nonce)
             val received = intent.getStringExtra("signature")
             val valid =
                 received != null &&
@@ -125,15 +124,11 @@ object AuthenticationUtility {
             val mac = Mac.getInstance("HmacSHA256")
             mac.init(keySpec)
             val actionBytes =
-                if (action == null) {
-                    ByteArray(0)
-                } else {
-                    action.toByteArray(
-                        StandardCharsets.UTF_8,
-                    )
-                }
+                action?.toByteArray(
+                    StandardCharsets.UTF_8,
+                ) ?: ByteArray(0)
             val nonceBytes =
-                if (nonce == null) ByteArray(0) else nonce.toByteArray(StandardCharsets.UTF_8)
+                nonce?.toByteArray(StandardCharsets.UTF_8) ?: ByteArray(0)
             val buffer =
                 ByteBuffer.allocate(4 + actionBytes.size + Long.SIZE_BYTES + 4 + nonceBytes.size)
             buffer.putInt(actionBytes.size)
@@ -163,7 +158,7 @@ object AuthenticationUtility {
             )
         val retained = StringBuilder()
         var alreadySeen = false
-        if (stored != null && !stored.isEmpty()) {
+        if (!stored.isNullOrEmpty()) {
             for (entry in stored
                 .split(",".toRegex())
                 .dropLastWhile { it.isEmpty() }
@@ -175,7 +170,7 @@ object AuthenticationUtility {
                     val savedAt = entry.substring(separator + 1).toLong()
                     if (now - savedAt <= 30 * 1000) {
                         if (savedNonce == nonce) alreadySeen = true
-                        if (retained.length > 0) retained.append(',')
+                        if (retained.isNotEmpty()) retained.append(',')
                         retained.append(entry)
                     }
                 } catch (ignored: NumberFormatException) {
@@ -184,7 +179,7 @@ object AuthenticationUtility {
             }
         }
         if (alreadySeen) return false
-        if (retained.length > 0) retained.append(',')
+        if (retained.isNotEmpty()) retained.append(',')
         retained.append(nonce).append(':').append(now)
         LocalStorageManager.instance.setString(
             LocalStorageManager.PREF_AUTH_NONCES,

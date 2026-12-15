@@ -3,9 +3,9 @@ package com.github.keeganwitt.workalcove.ui
 import android.Manifest
 import android.content.Context
 import android.widget.Toast
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 object PermissionSupervisionDialog {
     private data class SupervisedPermission(

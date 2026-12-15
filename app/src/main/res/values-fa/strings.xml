@@ -118,13 +118,10 @@
     <string name="settings_about">درباره</string>
     <string name="settings_version">نسخه</string>
     <string name="settings_source_code">کد منبع</string>
-    <string name="settings_translate">ترجمه</string>
-    <string name="settings_bug_report">گزارش اشکال / ردیاب مسائل</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">راه‌اندازی Work Alcove کامل شد. اکنون Work Alcove دوباره راه‌اندازی می‌شود. اگر Work Alcove به طور خودکار شروع نشد، می‌توانید دوباره آن را از لانچر خود باز کنید.</string>
     <string name="work_profile_not_found">پروفایل کاری یافت نشد. لطفاً برنامه را دوباره راه‌اندازی کنید تا پروفایل مجدداً تدارک دیده شود.</string>
-    <string name="work_mode_disabled">به نظر می‌رسد هنگام شروع Work Alcove حالت کاری را غیرفعال کرده‌اید. اگر اکنون آن را فعال کرده‌اید، لطفاً Work Alcove را دوباره اجرا کنید.</string>
     <string name="work_profile_connection_failed">Work Alcove نتوانست به پروفایل کاری متصل شود. اگر برنامه‌های کاری متوقف شده‌اند، آن‌ها را روشن کرده و دوباره تلاش کنید.</string>
     <string name="work_profile_connection_retry">تلاش مجدد</string>
     <string name="clone_success">برنامه \"%s\" با موفقیت همسان‌سازی شد</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">همه برنامه‌های فهرست \"انجماد خودکار\" با موفقیت منجمد شدند.</string>
     <string name="request_usage_stats">Work Alcove برای انجام این کار به دسترسی <b>آمار استفاده</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove نمایش‌داده‌شده در کادر گفتگو فعال کنید. در غیر این صورت این قابلیت به درستی کار نخواهد کرد.</string>
     <string name="launch_app_fail">اجرای برنامه %s ممکن نیست زیرا رابط گرافیکی ندارد.</string>
-    <string name="request_storage_manager">Work Alcove برای شاتل فایل به دسترسی <b>همه فایل‌ها</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove (شخصی / کاری) نمایش‌داده‌شده در کادر گفتگو فعال کنید.</string>
-    <string name="request_system_alert">Work Alcove برای عملکرد صحیح شاتل فایل به دسترسی <b>نمایش روی برنامه‌های دیگر</b> نیاز دارد. لطفاً پس از زدن \"تأیید\"، این دسترسی را برای <b>هر دو</b> برنامه Work Alcove (شخصی / کاری) نمایش‌داده‌شده در کادر گفتگو فعال کنید. این دسترسی برای اجرای سرویس‌های شاتل فایل در پس‌زمینه استفاده می‌شود.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">همسان‌سازی برنامه‌های غیرسیستمی به پروفایل دیگر در حال حاضر در MIUI ممکن نیست. لطفاً فروشگاه برنامه سیستم خود (مانند <b>فروشگاه Play</b>) را به پروفایل دیگر همسان‌سازی کرده و سپس برنامه‌ها را از آنجا نصب کنید.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">در حال بررسی پروفایل…</string>
     <string name="widget_work_profile_open_button">باز کردن</string>
     <string name="widget_work_profile_freeze_button">انجماد</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d انتخاب شد</item>
-        <item quantity="other">%1$d / %2$d انتخاب شد</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">به Work Alcove خوش آمدید</string>

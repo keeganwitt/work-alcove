@@ -23,13 +23,12 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.view.ActionMode
 import androidx.core.content.ContextCompat
+import androidx.core.view.isEmpty
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout.OnRefreshListener
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.CriticalPackages
 import com.github.keeganwitt.workalcove.core.ShortcutLabelFormatter
@@ -38,8 +37,6 @@ import com.github.keeganwitt.workalcove.services.IGetAppsCallback
 import com.github.keeganwitt.workalcove.services.ILoadIconCallback
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.services.WorkProfileService
-import com.github.keeganwitt.workalcove.ui.AppListAdapter.ActionModeCancelHandler
-import com.github.keeganwitt.workalcove.ui.AppListAdapter.ActionModeHandler
 import com.github.keeganwitt.workalcove.ui.AppListAdapter.ContextMenuHandler
 import com.github.keeganwitt.workalcove.ui.MainUiViewModel.UiEvent
 import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
@@ -47,7 +44,7 @@ import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
 import com.github.keeganwitt.workalcove.widgets.WorkProfileWidgetProvider
-import java.util.stream.Collectors
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class AppListFragment : BaseFragment() {
     private var mService: IWorkProfileService? = null
@@ -58,10 +55,10 @@ class AppListFragment : BaseFragment() {
 
     // Cache of allowed Cross-profile widget providers
     // Only useful if this fragment manages the work profile
-    private val mCrossProfileWidgetProviders: MutableSet<String?> = HashSet<String?>()
+    private val mCrossProfileWidgetProviders: MutableSet<String?> = HashSet()
 
     // Packages allowed to interact across profiles
-    private val mCrossProfilePackages: MutableSet<String?> = HashSet<String?>()
+    private val mCrossProfilePackages: MutableSet<String?> = HashSet()
 
     // Views
     private var mList: RecyclerView? = null
@@ -106,23 +103,19 @@ class AppListFragment : BaseFragment() {
             ContextMenuHandler { info: ApplicationInfoWrapper?, v: View? ->
                 mSelectedApp = info
                 val popup = PopupMenu(requireContext(), v)
-                populateAppMenu(popup.getMenu())
-                if (popup.getMenu().size() == 0) {
+                populateAppMenu(popup.menu)
+                if (popup.menu.isEmpty()) {
                     mSelectedApp = null
                     return@ContextMenuHandler
                 }
-                popup.setOnMenuItemClickListener(
-                    PopupMenu.OnMenuItemClickListener { item: MenuItem? ->
-                        this.onContextItemSelected(
-                            item!!,
-                        )
-                    },
-                )
-                popup.setOnDismissListener(
-                    PopupMenu.OnDismissListener { ignored: PopupMenu? ->
-                        mSelectedApp = null
-                    },
-                )
+                popup.setOnMenuItemClickListener { item: MenuItem? ->
+                    this.onContextItemSelected(
+                        item!!,
+                    )
+                }
+                popup.setOnDismissListener { ignored: PopupMenu? ->
+                    mSelectedApp = null
+                }
                 popup.show()
             },
         )
@@ -130,16 +123,14 @@ class AppListFragment : BaseFragment() {
             // Allow multi-select actions if this is in the work profile
             // to allow things like multi-app unfreeze shortcuts
             mAdapter!!.allowMultiSelect()
-            mAdapter!!.setActionModeHandler(ActionModeHandler { this.createMultiSelectActionMode() })
-            mAdapter!!.setActionModeCancelHandler(
-                ActionModeCancelHandler {
-                    if (mActionMode != null) {
-                        mActionMode!!.finish()
-                    }
-                },
-            )
+            mAdapter!!.setActionModeHandler { this.createMultiSelectActionMode() }
+            mAdapter!!.setActionModeCancelHandler {
+                if (mActionMode != null) {
+                    mActionMode!!.finish()
+                }
+            }
         }
-        val layoutManager = LinearLayoutManager(getActivity())
+        val layoutManager = LinearLayoutManager(activity)
         val recyclerView = mList!!
         recyclerView.setAdapter(mAdapter)
         recyclerView.setLayoutManager(layoutManager)
@@ -165,7 +156,7 @@ class AppListFragment : BaseFragment() {
         mSwipeRefresh!!.setProgressBackgroundColorSchemeColor(
             ContextCompat.getColor(requireContext(), R.color.md_theme_surfaceContainerHigh),
         )
-        mSwipeRefresh!!.setOnRefreshListener(OnRefreshListener { this.refresh() })
+        mSwipeRefresh!!.setOnRefreshListener { this.refresh() }
         return view
     }
 
@@ -179,7 +170,7 @@ class AppListFragment : BaseFragment() {
         mUiViewModel!!.searchQuery().observe(
             getViewLifecycleOwner(),
             Observer { query: String? ->
-                val filter = if (query == null || query.isEmpty()) null else query
+                val filter = if (query.isNullOrEmpty()) null else query
                 mAdapter!!.setSearchQuery(filter)
             },
         )
@@ -208,11 +199,11 @@ class AppListFragment : BaseFragment() {
         if (mAdapter == null) return
         if (mRefreshing) return
         if (mAdapter!!.isMultiSelectMode) {
-            mSwipeRefresh!!.setRefreshing(false)
+            mSwipeRefresh!!.isRefreshing = false
             return // Disallow refreshing when we are multi-selecting
         }
         mRefreshing = true
-        mSwipeRefresh!!.setRefreshing(true)
+        mSwipeRefresh!!.isRefreshing = true
 
         try {
             mService!!.getApps(
@@ -242,31 +233,33 @@ class AppListFragment : BaseFragment() {
                                 apps,
                             )
                         }
-                        runOnUiThread(
-                            Runnable {
-                                mSwipeRefresh!!.setRefreshing(false)
-                                mAdapter!!.setData(apps)
-                                mUiViewModel?.setProfilePackages(
-                                    mIsRemote,
-                                    apps.mapTo(HashSet()) { it.packageName },
-                                )
-                                if (mIsRemote) {
-                                    context?.let { context ->
-                                        val frozen = apps.count { it.isHidden }
-                                        WorkProfileWidgetProvider.updateStats(context, apps.size - frozen, frozen)
-                                        Utility.updatePinnedShortcutLabels(
-                                            context,
-                                            apps.associate { it.packageName to it.isHidden },
-                                        )
-                                    }
-                                    checkCriticalPackagesRecovery(apps)
+                        runOnUiThread {
+                            mSwipeRefresh!!.isRefreshing = false
+                            mAdapter!!.setData(apps)
+                            mUiViewModel?.setProfilePackages(
+                                mIsRemote,
+                                apps.mapTo(HashSet()) { it.packageName },
+                            )
+                            if (mIsRemote) {
+                                context?.let { context ->
+                                    val frozen = apps.count { it.isHidden }
+                                    WorkProfileWidgetProvider.updateStats(
+                                        context,
+                                        apps.size - frozen,
+                                        frozen,
+                                    )
+                                    Utility.updatePinnedShortcutLabels(
+                                        context,
+                                        apps.associate { it.packageName to it.isHidden },
+                                    )
                                 }
-                                mRefreshing = false
-                            },
-                        )
+                                checkCriticalPackagesRecovery(apps)
+                            }
+                            mRefreshing = false
+                        }
                     }
                 },
-                (getActivity() as MainActivity).mShowAll,
+                (activity as MainActivity).mShowAll,
             )
         } catch (e: RemoteException) {
             // Just... do nothing for now
@@ -276,7 +269,7 @@ class AppListFragment : BaseFragment() {
     // Enter multi-select mode for work profile
     fun createMultiSelectActionMode(): Boolean {
         mActionMode =
-            (getActivity() as AppCompatActivity).startSupportActionMode(
+            (activity as AppCompatActivity).startSupportActionMode(
                 object :
                     ActionMode.Callback {
                     override fun onCreateActionMode(
@@ -314,12 +307,9 @@ class AppListFragment : BaseFragment() {
                         mode: ActionMode,
                         item: MenuItem,
                     ): Boolean {
-                        val list = mAdapter!!.selectedItems
-                        if (list == null) {
-                            return false
-                        }
+                        val list = mAdapter!!.selectedItems ?: return false
 
-                        when (item.getItemId()) {
+                        when (item.itemId) {
                             MENU_ITEM_BATCH_FREEZE -> {
                                 val action = {
                                     runCatching {
@@ -385,7 +375,7 @@ class AppListFragment : BaseFragment() {
                     }
                 },
             )
-        return true
+        return mActionMode != null
     }
 
     private fun populateAppMenu(menu: Menu) {
@@ -421,10 +411,8 @@ class AppListFragment : BaseFragment() {
                     Menu.NONE,
                     R.string.allow_cross_profile_widgets,
                 )
-            crossProfileWdiegt.setCheckable(true)
-            crossProfileWdiegt.setChecked(
-                mCrossProfileWidgetProviders.contains(mSelectedApp!!.packageName),
-            )
+            crossProfileWdiegt.isCheckable = true
+            crossProfileWdiegt.isChecked = mCrossProfileWidgetProviders.contains(mSelectedApp!!.packageName)
 
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                 val crossProfileInteraction =
@@ -434,10 +422,8 @@ class AppListFragment : BaseFragment() {
                         Menu.NONE,
                         R.string.allow_cross_profile_interaction,
                     )
-                crossProfileInteraction.setCheckable(true)
-                crossProfileInteraction.setChecked(
-                    mCrossProfilePackages.contains(mSelectedApp!!.packageName),
-                )
+                crossProfileInteraction.isCheckable = true
+                crossProfileInteraction.isChecked = mCrossProfilePackages.contains(mSelectedApp!!.packageName)
             }
 
             if (!mSelectedApp!!.isHidden) {
@@ -454,13 +440,12 @@ class AppListFragment : BaseFragment() {
             // TODO: able to freeze apps in main profile.
             val autoFreeze =
                 menu.add(Menu.NONE, MENU_ITEM_AUTO_FREEZE, Menu.NONE, R.string.auto_freeze)
-            autoFreeze.setCheckable(true)
-            autoFreeze.setChecked(
+            autoFreeze.isCheckable = true
+            autoFreeze.isChecked =
                 LocalStorageManager.instance.stringListContains(
                     LocalStorageManager.PREF_AUTO_FREEZE_LIST_WORK_PROFILE,
                     mSelectedApp!!.packageName,
-                ),
-            )
+                )
             menu.add(
                 Menu.NONE,
                 MENU_ITEM_CREATE_UNFREEZE_SHORTCUT,
@@ -483,7 +468,7 @@ class AppListFragment : BaseFragment() {
     override fun onContextItemSelected(item: MenuItem): Boolean {
         if (mSelectedApp == null) return false
 
-        when (item.getItemId()) {
+        when (item.itemId) {
             MENU_ITEM_CLONE -> {
                 if (Utility.isMIUI && !mSelectedApp!!.isSystem) {
                     // Cannot clone non-system apps on MIUI
@@ -494,13 +479,12 @@ class AppListFragment : BaseFragment() {
                         .setPositiveButton(android.R.string.ok, null)
                         .setNegativeButton(
                             R.string.continue_anyway,
-                            DialogInterface.OnClickListener { diag: DialogInterface?, button: Int ->
-                                installOrUninstall(
-                                    selectedApp!!,
-                                    true,
-                                )
-                            },
-                        ).show()
+                        ) { diag: DialogInterface?, button: Int ->
+                            installOrUninstall(
+                                selectedApp!!,
+                                true,
+                            )
+                        }.show()
                 } else {
                     installOrUninstall(mSelectedApp!!, true)
                 }
@@ -518,7 +502,7 @@ class AppListFragment : BaseFragment() {
                     runCatching { mService!!.freezeApp(app) }
                     Toast
                         .makeText(
-                            getContext(),
+                            context,
                             getString(R.string.freeze_success, app.label),
                             Toast.LENGTH_SHORT,
                         ).show()
@@ -539,7 +523,7 @@ class AppListFragment : BaseFragment() {
                 }
                 Toast
                     .makeText(
-                        getContext(),
+                        context,
                         getString(R.string.unfreeze_success, mSelectedApp!!.label),
                         Toast.LENGTH_SHORT,
                     ).show()
@@ -589,10 +573,10 @@ class AppListFragment : BaseFragment() {
                 // LAUNCH and UNFREEZE_AND_LAUNCH share the same ID
                 // because the implementation of UNFREEZE_AND_LAUNCH in DummyActivity
                 // will work for both
-                val intent: Intent = Intent(DummyActivity.UNFREEZE_AND_LAUNCH)
-                intent.setComponent(ComponentName(requireContext(), DummyActivity::class.java))
+                val intent = Intent(DummyActivity.UNFREEZE_AND_LAUNCH)
+                intent.component = ComponentName(requireContext(), DummyActivity::class.java)
                 intent.putExtra("packageName", mSelectedApp!!.packageName)
-                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK
                 DummyActivity.registerSameProcessRequest(intent)
                 startActivity(intent)
                 return true
@@ -625,14 +609,14 @@ class AppListFragment : BaseFragment() {
             }
 
             MENU_ITEM_ALLOW_CROSS_PROFILE_WIDGET -> {
-                val newState = !item.isChecked()
+                val newState = !item.isChecked
                 try {
                     if (mService!!.setCrossProfileWidgetProviderEnabled(
                             mSelectedApp!!.packageName,
                             newState,
                         )
                     ) {
-                        item.setChecked(newState)
+                        item.isChecked = newState
 
                         // Update the cached list of all cross-profile widget providers
                         if (newState) {
@@ -656,15 +640,15 @@ class AppListFragment : BaseFragment() {
             }
 
             MENU_ITEM_ALLOW_CROSS_PROFILE_INTERACTION -> {
-                val newState = !item.isChecked()
+                val newState = !item.isChecked
                 if (newState) {
                     mCrossProfilePackages.add(mSelectedApp!!.packageName)
                 } else {
                     mCrossProfilePackages.remove(mSelectedApp!!.packageName)
                 }
                 try {
-                    mService!!.setCrossProfilePackages(ArrayList<String?>(mCrossProfilePackages))
-                    item.setChecked(newState)
+                    mService!!.setCrossProfilePackages(ArrayList(mCrossProfilePackages))
+                    item.isChecked = newState
                 } catch (ignored: RemoteException) {
                 }
                 return true
@@ -679,13 +663,12 @@ class AppListFragment : BaseFragment() {
         appLabel: String,
     ) {
         mSelectedApp = null
-        if (getActivity() != null) {
+        if (activity != null) {
             ManagedRestrictionsDialog.show(
                 requireActivity(),
                 mService!!,
                 packageName,
                 appLabel,
-                true,
             )
         }
     }
@@ -698,13 +681,13 @@ class AppListFragment : BaseFragment() {
         val callback: IAppInstallCallback.Stub =
             object : IAppInstallCallback.Stub() {
                 override fun callback(result: Int) {
-                    runOnUiThread(Runnable { installAppCallback(result, app, isInstall) })
+                    runOnUiThread { installAppCallback(result, app, isInstall) }
                 }
             }
 
         try {
             if (isInstall) {
-                (getActivity() as MainActivity)
+                (activity as MainActivity)
                     .getOtherService(mIsRemote)
                     ?.installApp(app, callback)
             } else {
@@ -720,23 +703,29 @@ class AppListFragment : BaseFragment() {
         app: ApplicationInfoWrapper,
         isInstall: Boolean,
     ) {
-        if (result == Activity.RESULT_OK) {
-            var message =
-                getString(if (isInstall) R.string.clone_success else R.string.uninstall_success)
-            message = String.format(message, app.label)
-            Toast.makeText(getContext(), message, Toast.LENGTH_SHORT).show()
-            refresh()
-        } else if (result == WorkProfileService.RESULT_CANNOT_INSTALL_SYSTEM_APP) {
-            Toast
-                .makeText(
-                    getContext(),
-                    getString(if (isInstall) R.string.clone_fail_system_app else R.string.uninstall_fail_system_app),
-                    Toast.LENGTH_SHORT,
-                ).show()
-        } else if (result == Activity.RESULT_CANCELED) {
-            Toast
-                .makeText(getContext(), R.string.app_operation_cancelled, Toast.LENGTH_SHORT)
-                .show()
+        when (result) {
+            Activity.RESULT_OK -> {
+                var message =
+                    getString(if (isInstall) R.string.clone_success else R.string.uninstall_success)
+                message = String.format(message, app.label)
+                Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+                refresh()
+            }
+
+            WorkProfileService.RESULT_CANNOT_INSTALL_SYSTEM_APP -> {
+                Toast
+                    .makeText(
+                        context,
+                        getString(if (isInstall) R.string.clone_fail_system_app else R.string.uninstall_fail_system_app),
+                        Toast.LENGTH_SHORT,
+                    ).show()
+            }
+
+            Activity.RESULT_CANCELED -> {
+                Toast
+                    .makeText(context, R.string.app_operation_cancelled, Toast.LENGTH_SHORT)
+                    .show()
+            }
         }
     }
 
@@ -749,20 +738,31 @@ class AppListFragment : BaseFragment() {
         val input =
             EditText(ctx).apply {
                 setText(defaultBase)
-                setSingleLine(true)
+                isSingleLine = true
             }
         MaterialAlertDialogBuilder(ctx)
             .setTitle(R.string.shortcut_label_dialog_title)
             .setMessage(R.string.shortcut_label_dialog_message)
             .setView(input)
             .setPositiveButton(android.R.string.ok) { _, _ ->
-                val customBase = input.text.toString().trim().ifEmpty { defaultBase }
+                val customBase =
+                    input.text
+                        .toString()
+                        .trim()
+                        .ifEmpty { defaultBase }
                 try {
                     mService!!.loadIcon(
                         app,
                         object : ILoadIconCallback.Stub() {
                             override fun callback(icon: Bitmap?) {
-                                runOnUiThread(Runnable { addUnfreezeShortcut(app, linkedApps, icon, customBase) })
+                                runOnUiThread {
+                                    addUnfreezeShortcut(
+                                        app,
+                                        linkedApps,
+                                        icon,
+                                        customBase,
+                                    )
+                                }
                             }
                         },
                     )
@@ -779,15 +779,15 @@ class AppListFragment : BaseFragment() {
         baseLabel: String = app.label ?: app.packageName,
     ) {
         var id = "WorkAlcove-" + app.packageName
-        val launchIntent: Intent = Intent(DummyActivity.PUBLIC_UNFREEZE_AND_LAUNCH)
-        launchIntent.setComponent(ComponentName(requireContext(), DummyActivity::class.java))
+        val launchIntent = Intent(DummyActivity.PUBLIC_UNFREEZE_AND_LAUNCH)
+        launchIntent.component = ComponentName(requireContext(), DummyActivity::class.java)
         launchIntent.putExtra("packageName", app.packageName)
         if (linkedApps != null) {
             val appListStr = linkedApps.joinToString(",") { it.packageName }
             id += appListStr.hashCode()
             launchIntent.putExtra("linkedPackages", appListStr)
         }
-        launchIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        launchIntent.flags = Intent.FLAG_ACTIVITY_NEW_TASK
 
         val settings = SettingsManager.instance
         val formattedLabel =

@@ -31,18 +31,18 @@ class MainUiViewModel : ViewModel() {
         packages: Set<String>,
     ) {
         if (isRemote) {
-            mWorkPackages.setValue(packages)
+            mWorkPackages.value = packages
         } else {
-            mMainPackages.setValue(packages)
+            mMainPackages.value = packages
         }
     }
 
     fun setSearchQuery(query: String?) {
-        mSearchQuery.setValue(query)
+        mSearchQuery.value = query
     }
 
     fun setAppFilter(filter: AppCapabilityFilter) {
-        mAppFilter.setValue(filter)
+        mAppFilter.value = filter
     }
 
     fun refreshApps(remoteProfile: Boolean) {
@@ -57,7 +57,7 @@ class MainUiViewModel : ViewModel() {
         type: EventType?,
         remoteProfile: Boolean,
     ) {
-        mEvents.setValue(UiEvent(type, remoteProfile))
+        mEvents.value = UiEvent(type, remoteProfile)
     }
 
     class UiEvent internal constructor(

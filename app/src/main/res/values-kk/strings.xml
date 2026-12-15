@@ -118,13 +118,10 @@
     <string name="settings_about">Қолданба туралы</string>
     <string name="settings_version">Нұсқасы</string>
     <string name="settings_source_code">Бастапқы код</string>
-    <string name="settings_translate">Аудару</string>
-    <string name="settings_bug_report">Қате туралы хабарлау / Мәселелерді бақылау</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove баптауы аяқталды. Work Alcove қазір қайта іске қосылуда. Егер Work Alcove автоматты түрде іске қосылмаса, оны іске қосқыштан қайта ашуға болады.</string>
     <string name="work_profile_not_found">Жұмыс профилі табылмады. Профильді қайта қамтамасыз ету үшін қолданбаны қайта іске қосыңыз.</string>
-    <string name="work_mode_disabled">Work Alcove іске қосылған кезде Жұмыс режимін өшіріп тастаған сияқтысыз. Егер оны қазір қосқан болсаңыз, Work Alcove қолданбасын қайта іске қосыңыз.</string>
     <string name="work_profile_connection_failed">Work Alcove жұмыс профиліне қосыла алмады. Егер жұмыс қолданбалары кідіртілген болса, оларды қосып, қайта әрекет етіңіз.</string>
     <string name="work_profile_connection_retry">Қайталау</string>
     <string name="clone_success">\"%s\" қолданбасы сәтті клондалды</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">\"Автоматты мұздату\" тізіміндегі барлық қолданба сәтті мұздатылды.</string>
     <string name="request_usage_stats">Мұны орындау үшін Work Alcove қолданбасына <b>Пайдалану статистикасы</b> рұқсаты қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> Work Alcove қолданбасына да рұқсатты қосыңыз. Олай істемесеңіз, бұл мүмкіндік дұрыс жұмыс істемейді.</string>
     <string name="launch_app_fail">Графикалық интерфейсі болмағандықтан %s қолданбасын іске қосу мүмкін емес.</string>
-    <string name="request_storage_manager">Work Alcove қолданбасына File Shuttle үшін <b>Барлық файлдарға</b> қатынас қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> (Жеке / Жұмыс) Work Alcove қолданбасына да рұқсатты қосыңыз.</string>
-    <string name="request_system_alert">File Shuttle дұрыс жұмыс істеуі үшін Work Alcove қолданбасына <b>Басқа қолданбалардың үстінен көрсету</b> рұқсаты қажет. \"Ok\" түймесін басқаннан кейін диалогта көрсетілетін <b>ЕКІ</b> (Жеке / Жұмыс) Work Alcove қолданбасына да рұқсатты қосыңыз. Бұл рұқсат File Shuttle қызметтерін фонда іске қосу үшін пайдаланылады.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Қазіргі уақытта MIUI жүйесінде жүйелік емес қолданбаларды басқа профильге клондау мүмкін емес. Жүйеңіздің қолданбалар дүкенін (мыс., <b>Play Store</b>) басқа профильге клондап, қолданбаларды сол жерден орнатыңыз.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Профиль тексерілуде…</string>
     <string name="widget_work_profile_open_button">Ашу</string>
     <string name="widget_work_profile_freeze_button">Мұздату</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d таңдалды</item>
-        <item quantity="other">%1$d / %2$d таңдалды</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Work Alcove қолданбасына қош келдіңіз</string>

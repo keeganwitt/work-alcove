@@ -116,8 +116,14 @@ internal class AppListScrollbar(
                 if (travel <= 0 || scrollDistance <= 0) return
                 val fraction = ((event.y - offset - thumbHalfHeight) / travel).coerceIn(0f, 1f)
                 when (fraction) {
-                    0f -> recyclerView.scrollToPosition(0)
-                    1f -> recyclerView.scrollToPosition(adapter.itemCount - 1)
+                    0f -> {
+                        recyclerView.scrollToPosition(0)
+                    }
+
+                    1f -> {
+                        recyclerView.scrollToPosition(adapter.itemCount - 1)
+                    }
+
                     else -> {
                         val targetOffset = (fraction * scrollDistance).roundToInt()
                         recyclerView.scrollBy(0, targetOffset - recyclerView.computeVerticalScrollOffset())

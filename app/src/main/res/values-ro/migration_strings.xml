@@ -10,7 +10,6 @@
     <string name="migration_step3_title">3. Configurați profilul de lucru</string>
     <string name="migration_scanned_hint">Salvat în Work Alcove. Aplicațiile bifate vor fi reclonate în Pasul 4.</string>
     <string name="migration_scanned_system_label">Aplicații de sistem (pot să nu fie incluse într-un profil de serviciu nou)</string>
-    <string name="migration_checklist">Aplicații de reinstalat</string>
     <string name="migration_export_help">Alegeți fișierele din vechiul profil de lucru dacă apar în selector. În caz contrar, folosiți File Shuttle sau acțiunea Partajare din vechiul manager pentru a le copia mai întâi în profilul personal. Work Alcove salvează și verifică o copie în stocarea sa din profilul personal. Păstrați Work Alcove instalat până când vă restaurați fișierele.</string>
     <string name="migration_backup">Selectați fișiere pentru backup</string>
     <string name="migration_copying">Se copiază și se verifică fișierele…</string>

@@ -37,7 +37,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
 
     private fun doBindService() {
         // Call DummyActivity on the other side to bind the service for us
-        val intent: Intent = Intent(DummyActivity.START_FILE_SHUTTLE)
+        val intent = Intent(DummyActivity.START_FILE_SHUTTLE)
         val extra = Bundle()
         extra.putBinder(
             "callback",
@@ -59,7 +59,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
             // We use distinct intent for parent -> profile and profile -> parent,
             // to avoid the action chooser dialog
             // so as a dirty hack here, we just try the other if one is not found.
-            intent.setAction(DummyActivity.START_FILE_SHUTTLE_2)
+            intent.action = DummyActivity.START_FILE_SHUTTLE_2
             Utility.transferIntentToProfile(checkNotNull(context), intent)
         }
         checkNotNull(context).startActivity(intent)
@@ -99,7 +99,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
     override fun onCreate(): Boolean = true
 
     override fun queryRoots(projection: Array<String?>?): Cursor {
-        val result = MatrixCursor(if (projection == null) DEFAULT_ROOT_PROJECTION else projection)
+        val result = MatrixCursor(projection ?: DEFAULT_ROOT_PROJECTION)
         val row = result.newRow()
         row.add(DocumentsContract.Root.COLUMN_ROOT_ID, DUMMY_ROOT)
         row.add(DocumentsContract.Root.COLUMN_DOCUMENT_ID, DUMMY_ROOT)
@@ -127,7 +127,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
     ): Cursor? {
         ensureServiceBound()
         val result =
-            MatrixCursor(if (projection == null) DEFAULT_DOCUMENT_PROJECTION else projection)
+            MatrixCursor(projection ?: DEFAULT_DOCUMENT_PROJECTION)
         val fileInfo: FileMeta
         try {
             fileInfo = mService!!.loadFileMeta(documentId)
@@ -151,10 +151,10 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
             return null
         }
         val result =
-            MatrixCursor(if (projection == null) DEFAULT_DOCUMENT_PROJECTION else projection)
+            MatrixCursor(projection ?: DEFAULT_DOCUMENT_PROJECTION)
         // Allow receiving notification on create / delete
         result.setNotificationUri(
-            checkNotNull(context).getContentResolver(),
+            checkNotNull(context).contentResolver,
             DocumentsContract.buildDocumentUri(AUTHORITY, parentDocumentId),
         )
 
@@ -170,10 +170,10 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         signal: CancellationSignal?,
     ): ParcelFileDescriptor? {
         ensureServiceBound()
-        try {
-            return mService!!.openFile(documentId, mode)
+        return try {
+            mService!!.openFile(documentId, mode)
         } catch (e: RemoteException) {
-            return null
+            null
         }
     }
 
@@ -183,14 +183,14 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         signal: CancellationSignal?,
     ): AssetFileDescriptor? {
         ensureServiceBound()
-        try {
-            return AssetFileDescriptor(
+        return try {
+            AssetFileDescriptor(
                 mService!!.openThumbnail(documentId, sizeHint),
                 0,
                 AssetFileDescriptor.UNKNOWN_LENGTH,
             )
         } catch (e: RemoteException) {
-            return null
+            null
         }
     }
 
@@ -202,7 +202,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         ensureServiceBound()
         try {
             val ret = mService!!.createFile(parentDocumentId, mimeType, displayName)
-            checkNotNull(context).getContentResolver().notifyChange(
+            checkNotNull(context).contentResolver.notifyChange(
                 DocumentsContract.buildDocumentUri(AUTHORITY, parentDocumentId),
                 null,
             )
@@ -216,7 +216,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         ensureServiceBound()
         try {
             val parent = mService!!.deleteFile(documentId)
-            checkNotNull(context).getContentResolver().notifyChange(
+            checkNotNull(context).contentResolver.notifyChange(
                 DocumentsContract.buildDocumentUri(AUTHORITY, parent),
                 null,
             )
@@ -229,10 +229,10 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
         documentId: String?,
     ): Boolean {
         ensureServiceBound()
-        try {
-            return mService!!.isChildOf(parentDocumentId, documentId)
+        return try {
+            mService!!.isChildOf(parentDocumentId, documentId)
         } catch (e: RemoteException) {
-            return false
+            false
         }
     }
 
@@ -252,9 +252,9 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
     companion object {
         // The dummy root path that will be replaced by the real path to external storage on the other side
         const val DUMMY_ROOT: String = "/WorkAlcove_storage_root/"
-        private val AUTHORITY = BuildConfig.APPLICATION_ID + ".documents"
+        private const val AUTHORITY = BuildConfig.APPLICATION_ID + ".documents"
         private val DEFAULT_ROOT_PROJECTION =
-            arrayOf<String>(
+            arrayOf(
                 DocumentsContract.Root.COLUMN_ROOT_ID,
                 DocumentsContract.Root.COLUMN_DOCUMENT_ID,
                 DocumentsContract.Root.COLUMN_ICON,
@@ -262,7 +262,7 @@ class CrossProfileDocumentsProvider : DocumentsProvider() {
                 DocumentsContract.Root.COLUMN_FLAGS,
             )
         private val DEFAULT_DOCUMENT_PROJECTION =
-            arrayOf<String>(
+            arrayOf(
                 DocumentsContract.Document.COLUMN_DOCUMENT_ID,
                 DocumentsContract.Document.COLUMN_DISPLAY_NAME,
                 DocumentsContract.Document.COLUMN_FLAGS,

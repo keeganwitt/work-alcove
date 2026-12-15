@@ -12,7 +12,6 @@
     <string name="migration_step4_title">4. Restore into work profile</string>
     <string name="migration_scanned_hint">Saved in Work Alcove. Checked apps will be re-cloned in Step 4.</string>
     <string name="migration_scanned_system_label">System apps (may not be included in a new work profile)</string>
-    <string name="migration_checklist">Apps to reinstall</string>
     <string name="migration_export_help">Pick files from your old work profile if they appear in the picker. Otherwise, use your old manager’s File Shuttle or Share action to copy them to the personal profile first. Work Alcove saves and verifies a copy in its personal app storage. Keep Work Alcove installed until you restore your files.</string>
     <string name="migration_backup">Select files to back up</string>
     <string name="migration_copying">Copying and verifying files…</string>

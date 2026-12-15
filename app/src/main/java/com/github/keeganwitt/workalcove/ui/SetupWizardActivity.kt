@@ -16,20 +16,18 @@ import android.view.ViewGroup
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.result.ActivityResultCallback
 import androidx.activity.result.contract.ActivityResultContract
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.OnApplyWindowInsetsListener
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
-import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.progressindicator.LinearProgressIndicator
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.util.AuthenticationUtility
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.progressindicator.LinearProgressIndicator
 
 class SetupWizardActivity : AppCompatActivity() {
     private var mPolicyManager: DevicePolicyManager? = null
@@ -43,7 +41,7 @@ class SetupWizardActivity : AppCompatActivity() {
         // The user could click on the "finish provisioning" notification while having removed
         // this activity from the recents stack, in which case the notification will start a new
         // instance of activity
-        if (ACTION_PROFILE_PROVISIONED == getIntent().getAction() &&
+        if (ACTION_PROFILE_PROVISIONED == intent.action &&
             Utility.isWorkProfileAvailable(
                 this,
             )
@@ -67,7 +65,7 @@ class SetupWizardActivity : AppCompatActivity() {
                 Utility.hasOtherWorkProfile(this) -> ExistingProfileFragment()
                 else -> ReadyFragment()
             }
-        getSupportFragmentManager()
+        supportFragmentManager
             .beginTransaction()
             .replace(R.id.setup_wizard_container, initialFragment)
             .commit()
@@ -77,22 +75,19 @@ class SetupWizardActivity : AppCompatActivity() {
         super.onNewIntent(intent)
         // DummyActivity will start this activity with an empty intent
         // once the provision is finalized
-        if (ACTION_PROFILE_PROVISIONED == intent.getAction() && Utility.isWorkProfileAvailable(this)) {
+        if (ACTION_PROFILE_PROVISIONED == intent.action && Utility.isWorkProfileAvailable(this)) {
             finishWithResult(
                 true,
             )
         }
     }
 
-    private fun <T : BaseWizardFragment?> switchToFragment(
-        fragment: T?,
-        reverseAnimation: Boolean,
-    ) {
-        getSupportFragmentManager()
+    private fun <T : BaseWizardFragment?> switchToFragment(fragment: T?) {
+        supportFragmentManager
             .beginTransaction()
             .setCustomAnimations(
-                if (reverseAnimation) R.anim.slide_in_from_left else R.anim.slide_in_from_right,
-                if (reverseAnimation) R.anim.slide_out_to_right else R.anim.slide_out_to_left,
+                R.anim.slide_in_from_right,
+                R.anim.slide_out_to_left,
             ).replace(R.id.setup_wizard_container, fragment!!)
             .commit()
     }
@@ -136,7 +131,7 @@ class SetupWizardActivity : AppCompatActivity() {
                     PackageManager.MATCH_DEFAULT_ONLY,
                 )
             report.append("Provisioning handler: ")
-            if (provisioningHandler == null || provisioningHandler.activityInfo == null) {
+            if (provisioningHandler?.activityInfo == null) {
                 report.append("not found\n")
             } else {
                 report
@@ -148,10 +143,10 @@ class SetupWizardActivity : AppCompatActivity() {
 
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 val roleHolder =
-                    mPolicyManager!!.getDevicePolicyManagementRoleHolderPackage()
+                    mPolicyManager!!.devicePolicyManagementRoleHolderPackage
                 report
                     .append("Device policy role holder: ")
-                    .append(if (roleHolder == null) "not configured" else roleHolder)
+                    .append(roleHolder ?: "not configured")
                     .append(
                         if (roleHolder != null &&
                             isPackageInstalled(roleHolder)
@@ -177,16 +172,15 @@ class SetupWizardActivity : AppCompatActivity() {
             return report.toString()
         }
 
-    @Suppress("deprecation")
     private fun isPackageInstalled(packageName: String): Boolean {
         try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                getPackageManager().getPackageInfo(
+                packageManager.getPackageInfo(
                     packageName,
                     PackageManager.PackageInfoFlags.of(0),
                 )
             } else {
-                getPackageManager().getPackageInfo(packageName, 0)
+                packageManager.getPackageInfo(packageName, 0)
             }
             return true
         } catch (e: PackageManager.NameNotFoundException) {
@@ -196,11 +190,11 @@ class SetupWizardActivity : AppCompatActivity() {
 
     private fun setupProfile() {
         if (Utility.hasOtherWorkProfile(this)) {
-            switchToFragment(ExistingProfileFragment(), false)
+            switchToFragment(ExistingProfileFragment())
             return
         }
         if (!mPolicyManager!!.isProvisioningAllowed(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE)) {
-            switchToFragment<FailedFragment?>(FailedFragment(), false)
+            switchToFragment<FailedFragment?>(FailedFragment())
             return
         }
 
@@ -213,7 +207,7 @@ class SetupWizardActivity : AppCompatActivity() {
             mProvisionProfile.launch(null)
         } catch (e: ActivityNotFoundException) {
             // How could this fail???
-            switchToFragment<FailedFragment?>(FailedFragment(), false)
+            switchToFragment<FailedFragment?>(FailedFragment())
         }
     }
 
@@ -234,9 +228,9 @@ class SetupWizardActivity : AppCompatActivity() {
             // to click on the notification to bring up Work Alcove inside the
             // profile. Otherwise, the setup will not be complete
             mStorage!!.setBoolean(LocalStorageManager.PREF_IS_SETTING_UP, true)
-            switchToFragment<ActionRequiredFragment?>(ActionRequiredFragment(), false)
+            switchToFragment<ActionRequiredFragment?>(ActionRequiredFragment())
         } else {
-            switchToFragment<FailedFragment?>(FailedFragment(), false)
+            switchToFragment<FailedFragment?>(FailedFragment())
         }
     }
 
@@ -258,7 +252,7 @@ class SetupWizardActivity : AppCompatActivity() {
             input: Void?,
         ): Intent {
             val intent = Intent(context, SetupWizardActivity::class.java)
-            intent.setAction(ACTION_RESUME_SETUP)
+            intent.action = ACTION_RESUME_SETUP
             return intent
         }
 
@@ -274,7 +268,7 @@ class SetupWizardActivity : AppCompatActivity() {
             input: Void?,
         ): Intent {
             val admin =
-                ComponentName(context.getApplicationContext(), WorkAlcoveDeviceAdminReceiver::class.java)
+                ComponentName(context.applicationContext, WorkAlcoveDeviceAdminReceiver::class.java)
             val intent = Intent(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE)
             intent.putExtra(DevicePolicyManager.EXTRA_PROVISIONING_SKIP_ENCRYPTION, true)
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
@@ -302,7 +296,6 @@ class SetupWizardActivity : AppCompatActivity() {
         protected var mNextButton: MaterialButton? = null
         protected var mProgress: LinearProgressIndicator? = null
 
-        protected abstract val layoutResource: Int
         protected abstract val titleRes: Int
 
         open fun onNavigateBack() {
@@ -328,7 +321,7 @@ class SetupWizardActivity : AppCompatActivity() {
             container: ViewGroup?,
             savedInstanceState: Bundle?,
         ): View? {
-            val view = inflater.inflate(this.layoutResource, container, false)
+            val view = inflater.inflate(R.layout.fragment_setup_wizard_generic_text, container, false)
             return view
         }
 
@@ -346,39 +339,35 @@ class SetupWizardActivity : AppCompatActivity() {
             mTitle!!.setText(this.titleRes)
             mBackButton!!.setText(R.string.setup_wizard_back)
             mNextButton!!.setText(R.string.setup_wizard_next)
-            mBackButton!!.setOnClickListener(View.OnClickListener { v: View? -> onNavigateBack() })
-            mNextButton!!.setOnClickListener(View.OnClickListener { v: View? -> onNavigateNext() })
+            mBackButton!!.setOnClickListener { v: View? -> onNavigateBack() }
+            mNextButton!!.setOnClickListener { v: View? -> onNavigateNext() }
             setProgressVisible(false)
 
-            val initialPaddingLeft = mWizardRoot!!.getPaddingLeft()
-            val initialPaddingTop = mWizardRoot!!.getPaddingTop()
-            val initialPaddingRight = mWizardRoot!!.getPaddingRight()
-            val initialPaddingBottom = mWizardRoot!!.getPaddingBottom()
+            val initialPaddingLeft = mWizardRoot!!.paddingLeft
+            val initialPaddingTop = mWizardRoot!!.paddingTop
+            val initialPaddingRight = mWizardRoot!!.paddingRight
+            val initialPaddingBottom = mWizardRoot!!.paddingBottom
             ViewCompat.setOnApplyWindowInsetsListener(
                 mWizardRoot!!,
-                OnApplyWindowInsetsListener { v: View?, windowInsets: WindowInsetsCompat? ->
-                    val insets = windowInsets!!.getInsets(WindowInsetsCompat.Type.systemBars())
-                    v!!.setPadding(
-                        initialPaddingLeft,
-                        initialPaddingTop + insets.top,
-                        initialPaddingRight,
-                        initialPaddingBottom + insets.bottom,
-                    )
-                    WindowInsetsCompat.CONSUMED
-                },
-            )
+            ) { v: View?, windowInsets: WindowInsetsCompat? ->
+                val insets = windowInsets!!.getInsets(WindowInsetsCompat.Type.systemBars())
+                v!!.setPadding(
+                    initialPaddingLeft,
+                    initialPaddingTop + insets.top,
+                    initialPaddingRight,
+                    initialPaddingBottom + insets.bottom,
+                )
+                WindowInsetsCompat.CONSUMED
+            }
         }
 
         protected fun setProgressVisible(visible: Boolean) {
-            mProgress!!.setVisibility(if (visible) View.VISIBLE else View.GONE)
+            mProgress!!.visibility = if (visible) View.VISIBLE else View.GONE
         }
 
-        protected fun setNavigationVisible(
-            backVisible: Boolean,
-            nextVisible: Boolean,
-        ) {
-            mBackButton!!.setVisibility(if (backVisible) View.VISIBLE else View.GONE)
-            mNextButton!!.setVisibility(if (nextVisible) View.VISIBLE else View.GONE)
+        protected fun hideBackAndSetNextVisible(nextVisible: Boolean) {
+            mBackButton!!.visibility = View.GONE
+            mNextButton!!.visibility = if (nextVisible) View.VISIBLE else View.GONE
         }
 
         protected fun openMigration() {
@@ -390,7 +379,7 @@ class SetupWizardActivity : AppCompatActivity() {
 
         protected fun showMigration(view: View) {
             val migration = view.findViewById<MaterialButton>(R.id.setup_wizard_migration)
-            migration.setVisibility(View.VISIBLE)
+            migration.visibility = View.VISIBLE
             migration.setOnClickListener { openMigration() }
         }
     }
@@ -409,9 +398,6 @@ class SetupWizardActivity : AppCompatActivity() {
     }
 
     class ExistingProfileFragment : TextWizardFragment() {
-        override val layoutResource: Int
-            get() = R.layout.fragment_setup_wizard_generic_text
-
         override val titleRes: Int
             get() = R.string.setup_wizard_existing_profile
 
@@ -438,7 +424,7 @@ class SetupWizardActivity : AppCompatActivity() {
             val ctx = requireContext()
             when {
                 Utility.isWorkProfileAvailable(ctx) -> mActivity?.finishWithResult(true)
-                !Utility.hasOtherWorkProfile(ctx) -> mActivity?.switchToFragment(ReadyFragment(), false)
+                !Utility.hasOtherWorkProfile(ctx) -> mActivity?.switchToFragment(ReadyFragment())
             }
         }
 
@@ -452,9 +438,6 @@ class SetupWizardActivity : AppCompatActivity() {
     }
 
     class ReadyFragment : TextWizardFragment() {
-        override val layoutResource: Int
-            get() = R.layout.fragment_setup_wizard_generic_text
-
         override val titleRes: Int
             get() = R.string.setup_wizard_ready
 
@@ -480,15 +463,12 @@ class SetupWizardActivity : AppCompatActivity() {
 
         override fun onNavigateNext() {
             super.onNavigateNext()
-            mActivity!!.switchToFragment<PleaseWaitFragment?>(PleaseWaitFragment(), false)
+            mActivity!!.switchToFragment<PleaseWaitFragment?>(PleaseWaitFragment())
             mActivity!!.setupProfile()
         }
     }
 
     class PleaseWaitFragment : TextWizardFragment() {
-        override val layoutResource: Int
-            get() = R.layout.fragment_setup_wizard_generic_text
-
         override val titleRes: Int
             get() = R.string.setup_wizard_please_wait
 
@@ -505,14 +485,11 @@ class SetupWizardActivity : AppCompatActivity() {
         ) {
             super.onViewCreated(view, savedInstanceState)
             setProgressVisible(true)
-            setNavigationVisible(false, false)
+            hideBackAndSetNextVisible(nextVisible = false)
         }
     }
 
     class ActionRequiredFragment : TextWizardFragment() {
-        override val layoutResource: Int
-            get() = R.layout.fragment_setup_wizard_generic_text
-
         override val titleRes: Int
             get() = R.string.setup_wizard_action_required
 
@@ -525,14 +502,11 @@ class SetupWizardActivity : AppCompatActivity() {
         ) {
             super.onViewCreated(view, savedInstanceState)
             setProgressVisible(true)
-            setNavigationVisible(false, false)
+            hideBackAndSetNextVisible(nextVisible = false)
         }
     }
 
     class FailedFragment : TextWizardFragment() {
-        override val layoutResource: Int
-            get() = R.layout.fragment_setup_wizard_generic_text
-
         override val titleRes: Int
             get() = R.string.setup_wizard_failed
 
@@ -549,30 +523,29 @@ class SetupWizardActivity : AppCompatActivity() {
             savedInstanceState: Bundle?,
         ) {
             super.onViewCreated(view, savedInstanceState)
-            setNavigationVisible(false, true)
+            hideBackAndSetNextVisible(nextVisible = true)
             showMigration(view)
             mNextButton!!.setText(android.R.string.ok)
             val copyDiagnostics =
                 view.findViewById<MaterialButton>(R.id.setup_wizard_copy_diagnostics)
-            copyDiagnostics.setVisibility(View.VISIBLE)
-            copyDiagnostics.setOnClickListener(
-                View.OnClickListener { ignored: View? ->
-                    val clipboard =
-                        requireContext().getSystemService(CLIPBOARD_SERVICE) as ClipboardManager
-                    clipboard.setPrimaryClip(
-                        ClipData.newPlainText(
-                            "Work Alcove provisioning diagnostics",
-                            mActivity!!.provisioningDiagnostics,
-                        ),
-                    )
-                    Toast
-                        .makeText(
-                            requireContext(),
-                            R.string.setup_diagnostics_copied,
-                            Toast.LENGTH_SHORT,
-                        ).show()
-                },
-            )
+            copyDiagnostics.visibility = View.VISIBLE
+            copyDiagnostics.setOnClickListener { ignored: View? ->
+                val clipboard =
+                    requireContext().getSystemService(CLIPBOARD_SERVICE) as ClipboardManager
+                @Suppress("UsePropertyAccessSyntax")
+                clipboard.setPrimaryClip(
+                    ClipData.newPlainText(
+                        "Work Alcove provisioning diagnostics",
+                        mActivity!!.provisioningDiagnostics,
+                    ),
+                )
+                Toast
+                    .makeText(
+                        requireContext(),
+                        R.string.setup_diagnostics_copied,
+                        Toast.LENGTH_SHORT,
+                    ).show()
+            }
         }
     }
 

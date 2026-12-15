@@ -3,7 +3,6 @@
     <string name="migration_title">Werkprofiel migreren</string>
     <string name="migration_use_personal">Open Work Alcove in je persoonlijke profiel om bestanden daar op te slaan.</string>
     <string name="migration_intro">Stap over vanaf Shelter, Island, Insular of een andere beheerder. Gebruik de eigen export- of synchronisatiefunctie van elke app voordat je je oude profiel verwijdert—aanmeldingen en privégegevens van apps kunnen niet automatisch worden gekopieerd.</string>
-    <string name="migration_checklist">Apps om opnieuw te installeren</string>
     <string name="migration_export_help">Kies bestanden uit je oude werkprofiel als ze in de kiezer verschijnen. Gebruik anders eerst de functie Bestandsshuttle of Delen van je oude beheerder om ze naar het persoonlijke profiel te kopiëren. Work Alcove slaat een kopie op in de persoonlijke app-opslag en verifieert deze. Houd Work Alcove geïnstalleerd totdat je je bestanden hebt hersteld.</string>
     <string name="migration_backup">Bestanden selecteren voor back-up</string>
     <string name="migration_copying">Bestanden kopiëren en verifiëren…</string>

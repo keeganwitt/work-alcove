@@ -43,9 +43,9 @@ object MigrationPlanner {
         val cloneable = ArrayList<ScannedWorkApp>()
         val manual = ArrayList<ScannedWorkApp>()
         for (app in eligible) {
-            when {
-                app.packageName in currentWorkPackages -> alreadyInWork.add(app)
-                app.packageName in mainProfilePackages -> cloneable.add(app)
+            when (app.packageName) {
+                in currentWorkPackages -> alreadyInWork.add(app)
+                in mainProfilePackages -> cloneable.add(app)
                 else -> manual.add(app)
             }
         }
@@ -78,7 +78,11 @@ object MigrationPlanner {
 
     fun serialize(apps: List<ScannedWorkApp>): String =
         filterMigratableApps(apps).joinToString("\n") { app ->
-            val safeLabel = app.label.replace('\t', ' ').replace('\n', ' ').trim()
+            val safeLabel =
+                app.label
+                    .replace('\t', ' ')
+                    .replace('\n', ' ')
+                    .trim()
             val systemFlag = if (app.isSystem) "1" else "0"
             "${app.packageName}\t$safeLabel\t$systemFlag"
         }

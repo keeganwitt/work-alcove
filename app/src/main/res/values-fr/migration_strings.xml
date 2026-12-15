@@ -3,7 +3,6 @@
     <string name="migration_title">Migrer un profil professionnel</string>
     <string name="migration_use_personal">Ouvrez Work Alcove dans votre profil personnel pour y enregistrer les fichiers.</string>
     <string name="migration_intro">Passez de Shelter, Island, Insular ou d’un autre gestionnaire. Utilisez l’exportation ou la synchronisation propre à chaque application avant de supprimer votre ancien profil : les connexions et données privées des applications ne peuvent pas être copiées automatiquement.</string>
-    <string name="migration_checklist">Applications à réinstaller</string>
     <string name="migration_export_help">Choisissez les fichiers depuis votre ancien profil professionnel s\'ils apparaissent dans le sélecteur. Sinon, utilisez l\'action Navette de fichiers ou Partager de votre ancien gestionnaire pour les copier d\'abord vers le profil personnel. Work Alcove enregistre et vérifie une copie dans son stockage d\'application personnel. Gardez Work Alcove installé jusqu\'à ce que vous restauriez vos fichiers.</string>
     <string name="migration_backup">Sélectionner les fichiers à sauvegarder</string>
     <string name="migration_copying">Copie et vérification des fichiers…</string>

@@ -3,7 +3,6 @@
     <string name="migration_title">העברת פרופיל עבודה</string>
     <string name="migration_use_personal">פתח את Work Alcove בפרופיל האישי שלך כדי לשמור שם קבצים.</string>
     <string name="migration_intro">עבור מ-Shelter, Island, Insular או מנהל אחר. השתמש בייצוא או בסנכרון של כל אפליקציה לפני הסרת הפרופיל הישן שלך — לא ניתן להעתיק התחברויות ונתונים פרטיים של אפליקציות באופן אוטומטי.</string>
-    <string name="migration_checklist">אפליקציות להתקנה מחדש</string>
     <string name="migration_export_help">בחר קבצים מפרופיל העבודה הישן שלך אם הם מופיעים בבוחר הקבצים. אחרת, השתמש תחילה במעבורת הקבצים או בפעולת השיתוף של המנהל הישן כדי להעתיק אותם לפרופיל האישי. Work Alcove שומרת ומאמתת עותק באחסון האישי של האפליקציה. השאר את Work Alcove מותקנת עד שתשחזר את קבציך.</string>
     <string name="migration_backup">בחר קבצים לגיבוי</string>
     <string name="migration_copying">מעתיק ומאמת קבצים…</string>

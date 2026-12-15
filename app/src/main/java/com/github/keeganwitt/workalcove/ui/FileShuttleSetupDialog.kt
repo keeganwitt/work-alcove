@@ -13,11 +13,11 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AppCompatDialogFragment
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 internal data class FileShuttlePermissionStatus(
     val personalFiles: Boolean,
@@ -58,6 +58,7 @@ class FileShuttleSetupDialog : AppCompatDialogFragment() {
     private lateinit var content: View
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        @Suppress("InflateParams")
         content = layoutInflater.inflate(R.layout.dialog_file_shuttle_setup, null)
         content.findViewById<MaterialButton>(R.id.file_shuttle_files_settings).setOnClickListener {
             openSettings(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION)

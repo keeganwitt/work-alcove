@@ -5,13 +5,12 @@ import android.content.Context
 import android.content.RestrictionEntry
 import android.os.Bundle
 import android.text.InputType
-import android.view.ContextThemeWrapper
 import android.widget.EditText
 import android.widget.Toast
 import androidx.core.os.BundleCompat
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.util.Locale
 
 /** Shared editor dialog for manifest-declared managed app restrictions in the work profile. */
@@ -22,9 +21,8 @@ object ManagedRestrictionsDialog {
         workService: IWorkProfileService,
         packageName: String,
         appLabel: String,
-        useMaterialTheme: Boolean = false,
     ) {
-        val themedContext: Context = if (useMaterialTheme) activity else ContextThemeWrapper(activity, R.style.AppTheme)
+        val themedContext: Context = activity
         Thread {
             try {
                 val response = workService.getManagedApplicationRestrictions(packageName)

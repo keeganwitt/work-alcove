@@ -28,7 +28,7 @@ class WorkAlcoveApplication : Application() {
         foreground: Boolean,
     ) {
         unbindWorkProfileService()
-        val intent = Intent(getApplicationContext(), WorkProfileService::class.java)
+        val intent = Intent(applicationContext, WorkProfileService::class.java)
         intent.putExtra("foreground", foreground)
         bindService(intent, conn!!, BIND_AUTO_CREATE)
         mWorkProfileServiceConnection = conn
@@ -37,7 +37,7 @@ class WorkAlcoveApplication : Application() {
     fun bindFileShuttleService(conn: ServiceConnection?) {
         unbindFileShuttleService()
 
-        val intent = Intent(getApplicationContext(), FileShuttleService::class.java)
+        val intent = Intent(applicationContext, FileShuttleService::class.java)
         bindService(intent, conn!!, BIND_AUTO_CREATE)
         mFileShuttleServiceConnection = conn
     }

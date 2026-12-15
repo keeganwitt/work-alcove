@@ -118,13 +118,10 @@
     <string name="settings_about">Über</string>
     <string name="settings_version">Version</string>
     <string name="settings_source_code">Quellcode</string>
-    <string name="settings_translate">Übersetzen</string>
-    <string name="settings_bug_report">Fehlerbericht / Issue Tracker</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Work Alcove-Einrichtung abgeschlossen. Work Alcove wird jetzt neu gestartet. Falls Work Alcove nicht automatisch startet, können Sie es erneut über Ihren Launcher öffnen.</string>
     <string name="work_profile_not_found">Arbeitsprofil nicht gefunden. Bitte starten Sie die App neu, um das Profil erneut einzurichten.</string>
-    <string name="work_mode_disabled">Anscheinend haben Sie den Arbeitsmodus deaktiviert, während Work Alcove gestartet wurde. Wenn Sie ihn jetzt wieder aktiviert haben, starten Sie Work Alcove bitte erneut.</string>
     <string name="work_profile_connection_failed">Work Alcove konnte keine Verbindung zum Arbeitsprofil herstellen. Falls Arbeits-Apps pausiert sind, aktivieren Sie diese und versuchen Sie es erneut.</string>
     <string name="work_profile_connection_retry">Wiederholen</string>
     <string name="clone_success">App \"%s\" erfolgreich geklont</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Alle Apps in der Liste \"Auto-Einfrieren\" wurden erfolgreich eingefroren.</string>
     <string name="request_usage_stats">Work Alcove benötigt hierfür die Berechtigung <b>Nutzungsdaten</b>. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden. Andernfalls funktioniert diese Funktion nicht richtig.</string>
     <string name="launch_app_fail">App %s kann nicht gestartet werden, da sie keine grafische Oberfläche hat.</string>
-    <string name="request_storage_manager">Work Alcove benötigt für Datei-Shuttle Zugriff auf <b>Alle Dateien</b>. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> (Persönlich / Arbeit) Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden.</string>
-    <string name="request_system_alert">Work Alcove benötigt die Berechtigung <b>Über anderen Apps einblenden</b>, damit Datei-Shuttle ordnungsgemäß funktioniert. Bitte aktivieren Sie die Berechtigung für <b>BEIDE DER ZWEI</b> (Persönlich / Arbeit) Work Alcove-Apps, die nach dem Tippen auf \"Ok\" im Dialog angezeigt werden. Diese Berechtigung wird benötigt, um Datei-Shuttle-Dienste im Hintergrund zu starten.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Das Klonen von Nicht-System-Apps in ein anderes Profil ist unter MIUI derzeit nicht möglich. Bitte klonen Sie den App-Store Ihres Systems (z. B. <b>Play Store</b>) in das andere Profil und installieren Sie Apps von dort.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Profil wird geprüft…</string>
     <string name="widget_work_profile_open_button">Öffnen</string>
     <string name="widget_work_profile_freeze_button">Einfrieren</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d ausgewählt</item>
-        <item quantity="other">%1$d / %2$d ausgewählt</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Willkommen bei Work Alcove</string>

@@ -57,16 +57,13 @@
     <string name="settings">Inställningar</string>
     <string name="settings_interaction">Interaktion</string>
     <string name="settings_cross_profile_file_chooser">File Shuttle</string>
-    <string name="settings_translate">Översätt</string>
     <string name="setup_wizard_ready_text">När du trycker på ”Nästa” ber Android dig att konfigurera en jobbprofil.\n\nOm Android nämner en <b>IT-administratör</b> under installationen avses Work Alcove. Du bestämmer hur profilen används och Work Alcove hanterar den åt dig.</string>
     <string name="setup_wizard_compatibility">Kompatibilitet</string>
     <string name="settings_services">Tjänster</string>
-    <string name="settings_bug_report">Buggrapport / Problemspårare</string>
     <string name="provision_finished">Installationen av Work Alcove är klar. Nu startar Work Alcove om. Om Work Alcove inte startade om automatiskt kan du göra det från din launcher.</string>
     <string name="settings_cross_profile_file_chooser_desc">När det är aktiverat kommer du att kunna bläddra / visa / välja / kopiera filer i Work Alcove från huvudprofilen och vice versa, ENDAST via funktionen \"Documents UI\" (som heter Files eller Documents på din launcher) eller via appar med \"Documents UI\"-stöd (de får bara tillfällig åtkomst till filer du väljer i Documents UI), medan filsystemets isolering fortsätter att gälla.</string>
     <string name="setup_wizard_permissions">Några ord om behörigheter</string>
     <string name="work_profile_not_found">Det gick inte att hitta arbetsprofilen. Starta om appen för att omregistrera profilen.</string>
-    <string name="work_mode_disabled">Det verkar som att arbetsprofilen var inaktiverad när Work Alcove startades. Om du nu har aktiverat det, starta om Work Alcove.</string>
     <string name="clone_fail_system_app">Det går inte att klona systemappar till en profil som Work Alcove inte har kontroll över.</string>
     <string name="setup_wizard_ready">Redo?</string>
     <string name="setup_wizard_please_wait">Vänta…</string>
@@ -93,12 +90,10 @@
 \n
 \nWork Alcove är bara ett gränssnitt till funktionen \"Arbetsprofil\" som tillhandahålls av Android-systemet. Om funktionen som tillhandahålls av systemet är trasig eller icke-standard, kan <b>Work Alcove inte magiskt lösa problemet på egen hand</b>. Om du för närvarande använder en leverantörsmodifierad Android-version som är känd för att bryta arbetsprofilsfunktionen, <b>har du blivit varnad</b>. Du kan fortsätta ändå, men det finns ingen garanti för att Work Alcove ska bete sig korrekt under dessa omständigheter.</string>
     <string name="request_usage_stats">Work Alcove behöver <b>Användningsstatistik</b>-tillstånd för att göra detta. Vänligen aktivera behörigheten för <b>BÅDA TVÅ</b> Work Alcove-appar som visas i dialogrutan efter att du tryckt på \"OK\". Om du inte gör det kommer den här funktionen inte att fungera korrekt.</string>
-    <string name="request_storage_manager">Work Alcove behöver åtkomst till <b>Alla filer</b> för File Shuttle. Vänligen aktivera behörigheten för <b>BÅDA TVÅ </b> Work Alcove-appar som visas i dialogrutan efter att du tryckt på \"OK\".</string>
     <string name="service_auto_freeze_title">I väntan på automatisk frysning</string>
     <string name="service_auto_freeze_desc">Work Alcove kommer att automatiskt frysa appar som startas från \"Tina upp &amp; Starta\" vid nästa skärmlåshändelse.</string>
     <string name="list_item_disabled">[Frusen] %s</string>
     <string name="clone_to_work_profile">Klona till Work Alcove (arbetsprofil)</string>
-    <string name="request_system_alert">Work Alcove måste <b>Rita över andra appar</b> för att File Shuttle ska fungera korrekt. Vänligen aktivera behörigheten för <b>BÅDA TVÅ </b> Work Alcove-appar som visas i dialogrutan efter att du tryckt på \"OK\". Denna behörighet används för att kunna starta File Shuttle-tjänster i bakgrunden.</string>
     <string name="setup_wizard_back">Tillbaka</string>
     <string name="setup_wizard_next">Nästa</string>
     <string name="payment_stub_description">Platshållare för betaltjänst (ANVÄND INTE)</string>

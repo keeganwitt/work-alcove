@@ -118,13 +118,10 @@
     <string name="settings_about">Informazioni</string>
     <string name="settings_version">Versione</string>
     <string name="settings_source_code">Codice sorgente</string>
-    <string name="settings_translate">Traduci</string>
-    <string name="settings_bug_report">Segnalazione bug / Tracciamento problemi</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Configurazione di Work Alcove completata. Riavvio di Work Alcove in corso. Se Work Alcove non si avvia automaticamente, puoi avviarlo di nuovo dal tuo launcher.</string>
     <string name="work_profile_not_found">Profilo di lavoro non trovato. Riavvia l\'app per rieseguire il provisioning del profilo.</string>
-    <string name="work_mode_disabled">Sembra che tu abbia disattivato la Modalità lavoro durante l\'avvio di Work Alcove. Se l\'hai attivata ora, riavvia Work Alcove.</string>
     <string name="work_profile_connection_failed">Work Alcove non è riuscito a connettersi al profilo di lavoro. Se le app di lavoro sono in pausa, attivale e riprova.</string>
     <string name="work_profile_connection_retry">Riprova</string>
     <string name="clone_success">Applicazione \"%s\" clonata con successo</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Tutte le app nell\'elenco \"Congelamento automatico\" sono state congelate con successo.</string>
     <string name="request_usage_stats">Work Alcove ha bisogno del permesso <b>Accesso ai dati di utilizzo</b> per eseguire questa azione. Abilita il permesso per <b>ENTRAMBE LE DUE</b> app Work Alcove mostrate nella finestra dopo aver premuto \"Ok\". In caso contrario, questa funzione non funzionerà correttamente.</string>
     <string name="launch_app_fail">Impossibile avviare l\'app %s perché non dispone di interfaccia grafica.</string>
-    <string name="request_storage_manager">Work Alcove necessita dell\'accesso a <b>Tutti i file</b> per Navetta file. Abilita il permesso per <b>ENTRAMBE LE DUE</b> app Work Alcove (Personale / Lavoro) mostrate nella finestra dopo aver premuto \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove ha bisogno del permesso <b>Mostra sopra altre app</b> affinché Navetta file funzioni correttamente. Abilita il permesso per <b>ENTRAMBE LE DUE</b> app Work Alcove (Personale / Lavoro) mostrate nella finestra dopo aver premuto \"Ok\". Questo permesso serve per avviare i servizi di Navetta file in background.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">La clonazione di app non di sistema in un altro profilo non è attualmente possibile su MIUI. Clona lo store di app del tuo sistema (es. <b>Play Store</b>) nell\'altro profilo e poi installa le app da lì.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Verifica del profilo…</string>
     <string name="widget_work_profile_open_button">Apri</string>
     <string name="widget_work_profile_freeze_button">Congela</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d selezionata</item>
-        <item quantity="other">%1$d / %2$d selezionate</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Benvenuto in Work Alcove</string>

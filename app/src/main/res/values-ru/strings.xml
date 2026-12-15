@@ -118,13 +118,10 @@
     <string name="settings_about">О приложении</string>
     <string name="settings_version">Версия</string>
     <string name="settings_source_code">Исходный код</string>
-    <string name="settings_translate">Перевод</string>
-    <string name="settings_bug_report">Сообщить об ошибке / Трекер проблем</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Настройка Work Alcove завершена. Перезапуск Work Alcove. Если Work Alcove не запустится автоматически, откройте его снова из лаунчера.</string>
     <string name="work_profile_not_found">Рабочий профиль не найден. Перезапустите приложение, чтобы заново настроить профиль.</string>
-    <string name="work_mode_disabled">Похоже, вы отключили рабочий режим во время запуска Work Alcove. Если сейчас он включён, запустите Work Alcove снова.</string>
     <string name="work_profile_connection_failed">Work Alcove не удалось подключиться к рабочему профилю. Если рабочие приложения приостановлены, включите их и попробуйте снова.</string>
     <string name="work_profile_connection_retry">Повторить</string>
     <string name="clone_success">Приложение \"%s\" успешно клонировано</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Все приложения в списке \"Автозаморозка\" успешно заморожены.</string>
     <string name="request_usage_stats">Для этого Work Alcove требуется разрешение <b>Доступ к статистике использования</b>. Предоставьте это разрешение <b>ОБЕИМ</b> версиям приложения Work Alcove в диалоге после нажатия \"OK\". Иначе эта функция не будет работать корректно.</string>
     <string name="launch_app_fail">Невозможно запустить приложение %s, так как у него нет графического интерфейса.</string>
-    <string name="request_storage_manager">Work Alcove требуется доступ ко <b>всем файлам</b> для Переноса файлов. Предоставьте это разрешение <b>ОБЕИМ</b> (Личной / Рабочей) версиям Work Alcove в диалоге после нажатия \"OK\".</string>
-    <string name="request_system_alert">Work Alcove требуется разрешение <b>Поверх других приложений</b> для корректной работы Переноса файлов. Предоставьте это разрешение <b>ОБЕИМ</b> (Личной / Рабочей) версиям Work Alcove в диалоге после нажатия \"OK\". Это разрешение используется для запуска служб Переноса файлов в фоновом режиме.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Клонирование несистемных приложений в другой профиль сейчас невозможно на MIUI. Клонируйте системный магазин приложений (например, <b>Play Маркет</b>) в другой профиль и устанавливайте приложения оттуда.</string>
@@ -154,13 +149,6 @@
     <string name="widget_work_profile_checking">Проверка профиля…</string>
     <string name="widget_work_profile_open_button">Открыть</string>
     <string name="widget_work_profile_freeze_button">Заморозить</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">Выбрано %1$d / %2$d</item>
-        <item quantity="few">Выбрано %1$d / %2$d</item>
-        <item quantity="many">Выбрано %1$d / %2$d</item>
-        <item quantity="other">Выбрано %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Добро пожаловать в Work Alcove</string>

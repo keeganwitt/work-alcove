@@ -21,14 +21,13 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.RequiresApi
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
-import androidx.core.view.OnApplyWindowInsetsListener
+import androidx.core.net.toUri
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.preference.CheckBoxPreference
 import androidx.preference.DropDownPreference
 import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.SettingsBackup
 import com.github.keeganwitt.workalcove.core.SettingsSnapshot
@@ -40,6 +39,7 @@ import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
 import com.github.keeganwitt.workalcove.util.LocalStorageManager
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class SettingsFragment :
     PreferenceFragmentCompat(),
@@ -101,12 +101,11 @@ class SettingsFragment :
         super.onViewCreated(view, savedInstanceState)
         ViewCompat.setOnApplyWindowInsetsListener(
             view.findViewById<View?>(androidx.preference.R.id.recycler_view)!!,
-            OnApplyWindowInsetsListener { v: View?, windowInsets: WindowInsetsCompat? ->
-                val insets = windowInsets!!.getInsets(WindowInsetsCompat.Type.systemBars())
-                v!!.setPaddingRelative(0, 0, 0, insets.bottom)
-                WindowInsetsCompat.CONSUMED
-            },
-        )
+        ) { v: View?, windowInsets: WindowInsetsCompat? ->
+            val insets = windowInsets!!.getInsets(WindowInsetsCompat.Type.systemBars())
+            v!!.setPaddingRelative(0, 0, 0, insets.bottom)
+            WindowInsetsCompat.CONSUMED
+        }
     }
 
     override fun onCreatePreferences(
@@ -166,15 +165,15 @@ class SettingsFragment :
     private fun bindInteractions() {
         mPrefCrossProfileFileChooser = findPreference(SETTINGS_CROSS_PROFILE_FILE_CHOOSER)
         mPrefCrossProfileFileChooser!!.setChecked(mManager.crossProfileFileChooserEnabled)
-        mPrefCrossProfileFileChooser!!.setOnPreferenceChangeListener(this)
+        mPrefCrossProfileFileChooser!!.onPreferenceChangeListener = this
 
         mPrefCrossProfilePicker = findPreference(SETTINGS_CROSS_PROFILE_PICKER)
         mPrefCrossProfilePicker!!.setChecked(mManager.crossProfilePickerEnabled)
-        mPrefCrossProfilePicker!!.setOnPreferenceChangeListener(this)
+        mPrefCrossProfilePicker!!.onPreferenceChangeListener = this
 
         mPrefBlockContactsSearching = findPreference(SETTINGS_BLOCK_CONTACTS_SEARCHING)
         mPrefBlockContactsSearching!!.setChecked(mManager.blockContactsSearchingEnabled)
-        mPrefBlockContactsSearching!!.setOnPreferenceChangeListener(this)
+        mPrefBlockContactsSearching!!.onPreferenceChangeListener = this
 
         mPrefConnectedApps = findPreference(SETTINGS_CONNECTED_APPS)
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
@@ -196,7 +195,7 @@ class SettingsFragment :
 
         mPrefPaymentStub = findPreference(SETTINGS_PAYMENT_STUB)
         mPrefPaymentStub!!.setChecked(mManager.paymentStubEnabled)
-        mPrefPaymentStub!!.setOnPreferenceChangeListener(this)
+        mPrefPaymentStub!!.onPreferenceChangeListener = this
 
         mPrefImageCaptureProvider = findPreference(SETTINGS_IMAGE_CAPTURE_PROVIDER)
         updateImageCaptureSummary()
@@ -217,11 +216,11 @@ class SettingsFragment :
         mPrefDynamicShortcutLabels!!.onPreferenceChangeListener = this
 
         if (Build.VERSION.SDK_INT == Build.VERSION_CODES.Q) {
-            mPrefCrossProfileFileChooser!!.setEnabled(false)
+            mPrefCrossProfileFileChooser!!.isEnabled = false
         }
         val am = requireContext().getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-        if (am.isLowRamDevice()) {
-            mPrefCrossProfileFileChooser!!.setEnabled(false)
+        if (am.isLowRamDevice) {
+            mPrefCrossProfileFileChooser!!.isEnabled = false
         }
     }
 
@@ -252,10 +251,10 @@ class SettingsFragment :
     private fun bindServices() {
         mPrefAutoFreezeService = findPreference(SETTINGS_AUTO_FREEZE_SERVICE)
         mPrefAutoFreezeService!!.setChecked(mManager.autoFreezeServiceEnabled)
-        mPrefAutoFreezeService!!.setOnPreferenceChangeListener(this)
+        mPrefAutoFreezeService!!.onPreferenceChangeListener = this
 
         mPrefAutoFreezeDelay = findPreference(SETTINGS_AUTO_FREEZE_DELAY)
-        mPrefAutoFreezeDelay!!.setOnPreferenceChangeListener(this)
+        mPrefAutoFreezeDelay!!.onPreferenceChangeListener = this
         mPrefAutoFreezeDelay!!.entries =
             AUTO_FREEZE_DELAY_SECONDS
                 .map { getString(R.string.format_minutes, it / 60) }
@@ -268,7 +267,7 @@ class SettingsFragment :
 
         mPrefSkipForeground = findPreference(SETTINGS_SKIP_FOREGROUND)
         mPrefSkipForeground!!.setChecked(mManager.skipForegroundEnabled)
-        mPrefSkipForeground!!.setOnPreferenceChangeListener(this)
+        mPrefSkipForeground!!.onPreferenceChangeListener = this
 
         mPrefAppWatcher = findPreference(SETTINGS_APP_WATCHER)
         mPrefAppWatcher!!.isChecked = mManager.appWatcherEnabled
@@ -319,21 +318,23 @@ class SettingsFragment :
         } catch (_: PackageManager.NameNotFoundException) {
         }
         findPreference<Preference>(SETTINGS_SOURCE_CODE)!!
-            .setOnPreferenceClickListener { pref -> openSummaryUrl(pref) }
+            .setOnPreferenceClickListener { pref ->
+                openSummaryUrl(pref)
+                true
+            }
     }
 
     @get:Throws(PackageManager.NameNotFoundException::class)
-    @get:Suppress("deprecation")
     private val packageInfo: PackageInfo
         get() {
-            val packageManager = requireContext().getPackageManager()
+            val packageManager = requireContext().packageManager
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 return packageManager.getPackageInfo(
-                    requireContext().getPackageName(),
+                    requireContext().packageName,
                     PackageManager.PackageInfoFlags.of(0),
                 )
             }
-            return packageManager.getPackageInfo(requireContext().getPackageName(), 0)
+            return packageManager.getPackageInfo(requireContext().packageName, 0)
         }
 
     override fun onResume() {
@@ -435,10 +436,8 @@ class SettingsFragment :
     private fun updateImageCaptureSummary() {
         val current = mManager.imageCaptureProvider?.trim().orEmpty()
         mPrefImageCaptureProvider?.summary =
-            if (current.isEmpty()) {
+            current.ifEmpty {
                 getString(R.string.settings_image_capture_provider_default)
-            } else {
-                current
             }
     }
 
@@ -481,8 +480,13 @@ class SettingsFragment :
     private fun showCrossProfileWidgetsDialog() {
         val workService = mServiceWork ?: return
         val initialAllowed =
-            runCatching { workService.getCrossProfileWidgetProviders().orEmpty().filterNotNull().toSet() }
-                .getOrDefault(emptySet())
+            runCatching {
+                workService
+                    .getCrossProfileWidgetProviders()
+                    .orEmpty()
+                    .filterNotNull()
+                    .toSet()
+            }.getOrDefault(emptySet())
         val currentAllowed = initialAllowed.toMutableSet()
         runCatching {
             workService.getApps(
@@ -534,8 +538,13 @@ class SettingsFragment :
     private fun showConnectedAppsDialog() {
         val workService = mServiceWork ?: return
         val currentAllowed =
-            runCatching { workService.getCrossProfilePackages().orEmpty().filterNotNull().toMutableSet() }
-                .getOrDefault(mutableSetOf())
+            runCatching {
+                workService
+                    .getCrossProfilePackages()
+                    .orEmpty()
+                    .filterNotNull()
+                    .toMutableSet()
+            }.getOrDefault(mutableSetOf())
         runCatching {
             workService.getApps(
                 object : IGetAppsCallback.Stub() {
@@ -583,10 +592,8 @@ class SettingsFragment :
     private fun updateShortcutPrefixSummary() {
         val current = mManager.shortcutPrefix
         mPrefShortcutPrefix?.summary =
-            if (current.isEmpty()) {
+            current.ifEmpty {
                 getString(R.string.settings_shortcut_prefix_none)
-            } else {
-                current
             }
     }
 
@@ -595,7 +602,7 @@ class SettingsFragment :
             EditText(requireContext()).apply {
                 setText(mManager.shortcutPrefix)
                 hint = getString(R.string.settings_shortcut_prefix_hint)
-                setSingleLine(true)
+                isSingleLine = true
             }
         MaterialAlertDialogBuilder(requireContext())
             .setTitle(R.string.settings_shortcut_prefix)
@@ -634,7 +641,7 @@ class SettingsFragment :
             EditText(requireContext()).apply {
                 setText(mManager.workProfileName.orEmpty())
                 hint = getString(R.string.fragment_profile_work)
-                setSingleLine(true)
+                isSingleLine = true
             }
         MaterialAlertDialogBuilder(requireContext())
             .setTitle(R.string.settings_rename_work_profile)
@@ -796,7 +803,6 @@ class SettingsFragment :
             onVerified()
             return
         }
-        @Suppress("deprecation")
         val confirmIntent =
             km.createConfirmDeviceCredentialIntent(
                 getString(R.string.settings_security_confirmation),
@@ -810,11 +816,10 @@ class SettingsFragment :
         mSecurityConfirmLauncher.launch(confirmIntent)
     }
 
-    private fun openSummaryUrl(pref: Preference): Boolean {
+    private fun openSummaryUrl(pref: Preference) {
         val intent = Intent(Intent.ACTION_VIEW)
-        intent.setData(Uri.parse(pref.getSummary().toString()))
+        intent.data = pref.getSummary().toString().toUri()
         startActivity(intent)
-        return true
     }
 
     override fun onPreferenceChange(
@@ -860,20 +865,16 @@ class SettingsFragment :
             }
 
             val hasPermission =
-                ensureSpecialAccessPermission(
-                    CheckPermissionCallback {
-                        try {
-                            return@CheckPermissionCallback mServiceWork!!.hasUsageStatsPermission() &&
-                                Utility.checkUsageStatsPermission(
-                                    requireContext(),
-                                )
-                        } catch (e: RemoteException) {
-                            return@CheckPermissionCallback false
-                        }
-                    },
-                    R.string.request_usage_stats,
-                    Settings.ACTION_USAGE_ACCESS_SETTINGS,
-                )
+                ensureUsageStatsPermission {
+                    try {
+                        mServiceWork!!.hasUsageStatsPermission() &&
+                            Utility.checkUsageStatsPermission(
+                                requireContext(),
+                            )
+                    } catch (e: RemoteException) {
+                        false
+                    }
+                }
 
             if (!hasPermission) return false
 
@@ -958,25 +959,20 @@ class SettingsFragment :
         fun check(): Boolean
     }
 
-    private fun ensureSpecialAccessPermission(
-        checkPermission: CheckPermissionCallback,
-        alertRes: Int,
-        settingsAction: String?,
-    ): Boolean {
+    private fun ensureUsageStatsPermission(checkPermission: CheckPermissionCallback): Boolean {
         if (!checkPermission.check()) {
             MaterialAlertDialogBuilder(requireContext())
-                .setMessage(alertRes)
+                .setMessage(R.string.request_usage_stats)
                 .setPositiveButton(
                     android.R.string.ok,
-                    DialogInterface.OnClickListener { dialog: DialogInterface?, which: Int ->
-                        startActivity(
-                            Intent(settingsAction),
-                        )
-                    },
-                ).setNegativeButton(
+                ) { dialog: DialogInterface?, which: Int ->
+                    startActivity(
+                        Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS),
+                    )
+                }.setNegativeButton(
                     android.R.string.cancel,
-                    DialogInterface.OnClickListener { dialog: DialogInterface?, which: Int -> dialog!!.dismiss() },
-                ).show()
+                ) { dialog: DialogInterface?, which: Int -> dialog!!.dismiss() }
+                .show()
             return false
         } else {
             return true

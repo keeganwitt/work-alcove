@@ -7,7 +7,6 @@
     <string name="settings_dont_freeze_foreground_desc">మీ స్క్రీన్‌ను లాక్ చేయడం సమయంలో ముందంజ యాప్‌లను (కనిపించే కార్యకలాపం ఉన్న) ఫ్రిజ్ చేయకండి. ఇది సంగీత ప్లేయర్‌ల వంటి యాప్‌లకు ఉపయోగకరంగా ఉండవచ్చు, కానీ తర్వాత \"బ్యాచ్ ఫ్రిజ్ షార్ట్‌కట్\" ద్వారా వాటిని చేతితో ఫ్రిజ్ చేయాలి.</string>
     <string name="settings_cross_profile_file_chooser">ఫైల్ షట్ల్</string>
     <string name="app_installing">ఇన్‌స్టాల్ చేయబడుతోంది…</string>
-    <string name="settings_translate">అనువాదం</string>
     <string name="setup_wizard_please_wait">దయచేసి వేచి ఉండండి…</string>
     <string name="list_item_disabled">[ఫ్రోజెన్] %s</string>
     <string name="setup_wizard_ready_text">మీరు “తదుపరి” నొక్కినప్పుడు, Android మిమ్మల్ని వర్క్ ప్రొఫైల్‌ను సెటప్ చేయమని అడుగుతుంది.\n\nసెటప్ సమయంలో Android <b>IT నిర్వాహకుడు</b> అని పేర్కొంటే, దాని అర్థం Work Alcove. ప్రొఫైల్‌ను ఎలా ఉపయోగించాలో మీరే నిర్ణయిస్తారు, మరియు Work Alcove మీ తరపున దాన్ని నిర్వహిస్తుంది.</string>
@@ -27,7 +26,6 @@
     <string name="freeze_all">బ్యాచ్ ఫ్రీజ్</string>
     <string name="notifications_important">షెల్టర్ ముఖ్యమైనది</string>
     <string name="freeze_success">అనువర్తనం \"%s\" విజయవంతంగా ఫ్రిజ్ చేయబడింది</string>
-    <string name="request_system_alert">షెల్టర్‌కు ఫైల్ షటిల్ సరిగ్గా పనిచేయడానికి <b>ఇతర యాప్‌లపై డ్రా చేయడం</b> అవసరం. \"ఓకే\" బటన్‌ను నొక్కిన తర్వాత డైలాగ్‌లో చూపించిన రెండు (వ్యక్తిగత / వర్క్) షెల్టర్ యాప్‌లకు ఈ అనుమతిని ఎనేబుల్ చేయండి. ఈ అనుమతి ఫైల్ షటిల్ సేవలను బ్యాక్‌గ్రౌండ్‌లో ప్రారంభించడానికి ఉపయోగించబడుతుంది.</string>
     <string name="setup_wizard_action_required_text">మీరు ఇప్పుడు షెల్టర్ నుండి ఒక నోటిఫికేషన్‌ను చూడాలి. <b>దయచేసి ఆ నోటిఫికేషన్‌ను నొక్కండి</b> సెటప్ ప్రక్రియను ముగించడానికి.
 \n
 \nమీరు నోటిఫికేషన్‌ను చూడకపోతే, మీ పరికరం \"డో నాట్ డిస్టర్బ్\" మోడ్‌లో లేదు అని నిర్ధారించుకోండి మరియు నోటిఫికేషన్ సెంటర్‌ను కిందకి పుల్లండి.
@@ -38,7 +36,6 @@
     <string name="allow_cross_profile_widgets">వ్యక్తిగత ప్రొఫైల్‌లో విడ్జెట్‌లను అనుమతించండి</string>
     <string name="freeze_all_success">\"ఆటో ఫ్రిజ్\" జాబితాలోని అన్ని యాప్‌లు విజయవంతంగా ఫ్రిజ్ చేయబడ్డాయి.</string>
     <string name="service_auto_freeze_now">ఇప్పుడు ఫ్రీజ్ చేయండి</string>
-    <string name="settings_bug_report">బగ్ నివేదిక / ఇష్యూ ట్రాకర్</string>
     <string name="uninstall_app">అన్‌ఇన్‌స్టాల్ చేయండి</string>
     <string name="setup_wizard_action_required"/>
     <string name="setup_wizard_compatibility">అనుకూలత</string>
@@ -67,7 +64,6 @@
     <string name="unfreeze_success">అనువర్తనం \"%s\" విజయవంతంగా అన్‌ఫ్రిజ్ చేయబడింది</string>
     <string name="settings_version">వర్షన్</string>
     <string name="create_unfreeze_shortcut">అన్‌ఫ్రిజ్ మరియు/లేదా ప్రారంభ Shortcut‌ని సృష్టించు</string>
-    <string name="request_storage_manager">షెల్టర్‌కు ఫైల్ షటిల్ కోసం <b>అన్ని ఫైళ్లకు</b> ప్రాప్యత అవసరం. \"ఓకే\" బటన్‌ను నొక్కిన తర్వాత డైలాగ్‌లో చూపించిన రెండు (వ్యక్తిగత / వర్క్) షెల్టర్ యాప్‌లకు ఈ అనుమతిని ఎనేబుల్ చేయండి.</string>
     <string name="documents_ui">డాక్యుమెంట్స్ UIని తెరువు</string>
     <string name="setup_wizard_please_wait_text">మేము మీ పరికరంలో వర్క్ ప్రొఫైల్‌ను ప్రారంభించడానికి మరియు షెల్టర్‌ను సెటప్ చేయడానికి ప్రయత్నిస్తున్నాము.</string>
     <string name="launch">ప్రారంభించు</string>
@@ -75,7 +71,6 @@
     <string name="fragment_profile_work">వర్క్</string>
     <string name="install_app_to_profile">షెల్టర్‌లో APK ఇన్‌స్టాల్ చేయండి</string>
     <string name="clone_success">అనువర్తనం \"%s\" విజయవంతంగా క్లోన్ చేయబడింది</string>
-    <string name="work_mode_disabled">మీరు షెల్టర్‌ను ప్రారంభించే సమయానికి వర్క్ మోడ్‌ను అడ్డించారు అనిపిస్తోంది. మీరు ఇప్పుడు దీన్ని ఎనేబుల్ చేసినట్లయితే, దయచేసి షెల్టర్‌ను మళ్లీ ప్రారంభించండి.</string>
     <string name="settings_source_code">సోర్స్ కోడ్</string>
     <string name="search">శోధించండి</string>
     <string name="unsupported_launcher">మీ లాంచర్‌కు షార్ట్‌కట్స్‌ను జోడించలేరు. మరింత సమాచారం కోసం దయచేసి డెవలపర్‌ను సంప్రదించండి.</string>

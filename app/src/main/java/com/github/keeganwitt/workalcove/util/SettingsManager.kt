@@ -14,38 +14,14 @@ class SettingsManager private constructor(
 ) {
     private val mStorage: LocalStorageManager = LocalStorageManager.instance
 
-    private fun syncSettingsToProfileBool(
-        name: String?,
-        value: Boolean,
+    private fun syncSettingsToProfile(
+        name: String,
+        putValue: Intent.() -> Unit,
     ) {
-        val intent: Intent = Intent(DummyActivity.SYNCHRONIZE_PREFERENCE)
+        val intent = Intent(DummyActivity.SYNCHRONIZE_PREFERENCE)
         intent.putExtra("name", name)
-        intent.putExtra("boolean", value)
-        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        Utility.transferIntentToProfile(mContext, intent)
-        mContext.startActivity(intent)
-    }
-
-    private fun syncSettingsToProfileInt(
-        name: String?,
-        value: Int,
-    ) {
-        val intent: Intent = Intent(DummyActivity.SYNCHRONIZE_PREFERENCE)
-        intent.putExtra("name", name)
-        intent.putExtra("int", value)
-        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        Utility.transferIntentToProfile(mContext, intent)
-        mContext.startActivity(intent)
-    }
-
-    private fun syncSettingsToProfileString(
-        name: String?,
-        value: String?,
-    ) {
-        val intent: Intent = Intent(DummyActivity.SYNCHRONIZE_PREFERENCE)
-        intent.putExtra("name", name)
-        intent.putExtra("string", value.orEmpty())
-        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        intent.putValue()
+        intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK
         Utility.transferIntentToProfile(mContext, intent)
         mContext.startActivity(intent)
     }
@@ -71,7 +47,7 @@ class SettingsManager private constructor(
     fun applyCrossProfileFileChooser() {
         val enabled =
             mStorage.getBoolean(LocalStorageManager.PREF_CROSS_PROFILE_FILE_CHOOSER)
-        mContext.getPackageManager().setComponentEnabledSetting(
+        mContext.packageManager.setComponentEnabledSetting(
             ComponentName(mContext, CrossProfileDocumentsProvider::class.java),
             if (enabled) PackageManager.COMPONENT_ENABLED_STATE_ENABLED else PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
             PackageManager.DONT_KILL_APP,
@@ -88,20 +64,14 @@ class SettingsManager private constructor(
                 enabled,
             )
             applyCrossProfileFileChooser()
-            syncSettingsToProfileBool(
-                LocalStorageManager.PREF_CROSS_PROFILE_FILE_CHOOSER,
-                enabled,
-            )
+            syncSettingsToProfile(LocalStorageManager.PREF_CROSS_PROFILE_FILE_CHOOSER) { putExtra("boolean", enabled) }
         }
 
     var crossProfilePickerEnabled: Boolean
         get() = mStorage.getBoolean(LocalStorageManager.PREF_CROSS_PROFILE_PICKER)
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_CROSS_PROFILE_PICKER, enabled)
-            syncSettingsToProfileBool(
-                LocalStorageManager.PREF_CROSS_PROFILE_PICKER,
-                enabled,
-            )
+            syncSettingsToProfile(LocalStorageManager.PREF_CROSS_PROFILE_PICKER) { putExtra("boolean", enabled) }
         }
 
     var blockContactsSearchingEnabled: Boolean
@@ -113,10 +83,7 @@ class SettingsManager private constructor(
                 LocalStorageManager.PREF_BLOCK_CONTACTS_SEARCHING,
                 enabled,
             )
-            syncSettingsToProfileBool(
-                LocalStorageManager.PREF_BLOCK_CONTACTS_SEARCHING,
-                enabled,
-            )
+            syncSettingsToProfile(LocalStorageManager.PREF_BLOCK_CONTACTS_SEARCHING) { putExtra("boolean", enabled) }
         }
 
     var autoFreezeServiceEnabled: Boolean
@@ -140,7 +107,7 @@ class SettingsManager private constructor(
         // Set the delay for auto freeze service (in seconds)
         set(seconds) {
             mStorage.setInt(LocalStorageManager.PREF_AUTO_FREEZE_DELAY, seconds)
-            syncSettingsToProfileInt(LocalStorageManager.PREF_AUTO_FREEZE_DELAY, seconds)
+            syncSettingsToProfile(LocalStorageManager.PREF_AUTO_FREEZE_DELAY) { putExtra("int", seconds) }
         }
 
     var skipForegroundEnabled: Boolean
@@ -149,10 +116,7 @@ class SettingsManager private constructor(
         // Set the enabled state of "skip foreground"
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_DONT_FREEZE_FOREGROUND, enabled)
-            syncSettingsToProfileBool(
-                LocalStorageManager.PREF_DONT_FREEZE_FOREGROUND,
-                enabled,
-            )
+            syncSettingsToProfile(LocalStorageManager.PREF_DONT_FREEZE_FOREGROUND) { putExtra("boolean", enabled) }
         }
 
     var paymentStubEnabled: Boolean
@@ -166,21 +130,21 @@ class SettingsManager private constructor(
         get() = mStorage.getString(LocalStorageManager.PREF_WORK_PROFILE_NAME)
         set(name) {
             mStorage.setString(LocalStorageManager.PREF_WORK_PROFILE_NAME, name)
-            syncSettingsToProfileString(LocalStorageManager.PREF_WORK_PROFILE_NAME, name)
+            syncSettingsToProfile(LocalStorageManager.PREF_WORK_PROFILE_NAME) { putExtra("string", name.orEmpty()) }
         }
 
     var adbSecureEnabled: Boolean
         get() = mStorage.getBoolean(LocalStorageManager.PREF_ADB_SECURE)
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_ADB_SECURE, enabled)
-            syncSettingsToProfileBool(LocalStorageManager.PREF_ADB_SECURE, enabled)
+            syncSettingsToProfile(LocalStorageManager.PREF_ADB_SECURE) { putExtra("boolean", enabled) }
         }
 
     var blockUsbFileTransferEnabled: Boolean
         get() = mStorage.getBoolean(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER)
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER, enabled)
-            syncSettingsToProfileBool(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER, enabled)
+            syncSettingsToProfile(LocalStorageManager.PREF_BLOCK_USB_FILE_TRANSFER) { putExtra("boolean", enabled) }
         }
 
     var securityConfirmationEnabled: Boolean
@@ -193,14 +157,14 @@ class SettingsManager private constructor(
         get() = mStorage.getString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER)
         set(component) {
             mStorage.setString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER, component)
-            syncSettingsToProfileString(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER, component)
+            syncSettingsToProfile(LocalStorageManager.PREF_IMAGE_CAPTURE_PROVIDER) { putExtra("string", component.orEmpty()) }
         }
 
     var appWatcherEnabled: Boolean
         get() = mStorage.getBoolean(LocalStorageManager.PREF_APP_WATCHER_ENABLED)
         set(enabled) {
             mStorage.setBoolean(LocalStorageManager.PREF_APP_WATCHER_ENABLED, enabled)
-            syncSettingsToProfileBool(LocalStorageManager.PREF_APP_WATCHER_ENABLED, enabled)
+            syncSettingsToProfile(LocalStorageManager.PREF_APP_WATCHER_ENABLED) { putExtra("boolean", enabled) }
         }
 
     var profileWatcherEnabled: Boolean
@@ -227,13 +191,13 @@ class SettingsManager private constructor(
             val normalized = ThemeMode.normalize(mode)
             mStorage.setString(LocalStorageManager.PREF_THEME_MODE, normalized)
             applyThemeMode()
-            syncSettingsToProfileString(LocalStorageManager.PREF_THEME_MODE, normalized)
+            syncSettingsToProfile(LocalStorageManager.PREF_THEME_MODE) { putExtra("string", normalized) }
         }
 
     // Enable / disable the payment stub component based on settings in local storage
     fun applyPaymentStub() {
         val enabled = mStorage.getBoolean(LocalStorageManager.PREF_PAYMENT_STUB)
-        mContext.getPackageManager().setComponentEnabledSetting(
+        mContext.packageManager.setComponentEnabledSetting(
             ComponentName(mContext, PaymentStubService::class.java),
             if (enabled) PackageManager.COMPONENT_ENABLED_STATE_ENABLED else PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
             PackageManager.DONT_KILL_APP,

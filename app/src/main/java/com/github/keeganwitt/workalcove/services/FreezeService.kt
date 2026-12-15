@@ -14,8 +14,8 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.IBinder
-import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.R
+import com.github.keeganwitt.workalcove.receivers.WorkAlcoveDeviceAdminReceiver
 import com.github.keeganwitt.workalcove.ui.DummyActivity
 import com.github.keeganwitt.workalcove.util.SettingsManager
 import com.github.keeganwitt.workalcove.util.Utility
@@ -37,7 +37,7 @@ class FreezeService : Service() {
                 // We need to use the statics at this moment
                 // for "skipping foreground apps"
                 // No app is foreground after the screen is locked.
-                mScreenLockTime = Date().getTime()
+                mScreenLockTime = Date().time
                 if (SettingsManager.instance.skipForegroundEnabled &&
                     Utility.checkUsageStatsPermission(this@FreezeService)
                 ) {
@@ -84,7 +84,7 @@ class FreezeService : Service() {
     // or "do not freeze foreground apps" is not enabled,
     // then we won't need any usage stats, so we just keep
     // it empty in those cases
-    private var mUsageStats: MutableMap<String?, UsageStats?> = HashMap<String?, UsageStats?>()
+    private var mUsageStats: MutableMap<String?, UsageStats?> = HashMap()
     private var mScreenLockTime: Long = -1
 
     // Delayed work
@@ -96,16 +96,16 @@ class FreezeService : Service() {
                 // Cancel the unlock receiver first - the delay has passed if this work is executed
                 unregisterReceiver(mUnlockReceiver)
 
-                if (sAppToFreeze.size > 0) {
+                if (sAppToFreeze.isNotEmpty()) {
                     val dpm = checkNotNull(getSystemService(DevicePolicyManager::class.java))
                     val adminComponent =
                         ComponentName(this@FreezeService, WorkAlcoveDeviceAdminReceiver::class.java)
                     val frozenNow = ArrayList<String>()
                     for (app in sAppToFreeze) {
                         var shouldFreeze = true
-                        val stats = mUsageStats.get(app)
-                        if (stats != null && mScreenLockTime - stats.getLastTimeUsed() <= APP_INACTIVE_TIMEOUT &&
-                            stats.getTotalTimeInForeground() >= APP_INACTIVE_TIMEOUT
+                        val stats = mUsageStats[app]
+                        if (stats != null && mScreenLockTime - stats.lastTimeUsed <= APP_INACTIVE_TIMEOUT &&
+                            stats.totalTimeInForeground >= APP_INACTIVE_TIMEOUT
                         ) {
                             // Don't freeze foreground apps if requested
                             shouldFreeze = false
@@ -151,12 +151,12 @@ class FreezeService : Service() {
 
         // Add a quick action to freeze all applications in list right now
         // by just reusing the intent for the "freeze all" desktop shortcut
-        val intentFreeze: Intent = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
+        val intentFreeze = Intent(DummyActivity.PUBLIC_FREEZE_ALL)
         // The intent for the shortcut lives in the main profile, while this
         // service runs in the work profile.
         Utility.transferIntentToProfileUnsigned(this, intentFreeze)
         notification.actions =
-            arrayOf<Notification.Action>(
+            arrayOf(
                 Notification.Action
                     .Builder(
                         null,
@@ -174,7 +174,7 @@ class FreezeService : Service() {
         // We don't need to run this service in another process, so the static context should
         // be sufficient for this. DummyActivity will use these static methods to add more apps
         // to the list
-        private val sAppToFreeze: MutableList<String?> = ArrayList<String?>()
+        private val sAppToFreeze: MutableList<String?> = ArrayList()
 
         @Synchronized
         fun registerAppToFreeze(app: String?) {
@@ -184,7 +184,7 @@ class FreezeService : Service() {
         }
 
         @Synchronized
-        fun hasPendingAppToFreeze(): Boolean = sAppToFreeze.size > 0
+        fun hasPendingAppToFreeze(): Boolean = sAppToFreeze.isNotEmpty()
 
         // An app being inactive for this amount of time will be frozen
         private const val APP_INACTIVE_TIMEOUT: Long = 1000

@@ -25,10 +25,6 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.checkbox.MaterialCheckBox
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.snackbar.Snackbar
 import com.github.keeganwitt.workalcove.R
 import com.github.keeganwitt.workalcove.core.MigrationFiles
 import com.github.keeganwitt.workalcove.core.MigrationPlanner
@@ -39,6 +35,10 @@ import com.github.keeganwitt.workalcove.services.IStartActivityProxy
 import com.github.keeganwitt.workalcove.services.IWorkProfileService
 import com.github.keeganwitt.workalcove.util.ApplicationInfoWrapper
 import com.github.keeganwitt.workalcove.util.Utility
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.checkbox.MaterialCheckBox
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -171,7 +171,8 @@ class MigrationActivity : AppCompatActivity() {
         val systemMask = ApplicationInfo.FLAG_SYSTEM or ApplicationInfo.FLAG_UPDATED_SYSTEM_APP
         val scanned =
             runCatching {
-                launcherApps.getActivityList(null, workUser)
+                launcherApps
+                    .getActivityList(null, workUser)
                     .map { info ->
                         ScannedWorkApp(
                             packageName = info.applicationInfo.packageName,
@@ -231,7 +232,15 @@ class MigrationActivity : AppCompatActivity() {
                 TextView(this).apply {
                     setText(R.string.migration_scanned_system_label)
                     setTextAppearance(com.google.android.material.R.style.TextAppearance_Material3_LabelMedium)
-                    val topMargin = if (userApps.isNotEmpty()) (12 * resources.displayMetrics.density).toInt() else (4 * resources.displayMetrics.density).toInt()
+                    val topMargin =
+                        if (userApps.isNotEmpty()) {
+                            (12 * resources.displayMetrics.density).toInt()
+                        } else {
+                            (
+                                4 *
+                                    resources.displayMetrics.density
+                            ).toInt()
+                        }
                     setPadding(0, topMargin, 0, (4 * resources.displayMetrics.density).toInt())
                 }
             scannedList.addView(label)
@@ -344,7 +353,6 @@ class MigrationActivity : AppCompatActivity() {
         }
     }
 
-    @Suppress("deprecation")
     private fun getMainProfileAppsByPackage(): Map<String, ApplicationInfoWrapper> {
         val pm = packageManager
         val installed =

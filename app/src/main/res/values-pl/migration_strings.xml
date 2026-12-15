@@ -3,7 +3,6 @@
     <string name="migration_title">Migracja profilu służbowego</string>
     <string name="migration_use_personal">Otwórz Work Alcove w swoim profilu osobistym, aby zapisać tam pliki.</string>
     <string name="migration_intro">Przenieś się ze Shelter, Island, Insular lub innego menedżera. Przed usunięciem starego profilu skorzystaj z własnej funkcji eksportu lub synchronizacji każdej aplikacji — logowania i prywatne dane aplikacji nie mogą zostać skopiowane automatycznie.</string>
-    <string name="migration_checklist">Aplikacje do ponownej instalacji</string>
     <string name="migration_export_help">Wybierz pliki ze starego profilu służbowego, jeśli pojawiają się w selektorze. W przeciwnym razie użyj najpierw funkcji Mostka plików lub Udostępnij w starym menedżerze, aby skopiować je do profilu osobistego. Work Alcove zapisze i zweryfikuje kopię w swojej pamięci w profilu osobistym. Nie odinstalowuj Work Alcove, dopóki nie przywrócisz swoich plików.</string>
     <string name="migration_backup">Wybierz pliki do kopii zapasowej</string>
     <string name="migration_copying">Kopiowanie i weryfikowanie plików…</string>

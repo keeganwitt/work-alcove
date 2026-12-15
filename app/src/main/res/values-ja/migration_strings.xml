@@ -3,7 +3,6 @@
     <string name="migration_title">仕事用プロファイルを移行</string>
     <string name="migration_use_personal">個人用プロファイルで Work Alcove を開いて、ファイルを保存してください。</string>
     <string name="migration_intro">Shelter、Island、Insular、またはその他の管理アプリから移行します。古いプロファイルを削除する前に、各アプリ独自のエクスポートや同期を行ってください。ログイン情報やプライベートなアプリデータは自動ではコピーできません。</string>
-    <string name="migration_checklist">再インストールするアプリ</string>
     <string name="migration_export_help">ピッカーに表示される場合は、古い仕事用プロファイルからファイルを選択してください。表示されない場合は、先に古い管理アプリのファイルシャトルまたは共有機能を使って個人用プロファイルへコピーしてください。Work Alcove は個人用アプリ領域にコピーを保存して検証します。ファイルを復元するまで Work Alcove をアンインストールしないでください。</string>
     <string name="migration_backup">バックアップするファイルを選択</string>
     <string name="migration_copying">ファイルをコピーして検証中…</string>

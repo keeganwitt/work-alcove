@@ -3,7 +3,6 @@
     <string name="migration_title">ترحيل ملف عمل</string>
     <string name="migration_use_personal">افتح Work Alcove في ملفك الشخصي لحفظ الملفات هناك.</string>
     <string name="migration_intro">انتقل من Shelter أو Island أو Insular أو أي مدير آخر. استخدم ميزة التصدير أو المزامنة الخاصة بكل تطبيق قبل إزالة ملفك القديم—لا يمكن نسخ عمليات تسجيل الدخول وبيانات التطبيقات الخاصة تلقائيًا.</string>
-    <string name="migration_checklist">تطبيقات لإعادة التثبيت</string>
     <string name="migration_export_help">اختر الملفات من ملف العمل القديم إذا ظهرت في منتقي الملفات. وإلا فاستخدم مكوك الملفات أو إجراء المشاركة في المدير القديم لنسخها إلى الملف الشخصي أولًا. يحفظ Work Alcove نسخة ويتحقق منها في مساحة تخزين تطبيقه الشخصية. أبقِ Work Alcove مثبتًا حتى تستعيد ملفاتك.</string>
     <string name="migration_backup">تحديد ملفات للنسخ الاحتياطي</string>
     <string name="migration_copying">جارٍ نسخ الملفات والتحقق منها…</string>

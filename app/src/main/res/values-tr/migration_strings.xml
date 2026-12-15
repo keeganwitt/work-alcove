@@ -3,7 +3,6 @@
     <string name="migration_title">İş profilini taşı</string>
     <string name="migration_use_personal">Dosyaları oraya kaydetmek için Work Alcove\'ı kişisel profilinizde açın.</string>
     <string name="migration_intro">Shelter, Island, Insular veya başka bir yöneticiden geçiş yapın. Eski profilinizi kaldırmadan önce her uygulamanın kendi dışa aktarma veya eşitleme özelliğini kullanın—oturum açma bilgileri ve özel uygulama verileri otomatik olarak kopyalanamaz.</string>
-    <string name="migration_checklist">Yeniden yüklenecek uygulamalar</string>
     <string name="migration_export_help">Seçicide görünüyorsa eski iş profilinizden dosyaları seçin. Aksi takdirde, önce kişisel profile kopyalamak için eski yöneticinizin Dosya Köprüsü veya Paylaş eylemini kullanın. Work Alcove kişisel uygulama depolama alanında bir kopyayı kaydeder ve doğrular. Dosyalarınızı geri yükleyene kadar Work Alcove\'ı yüklü tutun.</string>
     <string name="migration_backup">Yedeklenecek dosyaları seçin</string>
     <string name="migration_copying">Dosyalar kopyalanıyor ve doğrulanıyor…</string>

@@ -118,13 +118,10 @@
     <string name="settings_about">Acerca de</string>
     <string name="settings_version">Versión</string>
     <string name="settings_source_code">Código fuente</string>
-    <string name="settings_translate">Traducir</string>
-    <string name="settings_bug_report">Informar de un error / Seguimiento</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Configuración de Work Alcove completa. Reiniciando Work Alcove ahora. Si Work Alcove no se inicia automáticamente, puedes abrirlo de nuevo desde tu lanzador.</string>
     <string name="work_profile_not_found">Perfil de trabajo no encontrado. Por favor, reinicia la aplicación para volver a aprovisionar el perfil.</string>
-    <string name="work_mode_disabled">Parece que has desactivado el Modo de trabajo mientras se iniciaba Work Alcove. Si ya lo has activado, inicia Work Alcove de nuevo.</string>
     <string name="work_profile_connection_failed">Work Alcove no pudo conectarse al perfil de trabajo. Si las aplicaciones de trabajo están en pausa, actívalas e inténtalo de nuevo.</string>
     <string name="work_profile_connection_retry">Reintentar</string>
     <string name="clone_success">Aplicación \"%s\" clonada correctamente</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Todas las aplicaciones en la lista de \"Congelación automática\" se han congelado correctamente.</string>
     <string name="request_usage_stats">Work Alcove necesita el permiso <b>Estadísticas de uso</b> para hacer esto. Activa el permiso para <b>AMBAS</b> aplicaciones de Work Alcove mostradas en el diálogo después de pulsar \"Aceptar\". Si no lo haces, esta función no funcionará correctamente.</string>
     <string name="launch_app_fail">No se puede abrir la aplicación %s porque no tiene interfaz gráfica.</string>
-    <string name="request_storage_manager">Work Alcove necesita acceso a <b>Todos los archivos</b> para Pasarela de archivos. Activa el permiso para <b>AMBAS</b> aplicaciones de Work Alcove (Personal / Trabajo) mostradas en el diálogo después de pulsar \"Aceptar\".</string>
-    <string name="request_system_alert">Work Alcove necesita permiso para <b>Mostrar sobre otras aplicaciones</b> para que Pasarela de archivos funcione correctamente. Activa el permiso para <b>AMBAS</b> aplicaciones de Work Alcove (Personal / Trabajo) mostradas en el diálogo después de pulsar \"Aceptar\". Este permiso se utiliza para iniciar los servicios de Pasarela de archivos en segundo plano.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Actualmente no es posible clonar aplicaciones que no son del sistema a otro perfil en MIUI. Por favor, clona la tienda de aplicaciones de tu sistema (p. ej. <b>Play Store</b>) en el otro perfil e instala las aplicaciones desde allí.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Comprobando perfil…</string>
     <string name="widget_work_profile_open_button">Abrir</string>
     <string name="widget_work_profile_freeze_button">Congelar</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d seleccionada</item>
-        <item quantity="other">%1$d / %2$d seleccionadas</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Bienvenido a Work Alcove</string>

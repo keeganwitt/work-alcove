@@ -118,13 +118,10 @@
     <string name="settings_about">O aplikaci</string>
     <string name="settings_version">Verze</string>
     <string name="settings_source_code">Zdrojový kód</string>
-    <string name="settings_translate">Přeložit</string>
-    <string name="settings_bug_report">Hlášení chyb / Sledování problémů</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Nastavení Work Alcove je dokončeno. Work Alcove se nyní restartuje. Pokud se nespustí automaticky, můžete jej spustit znovu ze svého spouštěče.</string>
     <string name="work_profile_not_found">Pracovní profil nenalezen. Restartujte prosím aplikaci pro opětovné nastavení profilu.</string>
-    <string name="work_mode_disabled">Vypadá to, že jste při spouštění Work Alcove vypnuli pracovní režim. Pokud jste jej již zapnuli, spusťte Work Alcove znovu.</string>
     <string name="work_profile_connection_failed">Work Alcove se nemohl připojit k pracovnímu profilu. Pokud jsou pracovní aplikace pozastaveny, zapněte je a zkuste to znovu.</string>
     <string name="work_profile_connection_retry">Zkusit znovu</string>
     <string name="clone_success">Aplikace \"%s\" úspěšně naklonována</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Všechny aplikace v seznamu \"Automatické zmrazení\" byly úspěšně zmrazeny.</string>
     <string name="request_usage_stats">Work Alcove k tomu potřebuje oprávnění <b>Statistiky využití</b>. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\". Pokud tak neučiníte, nebude tato funkce fungovat správně.</string>
     <string name="launch_app_fail">Nelze spustit aplikaci %s, protože nemá grafické rozhraní.</string>
-    <string name="request_storage_manager">Work Alcove potřebuje pro Výměnu souborů přístup ke <b>všem souborům</b>. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\".</string>
-    <string name="request_system_alert">Work Alcove potřebuje oprávnění <b>Zobrazit přes ostatní aplikace</b>, aby Výměna souborů fungovala správně. Povolte prosím toto oprávnění pro <b>OBĚ DVĚ</b> (Osobní / Pracovní) aplikace Work Alcove zobrazené v dialogu po stisknutí \"Ok\". Toto oprávnění se používá ke spouštění služeb Výměny souborů na pozadí.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Klonování nesystémových aplikací do jiného profilu není v MIUI momentálně možné. Naklonujte prosím systémový obchod s aplikacemi (např. <b>Obchod Play</b>) do druhého profilu a instalujte aplikace odtud.</string>
@@ -154,13 +149,6 @@
     <string name="widget_work_profile_checking">Kontrola profilu…</string>
     <string name="widget_work_profile_open_button">Otevřít</string>
     <string name="widget_work_profile_freeze_button">Zmrazit</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d vybráno</item>
-        <item quantity="few">%1$d / %2$d vybráno</item>
-        <item quantity="many">%1$d / %2$d vybráno</item>
-        <item quantity="other">%1$d / %2$d vybráno</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Vítejte v Work Alcove</string>

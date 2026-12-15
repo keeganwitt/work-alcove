@@ -3,7 +3,6 @@
     <string name="migration_title">Migrace pracovního profilu</string>
     <string name="migration_use_personal">Otevřete Work Alcove ve svém osobním profilu, abyste tam mohli ukládat soubory.</string>
     <string name="migration_intro">Přejděte ze Shelter, Island, Insular nebo jiného správce. Před odebráním starého profilu použijte vlastní export nebo synchronizaci každé aplikace—přihlášení a soukromá data aplikací nelze zkopírovat automaticky.</string>
-    <string name="migration_checklist">Aplikace k opětovné instalaci</string>
     <string name="migration_export_help">Pokud se soubory ze starého pracovního profilu zobrazí ve výběru, vyberte je. Jinak je nejprve zkopírujte do osobního profilu pomocí funkce Výměna souborů nebo Sdílet ve starém správci. Work Alcove uloží a ověří kopii ve svém úložišti osobní aplikace. Ponechte Work Alcove nainstalovaný, dokud soubory neobnovíte.</string>
     <string name="migration_backup">Vybrat soubory k zálohování</string>
     <string name="migration_copying">Kopírování a ověřování souborů…</string>

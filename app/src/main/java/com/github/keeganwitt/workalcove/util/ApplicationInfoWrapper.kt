@@ -98,14 +98,14 @@ class ApplicationInfoWrapper : Parcelable {
         @JvmField
         val CREATOR: Creator<ApplicationInfoWrapper> =
             object : Creator<ApplicationInfoWrapper> {
-                override fun newArray(size: Int): Array<ApplicationInfoWrapper?> = arrayOfNulls<ApplicationInfoWrapper>(size)
+                override fun newArray(size: Int): Array<ApplicationInfoWrapper?> = arrayOfNulls(size)
 
                 override fun createFromParcel(source: Parcel): ApplicationInfoWrapper {
                     val info = ApplicationInfoWrapper()
                     info.info =
                         ParcelCompat.readParcelable<ApplicationInfo?>(
                             source,
-                            ApplicationInfo::class.java.getClassLoader(),
+                            ApplicationInfo::class.java.classLoader,
                             ApplicationInfo::class.java,
                         )
                     info.label = source.readString()

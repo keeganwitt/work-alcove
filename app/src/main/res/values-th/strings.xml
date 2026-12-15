@@ -118,13 +118,10 @@
     <string name="settings_about">เกี่ยวกับ</string>
     <string name="settings_version">เวอร์ชัน</string>
     <string name="settings_source_code">ซอร์สโค้ด</string>
-    <string name="settings_translate">ช่วยแปล</string>
-    <string name="settings_bug_report">รายงานบั๊ก / ตัวติดตามปัญหา</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">ตั้งค่า Work Alcove เสร็จสมบูรณ์ กำลังเริ่ม Work Alcove ใหม่ หาก Work Alcove ไม่เริ่มทำงานโดยอัตโนมัติ คุณสามารถเปิดอีกครั้งจากตัวเปิดแอปของคุณได้</string>
     <string name="work_profile_not_found">ไม่พบโปรไฟล์งาน โปรดรีสตาร์ทแอปเพื่อจัดเตรียมโปรไฟล์ใหม่</string>
-    <string name="work_mode_disabled">ดูเหมือนว่าคุณได้ปิดใช้งานโหมดงานขณะเริ่มต้น Work Alcove หากคุณเปิดใช้งานแล้วในตอนนี้ โปรดเริ่ม Work Alcove อีกครั้ง</string>
     <string name="work_profile_connection_failed">Work Alcove ไม่สามารถเชื่อมต่อกับโปรไฟล์งานได้ หากแอปงานถูกหยุดชั่วคราว ให้เปิดใช้งานแล้วลองอีกครั้ง</string>
     <string name="work_profile_connection_retry">ลองใหม่</string>
     <string name="clone_success">โคลนแอปพลิเคชัน \"%s\" สำเร็จแล้ว</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">แช่แข็งแอปทั้งหมดในรายการ \"แช่แข็งอัตโนมัติ\" สำเร็จแล้ว</string>
     <string name="request_usage_stats">Work Alcove ต้องการสิทธิ์ <b>ข้อมูลการใช้งาน</b> เพื่อดำเนินการนี้ โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\" หากไม่ทำเช่นนั้น ฟีเจอร์นี้จะทำงานไม่ถูกต้อง</string>
     <string name="launch_app_fail">ไม่สามารถเปิดแอป %s ได้เนื่องจากไม่มี GUI</string>
-    <string name="request_storage_manager">Work Alcove ต้องการสิทธิ์เข้าถึง <b>ไฟล์ทั้งหมด</b> สำหรับ File Shuttle โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> (ส่วนตัว / งาน) ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\"</string>
-    <string name="request_system_alert">Work Alcove ต้องการสิทธิ์ <b>แสดงทับแอปอื่น</b> เพื่อให้ File Shuttle ทำงานได้อย่างถูกต้อง โปรดเปิดใช้งานสิทธิ์สำหรับแอป Work Alcove <b>ทั้งสองแอป</b> (ส่วนตัว / งาน) ที่แสดงในกล่องโต้ตอบหลังจากคุณกด \"ตกลง\" สิทธิ์นี้ใช้เพื่อเริ่มบริการ File Shuttle ในเบื้องหลัง</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">ขณะนี้ไม่สามารถโคลนแอปที่ไม่ใช่แอประบบไปยังอีกโปรไฟล์หนึ่งบน MIUI ได้ โปรดโคลนร้านค้าแอปของระบบ (เช่น <b>Play Store</b>) ไปยังอีกโปรไฟล์หนึ่งแล้วติดตั้งแอปจากที่นั่น</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">กำลังตรวจสอบโปรไฟล์…</string>
     <string name="widget_work_profile_open_button">เปิด</string>
     <string name="widget_work_profile_freeze_button">แช่แข็ง</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">เลือกแล้ว %1$d / %2$d</item>
-        <item quantity="other">เลือกแล้ว %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">ยินดีต้อนรับสู่ Work Alcove</string>

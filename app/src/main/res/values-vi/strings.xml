@@ -118,13 +118,10 @@
     <string name="settings_about">Giới thiệu</string>
     <string name="settings_version">Phiên bản</string>
     <string name="settings_source_code">Mã nguồn</string>
-    <string name="settings_translate">Dịch thuật</string>
-    <string name="settings_bug_report">Báo lỗi / Theo dõi sự cố</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">Thiết lập Work Alcove hoàn tất. Đang khởi động lại Work Alcove. Nếu Work Alcove không tự động khởi động, bạn có thể mở lại từ trình khởi chạy.</string>
     <string name="work_profile_not_found">Không tìm thấy hồ sơ công việc. Vui lòng khởi động lại ứng dụng để cấp phép lại hồ sơ.</string>
-    <string name="work_mode_disabled">Có vẻ bạn đã tắt Chế độ công việc trong khi khởi động Work Alcove. Nếu bạn đã bật lại nó, vui lòng mở lại Work Alcove.</string>
     <string name="work_profile_connection_failed">Work Alcove không thể kết nối tới hồ sơ công việc. Nếu các ứng dụng công việc đang tạm dừng, hãy bật lại và thử lần nữa.</string>
     <string name="work_profile_connection_retry">Thử lại</string>
     <string name="clone_success">Đã nhân bản ứng dụng \"%s\" thành công</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">Tất cả ứng dụng trong danh sách \"Tự động đóng băng\" đã được đóng băng thành công.</string>
     <string name="request_usage_stats">Work Alcove cần quyền <b>Dữ liệu sử dụng</b> để thực hiện việc này. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove hiển thị trong hộp thoại sau khi bạn nhấn \"OK\". Nếu không làm vậy, tính năng này sẽ không hoạt động đúng.</string>
     <string name="launch_app_fail">Không thể chạy ứng dụng %s vì nó không có giao diện đồ họa.</string>
-    <string name="request_storage_manager">Work Alcove cần quyền truy cập <b>Tất cả tệp</b> cho File Shuttle. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) hiển thị trong hộp thoại sau khi bạn nhấn \"OK\".</string>
-    <string name="request_system_alert">Work Alcove cần quyền <b>Hiển thị trên ứng dụng khác</b> để File Shuttle hoạt động chính xác. Vui lòng bật quyền cho <b>CẢ HAI</b> ứng dụng Work Alcove (Cá nhân / Công việc) hiển thị trong hộp thoại sau khi bạn nhấn \"OK\". Quyền này dùng để khởi chạy các dịch vụ File Shuttle ở chế độ nền.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">Hiện không thể nhân bản các ứng dụng không phải hệ thống sang hồ sơ khác trên MIUI. Vui lòng nhân bản cửa hàng ứng dụng của hệ thống (ví dụ: <b>Play Store</b>) sang hồ sơ kia rồi cài đặt ứng dụng từ đó.</string>
@@ -154,11 +149,6 @@
     <string name="widget_work_profile_checking">Đang kiểm tra hồ sơ…</string>
     <string name="widget_work_profile_open_button">Mở</string>
     <string name="widget_work_profile_freeze_button">Đóng băng</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">Đã chọn %1$d / %2$d</item>
-        <item quantity="other">Đã chọn %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">Chào mừng đến với Work Alcove</string>

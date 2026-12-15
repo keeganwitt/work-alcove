@@ -118,13 +118,10 @@
     <string name="settings_about">אודות</string>
     <string name="settings_version">גרסה</string>
     <string name="settings_source_code">קוד מקור</string>
-    <string name="settings_translate">תרגם</string>
-    <string name="settings_bug_report">דיווח באגים / מעקב תקלות</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">הגדרת Work Alcove הושלמה. כעת Work Alcove מופעל מחדש. אם Work Alcove לא הופעל אוטומטית, תוכל להפעיל אותו שוב ממפעיל האפליקציות שלך.</string>
     <string name="work_profile_not_found">פרופיל העבודה לא נמצא. אנא הפעל מחדש את האפליקציה כדי להקצות מחדש את הפרופיל.</string>
-    <string name="work_mode_disabled">נראה שהשבתת את מצב העבודה בזמן הפעלת Work Alcove. אם הפעלת אותו כעת, אנא הפעל שוב את Work Alcove.</string>
     <string name="work_profile_connection_failed">Work Alcove לא הצליחה להתחבר לפרופיל העבודה. אם אפליקציות העבודה מושהות, הפעל אותן ונסה שוב.</string>
     <string name="work_profile_connection_retry">נסה שוב</string>
     <string name="clone_success">האפליקציה \"%s\" שוכפלה בהצלחה</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">כל האפליקציות ברשימת \"הקפאה אוטומטית\" הוקפאו בהצלחה.</string>
     <string name="request_usage_stats">Work Alcove זקוקה להרשאת <b>נתוני שימוש</b> כדי לבצע זאת. אנא הפעל את ההרשאה עבור <b>שתי</b> האפליקציות של Work Alcove המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\". אי-עשיית זאת תגרום לתכונה זו שלא לפעול כראוי.</string>
     <string name="launch_app_fail">לא ניתן להפעיל את האפליקציה %s מכיוון שאין לה ממשק גרפי.</string>
-    <string name="request_storage_manager">Work Alcove זקוקה לגישה אל <b>כל הקבצים</b> עבור מעבורת הקבצים. אנא הפעל את ההרשאה עבור <b>שתי</b> אפליקציות Work Alcove (אישי / עבודה) המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\".</string>
-    <string name="request_system_alert">Work Alcove זקוקה להרשאת <b>תצוגה מעל אפליקציות אחרות</b> כדי שמעבורת הקבצים תפעל כהלכה. אנא הפעל את ההרשאה עבור <b>שתי</b> אפליקציות Work Alcove (אישי / עבודה) המוצגות בתיבת הדו-שיח לאחר שתלחץ על \"אישור\". הרשאה זו משמשת להפעלת שירותי מעבורת הקבצים ברקע.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">שכפול אפליקציות שאינן אפליקציות מערכת לפרופיל אחר אינו אפשרי כרגע ב-MIUI. אנא שכפל את חנות האפליקציות של המערכת שלך (לדוגמה <b>חנות Play</b>) לפרופיל האחר והתקן אפליקציות משם.</string>
@@ -154,13 +149,6 @@
     <string name="widget_work_profile_checking">בודק פרופיל…</string>
     <string name="widget_work_profile_open_button">פתח</string>
     <string name="widget_work_profile_freeze_button">הקפא</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="one">%1$d / %2$d נבחרו</item>
-        <item quantity="two">%1$d / %2$d נבחרו</item>
-        <item quantity="many">%1$d / %2$d נבחרו</item>
-        <item quantity="other">%1$d / %2$d נבחרו</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">ברוכים הבאים ל-Work Alcove</string>

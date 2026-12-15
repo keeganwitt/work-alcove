@@ -118,13 +118,10 @@
     <string name="settings_about">حول</string>
     <string name="settings_version">الإصدار</string>
     <string name="settings_source_code">الشيفرة المصدرية</string>
-    <string name="settings_translate">الترجمة</string>
-    <string name="settings_bug_report">الإبلاغ عن خطأ / متتبع المشاكل</string>
 
     <!-- Toast Long Texts -->
     <string name="provision_finished">اكتمل إعداد Work Alcove. جارٍ إعادة تشغيل Work Alcove الآن. إذا لم يبدأ Work Alcove تلقائيًا، يمكنك تشغيله مرة أخرى من مشغّل التطبيقات.</string>
     <string name="work_profile_not_found">لم يتم العثور على ملف العمل. يرجى إعادة تشغيل التطبيق لإعادة تهيئة الملف.</string>
-    <string name="work_mode_disabled">يبدو أنك عطّلت وضع العمل أثناء بدء تشغيل Work Alcove. إذا فعّلته الآن، يرجى تشغيل Work Alcove مرة أخرى.</string>
     <string name="work_profile_connection_failed">تعذر على Work Alcove الاتصال بملف العمل. إذا كانت تطبيقات العمل متوقفة مؤقتًا، ففعّلها وحاول مرة أخرى.</string>
     <string name="work_profile_connection_retry">إعادة المحاولة</string>
     <string name="clone_success">تم نسخ التطبيق \"%s\" بنجاح</string>
@@ -138,8 +135,6 @@
     <string name="freeze_all_success">تم تجميد جميع التطبيقات في قائمة \"التجميد التلقائي\" بنجاح.</string>
     <string name="request_usage_stats">يحتاج Work Alcove إلى إذن <b>إحصائيات الاستخدام</b> للقيام بذلك. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove الظاهرين في مربع الحوار بعد الضغط على \"موافق\". سيؤدي عدم القيام بذلك إلى عدم عمل هذه الميزة بشكل صحيح.</string>
     <string name="launch_app_fail">لا يمكن تشغيل التطبيق %s لأنه لا يملك واجهة رسومية.</string>
-    <string name="request_storage_manager">يحتاج Work Alcove إلى إذن الوصول إلى <b>جميع الملفات</b> من أجل مكوك الملفات. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove (الشخصي / العمل) الظاهرين في مربع الحوار بعد الضغط على \"موافق\".</string>
-    <string name="request_system_alert">يحتاج Work Alcove إلى إذن <b>العرض فوق التطبيقات الأخرى</b> لكي يعمل مكوك الملفات بشكل صحيح. يرجى تفعيل الإذن <b>لكلٍ من</b> تطبيقي Work Alcove (الشخصي / العمل) الظاهرين في مربع الحوار بعد الضغط على \"موافق\". يُستخدم هذا الإذن لبدء خدمات مكوك الملفات في الخلفية.</string>
 
     <!-- MIUI -->
     <string name="miui_cannot_clone">استنساخ التطبيقات غير التابعة للنظام إلى ملف شخصي آخر غير ممكن حاليًا على MIUI. يرجى استنساخ متجر تطبيقات النظام لديك (مثل <b>متجر Play</b>) إلى الملف الشخصي الآخر ثم تثبيت التطبيقات من هناك.</string>
@@ -154,15 +149,6 @@
     <string name="widget_work_profile_checking">جارٍ فحص الملف…</string>
     <string name="widget_work_profile_open_button">فتح</string>
     <string name="widget_work_profile_freeze_button">تجميد</string>
-
-    <plurals name="icon_group_config_selected_count">
-        <item quantity="zero">تم تحديد %1$d / %2$d</item>
-        <item quantity="one">تم تحديد %1$d / %2$d</item>
-        <item quantity="two">تم تحديد %1$d / %2$d</item>
-        <item quantity="few">تم تحديد %1$d / %2$d</item>
-        <item quantity="many">تم تحديد %1$d / %2$d</item>
-        <item quantity="other">تم تحديد %1$d / %2$d</item>
-    </plurals>
 
     <!-- Welcome & Modular Experience Mode -->
     <string name="welcome_alcove_title">مرحبًا بك في Work Alcove</string>
