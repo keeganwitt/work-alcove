@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">اکنون باید یک اعلان از Work Alcove ببینید. <b>لطفاً روی آن اعلان بزنید</b> تا فرایند راه‌اندازی کامل شود.\n\nاگر اعلان را نمی‌بینید، مطمئن شوید دستگاه در حالت مزاحم نشوید قرار ندارد و مرکز اعلان‌ها را به پایین بکشید.\n\nبرای بازنشانی Work Alcove و شروع دوباره، می‌توانید داده‌های Work Alcove را در تنظیمات پاک کنید.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">اعلان‌های مهم Work Alcove</string>
     <string name="service_title">سرویس Work Alcove</string>
     <string name="service_desc">Work Alcove در حال اجرا است &#8230;</string>
     <string name="service_auto_freeze_title">انجماد خودکار در انتظار</string>

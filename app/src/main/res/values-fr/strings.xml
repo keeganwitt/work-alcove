@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Vous devriez maintenant voir une notification de Work Alcove. <b>Veuillez appuyer sur cette notification</b> pour terminer la configuration.\n\nSi vous ne voyez pas la notification, assurez-vous que votre appareil n\'est pas en mode Ne pas déranger et essayez de dérouler le volet de notifications.\n\nPour réinitialiser Work Alcove et recommencer, vous pouvez effacer les données de Work Alcove dans les Paramètres.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Important</string>
     <string name="service_title">Service Work Alcove</string>
     <string name="service_desc">Work Alcove est en cours d\'exécution &#8230;</string>
     <string name="service_auto_freeze_title">Gel automatique en attente</string>

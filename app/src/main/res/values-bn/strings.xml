@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">আপনার এখন Work Alcove থেকে একটি বিজ্ঞপ্তি দেখতে পাওয়ার কথা। সেটআপ প্রক্রিয়া সম্পূর্ণ করতে <b>অনুগ্রহ করে সেই বিজ্ঞপ্তিতে ক্লিক করুন</b>।\n\nআপনি যদি বিজ্ঞপ্তিটি দেখতে না পান, নিশ্চিত করুন আপনার ডিভাইসটি ডু নট ডিস্টার্ব মোডে নেই এবং নোটিফিকেশন সেন্টার নিচে টেনে দেখার চেষ্টা করুন।\n\nWork Alcove রিসেট করে নতুন করে শুরু করতে, আপনি সেটিংস থেকে Work Alcove-এর ডেটা মুছে ফেলতে পারেন।</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove গুরুত্বপূর্ণ</string>
     <string name="service_title">Work Alcove পরিষেবা</string>
     <string name="service_desc">Work Alcove এখন চলছে &#8230;</string>
     <string name="service_auto_freeze_title">অটো-ফ্রিজ অপেক্ষমাণ</string>

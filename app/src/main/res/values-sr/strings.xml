@@ -74,7 +74,6 @@
     <string name="freeze_success">Апликација \"%s\" је успешно замрзнута</string>
     <string name="unfreeze_success">Апликација \"%s\" је успешно одмрзнута</string>
     <string name="freeze_all_success">Све апликације на листи „Аутоматско замрзавање“ су успешно замрзнуте.</string>
-    <string name="notifications_important">Шелтер важно</string>
     <string name="launch_app_fail">Није могуће покренути апликацију %s јер нема ГУИ.</string>
     <string name="continue_anyway">Свеједно настави</string>
     <string name="miui_cannot_clone">Клонирање несистемских апликација на други профил тренутно није могуће на МИУИ. Клонирајте продавницу апликација Вашег система (нпр. <b>Плеј Стор</b>) у други профил и затим инсталирајте апликације одатле.</string>

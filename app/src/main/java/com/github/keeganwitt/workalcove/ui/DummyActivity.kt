@@ -1,6 +1,7 @@
 package com.github.keeganwitt.workalcove.ui
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.app.admin.DevicePolicyManager
 import android.content.BroadcastReceiver
@@ -356,6 +357,7 @@ class DummyActivity : AppCompatActivity() {
     // We have to switch to using PackageInstaller for the job, which isn't quite
     // as elegant because now we really need to read the entire apk and write to it
     // Keep this case only for Q for now.
+    @SuppressLint("RequestInstallPackagesPolicy")
     @Throws(IOException::class)
     private fun actionInstallPackageQ(
         uri: Uri?,

@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Anda seharusnya sekarang melihat notifikasi dari Work Alcove. <b>Silakan ketuk notifikasi tersebut</b> untuk menyelesaikan proses penyiapan.\n\nJika Anda tidak melihat notifikasi tersebut, pastikan perangkat Anda tidak dalam mode Jangan Ganggu dan coba tarik panel notifikasi ke bawah.\n\nUntuk menyetel ulang Work Alcove dan memulai ulang, Anda dapat menghapus data Work Alcove di Setelan.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Penting</string>
     <string name="service_title">Layanan Work Alcove</string>
     <string name="service_desc">Work Alcove sedang berjalan &#8230;</string>
     <string name="service_auto_freeze_title">Pembekuan otomatis tertunda</string>

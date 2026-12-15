@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Nyní byste měli vidět oznámení od Work Alcove. <b>Klepněte na toto oznámení</b> pro dokončení procesu nastavení.\n\nPokud oznámení nevidíte, ujistěte se, že zařízení není v režimu Nerušit, a zkuste stáhnout panel oznámení.\n\nChcete-li Work Alcove resetovat a začít znovu, můžete vymazat data aplikace Work Alcove v Nastavení.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Důležité pro Work Alcove</string>
     <string name="service_title">Služba Work Alcove</string>
     <string name="service_desc">Work Alcove právě běží &#8230;</string>
     <string name="service_auto_freeze_title">Čeká se na automatické zmrazení</string>

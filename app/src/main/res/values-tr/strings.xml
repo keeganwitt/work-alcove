@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Şimdi Work Alcove\'dan bir bildirim görüyor olmalısınız. Kurulum sürecini tamamlamak için <b>lütfen bu bildirime dokunun</b>.\n\nBildirimi görmüyorsanız cihazınızın Rahatsız Etmeyin modunda olmadığından emin olun ve bildirim merkezini aşağı çekmeyi deneyin.\n\nWork Alcove\'ı sıfırlayıp baştan başlamak için Ayarlar\'dan Work Alcove verilerini temizleyebilirsiniz.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Önemli</string>
     <string name="service_title">Work Alcove Hizmeti</string>
     <string name="service_desc">Work Alcove şu anda çalışıyor &#8230;</string>
     <string name="service_auto_freeze_title">Otomatik dondurma bekliyor</string>

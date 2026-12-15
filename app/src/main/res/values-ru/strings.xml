@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Сейчас вы должны видеть уведомление от Work Alcove. <b>Нажмите на это уведомление</b>, чтобы завершить настройку.\n\nЕсли уведомления нет, убедитесь, что на устройстве отключён режим «Не беспокоить», и попробуйте открыть шторку уведомлений.\n\nЧтобы сбросить Work Alcove и начать заново, очистите данные Work Alcove в настройках системы.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove: важное</string>
     <string name="service_title">Служба Work Alcove</string>
     <string name="service_desc">Work Alcove запущен &#8230;</string>
     <string name="service_auto_freeze_title">Ожидание автозаморозки</string>

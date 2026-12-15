@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">您現在應該會看到來自 Work Alcove 的通知。<b>請點選該通知</b>以完成設定流程。\n\n若未看到通知，請確認裝置未處於「零打擾」模式，並嘗試下拉通知面板。\n\n若要重設 Work Alcove 並重新開始，可在「設定」中清除 Work Alcove 的資料。</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove 重要通知</string>
     <string name="service_title">Work Alcove 服務</string>
     <string name="service_desc">Work Alcove 正在執行…</string>
     <string name="service_auto_freeze_title">等待自動凍結</string>

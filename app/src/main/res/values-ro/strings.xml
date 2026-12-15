@@ -15,7 +15,6 @@
     <string name="settings_cross_profile_file_chooser_desc">Când este activat, veți putea răsfoi / vizualiza / alege / copia fișiere în Work Alcove din profilul principal și invers, DOAR prin interfața de utilizare a documentelor (denumită Fișiere sau documente pe launcher-ul dvs.) sau aplicații cu suport pentru interfața de utilizare a documentelor (acestea câștigă numai acces temporar la fișierele pe care le alegeți în interfața de utilizare Documente), în timp ce aparține încă izolării sistemului de fișiere.</string>
     <string name="request_usage_stats">Work Alcove are nevoie de permisiunea <b> Statistici de utilizare </b> pentru a face acest lucru. Activați permisiunea pentru <b> AMBELE </b> aplicații Work Alcove afișate în casetă de dialog după ce apăsați „Ok”. În caz contrar, această caracteristică nu va funcționa corect.</string>
     <string name="create_freeze_all_shortcut">Creați o comandă rapidă de Inghetare Grup(lot)</string>
-    <string name="notifications_important">Important</string>
     <string name="service_title">Serviciul Work Alcove</string>
     <string name="service_desc">Work Alcove ruleaza acum …</string>
     <string name="service_auto_freeze_title">Auto-inghetare în așteptare</string>

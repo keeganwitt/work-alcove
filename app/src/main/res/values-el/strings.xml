@@ -84,7 +84,6 @@
     <string name="setup_wizard_permissions_text">Το Work Alcove γίνεται ο <b>διαχειριστής προφίλ</b> για το προφίλ εργασίας που δημιουργεί. Αυτό του δίνει έλεγχο μέσα στο προφίλ εργασίας χωρίς να επηρεάζει το προσωπικό σας προφίλ.\n\nΠροαιρετικές λειτουργίες όπως το File Shuttle ή η Παράλειψη εφαρμογών στο προσκήνιο ζητούν επιπλέον άδειες μόνο όταν τις ενεργοποιήσετε.</string>
     <string name="setup_wizard_failed">Αποτυχία ενεργοποίησης</string>
     <string name="setup_wizard_action_required">Απαιτείται ενέργεια</string>
-    <string name="notifications_important">Σημαντικό για το Work Alcove</string>
     <string name="service_title">Υπηρεσία του Work Alcove</string>
     <string name="service_desc">Το Work Alcove είναι σε λειτουργία…</string>
     <string name="service_auto_freeze_title">Αναμονή αυτόματου παγώματος εφαρμογών</string>

@@ -28,7 +28,6 @@
     <string name="fragment_profile_work">Jobb</string>
     <string name="uninstall_fail_system_app">Det går inte att avinstallera systemappar i en profil som Work Alcove inte har kontroll över.</string>
     <string name="device_admin_desc">App-isoleringstjänst</string>
-    <string name="notifications_important">Viktigt om Work Alcove</string>
     <string name="service_title">Work Alcove-tjänst</string>
     <string name="service_desc">Work Alcove är nu igång…</string>
     <string name="setup_wizard_welcome_text">Work Alcove är en applikation som kan hjälpa dig att köra andra applikationer i en isolerad profil. Den gör det genom att använda funktionen <b>Arbetsprofil</b> i Android.

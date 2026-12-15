@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">כעת אמורה להופיע התראה מ-Work Alcove. <b>אנא הקש על התראה זו</b> כדי להשלים את תהליך ההגדרה.\n\nאם אינך רואה את ההתראה, ודא שהמכשיר אינו במצב \'נא לא להפריע\' ונסה למשוך מטה את מרכז ההתראות.\n\nכדי לאפס את Work Alcove ולהתחיל מחדש, תוכל לנקות את הנתונים של Work Alcove בהגדרות.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">התראות חשובות של Work Alcove</string>
     <string name="service_title">שירות Work Alcove</string>
     <string name="service_desc">Work Alcove פועל כעת &#8230;</string>
     <string name="service_auto_freeze_title">הקפאה אוטומטית בהמתנה</string>

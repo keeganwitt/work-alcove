@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Work Alcove からの通知が表示されているはずです。セットアップを完了するには<b>その通知をタップしてください</b>。\n\n通知が表示されない場合は、端末が「サイレントモード」になっていないか確認し、通知シェードを引き下げてみてください。\n\nWork Alcove をリセットして最初からやり直すには、「設定」から Work Alcove のデータを消去してください。</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove の重要な通知</string>
     <string name="service_title">Work Alcove サービス</string>
     <string name="service_desc">Work Alcove は実行中です…</string>
     <string name="service_auto_freeze_title">自動凍結を待機中</string>

@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Ty a dal bos ow kweles noth dhyworth Work Alcove lemmyn. <b>Klyck war an noth na mar pleg</b> rag gorfenna an argerdh settya.\n\nMar ny welydh an noth, surha nag yw dha dhevis yn modh Na Dhorreygh hag assay tenna dhe-weles an kresen nothow.\n\nRag dassettya Work Alcove ha dalleth arta, ty a yll klerya data Work Alcove yn Settyansow.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Poesek</string>
     <string name="service_title">Gonys Work Alcove</string>
     <string name="service_desc">Work Alcove yw ow resek lemmyn &#8230;</string>
     <string name="service_auto_freeze_title">Rewi awtomatik ow kortos</string>

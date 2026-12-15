@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">अब आपको Work Alcove से एक सूचना दिखाई दे रही होगी। सेटअप प्रक्रिया पूरी करने के लिए <b>कृपया उस सूचना पर क्लिक करें</b>।\n\nयदि आपको सूचना दिखाई नहीं देती है, तो सुनिश्चित करें कि आपका डिवाइस डू नॉट डिस्टर्ब मोड में नहीं है और सूचना केंद्र को नीचे खींचकर देखें।\n\nWork Alcove को रीसेट करके फिर से शुरू करने के लिए, आप सेटिंग्स में Work Alcove का डेटा साफ़ कर सकते हैं।</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove महत्वपूर्ण</string>
     <string name="service_title">Work Alcove सेवा</string>
     <string name="service_desc">Work Alcove अभी चल रहा है &#8230;</string>
     <string name="service_auto_freeze_title">ऑटो-फ़्रीज़ लंबित</string>

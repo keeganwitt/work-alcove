@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">이제 Work Alcove의 알림이 표시될 것입니다. 설정 과정을 마치려면 <b>해당 알림을 탭하세요</b>.\n\n알림이 보이지 않으면 기기가 방해 금지 모드가 아닌지 확인하고 알림 창을 아래로 내려 보세요.\n\nWork Alcove를 초기화하고 처음부터 다시 시작하려면 설정에서 Work Alcove의 앱 데이터를 삭제하세요.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove 중요 알림</string>
     <string name="service_title">Work Alcove 서비스</string>
     <string name="service_desc">Work Alcove가 실행 중입니다…</string>
     <string name="service_auto_freeze_title">자동 동결 대기 중</string>

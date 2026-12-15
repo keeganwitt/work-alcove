@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Bây giờ bạn sẽ thấy một thông báo từ Work Alcove. <b>Vui lòng nhấn vào thông báo đó</b> để hoàn tất quá trình thiết lập.\n\nNếu bạn không thấy thông báo, hãy đảm bảo thiết bị của bạn không ở chế độ Không làm phiền và thử kéo thanh thông báo xuống.\n\nĐể đặt lại Work Alcove và bắt đầu lại, bạn có thể xóa dữ liệu của Work Alcove trong Cài đặt.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Quan trọng</string>
     <string name="service_title">Dịch vụ Work Alcove</string>
     <string name="service_desc">Work Alcove hiện đang chạy &#8230;</string>
     <string name="service_auto_freeze_title">Đang chờ tự động đóng băng</string>

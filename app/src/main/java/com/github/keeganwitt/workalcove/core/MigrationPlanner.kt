@@ -67,10 +67,10 @@ object MigrationPlanner {
                 .map { it.trimEnd() }
                 .filter { it.isNotBlank() }
                 .toMutableList()
-        for (app in eligible) {
-            val alreadyPresent = lines.any { it.contains(app.packageName) }
+        for ((packageName, label) in eligible) {
+            val alreadyPresent = lines.any { it.contains(packageName) }
             if (!alreadyPresent) {
-                lines.add("${app.label} (${app.packageName})")
+                lines.add("$label ($packageName)")
             }
         }
         return lines.joinToString("\n")

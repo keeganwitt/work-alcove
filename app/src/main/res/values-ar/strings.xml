@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">يُفترض أن ترى الآن إشعارًا من Work Alcove. <b>يرجى الضغط على ذلك الإشعار</b> لإتمام عملية الإعداد.\n\nإذا لم يظهر الإشعار، فتأكد من أن جهازك ليس في وضع «عدم الإزعاج» وحاول سحب مركز الإشعارات للأسفل.\n\nلإعادة تعيين Work Alcove والبدء من جديد، يمكنك مسح بيانات Work Alcove من الإعدادات.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">إشعارات Work Alcove المهمة</string>
     <string name="service_title">خدمة Work Alcove</string>
     <string name="service_desc">Work Alcove قيد التشغيل الآن &#8230;</string>
     <string name="service_auto_freeze_title">التجميد التلقائي قيد الانتظار</string>

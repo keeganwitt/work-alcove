@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Powinieneś teraz widzieć powiadomienie od Work Alcove. <b>Kliknij to powiadomienie</b>, aby dokończyć proces konfiguracji.\n\nJeśli nie widzisz powiadomienia, upewnij się, że urządzenie nie jest w trybie Nie przeszkadzać i spróbuj rozwinąć panel powiadomień.\n\nAby zresetować Work Alcove i zacząć od nowa, możesz wyczyścić dane Work Alcove w Ustawieniach.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove – ważne</string>
     <string name="service_title">Usługa Work Alcove</string>
     <string name="service_desc">Work Alcove jest uruchomiony &#8230;</string>
     <string name="service_auto_freeze_title">Oczekujące auto-zamrożenie</string>

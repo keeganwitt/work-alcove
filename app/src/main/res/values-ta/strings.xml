@@ -38,7 +38,6 @@
     <string name="setup_diagnostics_copied">அமைப்பு விவரங்கள் நகலெடுக்கப்பட்டன.</string>
     <string name="setup_wizard_action_required">நடவடிக்கை தேவை</string>
     <string name="setup_wizard_action_required_text">இப்போது Work Alcove இலிருந்து ஒரு அறிவிப்பை நீங்கள் காண வேண்டும். அமைப்பு செயல்முறையை முடிக்க <b>அந்த அறிவிப்பைக் கிளிக் செய்யவும்</b>.\n\nஅறிவிப்பு தெரியவில்லை என்றால், உங்கள் சாதனம் தொந்தரவு செய்ய வேண்டாம் பயன்முறையில் இல்லை என்பதை உறுதிசெய்து அறிவிப்புப் பலகையைக் கீழே இழுக்கவும்.\n\nWork Alcove ஐ மீட்டமைத்து மீண்டும் தொடங்க, அமைப்புகளில் Work Alcove இன் தரவை அழிக்கலாம்.</string>
-    <string name="notifications_important">Work Alcove முக்கியமானவை</string>
     <string name="service_title">Work Alcove சேவை</string>
     <string name="service_desc">Work Alcove இப்போது இயங்குகிறது …</string>
     <string name="service_auto_freeze_title">தானியங்கி முடக்கம் நிலுவையில் உள்ளது</string>

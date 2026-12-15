@@ -43,7 +43,6 @@
     <string name="setup_wizard_action_required_text">You should now be seeing a notification from Work Alcove. <b>Please click on that notification</b> to finish the setup process.\n\nIf you do not see the notification, make sure your device is not in Do Not Disturb mode and try pulling down the notification center.\n\nTo reset Work Alcove and start over, you can clear the data of Work Alcove in Settings.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Important</string>
     <string name="service_title">Work Alcove Service</string>
     <string name="service_desc">Work Alcove is now running &#8230;</string>
     <string name="service_auto_freeze_title">Auto-freeze pending</string>

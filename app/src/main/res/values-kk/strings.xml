@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Енді Work Alcove қолданбасынан хабарландыру көріп тұруыңыз керек. Баптау үдерісін аяқтау үшін <b>сол хабарландыруды түртіңіз</b>.\n\nЕгер хабарландыруды көрмесеңіз, құрылғыңыз \"Мазаламау\" режимінде емес екеніне көз жеткізіп, хабарландыру орталығын төмен сырғытып көріңіз.\n\nWork Alcove қолданбасын бастапқы күйіне қайтарып, қайта бастау үшін Баптауларда Work Alcove деректерін тазалауға болады.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove маңызды</string>
     <string name="service_title">Work Alcove қызметі</string>
     <string name="service_desc">Work Alcove қазір жұмыс істеуде &#8230;</string>
     <string name="service_auto_freeze_title">Автоматты мұздату күтуде</string>

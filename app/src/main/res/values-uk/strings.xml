@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Тепер ви маєте бачити сповіщення від Work Alcove. <b>Натисніть на це сповіщення</b>, щоб завершити процес налаштування.\n\nЯкщо ви не бачите сповіщення, переконайтеся, що на пристрої вимкнено режим \"Не турбувати\", та спробуйте відкрити шторку сповіщень.\n\nЩоб скинути Work Alcove і почати спочатку, ви можете очистити дані Work Alcove в Налаштуваннях.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove: важливе</string>
     <string name="service_title">Служба Work Alcove</string>
     <string name="service_desc">Work Alcove зараз працює &#8230;</string>
     <string name="service_auto_freeze_title">Очікування автозаморожування</string>

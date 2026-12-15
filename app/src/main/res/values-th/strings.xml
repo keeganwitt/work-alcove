@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">ตอนนี้คุณควรเห็นการแจ้งเตือนจาก Work Alcove <b>โปรดแตะที่การแจ้งเตือนนั้น</b> เพื่อเสร็จสิ้นขั้นตอนการตั้งค่า\n\nหากคุณไม่เห็นการแจ้งเตือน ตรวจสอบให้แน่ใจว่าอุปกรณ์ไม่ได้อยู่ในโหมดห้ามรบกวน แล้วลองเลื่อนแถบการแจ้งเตือนลงมา\n\nหากต้องการรีเซ็ต Work Alcove และเริ่มต้นใหม่ คุณสามารถล้างข้อมูลของ Work Alcove ได้ในการตั้งค่า</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove สำคัญ</string>
     <string name="service_title">บริการ Work Alcove</string>
     <string name="service_desc">Work Alcove กำลังทำงานอยู่ &#8230;</string>
     <string name="service_auto_freeze_title">รอการแช่แข็งอัตโนมัติ</string>

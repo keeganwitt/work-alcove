@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Je zou nu een melding van Work Alcove moeten zien. <b>Tik op die melding</b> om het installatieproces te voltooien.\n\nAls je de melding niet ziet, controleer dan of je apparaat niet in de modus Niet storen staat en trek het meldingencentrum omlaag.\n\nOm Work Alcove te resetten en opnieuw te beginnen, kun je de app-gegevens van Work Alcove wissen in Instellingen.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Belangrijk</string>
     <string name="service_title">Work Alcove-service</string>
     <string name="service_desc">Work Alcove is nu actief &#8230;</string>
     <string name="service_auto_freeze_title">Automatisch bevriezen in wachtrij</string>

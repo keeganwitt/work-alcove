@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">اب آپ کو Work Alcove کی طرف سے ایک اطلاع نظر آنی چاہیے۔ سیٹ اپ کا عمل مکمل کرنے کے لیے <b>براہ کرم اس اطلاع پر کلک کریں</b>۔\n\nاگر آپ کو اطلاع نظر نہیں آتی، تو یقینی بنائیں کہ آپ کا آلہ \"ڈو ناٹ ڈسٹرب\" موڈ میں نہیں ہے اور نوٹیفکیشن سینٹر کو نیچے کھینچ کر دیکھیں۔\n\nWork Alcove کو ری سیٹ کرنے اور دوبارہ شروع کرنے کے لیے، آپ ترتیبات میں جا کر Work Alcove کا ڈیٹا صاف کر سکتے ہیں۔</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove اہم اطلاعات</string>
     <string name="service_title">Work Alcove سروس</string>
     <string name="service_desc">Work Alcove اب چل رہا ہے &#8230;</string>
     <string name="service_auto_freeze_title">خودکار فریز زیر التواء ہے</string>

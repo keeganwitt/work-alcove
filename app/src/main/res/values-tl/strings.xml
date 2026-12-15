@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Dapat ay nakakakita ka na ngayon ng notification mula sa Work Alcove. <b>Paki-tap ang notification na iyon</b> upang tapusin ang proseso ng pag-setup.\n\nKung hindi mo nakikita ang notification, tiyaking wala sa Do Not Disturb mode ang iyong device at subukang hilahin pababa ang notification center.\n\nUpang i-reset ang Work Alcove at magsimulang muli, maaari mong i-clear ang data ng Work Alcove sa Mga Setting.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Mahalaga</string>
     <string name="service_title">Serbisyo ng Work Alcove</string>
     <string name="service_desc">Tumatakbo na ang Work Alcove &#8230;</string>
     <string name="service_auto_freeze_title">Nakabinbin ang awtomatikong pag-freeze</string>

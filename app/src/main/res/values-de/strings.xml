@@ -39,7 +39,6 @@
     <string name="setup_wizard_action_required_text">Sie sollten jetzt eine Benachrichtigung von Work Alcove sehen. <b>Bitte tippen Sie auf diese Benachrichtigung</b>, um die Einrichtung abzuschließen.\n\nWenn Sie die Benachrichtigung nicht sehen, stellen Sie sicher, dass Ihr Gerät nicht im Modus \"Bitte nicht stören\" ist, und ziehen Sie die Benachrichtigungsleiste herunter.\n\nUm Work Alcove zurückzusetzen und neu zu starten, können Sie die App-Daten von Work Alcove in den Einstellungen löschen.</string>
 
     <!-- Notifications -->
-    <string name="notifications_important">Work Alcove Wichtig</string>
     <string name="service_title">Work Alcove-Dienst</string>
     <string name="service_desc">Work Alcove wird jetzt ausgeführt &#8230;</string>
     <string name="service_auto_freeze_title">Auto-Einfrieren ausstehend</string>
